@@ -79,9 +79,9 @@ describe('withRlsBypass', () => {
   });
 });
 
-describe('migration 5_rls_tenant_isolation', () => {
+describe('migration 006_rls_tenant_isolation', () => {
   const migrationSql = readFileSync(
-    join(process.cwd(), 'prisma/migrations/5_rls_tenant_isolation/migration.sql'),
+    join(process.cwd(), 'prisma/migrations/006_rls_tenant_isolation/migration.sql'),
     'utf8',
   );
 

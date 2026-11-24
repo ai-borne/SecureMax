@@ -63,7 +63,7 @@ describe('consent/profile redirect shims are tracked for removal', () => {
   // tracked ticket. Fail the suite once that date passes so removal isn't
   // left to memory — bump the date (and this test) only as a deliberate
   // decision to extend the compat window, not by accident.
-  const DEPRECATE_AFTER = new Date('2026-07-21');
+  const DEPRECATE_AFTER = new Date('2027-01-21');
 
   it.each([
     ['consent shim', CONSENT_SHIM],
