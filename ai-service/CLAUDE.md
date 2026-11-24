@@ -35,106 +35,35 @@ Single PostgreSQL database (`security_crawler`) with role-based access control (
 
 ### Tables Overview
 
-| Table                | Purpose                                      | Read By       | Written By         |
-| -------------------- | -------------------------------------------- | ------------- | ------------------ |
-| **cpp_chunks**       | CPP Seven Precis embeddings (knowledge base) | all roles     | app_user (seeding) |
-| **threat_intel**     | Security threats from scraper                | all roles     | scraper_user       |
-| **audit_sessions**   | Questionnaire sessions                       | all roles     | app_user           |
-| **session_events**   | Encrypted answers + AI reasoning             | all roles     | app_user           |
-| **report_artifacts** | Generated PDF reports (encrypted)            | app_user      | app_user           |
-| **linkedin_posts**   | Admin social media log                       | all roles     | app_user           |
-| **api_keys**         | Encrypted third-party credentials            | app_user only | app_user           |
+| Table                | Purpose                                      | Read By      | Written By         |
+| -------------------- | -------------------------------------------- | ------------ | ------------------ |
+| **cpp_chunks**       | CPP Seven Precis embeddings (knowledge base) | all roles    | app_user (seeding) |
+| **threat_intel**     | Security threats from scraper                | all roles    | scraper_user       |
+| **audit_sessions**   | Questionnaire sessions                       | all roles    | app_user           |
+| **session_events**   | Encrypted answers + AI reasoning             | all roles    | app_user           |
+| **report_artifacts** | Generated PDF reports (encrypted)            | app_user     | app_user           |
+| **linkedin_posts**   | Admin social media log                       | all roles    | app_user           |
+| **api_keys**         | Encrypted third-party credentials            | web_app only | web_app            |
 
 ---
 
 ## Role-Based Access Control
 
-### 1. **ai_readonly** — Claude AI (SELECT only)
+**SSOT**: `prisma/migrations/20261124120000_least_privilege_db_roles/migration.sql`.
+Verified in CI by `scripts/verify-db-roles.sql`. Passwords are set per environment by
+`scripts/provision-db-roles.sh` — never written in code, docs, or migrations.
 
-```
-GRANT SELECT ON ALL TABLES IN SCHEMA public TO ai_readonly;
-```
+| Role           | Used by                                    | Env var                              | Can write                                                                                                                                            | Cannot                                                                  |
+| -------------- | ------------------------------------------ | ------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
+| `web_app`      | Next.js (Prisma)                           | `DATABASE_URL` (root `.env`)         | App tables (CRUD); `admin_actions` insert-only; `session_events` only the 3 DPDPA erasure columns                                                    | DDL, TRUNCATE, DELETE outside auth tables + `report_artifacts`          |
+| `app_user`     | FastAPI main pool                          | `DATABASE_URL`                       | `audit_sessions`, `report_*`, `cpp_chunks`, `question_nodes`, `newsletter*` (I/U); `session_events`, `linkedin_posts` (insert); `users.city/country` | DELETE anything; UPDATE `session_events`; read auth tokens / `api_keys` |
+| `scraper_user` | FastAPI scraper pool                       | `SCRAPER_DATABASE_URL`               | `threat_intel`, `scraper_runs` (I/U)                                                                                                                 | Read or write any other table; DELETE                                   |
+| `ai_readonly`  | Analytics, Claude queries                  | `DATABASE_READ_URL`                  | Nothing (SELECT only)                                                                                                                                | Read auth tokens / `api_keys`                                           |
+| owner          | `prisma migrate deploy`, provisioning only | `MIGRATE_DATABASE_URL` (root `.env`) | Everything                                                                                                                                           | — never given to a running service                                      |
 
-**Used by**: Claude AI in Claude Code, analytics scripts
-
-**Permissions**:
-
-- SELECT from all tables (cpp_chunks, threat_intel, audit_sessions, etc.)
-- Cannot INSERT, UPDATE, DELETE, DROP
-- Cannot see api_keys
-
-**Environment variable**: `DATABASE_READ_URL`
-
-**Connection string**:
-
-```
-postgresql://ai_readonly:secure_ai_readonly_2024@localhost:5432/security_crawler
-```
-
-### 2. **app_user** — FastAPI Application (read + audit writes)
-
-```
-GRANT SELECT ON ALL TABLES;
-GRANT INSERT, UPDATE ON audit_sessions, session_events, report_artifacts, cpp_chunks;
-GRANT INSERT ON linkedin_posts;
-```
-
-**Used by**: FastAPI service (all routes)
-
-**Permissions**:
-
-- SELECT from all tables (read for branching, threat context, etc.)
-- INSERT/UPDATE on audit sessions and reports
-- Can INSERT new cpp_chunks (seeding)
-- Can read api_keys (for Gemini, LinkedIn auth)
-- Cannot DELETE any table
-- Cannot touch threat_intel
-
-**Environment variable**: `DATABASE_WRITE_URL`
-
-**Connection string**:
-
-```
-postgresql://app_user:secure_app_2024@localhost:5432/security_crawler
-```
-
-### 3. **scraper_user** — Playwright Scraper (threat_intel writes)
-
-```
-GRANT SELECT ON ALL TABLES;
-GRANT INSERT, UPDATE, DELETE ON threat_intel;
-```
-
-**Used by**: `ai-service/routers/scraper.py`, Playwright scraper
-
-**Permissions**:
-
-- SELECT from all tables (to check for duplicates, what was posted)
-- INSERT/UPDATE/DELETE on threat_intel only
-- Cannot touch cpp_chunks, audit_sessions, api_keys
-- Cannot see api_keys
-
-**Environment variable**: `SCRAPER_DATABASE_URL`
-
-**Connection string**:
-
-```
-postgresql://scraper_user:secure_scraper_2024@localhost:5432/security_crawler
-```
-
-### 4. **db_admin** — Database Administrator (full access)
-
-**Used by**: Emergency operations, migrations, backups
-
-**Permissions**: ALL on all tables
-
-**Connection string**:
-
-```
-postgresql://db_admin:secure_admin_password@localhost:5432/security_crawler
-```
-
-_Keep credentials secure. Only used for emergencies._
+RLS: tenant tables (`audit_sessions`, `session_events`, `report_artifacts`) have RLS enabled.
+`ai_readonly` / `scraper_user` see zero tenant rows. `web_app` / `app_user` currently pass via the
+temporary `step1_app_roles_full_access` policy — TODO(rls-step-2): set tenant context and drop it.
 
 ---
 
@@ -143,17 +72,9 @@ _Keep credentials secure. Only used for emergencies._
 ### Environment Variables (`.env`)
 
 ```bash
-# Read-only (SELECT only)
-DATABASE_READ_URL="postgresql://ai_readonly:secure_ai_readonly_2024@localhost:5432/security_crawler"
-
-# App writes (INSERT/UPDATE on audit tables)
-DATABASE_WRITE_URL="postgresql://app_user:secure_app_2024@localhost:5432/security_crawler"
-
-# Scraper writes (INSERT/UPDATE/DELETE on threat_intel)
-SCRAPER_DATABASE_URL="postgresql://scraper_user:secure_scraper_2024@localhost:5432/security_crawler"
-
-# Fallback (uses app_user credentials)
-DATABASE_URL="postgresql://app_user:secure_app_2024@localhost:5432/security_crawler"
+DATABASE_URL="postgresql://app_user:<APP_USER_DB_PASSWORD>@localhost:5432/raivan_global"
+SCRAPER_DATABASE_URL="postgresql://scraper_user:<SCRAPER_USER_DB_PASSWORD>@localhost:5432/raivan_global"
+DATABASE_READ_URL="postgresql://ai_readonly:<AI_READONLY_DB_PASSWORD>@localhost:5432/raivan_global"
 ```
 
 ### Python Configuration (`config.py`)

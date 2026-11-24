@@ -10,6 +10,8 @@ export default defineConfig({
   },
   engine: 'classic',
   datasource: {
-    url: env('DATABASE_URL'),
+    // CLI (migrate/db pull) needs the table owner; the runtime client uses
+    // DATABASE_URL (least-privilege web_app role) from schema.prisma.
+    url: process.env.MIGRATE_DATABASE_URL ?? env('DATABASE_URL'),
   },
 });

@@ -328,6 +328,11 @@ jobs:
         env:
           DATABASE_URL: postgresql://postgres:postgres@localhost:5432/raivan_test
 
+      - name: Verify least-privilege DB roles (Rule 16)
+        run: psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f scripts/verify-db-roles.sql
+        env:
+          DATABASE_URL: postgresql://postgres:postgres@localhost:5432/raivan_test
+
       - name: Verify schema
         run: npx prisma db pull --print
         env:

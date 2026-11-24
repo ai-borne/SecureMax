@@ -11,11 +11,12 @@ services:
 
   nextjs:
     environment:
-      DATABASE_URL: 'postgresql://${POSTGRES_USER:-postgres}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-raivan_global}?schema=public&sslmode=require'
+      DATABASE_URL: 'postgresql://web_app:${WEB_APP_DB_PASSWORD}@postgres:5432/${POSTGRES_DB:-raivan_global}?schema=public&sslmode=require'
 
   fastapi:
     environment:
-      DATABASE_URL: 'postgresql+asyncpg://${POSTGRES_USER:-postgres}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-raivan_global}?sslmode=require'
+      DATABASE_URL: 'postgresql+asyncpg://app_user:${APP_USER_DB_PASSWORD}@postgres:5432/${POSTGRES_DB:-raivan_global}?sslmode=require'
+      SCRAPER_DATABASE_URL: 'postgresql://scraper_user:${SCRAPER_USER_DB_PASSWORD}@postgres:5432/${POSTGRES_DB:-raivan_global}?sslmode=require'
 
 secrets:
   pg_password:
