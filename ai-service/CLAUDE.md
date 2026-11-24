@@ -316,6 +316,7 @@ Verify role permissions work:
 # Test read-only role cannot delete
 import asyncpg
 
+
 async def test_read_only_safety():
     settings = get_settings()
     url = settings.get_read_url()
@@ -341,15 +342,18 @@ async def test_scraper_permissions():
 
     # Should work
     await conn.execute(
-        "INSERT INTO threat_intel (title, url) VALUES ($1, $2)",
-        "Test threat", "http://example.com"
+        "INSERT INTO threat_intel (title, url) VALUES ($1, $2)", "Test threat", "http://example.com"
     )
 
     # Should fail (no INSERT on cpp_chunks)
     try:
         await conn.execute(
             "INSERT INTO cpp_chunks (domain, section, chunk_text, embedding, content_hash) VALUES ($1, $2, $3, $4, $5)",
-            "CPP-01", "test", "test", "[0]", "hash"
+            "CPP-01",
+            "test",
+            "test",
+            "[0]",
+            "hash",
         )
         assert False, "Should not reach here"
     except asyncpg.PostgresError as e:

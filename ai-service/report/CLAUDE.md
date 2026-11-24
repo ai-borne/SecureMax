@@ -26,6 +26,7 @@ Report generation pipeline: findings → enrichment → narrative → compliance
 ```python
 # ✓ Correct: string.Template
 from string import Template
+
 FINDING_PROMPT = Template("""
 Analyze this finding:
 $finding_text
@@ -36,10 +37,7 @@ $context
 Provide a concise recommendation.
 """)
 
-prompt = FINDING_PROMPT.substitute(
-  finding_text=finding.text,
-  context=context_str
-)
+prompt = FINDING_PROMPT.substitute(finding_text=finding.text, context=context_str)
 
 # ✗ Wrong: f-strings
 prompt = f"""

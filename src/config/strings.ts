@@ -74,7 +74,7 @@ export const LINKEDIN_POST_STATUS = {
 
 export const TRUST_STACK = {
   HNI_PRIVACY:
-    'Your answers are encrypted end-to-end. We never collect your property address or location. This report is private to you.',
+    'Your answers are encrypted end-to-end. We never collect your exact property address. This report is private to you.',
   ENTERPRISE_SOVEREIGNTY:
     'All data is stored on India-hosted servers. Access is restricted to your account.',
   METHODOLOGY: 'CPP Seven Precis Methodology',
@@ -222,7 +222,7 @@ export { REPORT_STRINGS } from './report-strings';
 
 // Auth + onboarding-profile strings live in auth-strings.ts (same 300-line-gate
 // rationale); re-exported so `@/config/strings` stays the single import path.
-export { AUTH, AUTH_ERROR_MESSAGES, ONBOARDING, ONBOARDING_COUNTRIES } from './auth-strings';
+export { AUTH, AUTH_ERROR_MESSAGES, ONBOARDING } from './auth-strings';
 
 // Landing marketing copy (pricing, FAQ, footer, sample report, demo) lives in
 // landing-strings.ts (same 300-line-gate rationale); re-exported here.
