@@ -272,8 +272,10 @@ def _validate_answer_options(node: dict, answer: str | list[str]) -> None:
         if any(a not in options for a in submitted):
             raise HTTPException(status_code=400, detail=ERR_INVALID_ANSWER_OPTION)
 
-    if node.get("writes_to_profile_field") and isinstance(answer, str) and (
-        not answer.strip() or len(answer) > _PROFILE_FIELD_MAX_LENGTH
+    if (
+        node.get("writes_to_profile_field")
+        and isinstance(answer, str)
+        and (not answer.strip() or len(answer) > _PROFILE_FIELD_MAX_LENGTH)
     ):
         raise HTTPException(status_code=400, detail=ERR_INVALID_PROFILE_ANSWER)
 

@@ -27,12 +27,12 @@ FastAPI route handlers: questionnaire, report, scraper, linkedin. Service-layer 
 from fastapi import HTTPException
 
 try:
-  result = await some_operation()
+    result = await some_operation()
 except ValueError as e:
-  raise HTTPException(status_code=400, detail=str(e))
+    raise HTTPException(status_code=400, detail=str(e))
 except Exception as e:
-  logger.error("Unexpected error", extra={"error": str(e)})
-  raise HTTPException(status_code=500, detail="Internal server error")
+    logger.error("Unexpected error", extra={"error": str(e)})
+    raise HTTPException(status_code=500, detail="Internal server error")
 ```
 
 ## Common Pitfalls

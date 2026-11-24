@@ -418,9 +418,7 @@ class TestAnswerValidation:
         session_id = resp.json()["session_id"]
         _answer(test_client, session_id, uid, "hni_q0_city", "Mumbai")
 
-        resp = _answer(
-            test_client, session_id, uid, "hni_q0b_country", "<script>alert(1)</script>"
-        )
+        resp = _answer(test_client, session_id, uid, "hni_q0b_country", "<script>alert(1)</script>")
         assert resp.status_code == 400
 
         row = run_db(db_conn.fetchrow("SELECT country FROM users WHERE id = $1", uid))

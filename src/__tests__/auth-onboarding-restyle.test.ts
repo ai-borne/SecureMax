@@ -105,8 +105,8 @@ describe('Onboarding phone field adopts primitives + SSOT', () => {
 
   it('no longer collects city/country (moved into the question graph)', () => {
     expect(src).not.toContain('ONBOARDING_COUNTRIES');
-    expect(src).not.toContain("id=\"city\"");
-    expect(src).not.toContain("id=\"country\"");
+    expect(src).not.toContain('id="city"');
+    expect(src).not.toContain('id="country"');
   });
 });
 

@@ -45,15 +45,7 @@ describe('EnterpriseProposalSchema drops contactPhone', () => {
 
 describe('Enterprise proposal page drops the phone field', () => {
   const content = fs.readFileSync(
-    path.join(
-      process.cwd(),
-      'src',
-      'app',
-      '(app)',
-      'enterprise',
-      'proposal',
-      'page.tsx',
-    ),
+    path.join(process.cwd(), 'src', 'app', '(app)', 'enterprise', 'proposal', 'page.tsx'),
     'utf-8',
   );
 
@@ -161,7 +153,12 @@ describe('POST /api/payment?action=enterprise-proposal — server-side phone loo
   it('uses the authenticated user.phone as preferredContact', async () => {
     mockRequireAuth.mockResolvedValue({ user: { id: 'user-1' } });
     mockUserFindUnique.mockResolvedValue({ phone: '919999999999' });
-    mockLeadCreate.mockResolvedValue({ id: 'lead-1', company: 'Acme Corp', name: 'Jane Doe', email: 'jane@acme.com' });
+    mockLeadCreate.mockResolvedValue({
+      id: 'lead-1',
+      company: 'Acme Corp',
+      name: 'Jane Doe',
+      email: 'jane@acme.com',
+    });
 
     const res = await callEnterpriseProposal({});
 
@@ -178,7 +175,12 @@ describe('POST /api/payment?action=enterprise-proposal — server-side phone loo
   it('ignores a forged client-supplied contactPhone and uses User.phone instead', async () => {
     mockRequireAuth.mockResolvedValue({ user: { id: 'user-1' } });
     mockUserFindUnique.mockResolvedValue({ phone: '919999999999' });
-    mockLeadCreate.mockResolvedValue({ id: 'lead-1', company: 'Acme Corp', name: 'Jane Doe', email: 'jane@acme.com' });
+    mockLeadCreate.mockResolvedValue({
+      id: 'lead-1',
+      company: 'Acme Corp',
+      name: 'Jane Doe',
+      email: 'jane@acme.com',
+    });
 
     const res = await callEnterpriseProposal({ contactPhone: '000000000-forged' });
 
@@ -191,7 +193,12 @@ describe('POST /api/payment?action=enterprise-proposal — server-side phone loo
   it('falls back to null preferredContact when the user has no phone on file', async () => {
     mockRequireAuth.mockResolvedValue({ user: { id: 'user-1' } });
     mockUserFindUnique.mockResolvedValue({ phone: null });
-    mockLeadCreate.mockResolvedValue({ id: 'lead-1', company: 'Acme Corp', name: 'Jane Doe', email: 'jane@acme.com' });
+    mockLeadCreate.mockResolvedValue({
+      id: 'lead-1',
+      company: 'Acme Corp',
+      name: 'Jane Doe',
+      email: 'jane@acme.com',
+    });
 
     const res = await callEnterpriseProposal({});
 

@@ -527,15 +527,15 @@ Poll response shape (`GET /newsletter/jobs/{id}`):
 
 ```python
 class NewsletterContent(BaseModel):
-    title: str                    # Full title (no length cap)
-    issue_date: str               # e.g. "11 June 2026"
-    executive_summary: str        # 3-4 bullet points (lines starting "- ") — LinkedIn, WhatsApp, PNG
-    intelligence_briefing: str    # ~1000 words — email
-    full_analysis: str            # ~2000 words — website
-    commanders_note: str          # 1-2 paragraphs — personal authority voice
-    cta_soft: str                 # Natural CTA (never salesy)
-    cta_audit_link: str           # Link to /security-audit
-    themes: list[EnrichedTheme]   # 3-5 enriched themes with SITREP structure
+    title: str  # Full title (no length cap)
+    issue_date: str  # e.g. "11 June 2026"
+    executive_summary: str  # 3-4 bullet points (lines starting "- ") — LinkedIn, WhatsApp, PNG
+    intelligence_briefing: str  # ~1000 words — email
+    full_analysis: str  # ~2000 words — website
+    commanders_note: str  # 1-2 paragraphs — personal authority voice
+    cta_soft: str  # Natural CTA (never salesy)
+    cta_audit_link: str  # Link to /security-audit
+    themes: list[EnrichedTheme]  # 3-5 enriched themes with SITREP structure
 ```
 
 ### CTA Logic
