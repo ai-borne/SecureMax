@@ -61,9 +61,15 @@ Verified in CI by `scripts/verify-db-roles.sql`. Passwords are set per environme
 | `ai_readonly`  | Analytics, Claude queries                  | `DATABASE_READ_URL`                  | Nothing (SELECT only)                                                                                                                                | Read auth tokens / `api_keys`                                           |
 | owner          | `prisma migrate deploy`, provisioning only | `MIGRATE_DATABASE_URL` (root `.env`) | Everything                                                                                                                                           | — never given to a running service                                      |
 
-RLS: tenant tables (`audit_sessions`, `session_events`, `report_artifacts`) have RLS enabled.
-`ai_readonly` / `scraper_user` see zero tenant rows. `web_app` / `app_user` currently pass via the
-temporary `step1_app_roles_full_access` policy — TODO(rls-step-2): set tenant context and drop it.
+RLS: tenant tables (`audit_sessions`, `session_events`, `report_artifacts`) are isolated per user.
+A query without tenant context sees **zero rows** (fail closed). In FastAPI:
+
+- User routes: `Depends(get_user_db)` — binds `X-User-Id` as the tenant
+- Admin routes: `Depends(get_bypass_db)` — document why in the docstring
+- Background jobs: `acquire_for_tenant(pool, session_owner_id)`
+- Plain `get_db` only for routes that never touch tenant tables
+
+`tests/test_rls_tenant_context.py` fails if a questionnaire/report route uses anything else.
 
 ---
 
