@@ -33,7 +33,7 @@ from constants import (
     SESSION_COMPLETED,
 )
 from crypto import decrypt_bytes, derive_key
-from db import get_db
+from db import get_bypass_db, get_user_db
 from questionnaire import get_node_map
 from report.background import (
     build_report_events,
@@ -71,7 +71,7 @@ async def generate_report(
     request: Request,
     background_tasks: BackgroundTasks,
     x_user_id: str | None = Header(None),
-    conn: asyncpg.Connection = Depends(get_db),  # noqa: B008
+    conn: asyncpg.Connection = Depends(get_user_db),  # noqa: B008
 ) -> GenerateReportResponse:
     if not x_user_id:
         raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail=ERR_ACCESS_DENIED)
@@ -111,9 +111,12 @@ async def admin_regenerate_report(
     req: AdminRegenerateRequest,
     request: Request,
     background_tasks: BackgroundTasks,
-    conn: asyncpg.Connection = Depends(get_db),  # noqa: B008
+    conn: asyncpg.Connection = Depends(get_bypass_db),  # noqa: B008
 ) -> GenerateReportResponse:
-    """Admin-only report regeneration. Auth via X-Service-Key (middleware)."""
+    """Admin-only report regeneration. Auth via X-Service-Key (middleware).
+
+    RLS bypass: the admin acts on another user's session; the background job
+    itself then runs under that session owner's tenant context."""
     session = await repo.get_session(conn, req.session_id)
     if not session:
         raise HTTPException(status_code=404, detail=ERR_SESSION_NOT_FOUND)
@@ -144,7 +147,7 @@ async def admin_regenerate_report(
 async def get_report_status(
     report_id: str,
     x_user_id: str | None = Header(None),
-    conn: asyncpg.Connection = Depends(get_db),  # noqa: B008
+    conn: asyncpg.Connection = Depends(get_user_db),  # noqa: B008
 ) -> ReportStatusResponse:
     if not x_user_id:
         raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail=ERR_ACCESS_DENIED)
@@ -167,7 +170,7 @@ async def get_report_status(
 async def get_free_summary(
     report_id: str,
     x_user_id: str | None = Header(None),
-    conn: asyncpg.Connection = Depends(get_db),  # noqa: B008
+    conn: asyncpg.Connection = Depends(get_user_db),  # noqa: B008
 ) -> dict:
     if not x_user_id:
         raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail=ERR_ACCESS_DENIED)
@@ -204,7 +207,7 @@ async def get_full_report(
     report_id: str,
     mode: str = Query(default="complete", pattern="^(complete|executive|technical)$"),
     x_user_id: str | None = Header(None),
-    conn: asyncpg.Connection = Depends(get_db),  # noqa: B008
+    conn: asyncpg.Connection = Depends(get_user_db),  # noqa: B008
 ) -> Response:
     """Full paid report — decrypts and streams the PDF. Gated on DB payment flag.
 
@@ -263,7 +266,7 @@ async def get_full_report(
 async def get_checklist(
     report_id: str,
     x_user_id: str | None = Header(None),
-    conn: asyncpg.Connection = Depends(get_db),  # noqa: B008
+    conn: asyncpg.Connection = Depends(get_user_db),  # noqa: B008
 ) -> dict:
     """Generate an on-site audit checklist from session findings."""
     if not x_user_id:

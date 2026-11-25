@@ -12,6 +12,7 @@ import report_repository as rpt_repo
 import session_repository as repo
 from config import get_settings
 from crypto import decrypt, derive_key, encrypt_bytes
+from db import acquire_for_tenant
 from gemini_client import GeminiClient
 from report.constants import (
     REPORT_JOB_COMPLETED,
@@ -100,7 +101,7 @@ async def generate_report_background(
             "Report generation aborted for session %s: encryption key not set",
             session_id[:8],
         )
-        async with pool.acquire() as conn:
+        async with acquire_for_tenant(pool, session_data.get("user_id", "")) as conn:
             await rpt_repo.update_job_status(
                 conn,
                 job_id,
@@ -109,7 +110,7 @@ async def generate_report_background(
             )
         return
 
-    async with pool.acquire() as conn:
+    async with acquire_for_tenant(pool, session_data.get("user_id", "")) as conn:
         try:
             await rpt_repo.update_job_status(conn, job_id, REPORT_JOB_PROCESSING)
 
