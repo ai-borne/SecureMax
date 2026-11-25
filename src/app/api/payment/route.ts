@@ -32,6 +32,7 @@ import { sendNewLeadAlert } from '@/lib/admin/alert-service';
 import { verifyTurnstile } from '@/lib/security/turnstile';
 import { PAYMENT, PAYMENT_ERR, CAPTCHA } from '@/config/strings';
 import { prisma } from '@/lib/prisma';
+import { withUserContext } from '@/lib/db/with-user-context';
 
 export async function POST(request: NextRequest) {
   const session = await requireAuth();
@@ -45,7 +46,7 @@ export async function POST(request: NextRequest) {
     case 'create-order':
       return handleCreateOrder(request, userId);
     case 'verify':
-      return handleVerify(request);
+      return handleVerify(request, userId);
     case 'enterprise-proposal':
       return handleEnterpriseProposal(request, userId);
     default:
@@ -57,9 +58,9 @@ async function handleCreateOrder(request: Request, userId: string) {
   const parsed = await parseBody(request, CreateOrderSchema);
   if (!parsed.success) return apiValidationError(parsed.errors);
 
-  const session = await prisma.auditSession.findFirst({
-    where: { id: parsed.data.report_id, userId },
-  });
+  const session = await withUserContext(userId, (tx) =>
+    tx.auditSession.findFirst({ where: { id: parsed.data.report_id, userId } }),
+  );
   if (!session) {
     return apiError('Session not found', 404);
   }
@@ -72,10 +73,12 @@ async function handleCreateOrder(request: Request, userId: string) {
   try {
     const order = await createOrder(parsed.data.report_id, PAYMENT.AMOUNT_PAISE);
 
-    await prisma.auditSession.update({
-      where: { id: parsed.data.report_id },
-      data: { razorpayOrderId: order.id },
-    });
+    await withUserContext(userId, (tx) =>
+      tx.auditSession.update({
+        where: { id: parsed.data.report_id },
+        data: { razorpayOrderId: order.id },
+      }),
+    );
 
     return apiSuccess({
       order_id: order.id,
@@ -88,7 +91,7 @@ async function handleCreateOrder(request: Request, userId: string) {
   }
 }
 
-async function handleVerify(request: Request) {
+async function handleVerify(request: Request, userId: string) {
   const parsed = await parseBody(request, VerifyPaymentSchema);
   if (!parsed.success) return apiValidationError(parsed.errors);
 
@@ -111,7 +114,7 @@ async function handleVerify(request: Request) {
     return apiError('Invalid payment signature', 400);
   }
 
-  const { unlocked } = await persistPaymentUnlock(razorpay_order_id);
+  const { unlocked } = await persistPaymentUnlock(razorpay_order_id, userId);
   await logPaymentVerification(
     razorpay_order_id,
     razorpay_payment_id,

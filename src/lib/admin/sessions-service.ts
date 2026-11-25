@@ -2,7 +2,7 @@
  * Session management business logic — list, filter, force-close.
  */
 
-import { prisma } from '@/lib/prisma';
+import { withRlsBypass } from '@/lib/db/with-user-context';
 import { logAdminAction } from './actions';
 import { ADMIN_ACTION_TYPE, ADMIN_ENTITY_TYPE, ADMIN_ERR } from '@/config/admin-strings';
 import { SESSION_STATUS } from '@/config/strings';
@@ -23,18 +23,21 @@ export async function getSessions(filters: SessionFilters = {}) {
   if (track) where.track = track;
   if (userId) where.userId = userId;
 
-  const [sessions, total] = await Promise.all([
-    prisma.auditSession.findMany({
-      where,
-      orderBy: { createdAt: 'desc' },
-      skip: (page - 1) * limit,
-      take: limit,
-      include: {
-        user: { select: { email: true, name: true } },
-      },
-    }),
-    prisma.auditSession.count({ where }),
-  ]);
+  // RLS bypass: admin session list spans all tenants.
+  const [sessions, total] = await withRlsBypass((tx) =>
+    Promise.all([
+      tx.auditSession.findMany({
+        where,
+        orderBy: { createdAt: 'desc' },
+        skip: (page - 1) * limit,
+        take: limit,
+        include: {
+          user: { select: { email: true, name: true } },
+        },
+      }),
+      tx.auditSession.count({ where }),
+    ]),
+  );
 
   return {
     sessions: sessions.map((s) => ({
@@ -63,17 +66,23 @@ export async function forceCloseSession(
   sessionId: string,
   adminId: string,
 ): Promise<ForceCloseResult> {
-  const session = await prisma.auditSession.findUnique({ where: { id: sessionId } });
-  if (!session) return { success: false, error: ADMIN_ERR.SESSION_NOT_FOUND };
-
-  if (session.status === SESSION_STATUS.COMPLETED || session.status === SESSION_STATUS.ABANDONED) {
-    return { success: false, error: ADMIN_ERR.SESSION_ALREADY_CLOSED };
-  }
-
-  await prisma.auditSession.update({
-    where: { id: sessionId },
-    data: { status: SESSION_STATUS.ABANDONED },
+  // RLS bypass: admin force-closes another user's session.
+  const error = await withRlsBypass(async (tx) => {
+    const session = await tx.auditSession.findUnique({ where: { id: sessionId } });
+    if (!session) return ADMIN_ERR.SESSION_NOT_FOUND;
+    if (
+      session.status === SESSION_STATUS.COMPLETED ||
+      session.status === SESSION_STATUS.ABANDONED
+    ) {
+      return ADMIN_ERR.SESSION_ALREADY_CLOSED;
+    }
+    await tx.auditSession.update({
+      where: { id: sessionId },
+      data: { status: SESSION_STATUS.ABANDONED },
+    });
+    return null;
   });
+  if (error) return { success: false, error };
 
   await logAdminAction({
     adminId,

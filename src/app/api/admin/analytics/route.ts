@@ -5,7 +5,7 @@
 
 import { Prisma } from '@/generated/prisma/client';
 import { requireAdmin, forbiddenResponse, apiSuccess, apiError } from '@/lib/api';
-import { prisma } from '@/lib/prisma';
+import { withRlsBypass } from '@/lib/db/with-user-context';
 import {
   getRevenueSplit,
   getFunnelMetrics,
@@ -19,15 +19,18 @@ export async function GET() {
   if (!admin) return forbiddenResponse();
 
   try {
-    const [totalCount, statusCounts, paidCount, eventAggregate] = await Promise.all([
-      prisma.auditSession.count(),
-      prisma.auditSession.groupBy({
-        by: ['status'],
-        _count: { id: true },
-      }),
-      prisma.auditSession.count({ where: { paid: true } }),
-      prisma.sessionEvent.count(),
-    ]);
+    // RLS bypass (all queries here): admin analytics aggregate across tenants.
+    const [totalCount, statusCounts, paidCount, eventAggregate] = await withRlsBypass((tx) =>
+      Promise.all([
+        tx.auditSession.count(),
+        tx.auditSession.groupBy({
+          by: ['status'],
+          _count: { id: true },
+        }),
+        tx.auditSession.count({ where: { paid: true } }),
+        tx.sessionEvent.count(),
+      ]),
+    );
 
     const completed = statusCounts.find((s) => s.status === 'completed')?._count.id ?? 0;
     const abandoned = statusCounts.find((s) => s.status === 'abandoned')?._count.id ?? 0;
@@ -36,11 +39,13 @@ export async function GET() {
     const amountCollected = paidCount * PAYMENT.AMOUNT_PAISE;
     const conversionRate = completed > 0 ? Math.round((paidCount / completed) * 100) : 0;
 
-    const sessionsWithScores = await prisma.auditSession.findMany({
-      where: { domainScores: { not: Prisma.DbNull } },
-      select: { domainScores: true },
-      take: 500,
-    });
+    const sessionsWithScores = await withRlsBypass((tx) =>
+      tx.auditSession.findMany({
+        where: { domainScores: { not: Prisma.DbNull } },
+        select: { domainScores: true },
+        take: 500,
+      }),
+    );
 
     const domainAggregates: Record<string, { totalScore: number; count: number }> = {};
     for (const session of sessionsWithScores) {
@@ -67,10 +72,12 @@ export async function GET() {
     const thirtyDaysAgo = new Date();
     thirtyDaysAgo.setDate(thirtyDaysAgo.getDate() - 30);
 
-    const recentSessions = await prisma.auditSession.findMany({
-      where: { createdAt: { gte: thirtyDaysAgo } },
-      select: { createdAt: true, status: true },
-    });
+    const recentSessions = await withRlsBypass((tx) =>
+      tx.auditSession.findMany({
+        where: { createdAt: { gte: thirtyDaysAgo } },
+        select: { createdAt: true, status: true },
+      }),
+    );
 
     const trendMap: Record<string, { sessions: number; completions: number }> = {};
     for (let d = 0; d < 30; d++) {

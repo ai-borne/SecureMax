@@ -6,6 +6,7 @@
  */
 
 import { prisma } from '@/lib/prisma';
+import { withRlsBypass } from '@/lib/db/with-user-context';
 import { SESSION_STATUS } from '@/config/strings';
 import { ANALYTICS_STRINGS } from '@/config/analytics-strings';
 
@@ -25,13 +26,16 @@ export interface RevenueSplit {
  * order id, which can exist on a session that later redeemed a coupon.
  */
 export async function getRevenueSplit(): Promise<RevenueSplit> {
-  const [totalPaid, couponPaid, razorpayPaid] = await Promise.all([
-    prisma.auditSession.count({ where: { paid: true } }),
-    prisma.auditSession.count({ where: { paid: true, coupon: { isNot: null } } }),
-    prisma.auditSession.count({
-      where: { paid: true, coupon: { is: null }, razorpayOrderId: { not: null } },
-    }),
-  ]);
+  // RLS bypass (all functions here): admin analytics aggregate across tenants.
+  const [totalPaid, couponPaid, razorpayPaid] = await withRlsBypass((tx) =>
+    Promise.all([
+      tx.auditSession.count({ where: { paid: true } }),
+      tx.auditSession.count({ where: { paid: true, coupon: { isNot: null } } }),
+      tx.auditSession.count({
+        where: { paid: true, coupon: { is: null }, razorpayOrderId: { not: null } },
+      }),
+    ]),
+  );
   return {
     totalPaid,
     couponPaid,
@@ -55,13 +59,15 @@ export interface FunnelStage {
  * (future GA4/Plausible stage hooks in before it).
  */
 export async function getFunnelMetrics(): Promise<FunnelStage[]> {
-  const [users, started, completed, paid, downloaded] = await Promise.all([
-    prisma.user.count(),
-    prisma.auditSession.count(),
-    prisma.auditSession.count({ where: { status: SESSION_STATUS.COMPLETED } }),
-    prisma.auditSession.count({ where: { paid: true } }),
-    prisma.auditSession.count({ where: { downloadedAt: { not: null } } }),
-  ]);
+  const [users, started, completed, paid, downloaded] = await withRlsBypass((tx) =>
+    Promise.all([
+      tx.user.count(),
+      tx.auditSession.count(),
+      tx.auditSession.count({ where: { status: SESSION_STATUS.COMPLETED } }),
+      tx.auditSession.count({ where: { paid: true } }),
+      tx.auditSession.count({ where: { downloadedAt: { not: null } } }),
+    ]),
+  );
 
   const S = ANALYTICS_STRINGS.FUNNEL_STAGES;
   const ordered: Array<[string, number]> = [
@@ -92,21 +98,23 @@ export interface SessionHealth {
 }
 
 export async function getSessionHealthMetrics(): Promise<SessionHealth> {
-  const [completedSessions, abandonedGroups] = await Promise.all([
-    prisma.auditSession.findMany({
-      where: { status: SESSION_STATUS.COMPLETED },
-      select: { createdAt: true, updatedAt: true },
-      take: 500,
-      orderBy: { createdAt: 'desc' },
-    }),
-    prisma.auditSession.groupBy({
-      by: ['currentNodeId'],
-      where: { status: SESSION_STATUS.ABANDONED, currentNodeId: { not: null } },
-      _count: { id: true },
-      orderBy: { _count: { id: 'desc' } },
-      take: 5,
-    }),
-  ]);
+  const [completedSessions, abandonedGroups] = await withRlsBypass((tx) =>
+    Promise.all([
+      tx.auditSession.findMany({
+        where: { status: SESSION_STATUS.COMPLETED },
+        select: { createdAt: true, updatedAt: true },
+        take: 500,
+        orderBy: { createdAt: 'desc' },
+      }),
+      tx.auditSession.groupBy({
+        by: ['currentNodeId'],
+        where: { status: SESSION_STATUS.ABANDONED, currentNodeId: { not: null } },
+        _count: { id: true },
+        orderBy: { _count: { id: 'desc' } },
+        take: 5,
+      }),
+    ]),
+  );
 
   const totalMs = completedSessions.reduce(
     (sum, s) => sum + (s.updatedAt.getTime() - s.createdAt.getTime()),

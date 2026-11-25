@@ -18,7 +18,7 @@ import {
   validateData,
 } from '@/lib/api';
 import { aiServiceFetch, AIServiceError } from '@/lib/ai-service';
-import { prisma } from '@/lib/prisma';
+import { withUserContext } from '@/lib/db/with-user-context';
 import { verifyTurnstile } from '@/lib/security/turnstile';
 import { CAPTCHA, LIMITS, LIMITS_ERR, VALIDATION_ERR } from '@/config/strings';
 import { StartSchema, AnswerSchema, ResumeSchema, AbandonSchema } from './schemas';
@@ -45,9 +45,9 @@ async function handleStart(
   startOfMonth.setDate(1);
   startOfMonth.setHours(0, 0, 0, 0);
 
-  const sessionCount = await prisma.auditSession.count({
-    where: { userId, createdAt: { gte: startOfMonth } },
-  });
+  const sessionCount = await withUserContext(userId, (tx) =>
+    tx.auditSession.count({ where: { userId, createdAt: { gte: startOfMonth } } }),
+  );
 
   // Dev mode bypass: ignore session cap in development
   const isDev = process.env.NODE_ENV !== 'production';

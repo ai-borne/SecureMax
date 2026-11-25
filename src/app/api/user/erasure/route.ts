@@ -5,7 +5,7 @@
  */
 
 import { requireAuth, unauthorizedResponse, apiSuccess, apiError } from '@/lib/api';
-import { prisma } from '@/lib/prisma';
+import { withUserContext } from '@/lib/db/with-user-context';
 
 export async function POST() {
   const session = await requireAuth();
@@ -14,7 +14,7 @@ export async function POST() {
   const userId = session.user.id;
 
   try {
-    await prisma.$transaction(async (tx) => {
+    await withUserContext(userId, async (tx) => {
       const sessions = await tx.auditSession.findMany({
         where: { userId },
         select: { id: true },

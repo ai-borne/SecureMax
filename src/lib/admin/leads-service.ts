@@ -4,6 +4,7 @@
  */
 
 import { prisma } from '@/lib/prisma';
+import { withRlsBypass } from '@/lib/db/with-user-context';
 import { logAdminAction } from './actions';
 import { sendLeadEmail } from './email';
 import { createLeadCoupon } from './coupon-service';
@@ -55,10 +56,13 @@ export async function getLeads(filters: LeadFilters = {}) {
     .filter((id): id is string => typeof id === 'string');
   const paidSessions =
     sessionIds.length > 0
-      ? await prisma.auditSession.findMany({
-          where: { id: { in: sessionIds } },
-          select: { id: true, paid: true },
-        })
+      ? // RLS bypass: admin view of leads' linked sessions across tenants.
+        await withRlsBypass((tx) =>
+          tx.auditSession.findMany({
+            where: { id: { in: sessionIds } },
+            select: { id: true, paid: true },
+          }),
+        )
       : [];
   const paidById = new Map(paidSessions.map((s) => [s.id, s.paid]));
 
@@ -167,19 +171,22 @@ export async function markLeadSessionPaid(
     return { success: false, error: MARK_PAID_STRINGS.ERR_NO_SESSION };
   }
 
-  const session = await prisma.auditSession.findUnique({
-    where: { id: lead.sourceSessionId },
+  const sessionId = lead.sourceSessionId;
+  // RLS bypass: admin marks another user's (the lead's) session as paid.
+  const error = await withRlsBypass(async (tx) => {
+    const session = await tx.auditSession.findUnique({ where: { id: sessionId } });
+    if (!session) return ADMIN_ERR.SESSION_NOT_FOUND;
+    if (session.paid) return MARK_PAID_STRINGS.ERR_ALREADY_PAID;
+    await tx.auditSession.update({
+      where: { id: sessionId },
+      data: { paid: true, enterpriseReportUnlocked: true },
+    });
+    return null;
   });
-  if (!session) return { success: false, error: ADMIN_ERR.SESSION_NOT_FOUND };
-  if (session.paid) return { success: false, error: MARK_PAID_STRINGS.ERR_ALREADY_PAID };
+  if (error) return { success: false, error };
 
   // Strip angle brackets and cap length — invoiceRef lands in audit metadata
   const safeInvoiceRef = invoiceRef?.replace(/[<>]/g, '').slice(0, 200) || null;
-
-  await prisma.auditSession.update({
-    where: { id: lead.sourceSessionId },
-    data: { paid: true, enterpriseReportUnlocked: true },
-  });
 
   await logAdminAction({
     adminId,

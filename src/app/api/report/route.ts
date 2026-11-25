@@ -10,6 +10,7 @@ import { requireAuth, unauthorizedResponse, apiSuccess, apiError, validateCuid }
 import { aiServiceFetch, AIServiceError } from '@/lib/ai-service';
 import { env } from '@/lib/env';
 import { prisma } from '@/lib/prisma';
+import { withUserContext } from '@/lib/db/with-user-context';
 import { logger } from '@/lib/logger';
 import { sendReportDownloadAlert } from '@/lib/admin/alert-service';
 import { REPORT_STRINGS } from '@/config/strings';
@@ -25,10 +26,12 @@ async function recordFirstDownload(sessionId: string, userId: string): Promise<v
   try {
     const now = new Date();
     const followupDue = new Date(now.getTime() + FOLLOW_UP_DAYS * 86_400_000);
-    const result = await prisma.auditSession.updateMany({
-      where: { id: sessionId, userId, downloadedAt: null },
-      data: { downloadedAt: now, postDownloadFollowupAt: followupDue },
-    });
+    const result = await withUserContext(userId, (tx) =>
+      tx.auditSession.updateMany({
+        where: { id: sessionId, userId, downloadedAt: null },
+        data: { downloadedAt: now, postDownloadFollowupAt: followupDue },
+      }),
+    );
     if (result.count === 0) return; // already recorded
 
     const user = await prisma.user.findUnique({

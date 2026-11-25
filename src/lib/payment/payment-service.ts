@@ -8,16 +8,23 @@
  */
 
 import { prisma } from '@/lib/prisma';
+import { withUserContext } from '@/lib/db/with-user-context';
 
 export interface PaymentUnlockResult {
   unlocked: boolean;
 }
 
-export async function persistPaymentUnlock(razorpayOrderId: string): Promise<PaymentUnlockResult> {
-  const result = await prisma.auditSession.updateMany({
-    where: { razorpayOrderId },
-    data: { paid: true },
-  });
+/** Scoped to the paying user: an order id can only unlock that user's own session. */
+export async function persistPaymentUnlock(
+  razorpayOrderId: string,
+  userId: string,
+): Promise<PaymentUnlockResult> {
+  const result = await withUserContext(userId, (tx) =>
+    tx.auditSession.updateMany({
+      where: { razorpayOrderId },
+      data: { paid: true },
+    }),
+  );
 
   return { unlocked: result.count > 0 };
 }

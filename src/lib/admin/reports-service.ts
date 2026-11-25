@@ -4,6 +4,7 @@
  */
 
 import { prisma } from '@/lib/prisma';
+import { withRlsBypass } from '@/lib/db/with-user-context';
 import { logAdminAction } from './actions';
 import { compareReports, type DiffResult } from './diff-engine';
 import { aiServiceFetch } from '@/lib/ai-service';
@@ -16,21 +17,24 @@ import {
 } from '@/config/admin-strings';
 
 export async function getReports() {
-  const reports = await prisma.reportArtifact.findMany({
-    orderBy: { generatedAt: 'desc' },
-    include: {
-      session: {
-        select: {
-          id: true,
-          track: true,
-          status: true,
-          paid: true,
-          enterpriseReportUnlocked: true,
-          user: { select: { email: true } },
+  // RLS bypass: admin report list spans all tenants.
+  const reports = await withRlsBypass((tx) =>
+    tx.reportArtifact.findMany({
+      orderBy: { generatedAt: 'desc' },
+      include: {
+        session: {
+          select: {
+            id: true,
+            track: true,
+            status: true,
+            paid: true,
+            enterpriseReportUnlocked: true,
+            user: { select: { email: true } },
+          },
         },
       },
-    },
-  });
+    }),
+  );
 
   return reports.map((r) => ({
     id: r.id,
@@ -63,7 +67,10 @@ export async function regenerateReport(sessionId: string, adminId: string): Prom
     return { success: false, error: ADMIN_ERR.REPORT_REGEN_IN_PROGRESS };
   }
 
-  const session = await prisma.auditSession.findUnique({ where: { id: sessionId } });
+  // RLS bypass: admin acts on another user's session.
+  const session = await withRlsBypass((tx) =>
+    tx.auditSession.findUnique({ where: { id: sessionId } }),
+  );
   if (!session) {
     return { success: false, error: ADMIN_ERR.SESSION_NOT_FOUND };
   }
@@ -92,15 +99,15 @@ export async function regenerateReport(sessionId: string, adminId: string): Prom
 }
 
 export async function getReportDiff(sessionId: string): Promise<DiffResult | null> {
-  const current = await prisma.reportArtifact.findUnique({
-    where: { sessionId },
+  // RLS bypass: admin compares report versions of any tenant.
+  const pair = await withRlsBypass(async (tx) => {
+    const current = await tx.reportArtifact.findUnique({ where: { sessionId } });
+    if (!current || !current.previousId) return null;
+    const previous = await tx.reportArtifact.findUnique({ where: { id: current.previousId } });
+    return previous ? { current, previous } : null;
   });
-  if (!current || !current.previousId) return null;
-
-  const previous = await prisma.reportArtifact.findUnique({
-    where: { id: current.previousId },
-  });
-  if (!previous) return null;
+  if (!pair) return null;
+  const { current, previous } = pair;
 
   return compareReports(
     previous.findingsJson as Record<string, unknown> | null,
@@ -114,15 +121,19 @@ export interface UnlockResult {
 }
 
 export async function unlockReport(sessionId: string, adminId: string): Promise<UnlockResult> {
-  const session = await prisma.auditSession.findUnique({ where: { id: sessionId } });
-  if (!session) {
+  // RLS bypass: admin unlocks another user's report.
+  const found = await withRlsBypass(async (tx) => {
+    const session = await tx.auditSession.findUnique({ where: { id: sessionId } });
+    if (!session) return false;
+    await tx.auditSession.update({
+      where: { id: sessionId },
+      data: { enterpriseReportUnlocked: true },
+    });
+    return true;
+  });
+  if (!found) {
     return { success: false, error: ADMIN_ERR.SESSION_NOT_FOUND };
   }
-
-  await prisma.auditSession.update({
-    where: { id: sessionId },
-    data: { enterpriseReportUnlocked: true },
-  });
 
   await logAdminAction({
     adminId,
