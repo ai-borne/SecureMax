@@ -35,11 +35,21 @@ alias dc='docker compose --env-file .env.docker -f docker-compose.yml -f docker-
 
 ## 3. Code + secrets on the server
 
+The `ai-borne` org disallows deploy keys, so the server has no GitHub access. Ship the
+**committed** tree from your Mac (local `.env*` files and uncommitted work never leave it):
+
+```bash
+git archive --format=tar HEAD | ssh deploy@<VPS_IP> 'mkdir -p ~/app && tar -x -C ~/app'
+```
+
+Then on the server:
+
 ```bash
 ssh deploy@<VPS_IP>
-git clone <repo-url> ~/app && cd ~/app
-cp .env.docker.example .env.docker && chmod 600 .env.docker
-nano .env.docker            # fill every value; use `openssl rand -hex 32` for secrets
+cd ~/app && cp .env.docker.example .env.docker && chmod 600 .env.docker
+# random secrets: replace each CHANGE_ME_... with `openssl rand -hex 32`
+# third-party keys: hidden prompt, value never hits history or logs
+./deploy/set-env.sh GEMINI_API_KEY
 sudo ./deploy/gen-db-cert.sh   # Postgres TLS cert into secrets/pg-tls
 ```
 
