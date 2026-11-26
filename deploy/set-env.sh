@@ -13,7 +13,8 @@ if ! grep -q "^${KEY}=" "$FILE"; then
   exit 1
 fi
 
-read -rsp "${KEY}: " VALUE
+# `read` returns non-zero at EOF without a trailing newline; keep the value.
+read -rsp "${KEY}: " VALUE || true
 echo
 if [[ -z "$VALUE" || "$VALUE" == *$'\n'* ]]; then
   echo "ERROR: empty or multi-line value; nothing changed." >&2

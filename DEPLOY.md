@@ -105,6 +105,13 @@ Off-site copies: configure an rclone remote (`rclone config`, e.g. Cloudflare R2
 `BACKUP_RCLONE_REMOTE` in `.env.docker`. Until then the script warns that backups live only on
 the server.
 
+Cloudflare R2 notes (production uses `r2:raivan-db-backups`):
+- Token: **Object Read & Write**, scoped to the one bucket. Do **not** set Client IP Address
+  Filtering — R2 then rejects every S3 request with 403 even from the allowed IP.
+- The remote needs `no_check_bucket = true` (the token cannot create buckets).
+- Ubuntu's rclone 1.60 logs `NotImplemented (501)` on the first upload attempt and succeeds on
+  retry; the uploaded object is byte-identical (verified by sha256 + test restore).
+
 ### Restore a backup
 
 ```bash
