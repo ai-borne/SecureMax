@@ -59,6 +59,17 @@ async def get_job_by_session(
     return dict(row) if row else None
 
 
+async def resolve_job(
+    conn: asyncpg.Connection,
+    ref: str,
+) -> dict[str, Any] | None:
+    """Fetch a job by its own id or by its audit session id.
+
+    Callers must still check that the session belongs to the requesting user.
+    """
+    return await get_job(conn, ref) or await get_job_by_session(conn, ref)
+
+
 async def update_job_status(
     conn: asyncpg.Connection,
     job_id: str,

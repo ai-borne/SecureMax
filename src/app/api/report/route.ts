@@ -21,9 +21,19 @@ import { FOLLOW_UP_DAYS } from '@/config/admin-strings';
  * follow-up, then alerts the admin. updateMany with downloadedAt:null makes
  * it idempotent (never overwrites — Rule 15) and the userId clause enforces
  * ownership. Fire-and-forget: a failure here must not break the download.
+ * The URL may carry the report job id or the audit session id.
  */
-async function recordFirstDownload(sessionId: string, userId: string): Promise<void> {
+async function recordFirstDownload(reportRef: string, userId: string): Promise<void> {
   try {
+    const audit = await withUserContext(userId, (tx) =>
+      tx.auditSession.findFirst({
+        where: { userId, OR: [{ id: reportRef }, { reportJob: { id: reportRef } }] },
+        select: { id: true },
+      }),
+    );
+    if (!audit) return;
+    const sessionId = audit.id;
+
     const now = new Date();
     const followupDue = new Date(now.getTime() + FOLLOW_UP_DAYS * 86_400_000);
     const result = await withUserContext(userId, (tx) =>

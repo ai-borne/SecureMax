@@ -53,6 +53,7 @@ from report.schemas import (
     ReportData,
     ReportStatusResponse,
 )
+from report.summary_view import free_summary_view
 
 _settings = get_settings()
 _enc_key = derive_key(_settings.encryption_key) if _settings.encryption_key else None
@@ -160,14 +161,14 @@ async def get_report_status(
 ) -> ReportStatusResponse:
     if not x_user_id:
         raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail=ERR_ACCESS_DENIED)
-    job = await rpt_repo.get_job(conn, report_id)
+    job = await rpt_repo.resolve_job(conn, report_id)
     if not job:
         raise HTTPException(status_code=404, detail=ERR_REPORT_NOT_FOUND)
     session = await repo.get_session(conn, job["session_id"])
     if not session or session["user_id"] != x_user_id:
         raise HTTPException(status_code=status.HTTP_403_FORBIDDEN, detail=ERR_ACCESS_DENIED)
     return ReportStatusResponse(
-        report_id=report_id,
+        report_id=job["id"],
         session_id=job["session_id"],
         status=job["status"],
         progress=_job_progress(job["status"]),
@@ -183,7 +184,7 @@ async def get_free_summary(
 ) -> dict:
     if not x_user_id:
         raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail=ERR_ACCESS_DENIED)
-    job = await rpt_repo.get_job(conn, report_id)
+    job = await rpt_repo.resolve_job(conn, report_id)
     if not job:
         raise HTTPException(status_code=404, detail=ERR_REPORT_NOT_FOUND)
     session = await repo.get_session(conn, job["session_id"])
@@ -194,21 +195,7 @@ async def get_free_summary(
     artifact = await rpt_repo.get_artifact_by_session(conn, job["session_id"])
     if not artifact:
         raise HTTPException(status_code=404, detail=ERR_REPORT_NOT_FOUND)
-    full = json.loads(artifact["findings_json"])
-    free = full.get("free_summary") or {}
-    # Shape the response to match the frontend SummaryData interface:
-    # findings_preview (Python) → findings (frontend)
-    # radar_scores (full report) → domain_scores (frontend)
-    return {
-        "findings": free.get("findings_preview", []),
-        "urgency_score": free.get("urgency_score", 0),
-        "domains_with_gaps": free.get("domains_with_gaps", []),
-        "peer_benchmark": free.get("peer_benchmark", {}),
-        "compliance_gap_count": free.get("compliance_gap_count"),
-        "domain_scores": full.get("radar_scores", {}),
-        "track": full.get("track", "hni"),
-        "session_id": job["session_id"],  # audit session CUID — needed for payment URL
-    }
+    return free_summary_view(json.loads(artifact["findings_json"]), job["session_id"])
 
 
 @router.get("/{report_id}/full")
@@ -227,7 +214,7 @@ async def get_full_report(
         raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail=ERR_ACCESS_DENIED)
     if not _enc_key:
         raise HTTPException(status_code=500, detail="Encryption not configured on server")
-    job = await rpt_repo.get_job(conn, report_id)
+    job = await rpt_repo.resolve_job(conn, report_id)
     if not job:
         raise HTTPException(status_code=404, detail=ERR_REPORT_NOT_FOUND)
     if job["status"] != REPORT_JOB_COMPLETED:
@@ -280,7 +267,7 @@ async def get_checklist(
     """Generate an on-site audit checklist from session findings."""
     if not x_user_id:
         raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail=ERR_ACCESS_DENIED)
-    job = await rpt_repo.get_job(conn, report_id)
+    job = await rpt_repo.resolve_job(conn, report_id)
     if not job:
         raise HTTPException(status_code=404, detail=ERR_REPORT_NOT_FOUND)
     session = await repo.get_session(conn, job["session_id"])

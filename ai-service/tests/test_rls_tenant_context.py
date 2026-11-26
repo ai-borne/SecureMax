@@ -85,9 +85,13 @@ def _db_dependencies(route) -> set:
 
 
 def _routes(prefix: str):
-    from main import app
+    # Read the routers themselves: newer FastAPI no longer copies included
+    # routes onto app.routes.
+    from routers.questionnaire import router as questionnaire_router
+    from routers.report import router as report_router
 
-    return [r for r in app.routes if getattr(r, "path", "").startswith(prefix)]
+    router = {"/questionnaire": questionnaire_router, "/report": report_router}[prefix]
+    return [r for r in router.routes if getattr(r, "path", "").startswith(prefix)]
 
 
 @pytest.mark.parametrize("prefix", ["/questionnaire", "/report"])

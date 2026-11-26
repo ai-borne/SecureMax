@@ -39,7 +39,10 @@ jest.mock('@/lib/env', () => ({
 // First-download bookkeeping (Phase 5) — keep these tests hermetic
 jest.mock('@/lib/prisma', () => ({
   prisma: {
-    auditSession: { updateMany: jest.fn().mockResolvedValue({ count: 0 }) },
+    auditSession: {
+      findFirst: jest.fn().mockResolvedValue(null),
+      updateMany: jest.fn().mockResolvedValue({ count: 0 }),
+    },
     user: { findUnique: jest.fn() },
   },
 }));
