@@ -164,7 +164,7 @@ Do NOT use it for: routing logic, retries, PDF layout, CRUD, data transforms. If
 
 ### Rule 6 — Token Budgets Are Not Advisory
 
-Per-task: 4,000 tokens. Per-session: 30,000 tokens. Surface the breach. Do not silently overrun.
+Per-task: 4,000 tokens. Surface the breach. Do not silently overrun.
 
 ### Rule 7 — Surface Conflicts, Don't Average Them
 

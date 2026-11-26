@@ -162,3 +162,10 @@ export const COUPON_PAGE_STYLES = {
     'border-slate-300 dark:border-slate-600 text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-700',
   ERROR_BANNER: 'text-red-600 dark:text-red-400 bg-red-50 dark:bg-red-900/20',
 } as const;
+
+/** Report generation state badges on the user dashboard. */
+export const REPORT_STATE_STYLES = {
+  generating: 'bg-amber-100 text-amber-800 dark:bg-amber-900/30 dark:text-amber-300',
+  ready: 'bg-emerald-100 text-emerald-800 dark:bg-emerald-900/30 dark:text-emerald-300',
+  failed: 'bg-red-100 text-red-800 dark:bg-red-900/30 dark:text-red-300',
+} as const;

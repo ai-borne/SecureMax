@@ -20,11 +20,15 @@ jest.mock('@/lib/api', () => ({
 }));
 
 const mockUpdateMany = jest.fn();
+const mockFindFirst = jest.fn();
 const mockUserFindUnique = jest.fn();
 const mockAdminActionCreate = jest.fn();
 jest.mock('@/lib/prisma', () => ({
   prisma: {
-    auditSession: { updateMany: (...a: unknown[]) => mockUpdateMany(...a) },
+    auditSession: {
+      findFirst: (...a: unknown[]) => mockFindFirst(...a),
+      updateMany: (...a: unknown[]) => mockUpdateMany(...a),
+    },
     user: { findUnique: (...a: unknown[]) => mockUserFindUnique(...a) },
     adminAction: { create: (...a: unknown[]) => mockAdminActionCreate(...a) },
   },
@@ -51,7 +55,8 @@ import { GET } from '@/app/api/report/route';
 import { logAdminLogin } from '@/lib/auth/login-audit';
 import { FOLLOW_UP_DAYS } from '@/config/admin-strings';
 
-const VALID_CUID = 'clxreport0000000000000001';
+const VALID_CUID = 'clxreport0000000000000001'; // the id in the URL (usually a job id)
+const AUDIT_ID = 'clxaudit00000000000000001';
 
 function fullDownloadRequest(): NextRequest {
   return new NextRequest(`http://localhost:3000/api/report?action=full&report_id=${VALID_CUID}`);
@@ -62,6 +67,7 @@ const realFetch = global.fetch;
 beforeEach(() => {
   jest.clearAllMocks();
   mockRequireAuth.mockResolvedValue({ user: { id: 'user-1' } });
+  mockFindFirst.mockResolvedValue({ id: AUDIT_ID });
   mockUpdateMany.mockResolvedValue({ count: 1 });
   mockUserFindUnique.mockResolvedValue({ email: 'hni@example.com', name: 'Rich Client' });
   mockAdminActionCreate.mockResolvedValue({ id: 'act-1' });
@@ -81,7 +87,7 @@ describe('GET /api/report?action=full — first-download bookkeeping', () => {
     expect(res.status).toBe(200);
 
     expect(mockUpdateMany).toHaveBeenCalledWith({
-      where: { id: VALID_CUID, userId: 'user-1', downloadedAt: null },
+      where: { id: AUDIT_ID, userId: 'user-1', downloadedAt: null },
       data: expect.objectContaining({
         downloadedAt: expect.any(Date),
         postDownloadFollowupAt: expect.any(Date),
@@ -93,10 +99,28 @@ describe('GET /api/report?action=full — first-download bookkeeping', () => {
     expect(gapDays).toBeCloseTo(FOLLOW_UP_DAYS);
 
     expect(mockSendReportDownloadAlert).toHaveBeenCalledWith({
-      sessionId: VALID_CUID,
+      sessionId: AUDIT_ID,
       userEmail: 'hni@example.com',
       userName: 'Rich Client',
     });
+  });
+
+  it('finds the audit session from either a report job id or a session id, owner only', async () => {
+    await GET(fullDownloadRequest());
+    expect(mockFindFirst).toHaveBeenCalledWith({
+      where: {
+        userId: 'user-1',
+        OR: [{ id: VALID_CUID }, { reportJob: { id: VALID_CUID } }],
+      },
+      select: { id: true },
+    });
+  });
+
+  it('records nothing when no session of this user matches', async () => {
+    mockFindFirst.mockResolvedValue(null);
+    await GET(fullDownloadRequest());
+    expect(mockUpdateMany).not.toHaveBeenCalled();
+    expect(mockSendReportDownloadAlert).not.toHaveBeenCalled();
   });
 
   it('does not re-alert on subsequent downloads (downloadedAt already set)', async () => {

@@ -105,7 +105,7 @@ describe('persistPaymentUnlock', () => {
 
   it('sets paid = true on matching audit session', async () => {
     mockUpdateMany.mockResolvedValue({ count: 1 });
-    const result = await persistPaymentUnlock('order_123');
+    const result = await persistPaymentUnlock('order_123', 'user_1');
     expect(result.unlocked).toBe(true);
     expect(mockUpdateMany).toHaveBeenCalledWith({
       where: { razorpayOrderId: 'order_123' },
@@ -115,7 +115,7 @@ describe('persistPaymentUnlock', () => {
 
   it('returns unlocked=false when no session matches the order', async () => {
     mockUpdateMany.mockResolvedValue({ count: 0 });
-    const result = await persistPaymentUnlock('order_nonexistent');
+    const result = await persistPaymentUnlock('order_nonexistent', 'user_1');
     expect(result.unlocked).toBe(false);
   });
 });

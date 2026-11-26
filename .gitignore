@@ -33,7 +33,12 @@ yarn-error.log*
 # env files — .env.example is committed as a template; all real env files are excluded
 .env*
 !.env.example
+!.env.docker.example
 !ai-service/.env.example
+
+# deploy: DB TLS keys, Docker secrets, local DB dumps
+/secrets/
+/backups/
 
 # vercel
 .vercel

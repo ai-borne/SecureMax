@@ -7,6 +7,9 @@
 import { readFileSync } from 'fs';
 import { join } from 'path';
 
+// jest.setup.ts passes these helpers through for other suites; test the real ones here.
+jest.unmock('@/lib/db/with-user-context');
+
 interface ExecRawCall {
   strings: string[];
   values: unknown[];

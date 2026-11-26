@@ -6,7 +6,7 @@
  * Version bump: increment CACHE_VERSION on every deploy that changes static assets.
  */
 
-const CACHE_VERSION = 'v3';
+const CACHE_VERSION = 'v4';
 const CACHE_NAME = `raivan-${CACHE_VERSION}`;
 
 const STATIC_SHELL = ['/', '/manifest.json', '/offline.html'];
@@ -61,6 +61,9 @@ self.addEventListener('activate', (event) => {
 
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
+  // Third-party scripts (Razorpay, Turnstile) go straight to the network: a
+  // fetch from here is bound by connect-src and would be blocked.
+  if (new URL(event.request.url).origin !== self.location.origin) return;
   if (shouldSkipCache(event.request.url)) return;
 
   const isNavigation = event.request.mode === 'navigate';
@@ -70,19 +73,17 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
+  // A failed asset must fail: offline.html is only a valid answer to a navigation.
   event.respondWith(
-    caches
-      .match(event.request)
-      .then((cached) => {
-        if (cached) return cached;
-        return fetch(event.request).then((response) => {
-          if (response.status === 200) {
-            const clone = response.clone();
-            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
-          }
-          return response;
-        });
-      })
-      .catch(() => caches.match('/offline.html')),
+    caches.match(event.request).then((cached) => {
+      if (cached) return cached;
+      return fetch(event.request).then((response) => {
+        if (response.status === 200) {
+          const clone = response.clone();
+          caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
+        }
+        return response;
+      });
+    }),
   );
 });

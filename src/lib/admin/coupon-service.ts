@@ -6,6 +6,7 @@
 
 import { randomBytes } from 'crypto';
 import { prisma } from '@/lib/prisma';
+import { withUserContext } from '@/lib/db/with-user-context';
 import { logAdminAction } from './actions';
 import { toJsonValue } from '@/lib/prisma-utils';
 import {
@@ -142,7 +143,8 @@ export async function redeemCoupon(
   const genericFailure: RedeemResult = { success: false, error: COUPON_ERR.INVALID_OR_EXPIRED };
 
   try {
-    await prisma.$transaction(async (tx) => {
+    // User path (redeeming their own session) — tenant-scoped, not a bypass.
+    await withUserContext(userId, async (tx) => {
       const coupon = await tx.couponCode.findUnique({ where: { code: code.toUpperCase() } });
       if (!coupon || !isRedeemable(coupon)) throw new Error('not_redeemable');
 

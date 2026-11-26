@@ -3,7 +3,7 @@
  * Read-only in v1 — returns enriched user rows with derived session metrics.
  */
 
-import { prisma } from '@/lib/prisma';
+import { withRlsBypass } from '@/lib/db/with-user-context';
 import { Prisma } from '@/generated/prisma/client';
 import type { UserFilter } from './validators';
 
@@ -50,25 +50,28 @@ export async function getUsers(filters: UserFilter): Promise<UsersResult> {
     ];
   }
 
-  const [rows, total] = await Promise.all([
-    prisma.user.findMany({
-      where,
-      orderBy: { createdAt: 'desc' },
-      skip: (page - 1) * limit,
-      take: limit,
-      select: {
-        id: true,
-        email: true,
-        name: true,
-        image: true,
-        role: true,
-        track: true,
-        createdAt: true,
-        auditSessions: { select: { paid: true, updatedAt: true } },
-      },
-    }),
-    prisma.user.count({ where }),
-  ]);
+  // RLS bypass: the auditSessions relation reads every user's sessions.
+  const [rows, total] = await withRlsBypass((tx) =>
+    Promise.all([
+      tx.user.findMany({
+        where,
+        orderBy: { createdAt: 'desc' },
+        skip: (page - 1) * limit,
+        take: limit,
+        select: {
+          id: true,
+          email: true,
+          name: true,
+          image: true,
+          role: true,
+          track: true,
+          createdAt: true,
+          auditSessions: { select: { paid: true, updatedAt: true } },
+        },
+      }),
+      tx.user.count({ where }),
+    ]),
+  );
 
   return {
     users: rows.map((u) => ({

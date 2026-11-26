@@ -111,17 +111,8 @@ describe('DPDPA erasure completeness', () => {
     const { POST } = await import('@/app/api/user/erasure/route');
     await POST();
 
-    const tx = (prisma.$transaction as jest.Mock).mock.calls[0][0];
-    const mockTx = {
-      auditSession: prisma.auditSession,
-      sessionEvent: prisma.sessionEvent,
-      reportArtifact: prisma.reportArtifact,
-      user: prisma.user,
-    };
-
-    await tx(mockTx);
-
-    expect(mockTx.sessionEvent.updateMany).toHaveBeenCalledWith(
+    // withUserContext (pass-through in jest.setup.ts) hands the prisma mock as tx.
+    expect(prisma.sessionEvent.updateMany).toHaveBeenCalledWith(
       expect.objectContaining({
         data: expect.objectContaining({
           answerEncrypted: '[ERASED]',
@@ -135,17 +126,7 @@ describe('DPDPA erasure completeness', () => {
     const { POST } = await import('@/app/api/user/erasure/route');
     await POST();
 
-    const tx = (prisma.$transaction as jest.Mock).mock.calls[0][0];
-    const mockTx = {
-      auditSession: prisma.auditSession,
-      sessionEvent: prisma.sessionEvent,
-      reportArtifact: prisma.reportArtifact,
-      user: prisma.user,
-    };
-
-    await tx(mockTx);
-
-    expect(mockTx.reportArtifact.deleteMany).toHaveBeenCalled();
+    expect(prisma.reportArtifact.deleteMany).toHaveBeenCalled();
   });
 });
 

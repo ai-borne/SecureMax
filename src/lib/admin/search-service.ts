@@ -4,6 +4,7 @@
  */
 
 import { prisma } from '@/lib/prisma';
+import { withRlsBypass } from '@/lib/db/with-user-context';
 import { SEARCH_RESULTS_PER_TYPE } from '@/config/admin-strings';
 
 export interface SearchResults {
@@ -27,21 +28,24 @@ export async function globalSearch(query: string): Promise<SearchResults> {
       select: { id: true, email: true, name: true },
       take: cap,
     }),
-    prisma.auditSession.findMany({
-      where: {
-        OR: [
-          { id: { startsWith: query } },
-          { user: { email: { contains: query, mode: 'insensitive' } } },
-        ],
-      },
-      select: {
-        id: true,
-        track: true,
-        status: true,
-        user: { select: { email: true } },
-      },
-      take: cap,
-    }),
+    // RLS bypass: admin global search spans all tenants.
+    withRlsBypass((tx) =>
+      tx.auditSession.findMany({
+        where: {
+          OR: [
+            { id: { startsWith: query } },
+            { user: { email: { contains: query, mode: 'insensitive' } } },
+          ],
+        },
+        select: {
+          id: true,
+          track: true,
+          status: true,
+          user: { select: { email: true } },
+        },
+        take: cap,
+      }),
+    ),
     prisma.enterpriseLead.findMany({
       where: {
         OR: [

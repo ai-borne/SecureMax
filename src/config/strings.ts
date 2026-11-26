@@ -173,9 +173,13 @@ export const DASHBOARD = {
   SUBTITLE: 'Your security assessments',
   EMPTY_STATE: 'No assessments yet. Start one above.',
   QUESTIONS_SUFFIX: 'questions',
+  REPORT_GENERATING: 'Generating report',
+  REPORT_READY: 'Report ready',
+  REPORT_FAILED: 'Report failed',
 } as const;
 
 export const QUESTIONNAIRE = {
+  GENERIC_ERROR: 'Something went wrong. Please try again.',
   TRACK_PROMPT: 'Select your audit track to begin the security assessment.',
   COMPLETE_TITLE: 'Assessment Complete',
   REPORT_GENERATING: 'Your report is being generated.',

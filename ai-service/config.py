@@ -21,6 +21,8 @@ class Settings(BaseSettings):
     dev_bypass_session_check: bool = False
 
     gemini_region: str = "asia-south1"
+    # Internal address of the web app, used to announce finished reports.
+    web_internal_url: str = ""
     admin_email: str = ""
     news_api_key: str = ""
 

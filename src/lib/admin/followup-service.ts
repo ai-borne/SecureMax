@@ -4,7 +4,7 @@
  * Computes follow-up urgency and provides WhatsApp/email action URLs.
  */
 
-import { prisma } from '@/lib/prisma';
+import { withRlsBypass } from '@/lib/db/with-user-context';
 import { TRACK } from '@/config/strings';
 
 export interface FollowUpItem {
@@ -35,29 +35,32 @@ export function computeFollowUpStatus(dueAt: Date): 'overdue' | 'due_today' | 'u
 export { buildWhatsAppUrl } from './followup-links';
 
 export async function getFollowUpList(): Promise<FollowUpItem[]> {
-  const sessions = await prisma.auditSession.findMany({
-    where: {
-      paid: true,
-      track: TRACK.HNI,
-      reportReady: true,
-      postDownloadFollowupAt: { not: null },
-    },
-    select: {
-      id: true,
-      userId: true,
-      downloadedAt: true,
-      postDownloadFollowupAt: true,
-      track: true,
-      user: {
-        select: {
-          name: true,
-          email: true,
-          phone: true,
+  // RLS bypass: admin follow-up queue spans all tenants.
+  const sessions = await withRlsBypass((tx) =>
+    tx.auditSession.findMany({
+      where: {
+        paid: true,
+        track: TRACK.HNI,
+        reportReady: true,
+        postDownloadFollowupAt: { not: null },
+      },
+      select: {
+        id: true,
+        userId: true,
+        downloadedAt: true,
+        postDownloadFollowupAt: true,
+        track: true,
+        user: {
+          select: {
+            name: true,
+            email: true,
+            phone: true,
+          },
         },
       },
-    },
-    orderBy: { postDownloadFollowupAt: 'asc' },
-  });
+      orderBy: { postDownloadFollowupAt: 'asc' },
+    }),
+  );
 
   return sessions.map((s) => ({
     sessionId: s.id,

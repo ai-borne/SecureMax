@@ -26,6 +26,7 @@ from report.narrative import (
     generate_executive_summary,
 )
 from report.schemas import Finding, FreeSummary, ReportData, ReportSection
+from report.stage_log import log_stage
 from report.trending import compute_trend, format_trend_summary, get_user_session_history
 from scoring import compute_radar_scores
 
@@ -41,20 +42,28 @@ async def generate_report_data(
     events = session.get("events", [])
     track = session.get("track", TRACK_HNI)
 
-    radar_scores = compute_radar_scores(events)
-    raw_findings = generate_findings(events)
+    session_id = session.get("session_id", "")
+
+    with log_stage("findings", session_id):
+        radar_scores = compute_radar_scores(events)
+        raw_findings = generate_findings(events)
     urgency = compute_urgency_score(raw_findings)
     benchmark = compute_peer_benchmark(urgency)
 
     if gemini:
-        enhanced_raw = await enhance_findings_with_ai(raw_findings, track, gemini=gemini)
+        with log_stage(f"ai_recommendations count={len(raw_findings)}", session_id):
+            enhanced_raw = await enhance_findings_with_ai(raw_findings, track, gemini=gemini)
     else:
         enhanced_raw = raw_findings
 
     threat_intel_articles: list[dict] = []
     if conn and gemini and settings:
-        enhanced_raw = await enrich_findings_with_cpp(enhanced_raw, conn, settings, gemini=gemini)
-        threat_intel_articles = await enrich_findings_with_threat_intel(enhanced_raw, conn)
+        with log_stage("cpp_enrichment", session_id):
+            enhanced_raw = await enrich_findings_with_cpp(
+                enhanced_raw, conn, settings, gemini=gemini
+            )
+        with log_stage("threat_intel", session_id):
+            threat_intel_articles = await enrich_findings_with_threat_intel(enhanced_raw, conn)
 
     free_raw, paid_raw = split_free_paid(enhanced_raw)
     findings = [Finding(**f) for f in enhanced_raw]
@@ -64,15 +73,16 @@ async def generate_report_data(
     exec_summary = None
     board_summary = None
     if gemini:
-        exec_summary = await generate_executive_summary(
-            enhanced_raw, track, gemini=gemini, radar_scores=radar_scores
-        )
-        if track == TRACK_ENTERPRISE:
-            board_summary = await generate_board_summary(
-                enhanced_raw,
-                gemini=gemini,
-                compliance_gap_count=compliance_gaps,
+        with log_stage("summaries", session_id):
+            exec_summary = await generate_executive_summary(
+                enhanced_raw, track, gemini=gemini, radar_scores=radar_scores
             )
+            if track == TRACK_ENTERPRISE:
+                board_summary = await generate_board_summary(
+                    enhanced_raw,
+                    gemini=gemini,
+                    compliance_gap_count=compliance_gaps,
+                )
 
     trend_summary: str | None = None
     user_id = session.get("user_id")
@@ -84,7 +94,10 @@ async def generate_report_data(
 
     compliance_mappings = []
     if track == TRACK_ENTERPRISE and gemini:
-        compliance_mappings = await generate_compliance_appendix(enhanced_raw, track, gemini=gemini)
+        with log_stage("compliance", session_id):
+            compliance_mappings = await generate_compliance_appendix(
+                enhanced_raw, track, gemini=gemini
+            )
 
     if track == TRACK_ENTERPRISE:
         sections = _build_enterprise_sections(
@@ -103,7 +116,7 @@ async def generate_report_data(
 
     return ReportData(
         track=track,
-        session_id=session.get("session_id", ""),
+        session_id=session_id,
         findings=findings,
         sections=sections,
         urgency_score=urgency,

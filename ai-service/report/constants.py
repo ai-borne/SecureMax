@@ -66,6 +66,10 @@ TEMPLATE_COLORS = {
     "border": "#e5e7eb",
 }
 
+# Parallel Gemini calls per report. Raise with care: rate-limited calls retry and
+# then fall back to rule-based text, which lowers report quality.
+GEMINI_REPORT_CONCURRENCY = 5
+
 REPORT_JOB_PENDING = "pending"
 REPORT_JOB_PROCESSING = "processing"
 REPORT_JOB_COMPLETED = "completed"

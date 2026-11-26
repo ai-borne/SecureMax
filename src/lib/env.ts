@@ -37,6 +37,10 @@ export const REQUIRED_IN_PROD = [
   'AI_SERVICE_URL',
   'AI_SERVICE_KEY',
   'ENCRYPTION_KEY',
+  // Without both, every questionnaire start is rejected with a 403: the server
+  // fail-closes without the secret, and no captcha renders without the site key.
+  'TURNSTILE_SECRET_KEY',
+  'NEXT_PUBLIC_TURNSTILE_SITE_KEY',
 ] as const;
 
 const baseSchema = z.object({
@@ -60,18 +64,6 @@ export function validateServerEnv(source: EnvSource = process.env): { ok: true }
     );
   }
 
-  // Turnstile is configured as a pair. Secret without site key: the UI renders
-  // no captcha but the server fail-closes — every questionnaire start 403s.
-  // Site key without secret: the captcha renders but is never verified.
-  const hasSecret = !isPlaceholder(source.TURNSTILE_SECRET_KEY);
-  const hasSiteKey = !isPlaceholder(source.NEXT_PUBLIC_TURNSTILE_SITE_KEY);
-  if (hasSecret !== hasSiteKey) {
-    throw new Error(
-      'TURNSTILE_SECRET_KEY and NEXT_PUBLIC_TURNSTILE_SITE_KEY must be set together ' +
-        `(found ${hasSecret ? 'secret without site key' : 'site key without secret'}). ` +
-        'Set both or neither.',
-    );
-  }
   return { ok: true };
 }
 

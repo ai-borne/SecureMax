@@ -3,6 +3,7 @@ Raivan Global AI Service — FastAPI entry point.
 Handles Gemini API calls, pgvector search, and scraper orchestration.
 """
 
+import asyncio
 import logging
 import os
 from contextlib import asynccontextmanager
@@ -15,6 +16,8 @@ from auth_middleware import ServiceAuthMiddleware
 from config import get_settings
 from db import init_pool, init_scraper_pool
 from gemini_client import GeminiClient
+from report.notify import notify_report_finished
+from report.recovery import recover_interrupted_jobs
 from routers.assistant import router as assistant_router
 from routers.cpp_admin import router as cpp_admin_router
 from routers.linkedin import router as linkedin_router
@@ -57,6 +60,15 @@ async def lifespan(app: FastAPI):
     app.state.scraper_pool = scraper_pool
     app.state.settings = settings
     app.state.gemini = gemini
+
+    if os.environ.get("IS_TESTING") != "true":
+        interrupted = await recover_interrupted_jobs(pool)
+        if interrupted:
+            logger.warning("Recovered %d interrupted report job(s)", len(interrupted))
+        # In the background: the web app may not be up yet. Reference kept on state.
+        app.state.recovery_notices = asyncio.gather(
+            *(notify_report_finished(job_id) for job_id in interrupted)
+        )
 
     async def scheduled_scrape():
         """Daily scraper run — uses scraper_pool (scraper_user role for threat_intel writes)."""

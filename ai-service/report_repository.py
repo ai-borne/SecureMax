@@ -59,6 +59,17 @@ async def get_job_by_session(
     return dict(row) if row else None
 
 
+async def resolve_job(
+    conn: asyncpg.Connection,
+    ref: str,
+) -> dict[str, Any] | None:
+    """Fetch a job by its own id or by its audit session id.
+
+    Callers must still check that the session belongs to the requesting user.
+    """
+    return await get_job(conn, ref) or await get_job_by_session(conn, ref)
+
+
 async def update_job_status(
     conn: asyncpg.Connection,
     job_id: str,
@@ -216,3 +227,19 @@ async def reset_job_for_regen(
         )
         return existing["id"]
     return await create_job(conn, session_id)
+
+
+async def reset_failed_job(conn: asyncpg.Connection, job_id: str) -> bool:
+    """Claim a failed job for a retry. False if another request already did."""
+    row = await conn.fetchrow(
+        """
+        UPDATE report_jobs
+        SET status = $1, error_message = NULL, notified_at = NULL, updated_at = NOW()
+        WHERE id = $2 AND status = $3
+        RETURNING id
+        """,
+        REPORT_JOB_PENDING,
+        job_id,
+        REPORT_JOB_FAILED,
+    )
+    return row is not None

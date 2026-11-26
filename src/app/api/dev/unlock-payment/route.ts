@@ -9,7 +9,7 @@
 
 import { NextRequest } from 'next/server';
 import { requireAuth, unauthorizedResponse, apiSuccess, apiError } from '@/lib/api';
-import { prisma } from '@/lib/prisma';
+import { withUserContext } from '@/lib/db/with-user-context';
 
 export async function POST(request: NextRequest) {
   if (process.env.NODE_ENV === 'production') {
@@ -31,24 +31,21 @@ export async function POST(request: NextRequest) {
     return apiError('session_id is required');
   }
 
-  const auditSession = await prisma.auditSession.findFirst({
-    where: { id: session_id, userId: session.user.id },
+  const reportJob = await withUserContext(session.user.id, async (tx) => {
+    const auditSession = await tx.auditSession.findFirst({
+      where: { id: session_id, userId: session.user.id },
+    });
+    if (!auditSession) return undefined;
+
+    await tx.auditSession.update({ where: { id: session_id }, data: { paid: true } });
+
+    // Return the report job ID so the client can redirect to /report/[jobId]/download
+    return tx.reportJob.findUnique({ where: { sessionId: session_id }, select: { id: true } });
   });
 
-  if (!auditSession) {
+  if (reportJob === undefined) {
     return apiError('Session not found', 404);
   }
-
-  await prisma.auditSession.update({
-    where: { id: session_id },
-    data: { paid: true },
-  });
-
-  // Return the report job ID so the client can redirect to /report/[jobId]/download
-  const reportJob = await prisma.reportJob.findUnique({
-    where: { sessionId: session_id },
-    select: { id: true },
-  });
 
   return apiSuccess({ unlocked: true, session_id, report_job_id: reportJob?.id ?? null });
 }

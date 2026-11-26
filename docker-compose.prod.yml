@@ -1,22 +1,73 @@
-# Production override — run with: docker compose -f docker-compose.yml -f docker-compose.prod.yml up
-# Removes host port exposure, enforces SSL, uses Docker secrets for password.
+# Production override — run with:
+#   docker compose --env-file .env.docker -f docker-compose.yml -f docker-compose.prod.yml up -d
+#
+# - Only Caddy publishes ports (80/443). Postgres, Next.js and FastAPI are
+#   reachable only on the internal Docker network. (Docker bypasses UFW, so
+#   published ports would be internet-facing regardless of the firewall.)
+# - Postgres serves TLS; every client connects with sslmode=require.
+#   Generate the cert once with deploy/gen-db-cert.sh.
+# - The Postgres owner password comes from .env.docker (chmod 600). It used to
+#   come from a Docker secret as well, but the postgres image refuses to start
+#   when both POSTGRES_PASSWORD and POSTGRES_PASSWORD_FILE are set.
 
 services:
   postgres:
     ports: !reset []
-    environment:
-      POSTGRES_PASSWORD_FILE: /run/secrets/pg_password
-    secrets:
-      - pg_password
+    command:
+      - postgres
+      - -c
+      - ssl=on
+      - -c
+      - ssl_cert_file=/var/lib/postgresql/tls/server.crt
+      - -c
+      - ssl_key_file=/var/lib/postgresql/tls/server.key
+    volumes:
+      - ./secrets/pg-tls:/var/lib/postgresql/tls:ro
 
   nextjs:
+    ports: !reset []
     environment:
-      DATABASE_URL: 'postgresql://${POSTGRES_USER:-postgres}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-raivan_global}?schema=public&sslmode=require'
+      DATABASE_URL: 'postgresql://web_app:${WEB_APP_DB_PASSWORD}@postgres:5432/${POSTGRES_DB:-raivan_global}?schema=public&sslmode=require'
+      # NextAuth v5 sits behind Caddy; trust its X-Forwarded-Host header.
+      AUTH_TRUST_HOST: 'true'
 
   fastapi:
+    ports: !reset []
     environment:
-      DATABASE_URL: 'postgresql+asyncpg://${POSTGRES_USER:-postgres}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-raivan_global}?sslmode=require'
+      DATABASE_URL: 'postgresql+asyncpg://app_user:${APP_USER_DB_PASSWORD}@postgres:5432/${POSTGRES_DB:-raivan_global}?sslmode=require'
+      SCRAPER_DATABASE_URL: 'postgresql://scraper_user:${SCRAPER_USER_DB_PASSWORD}@postgres:5432/${POSTGRES_DB:-raivan_global}?sslmode=require'
 
-secrets:
-  pg_password:
-    file: ./secrets/pg_password.txt
+  migrate:
+    environment:
+      MIGRATE_DATABASE_URL: 'postgresql://${POSTGRES_USER:-postgres}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-raivan_global}?schema=public&sslmode=require'
+      DATABASE_URL: 'postgresql://${POSTGRES_USER:-postgres}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-raivan_global}?schema=public&sslmode=require'
+
+  provision:
+    environment:
+      MIGRATE_DATABASE_URL: 'postgresql://${POSTGRES_USER:-postgres}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-raivan_global}?sslmode=require'
+
+  seed:
+    environment:
+      DATABASE_URL: 'postgresql+asyncpg://app_user:${APP_USER_DB_PASSWORD}@postgres:5432/${POSTGRES_DB:-raivan_global}?sslmode=require'
+
+  # HTTPS reverse proxy. Gets and renews Let's Encrypt certificates
+  # automatically for SITE_DOMAIN (set in .env.docker).
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    ports:
+      - '80:80'
+      - '443:443'
+      - '443:443/udp'
+    environment:
+      SITE_DOMAIN: ${SITE_DOMAIN:?SITE_DOMAIN must be set in .env.docker}
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - nextjs
+
+volumes:
+  caddy_data:
+  caddy_config:

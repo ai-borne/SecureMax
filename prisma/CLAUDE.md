@@ -10,6 +10,9 @@ Database schema, migrations, generated client. PostgreSQL + pgvector.
 - **`AdminAction` is append-only** — no UPDATE or DELETE, ever (Rule 15)
 - **`CppChunk` uses `vector(3072)`** — embedding model must stay consistent with `gemini-embedding-exp-03-07`
 - **RLS policies live in migration `5_rls_tenant_isolation`** — test with `scripts/rls-verify.sql` after any auth change
+- **Every new table needs explicit GRANTs** to `web_app` (Next.js) and any other role that uses it — see `20261124120000_least_privilege_db_roles`. CI runs `scripts/verify-db-roles.sql` and fails on a missing or excess grant
+- **`prisma migrate` runs as the owner via `MIGRATE_DATABASE_URL`**; services never connect as the owner/superuser
+- **RLS is enforced** (`20261124130000_rls_enforce_tenant_context`): tenant-table queries outside `withUserContext` / `withRlsBypass` return zero rows. `src/__tests__/rls-wiring.test.ts` guards this
 - **`AuditSession.pdfEncrypted` and `SessionEvent.answerEncrypted`** must never be queried in plaintext — decrypt via `crypto.py` / `encryption.ts`
 
 ## Key Models

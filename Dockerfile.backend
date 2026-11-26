@@ -14,7 +14,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 COPY requirements.txt .
 
 # Create wheels directory
-RUN pip wheel --no-cache-dir --no-deps --wheel-dir /build/wheels -r requirements.txt
+RUN pip wheel --no-cache-dir --wheel-dir /build/wheels -r requirements.txt
 
 # Stage 2: Runtime
 FROM python:3.11-slim
@@ -25,6 +25,7 @@ WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends \
     curl \
     postgresql-client \
+    libatomic1 \
     && rm -rf /var/lib/apt/lists/*
 
 # Copy wheels from builder
@@ -32,9 +33,16 @@ COPY --from=builder /build/wheels /wheels
 COPY --from=builder /build/requirements.txt .
 
 # Install Python dependencies from wheels
-RUN pip install --no-cache /wheels/*
+RUN pip install --no-cache-dir /wheels/* && rm -rf /wheels
 
-# Copy application code
+# Chromium for Playwright: PDF reports (report/renderer.py), newsletter
+# rendering and the scraper all launch it. Installed to a shared path so the
+# non-root user can run it.
+ENV PLAYWRIGHT_BROWSERS_PATH=/ms-playwright
+RUN python -m playwright install --with-deps chromium && \
+    rm -rf /var/lib/apt/lists/*
+
+# Copy application code (.dockerignore keeps .env*, .venv, caches out)
 COPY . .
 
 # Create non-root user for security
@@ -44,7 +52,7 @@ RUN useradd -m -u 1001 fastapi && \
 USER fastapi
 
 # Health check
-HEALTHCHECK --interval=30s --timeout=10s --start-period=5s --retries=3 \
+HEALTHCHECK --interval=30s --timeout=10s --start-period=15s --retries=3 \
     CMD curl -f http://localhost:8000/health || exit 1
 
 # Expose port

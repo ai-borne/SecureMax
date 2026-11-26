@@ -29,7 +29,7 @@ from constants import (
 )
 from cpp_repository import get_relevant_chunks
 from crypto import decrypt, derive_key, encrypt
-from db import get_db
+from db import get_user_db
 from models import (
     ResumeSessionRequest,
     ResumeSessionResponse,
@@ -65,7 +65,7 @@ def _check_ownership(session: dict, user_id: str | None) -> None:
 async def start_session(
     req: StartSessionRequest,
     x_user_id: str | None = Header(None),
-    conn: asyncpg.Connection = Depends(get_db),  # noqa: B008
+    conn: asyncpg.Connection = Depends(get_user_db),  # noqa: B008
 ) -> StartSessionResponse:
     if not x_user_id:
         raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail=ERR_ACCESS_DENIED)
@@ -114,7 +114,7 @@ async def start_session(
 async def submit_answer(
     req: SubmitAnswerRequest,
     x_user_id: str | None = Header(None),
-    conn: asyncpg.Connection = Depends(get_db),  # noqa: B008
+    conn: asyncpg.Connection = Depends(get_user_db),  # noqa: B008
 ) -> SubmitAnswerResponse:
     session = await _load_active_session(conn, req.session_id, x_user_id)
     node_map = get_node_map(session["track"])
@@ -183,7 +183,7 @@ async def submit_answer(
 async def resume_session(
     req: ResumeSessionRequest,
     x_user_id: str | None = Header(None),
-    conn: asyncpg.Connection = Depends(get_db),  # noqa: B008
+    conn: asyncpg.Connection = Depends(get_user_db),  # noqa: B008
 ) -> ResumeSessionResponse:
     session = await repo.get_session(conn, req.session_id)
     if not session:
@@ -212,7 +212,7 @@ async def resume_session(
 async def abandon_session(
     session_id: str,
     x_user_id: str | None = Header(None),
-    conn: asyncpg.Connection = Depends(get_db),  # noqa: B008
+    conn: asyncpg.Connection = Depends(get_user_db),  # noqa: B008
 ) -> dict:
     session = await repo.get_session(conn, session_id)
     if not session:

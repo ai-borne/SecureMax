@@ -1,4 +1,4 @@
-# Production: use docker-compose.prod.yml override (no exposed ports, TLS, secrets)
+# Production: use docker-compose.prod.yml override (no exposed ports, TLS, Caddy)
 services:
   postgres:
     image: pgvector/pgvector:pg16
@@ -13,6 +13,10 @@ services:
       - '5432:5432'
     volumes:
       - pgdata:/var/lib/postgresql/data
+      # Migrations 012/014-016 GRANT to app_user before 20261124120000 creates
+      # it, so a fresh DB needs the roles first (CI does the same). Runs only
+      # when the data volume is first initialised; idempotent.
+      - ./scripts/ci-create-db-roles.sql:/docker-entrypoint-initdb.d/01-create-roles.sql:ro
     healthcheck:
       test: ['CMD-SHELL', 'pg_isready -U postgres']
       interval: 5s
@@ -22,13 +26,16 @@ services:
   nextjs:
     build:
       context: .
-      dockerfile: Dockerfile.next
+      dockerfile: Dockerfile.frontend
+      args:
+        NEXT_PUBLIC_TURNSTILE_SITE_KEY: ${NEXT_PUBLIC_TURNSTILE_SITE_KEY:-}
     restart: unless-stopped
     ports:
       - '3000:3000'
     env_file: .env.docker
     environment:
-      DATABASE_URL: 'postgresql://${POSTGRES_USER:-postgres}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-raivan_global}?schema=public'
+      # Least-privilege roles — run `prisma migrate deploy` + scripts/provision-db-roles.sh first.
+      DATABASE_URL: 'postgresql://web_app:${WEB_APP_DB_PASSWORD}@postgres:5432/${POSTGRES_DB:-raivan_global}?schema=public'
       AI_SERVICE_URL: 'http://fastapi:8000'
       AI_SERVICE_KEY: ${AI_SERVICE_KEY}
     depends_on:
@@ -40,15 +47,74 @@ services:
   fastapi:
     build:
       context: ./ai-service
-      dockerfile: Dockerfile
+      dockerfile: ../Dockerfile.backend
     restart: unless-stopped
     ports:
       - '8000:8000'
     env_file: .env.docker
     environment:
-      DATABASE_URL: 'postgresql+asyncpg://${POSTGRES_USER:-postgres}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-raivan_global}'
+      DATABASE_URL: 'postgresql+asyncpg://app_user:${APP_USER_DB_PASSWORD}@postgres:5432/${POSTGRES_DB:-raivan_global}'
+      SCRAPER_DATABASE_URL: 'postgresql://scraper_user:${SCRAPER_USER_DB_PASSWORD}@postgres:5432/${POSTGRES_DB:-raivan_global}'
       AI_SERVICE_KEY: ${AI_SERVICE_KEY}
       CORS_ORIGINS: 'http://nextjs:3000'
+      # Finished reports are announced here so the owner can be emailed.
+      WEB_INTERNAL_URL: 'http://nextjs:3000'
+    # Read at runtime from /app/../question-graph; outside the ai-service build context.
+    volumes:
+      - ./question-graph:/question-graph:ro
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  # One-off: `docker compose run --rm migrate` — applies Prisma migrations as
+  # the DB owner. Never started by `up` (tools profile); the owner credential
+  # is never given to a long-running service.
+  migrate:
+    profiles: ['tools']
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+      target: builder
+    env_file: .env.docker
+    environment:
+      MIGRATE_DATABASE_URL: 'postgresql://${POSTGRES_USER:-postgres}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-raivan_global}?schema=public'
+      DATABASE_URL: 'postgresql://${POSTGRES_USER:-postgres}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-raivan_global}?schema=public'
+    command: ['npx', 'prisma', 'migrate', 'deploy']
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  # One-off: `docker compose run --rm provision` — gives the least-privilege
+  # roles LOGIN + passwords (scripts/provision-db-roles.sh). Run after migrate.
+  provision:
+    profiles: ['tools']
+    build:
+      context: ./ai-service
+      dockerfile: ../Dockerfile.backend
+    env_file: .env.docker
+    environment:
+      MIGRATE_DATABASE_URL: 'postgresql://${POSTGRES_USER:-postgres}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-raivan_global}'
+    volumes:
+      - ./scripts:/scripts:ro
+    command: ['bash', '/scripts/provision-db-roles.sh']
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  # One-off seeding, e.g. `docker compose run --rm seed python scripts/seed_question_graph.py`.
+  # Runs as app_user. The seed scripts read ../../question-graph and
+  # ../../cpp-pdfs relative to /app/scripts, i.e. /question-graph and /cpp-pdfs.
+  seed:
+    profiles: ['tools']
+    build:
+      context: ./ai-service
+      dockerfile: ../Dockerfile.backend
+    env_file: .env.docker
+    environment:
+      DATABASE_URL: 'postgresql+asyncpg://app_user:${APP_USER_DB_PASSWORD}@postgres:5432/${POSTGRES_DB:-raivan_global}'
+    volumes:
+      - ./question-graph:/question-graph:ro
+      - ./cpp-pdfs:/cpp-pdfs:ro
     depends_on:
       postgres:
         condition: service_healthy

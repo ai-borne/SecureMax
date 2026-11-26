@@ -34,10 +34,14 @@ export const REPORT_STRINGS = {
   UNLOCK_NUDGE_PREFIX: 'Your full report is ready — unlock for ',
 
   // Status page
-  GENERATION_TIMEOUT: 'Report generation timed out. Please contact support.',
+  STILL_WORKING: 'Your report is still being prepared. Check again in a few minutes.',
+  CHECK_AGAIN: 'Check again',
   STATUS_CHECK_FAILED: 'Failed to check status',
   GENERATING: 'Generating your security audit report...',
-  GENERATING_HINT: "This usually takes 30-60 seconds. You'll be redirected automatically.",
+  GENERATING_HINT:
+    "This can take several minutes. You can leave this page — we'll email you when it's ready.",
+  GO_TO_DASHBOARD: 'Go to dashboard',
+  GENERATION_FAILED: 'We hit a problem while generating your report.',
 
   // Download page
   ACCESS_VERIFY_FAILED: 'Could not verify report access',
@@ -62,4 +66,18 @@ export const REPORT_STRINGS = {
   // Shared
   NETWORK_ERROR: 'Network error. Please try again.',
   RETRY: 'Retry',
+} as const;
+
+/** "Report finished" emails. No findings or answers — only a sign-in-protected link. */
+export const REPORT_EMAIL = {
+  READY: {
+    SUBJECT: 'Your security audit report is ready',
+    INTRO: 'Your security audit report is ready. Sign in to view it:',
+  },
+  FAILED: {
+    SUBJECT: 'We hit a problem generating your report',
+    INTRO:
+      'We could not finish generating your security audit report. Your answers are saved. Sign in to retry:',
+  },
+  SIGN_OFF: 'Raivan Global',
 } as const;

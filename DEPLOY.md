@@ -1,0 +1,147 @@
+# Deploying to the VPS (Hostinger KVM 2, Ubuntu 24.04)
+
+Everything runs in Docker on one server: Caddy (HTTPS) → Next.js → FastAPI → Postgres + pgvector.
+Only Caddy is reachable from the internet (ports 80/443).
+
+Shorthand used below (run from the repo directory on the server):
+
+```bash
+alias dc='docker compose --env-file .env.docker -f docker-compose.yml -f docker-compose.prod.yml'
+```
+
+> `--env-file .env.docker` is required: compose substitutes `${...}` from it. Without it the DB
+> passwords in the connection URLs are empty.
+
+## 1. Server hardening (once)
+
+1. In Hostinger hPanel: OS = **Ubuntu 24.04** (plain), add your **SSH public key**.
+2. Confirm key login works: `ssh root@<VPS_IP>`.
+3. From your Mac:
+   ```bash
+   scp deploy/server-setup.sh root@<VPS_IP>:/root/
+   ssh -t root@<VPS_IP> 'bash /root/server-setup.sh'
+   ```
+4. In a **new** terminal, confirm `ssh deploy@<VPS_IP>` works before closing the root session.
+   Root login and password login are now disabled.
+
+## 2. DNS (Cloudflare in front, registration stays at Hostinger)
+
+1. Add `raivanglobal.com` to Cloudflare (free plan). Copy the two nameservers it gives you.
+2. Hostinger hPanel → Domains → raivanglobal.com → **Nameservers** → set Cloudflare's two.
+3. Cloudflare DNS: `A raivanglobal.com → <VPS_IP>` and `A www → <VPS_IP>`, **DNS only (grey cloud)**
+   for now, so Caddy can obtain its certificate.
+4. After the site works over HTTPS (step 5): switch both to **Proxied (orange cloud)** and set
+   SSL/TLS mode to **Full (strict)**.
+
+## 3. Code + secrets on the server
+
+The `ai-borne` org disallows deploy keys, so the server has no GitHub access. Ship the
+**committed** tree from your Mac (local `.env*` files and uncommitted work never leave it):
+
+```bash
+git archive --format=tar HEAD | ssh deploy@<VPS_IP> 'mkdir -p ~/app && tar -x -C ~/app'
+```
+
+Then on the server:
+
+```bash
+ssh deploy@<VPS_IP>
+cd ~/app && cp .env.docker.example .env.docker && chmod 600 .env.docker
+# random secrets: replace each CHANGE_ME_... with `openssl rand -hex 32`
+# third-party keys: hidden prompt, value never hits history or logs
+./deploy/set-env.sh GEMINI_API_KEY
+# required: Next.js will not boot without both (widget from Cloudflare → Turnstile)
+./deploy/set-env.sh TURNSTILE_SECRET_KEY
+./deploy/set-env.sh NEXT_PUBLIC_TURNSTILE_SITE_KEY
+sudo ./deploy/gen-db-cert.sh   # Postgres TLS cert into secrets/pg-tls
+```
+
+Copy the CPP source files into `~/app/cpp-pdfs/` (they are not in git), e.g.
+`scp -r cpp-pdfs deploy@<VPS_IP>:~/app/`.
+
+`ENCRYPTION_KEY` encrypts answers and reports at rest. **Store a copy off the server** (password
+manager). Losing it makes all encrypted data unreadable.
+
+## 4. Database: migrate → provision roles → seed
+
+```bash
+dc up -d postgres
+dc run --rm migrate                       # prisma migrate deploy (owner role)
+dc run --rm provision                     # least-privilege role passwords + verification
+dc run --rm seed python scripts/seed_question_graph.py
+dc run --rm seed python scripts/seed_cpp_embeddings_md_sync.py --dry-run
+dc run --rm seed python scripts/seed_cpp_embeddings_md_sync.py   # calls Gemini; takes a while
+```
+
+## 5. Start the app
+
+```bash
+dc up -d --build
+dc ps                       # all services "running"/"healthy"
+dc logs -f caddy            # watch for "certificate obtained successfully"
+```
+
+Open https://raivanglobal.com.
+
+## 6. Production settings in third-party consoles
+
+| Service         | Setting                                                                      |
+| --------------- | ---------------------------------------------------------------------------- |
+| Google OAuth    | Redirect URI `https://raivanglobal.com/api/auth/callback/google`             |
+| Microsoft Entra | Redirect URI `https://raivanglobal.com/api/auth/callback/microsoft-entra-id` |
+| Razorpay        | Live keys in `.env.docker`; webhook URL pointing at the production domain    |
+| Turnstile       | Add `raivanglobal.com` to the widget's hostnames                             |
+
+Both provider ids match `src/lib/auth` (`google`, `microsoft-entra-id`).
+
+## 7. Backups (hourly, encrypted)
+
+```bash
+openssl rand -hex 32 > ~/.backup-passphrase && chmod 600 ~/.backup-passphrase
+# store a copy of this passphrase OFF the server too
+./deploy/backup.sh          # test once
+crontab -e                  # add:
+# 0 * * * * cd /home/deploy/app && ./deploy/backup.sh >> /home/deploy/backup.log 2>&1
+```
+
+Off-site copies: configure an rclone remote (`rclone config`, e.g. Cloudflare R2) and set
+`BACKUP_RCLONE_REMOTE` in `.env.docker`. Until then the script warns that backups live only on
+the server.
+
+Cloudflare R2 notes (production uses `r2:raivan-db-backups`):
+
+- Token: **Object Read & Write**, scoped to the one bucket. Do **not** set Client IP Address
+  Filtering — R2 then rejects every S3 request with 403 even from the allowed IP.
+- The remote needs `no_check_bucket = true` (the token cannot create buckets).
+- Ubuntu's rclone 1.60 logs `NotImplemented (501)` on the first upload attempt and succeeds on
+  retry; the uploaded object is byte-identical (verified by sha256 + test restore).
+
+### Restore a backup
+
+```bash
+gpg --batch --decrypt --passphrase-file ~/.backup-passphrase backups/<file>.dump.gpg \
+  | dc exec -T postgres pg_restore -U postgres -d raivan_global --clean --if-exists
+```
+
+Restore into a fresh or test database first when possible. `--clean` replaces existing objects.
+
+## 8. Updating the site
+
+```bash
+cd ~/app && git pull
+# only if prisma/migrations changed. --build matters: without it the old image
+# runs, applies nothing new, and FastAPI then refuses to start on the schema check.
+dc run --rm --build migrate
+dc up -d --build
+```
+
+## Troubleshooting
+
+| Symptom                               | Check                                                                          |
+| ------------------------------------- | ------------------------------------------------------------------------------ |
+| Caddy can't get a certificate         | DNS must point at the VPS and be **grey cloud** until the first cert is issued |
+| `UntrustedHost` from NextAuth         | `AUTH_TRUST_HOST=true` is set in `docker-compose.prod.yml`                     |
+| Next.js exits at boot naming env vars | `validateServerEnv()` — fill the named values in `.env.docker`                 |
+| Postgres won't start: key permissions | Re-run `sudo chown 999:999 secrets/pg-tls/*` and `chmod 600 server.key`        |
+| Report PDF generation fails           | `dc logs fastapi` — Chromium is installed in the image (Playwright)            |
+| No "report ready" email               | `RESEND_API_KEY` set; sending domain verified in Resend; `dc logs fastapi`     |

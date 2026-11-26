@@ -12,6 +12,7 @@ import report_repository as rpt_repo
 import session_repository as repo
 from config import get_settings
 from crypto import decrypt, derive_key, encrypt_bytes
+from db import acquire_for_tenant
 from gemini_client import GeminiClient
 from report.constants import (
     REPORT_JOB_COMPLETED,
@@ -19,8 +20,10 @@ from report.constants import (
     REPORT_JOB_PROCESSING,
 )
 from report.generator import generate_report_data
+from report.notify import notify_report_finished
 from report.renderer import render_pdf
 from report.schemas import ReportData
+from report.stage_log import log_stage
 
 logger = logging.getLogger(__name__)
 _settings = get_settings()
@@ -95,12 +98,27 @@ async def generate_report_background(
     versioned: bool = False,
 ) -> None:
     """Background task: generate report data, render PDF, encrypt, store."""
+    await _generate_and_store(pool, job_id, session_id, session_data, events, versioned=versioned)
+    # versioned=True is a regeneration of a report the user was already told about.
+    if not versioned:
+        await notify_report_finished(job_id)
+
+
+async def _generate_and_store(
+    pool: asyncpg.Pool,
+    job_id: str,
+    session_id: str,
+    session_data: dict,
+    events: list[dict],
+    *,
+    versioned: bool,
+) -> None:
     if not _enc_key:
         logger.error(
             "Report generation aborted for session %s: encryption key not set",
             session_id[:8],
         )
-        async with pool.acquire() as conn:
+        async with acquire_for_tenant(pool, session_data.get("user_id", "")) as conn:
             await rpt_repo.update_job_status(
                 conn,
                 job_id,
@@ -109,7 +127,7 @@ async def generate_report_background(
             )
         return
 
-    async with pool.acquire() as conn:
+    async with acquire_for_tenant(pool, session_data.get("user_id", "")) as conn:
         try:
             await rpt_repo.update_job_status(conn, job_id, REPORT_JOB_PROCESSING)
 
@@ -125,7 +143,8 @@ async def generate_report_background(
                 settings=_settings,
             )
 
-            pdf_bytes = await render_pdf_safe(report_data)
+            with log_stage("render_pdf", session_id):
+                pdf_bytes = await render_pdf_safe(report_data)
             pdf_enc = encrypt_bytes(pdf_bytes, _enc_key) if pdf_bytes else None
 
             if versioned:
@@ -150,6 +169,7 @@ async def generate_report_background(
                 )
             await rpt_repo.update_job_status(conn, job_id, REPORT_JOB_COMPLETED)
             await repo.mark_report_ready(conn, session_id)
+            logger.info("report %s completed", session_id[:8])
 
         except Exception:
             logger.exception(
