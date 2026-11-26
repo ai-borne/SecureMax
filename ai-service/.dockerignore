@@ -1,0 +1,17 @@
+# Keep secrets and local artefacts out of the FastAPI image.
+.env*
+!.env.example
+*.pem
+*.key
+
+.venv
+venv
+__pycache__
+*.pyc
+.pytest_cache
+.ruff_cache
+.mypy_cache
+.coverage
+htmlcov
+tests
+.DS_Store

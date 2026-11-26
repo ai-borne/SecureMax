@@ -1,0 +1,34 @@
+# Keep secrets, VCS history and local build output out of Docker images.
+# Without this file, `COPY . .` bakes .env* into the image layers.
+
+# Secrets — never in an image
+.env*
+!.env.example
+secrets/
+*.pem
+*.key
+
+# VCS / editor / agent tooling
+.git
+.github
+.claude
+.cursor
+.playwright-mcp
+.DS_Store
+
+# Rebuilt inside the image
+node_modules
+.next
+tsconfig.tsbuildinfo
+
+# Test & report output
+coverage
+playwright-report
+test-results
+
+# Not needed by the Next.js image (FastAPI has its own build context)
+ai-service
+cpp-pdfs
+plan
+deploy
+backups

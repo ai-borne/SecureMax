@@ -1,51 +1,57 @@
 # Multi-stage build for Next.js frontend
-# Stage 1: Build
+# Stage 1: Build (also used as the one-off `migrate` target — it has the Prisma CLI)
 FROM node:20-alpine AS builder
 
 WORKDIR /app
 
+# Prisma's query engine needs OpenSSL on Alpine
+RUN apk add --no-cache openssl
+
 # Copy package files
 COPY package*.json ./
 COPY prisma ./prisma
+COPY prisma.config.ts ./
 
 # Install dependencies (prisma:generate runs as postinstall)
 RUN npm ci && \
     npm cache clean --force
 
-# Copy source code
+# Copy source code (.dockerignore keeps .env*, .git, node_modules out)
 COPY . .
 
-# Build Next.js app
-RUN npm run build
+# NEXT_PUBLIC_* vars are inlined into client JS at build time, so they must
+# be passed as build args. Only public values belong here — never secrets.
+ARG NEXT_PUBLIC_TURNSTILE_SITE_KEY=""
+ENV NEXT_PUBLIC_TURNSTILE_SITE_KEY=$NEXT_PUBLIC_TURNSTILE_SITE_KEY
+
+# Build Next.js app, then drop devDependencies for the runtime copy.
+# The generated Prisma client (src/generated/prisma) and next.config.ts's
+# imports (src/config) stay in place, which `next start` needs.
+RUN npm run build && \
+    npm prune --omit=dev --ignore-scripts && \
+    npm cache clean --force
 
 # Stage 2: Runtime
 FROM node:20-alpine
 
 WORKDIR /app
 
-# Install dumb-init for proper signal handling
-RUN apk add --no-cache dumb-init
-
-# Copy package files
-COPY package*.json ./
-
-# Install production dependencies only (skip postinstall)
-RUN npm ci --ignore-scripts --omit=dev && \
-    npm cache clean --force
-
-# Copy built app from builder
-COPY --from=builder /app/.next ./.next
-COPY --from=builder /app/public ./public
+# dumb-init for proper signal handling; openssl for the Prisma engine
+RUN apk add --no-cache dumb-init openssl
 
 # Create non-root user for security
 RUN addgroup -g 1001 -S nodejs && \
-    adduser -S nextjs -u 1001
+    adduser -S nextjs -u 1001 -G nodejs
+
+COPY --from=builder --chown=nextjs:nodejs /app /app
 
 USER nextjs
 
-# Health check
-HEALTHCHECK --interval=30s --timeout=10s --start-period=5s --retries=3 \
-    CMD node -e "require('http').get('http://localhost:3000/health', (r) => {if (r.statusCode !== 200) throw new Error(r.statusCode)})"
+ENV NODE_ENV=production
+
+# Health check (landing page; there is no dedicated /health route)
+HEALTHCHECK --interval=30s --timeout=10s --start-period=20s --retries=3 \
+    CMD wget -q -O /dev/null http://127.0.0.1:3000/ || exit 1
 
 # Expose port
 EXPOSE 3000
