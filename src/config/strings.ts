@@ -176,6 +176,7 @@ export const DASHBOARD = {
 } as const;
 
 export const QUESTIONNAIRE = {
+  GENERIC_ERROR: 'Something went wrong. Please try again.',
   TRACK_PROMPT: 'Select your audit track to begin the security assessment.',
   COMPLETE_TITLE: 'Assessment Complete',
   REPORT_GENERATING: 'Your report is being generated.',

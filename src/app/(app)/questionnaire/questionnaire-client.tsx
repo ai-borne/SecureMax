@@ -8,19 +8,12 @@ import { APP, CTA, TRACK, VALID_TRACKS, UI, QUESTIONNAIRE } from '@/config/strin
 import { startSession, resumeSession, submitAnswer } from './questionnaire-service';
 import { useReportTrigger } from './use-report-trigger';
 import { useAutoStart } from './use-auto-start';
+import { getErrorMessage } from './get-error-message';
 import { ResumePrompt } from '@/components/ResumePrompt';
 import { TurnstileWidget } from '@/components/security/TurnstileWidget';
 import { useAppHeaderMeta } from '@/components/app-header-context';
 import { Button } from '@/components/ui/Button';
 import type { QuestionNode, RadarScores, SessionState } from './types';
-
-function getErrorMessage(err: unknown): string {
-  if (process.env.NODE_ENV === 'development') {
-    if (err instanceof Error) return err.message;
-    if (typeof err === 'string') return err;
-  }
-  return 'Something went wrong. Please try again.';
-}
 
 export default function QuestionnaireClient() {
   return (
@@ -61,6 +54,10 @@ function QuestionnaireContent() {
   // the server independently fail-closes in production.
   const captchaRequired = Boolean(process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY);
   const captchaPending = captchaRequired && !captchaToken;
+  // Bumping the attempt remounts the widget to mint a new single-use token.
+  const [captchaAttempt, setCaptchaAttempt] = useState(0);
+  // Stable identity: the widget re-renders itself whenever onVerify changes.
+  const handleVerify = useCallback((token: string) => setCaptchaToken(token || null), []);
 
   const reportTrigger = useReportTrigger(sessionId, sessionState === 'completed');
   const { setMeta } = useAppHeaderMeta();
@@ -113,6 +110,8 @@ function QuestionnaireContent() {
         setSessionState('active');
       } catch (err) {
         setError(getErrorMessage(err));
+        setCaptchaToken(null);
+        setCaptchaAttempt((attempt) => attempt + 1);
       } finally {
         setIsLoading(false);
       }
@@ -120,7 +119,8 @@ function QuestionnaireContent() {
     [captchaToken],
   );
 
-  useAutoStart(urlTrack, urlSessionId, sessionState, handleStart);
+  // A ?track= deep link must wait for the bot check, or the server rejects it.
+  useAutoStart(captchaPending ? null : urlTrack, urlSessionId, sessionState, handleStart);
 
   const handleResume = useCallback(async (sid: string) => {
     setIsLoading(true);
@@ -190,7 +190,7 @@ function QuestionnaireContent() {
               </p>
             </div>
           )}
-          <TurnstileWidget onVerify={(token) => setCaptchaToken(token || null)} />
+          <TurnstileWidget key={captchaAttempt} onVerify={handleVerify} />
           <div className="grid gap-4">
             <button
               onClick={() => handleStart(TRACK.HNI)}

@@ -50,6 +50,9 @@ cd ~/app && cp .env.docker.example .env.docker && chmod 600 .env.docker
 # random secrets: replace each CHANGE_ME_... with `openssl rand -hex 32`
 # third-party keys: hidden prompt, value never hits history or logs
 ./deploy/set-env.sh GEMINI_API_KEY
+# required: Next.js will not boot without both (widget from Cloudflare → Turnstile)
+./deploy/set-env.sh TURNSTILE_SECRET_KEY
+./deploy/set-env.sh NEXT_PUBLIC_TURNSTILE_SITE_KEY
 sudo ./deploy/gen-db-cert.sh   # Postgres TLS cert into secrets/pg-tls
 ```
 

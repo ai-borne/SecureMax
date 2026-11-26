@@ -20,6 +20,8 @@ const REAL_ENV = {
   AI_SERVICE_URL: 'https://ai.internal:8000',
   AI_SERVICE_KEY: 'a-real-strong-service-key-value',
   ENCRYPTION_KEY: 'a'.repeat(64),
+  TURNSTILE_SECRET_KEY: 'a-real-turnstile-secret',
+  NEXT_PUBLIC_TURNSTILE_SITE_KEY: '0x4AAAAAAA',
 };
 
 describe('validateServerEnv', () => {
@@ -54,26 +56,22 @@ describe('validateServerEnv', () => {
     expect(() => validateServerEnv(REAL_ENV)).not.toThrow();
   });
 
-  it('throws in production when the Turnstile secret is set without the site key', () => {
-    expect(() =>
-      validateServerEnv({ ...REAL_ENV, TURNSTILE_SECRET_KEY: 'a-real-turnstile-secret' }),
-    ).toThrow(/secret without site key/);
-  });
+  it.each([['TURNSTILE_SECRET_KEY'], ['NEXT_PUBLIC_TURNSTILE_SITE_KEY']])(
+    'throws in production when %s is missing',
+    (key) => {
+      expect(() => validateServerEnv({ ...REAL_ENV, [key]: '' })).toThrow(new RegExp(key));
+    },
+  );
 
-  it('throws in production when the Turnstile site key is set without the secret', () => {
-    expect(() =>
-      validateServerEnv({ ...REAL_ENV, NEXT_PUBLIC_TURNSTILE_SITE_KEY: '0x4AAAAAAA' }),
-    ).toThrow(/site key without secret/);
-  });
-
-  it('passes in production when both Turnstile vars are set', () => {
+  it('throws in production when neither Turnstile var is set', () => {
+    // Without them the server fail-closes: every questionnaire start 403s.
     expect(() =>
       validateServerEnv({
         ...REAL_ENV,
-        TURNSTILE_SECRET_KEY: 'a-real-turnstile-secret',
-        NEXT_PUBLIC_TURNSTILE_SITE_KEY: '0x4AAAAAAA',
+        TURNSTILE_SECRET_KEY: undefined,
+        NEXT_PUBLIC_TURNSTILE_SITE_KEY: undefined,
       }),
-    ).not.toThrow();
+    ).toThrow(/TURNSTILE_SECRET_KEY, NEXT_PUBLIC_TURNSTILE_SITE_KEY/);
   });
 
   it('names every missing required var in the error message', () => {
