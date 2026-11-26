@@ -216,3 +216,19 @@ async def reset_job_for_regen(
         )
         return existing["id"]
     return await create_job(conn, session_id)
+
+
+async def reset_failed_job(conn: asyncpg.Connection, job_id: str) -> bool:
+    """Claim a failed job for a retry. False if another request already did."""
+    row = await conn.fetchrow(
+        """
+        UPDATE report_jobs
+        SET status = $1, error_message = NULL, notified_at = NULL, updated_at = NOW()
+        WHERE id = $2 AND status = $3
+        RETURNING id
+        """,
+        REPORT_JOB_PENDING,
+        job_id,
+        REPORT_JOB_FAILED,
+    )
+    return row is not None

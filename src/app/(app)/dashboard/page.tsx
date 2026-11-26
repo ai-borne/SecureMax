@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { APP, NAV, UI, DASHBOARD, TRACK_LABEL, SESSION_STATUS_LABEL } from '@/config/strings';
-import { SESSION_STATUS_STYLES } from '@/config/admin-colors';
+import { SESSION_STATUS_STYLES, REPORT_STATE_STYLES } from '@/config/admin-colors';
 
 /** Matches the shape returned by GET /api/dashboard/sessions */
 interface SessionSummary {
@@ -15,11 +15,22 @@ interface SessionSummary {
   questionsAnswered: number;
   createdAt: string;
   reportJobId: string | null;
+  reportStatus: string | null;
 }
+
+const REFRESH_MS = 10_000;
+
+const REPORT_BADGES: Record<string, { label: string; style: string }> = {
+  pending: { label: DASHBOARD.REPORT_GENERATING, style: REPORT_STATE_STYLES.generating },
+  processing: { label: DASHBOARD.REPORT_GENERATING, style: REPORT_STATE_STYLES.generating },
+  completed: { label: DASHBOARD.REPORT_READY, style: REPORT_STATE_STYLES.ready },
+  failed: { label: DASHBOARD.REPORT_FAILED, style: REPORT_STATE_STYLES.failed },
+};
 
 export default function DashboardPage() {
   const [sessions, setSessions] = useState<SessionSummary[]>([]);
   const [loading, setLoading] = useState(true);
+  const [refresh, setRefresh] = useState(0);
 
   useEffect(() => {
     async function fetchSessions() {
@@ -36,7 +47,17 @@ export default function DashboardPage() {
       }
     }
     fetchSessions();
-  }, []);
+  }, [refresh]);
+
+  // Refresh only while a report is still being generated.
+  const generating = sessions.some(
+    (s) => s.reportStatus === 'pending' || s.reportStatus === 'processing',
+  );
+  useEffect(() => {
+    if (!generating) return;
+    const timer = setInterval(() => setRefresh((n) => n + 1), REFRESH_MS);
+    return () => clearInterval(timer);
+  }, [generating]);
 
   return (
     <div className="min-h-screen bg-slate-50 dark:bg-slate-900 py-8 px-4">
@@ -80,6 +101,7 @@ export default function DashboardPage() {
 function SessionCard({ session }: { session: SessionSummary }) {
   const statusColor = SESSION_STATUS_STYLES[session.status] ?? 'bg-slate-100 text-slate-600';
 
+  const reportBadge = session.reportStatus ? REPORT_BADGES[session.reportStatus] : undefined;
   const reportId = session.reportJobId ?? session.id;
   const href =
     session.paid && session.reportReady
@@ -104,6 +126,11 @@ function SessionCard({ session }: { session: SessionSummary }) {
             <span className={`text-xs font-medium px-2 py-0.5 rounded-full ${statusColor}`}>
               {SESSION_STATUS_LABEL[session.status] ?? session.status}
             </span>
+            {reportBadge && (
+              <span className={`text-xs font-medium px-2 py-0.5 rounded-full ${reportBadge.style}`}>
+                {reportBadge.label}
+              </span>
+            )}
           </div>
           <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">
             {session.questionsAnswered} {DASHBOARD.QUESTIONS_SUFFIX} &middot;{' '}

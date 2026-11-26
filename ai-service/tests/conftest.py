@@ -111,6 +111,7 @@ CREATE TABLE IF NOT EXISTS {TEST_SCHEMA}.report_jobs (
         REFERENCES {TEST_SCHEMA}.audit_sessions(id) ON DELETE CASCADE,
     status TEXT NOT NULL DEFAULT 'pending',
     error_message TEXT,
+    notified_at TIMESTAMPTZ,
     created_at TIMESTAMPTZ DEFAULT NOW(),
     updated_at TIMESTAMPTZ DEFAULT NOW()
 );

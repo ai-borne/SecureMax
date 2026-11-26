@@ -109,6 +109,7 @@ Off-site copies: configure an rclone remote (`rclone config`, e.g. Cloudflare R2
 the server.
 
 Cloudflare R2 notes (production uses `r2:raivan-db-backups`):
+
 - Token: **Object Read & Write**, scoped to the one bucket. Do **not** set Client IP Address
   Filtering — R2 then rejects every S3 request with 403 even from the allowed IP.
 - The remote needs `no_check_bucket = true` (the token cannot create buckets).
@@ -128,7 +129,9 @@ Restore into a fresh or test database first when possible. `--clean` replaces ex
 
 ```bash
 cd ~/app && git pull
-dc run --rm migrate         # only if prisma/migrations changed
+# only if prisma/migrations changed. --build matters: without it the old image
+# runs, applies nothing new, and FastAPI then refuses to start on the schema check.
+dc run --rm --build migrate
 dc up -d --build
 ```
 
@@ -141,3 +144,4 @@ dc up -d --build
 | Next.js exits at boot naming env vars | `validateServerEnv()` — fill the named values in `.env.docker`                 |
 | Postgres won't start: key permissions | Re-run `sudo chown 999:999 secrets/pg-tls/*` and `chmod 600 server.key`        |
 | Report PDF generation fails           | `dc logs fastapi` — Chromium is installed in the image (Playwright)            |
+| No "report ready" email               | `RESEND_API_KEY` set; sending domain verified in Resend; `dc logs fastapi`     |

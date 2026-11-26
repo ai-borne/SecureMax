@@ -42,6 +42,7 @@ from report.background import (
 from report.checklist import generate_checklist
 from report.constants import (
     REPORT_JOB_COMPLETED,
+    REPORT_JOB_FAILED,
     REPORT_JOB_PENDING,
     REPORT_JOB_PROCESSING,
 )
@@ -84,10 +85,17 @@ async def generate_report(
         raise HTTPException(status_code=400, detail=ERR_SESSION_NOT_COMPLETED)
 
     existing = await rpt_repo.get_job_by_session(conn, req.session_id)
-    if existing:
+    versioned = False
+    if not existing:
+        job_id = await rpt_repo.create_job(conn, req.session_id)
+    elif existing["status"] != REPORT_JOB_FAILED:
         return GenerateReportResponse(report_id=existing["id"], status=existing["status"])
-
-    job_id = await rpt_repo.create_job(conn, req.session_id)
+    else:
+        job_id = existing["id"]
+        if not await rpt_repo.reset_failed_job(conn, job_id):
+            return GenerateReportResponse(report_id=job_id, status=REPORT_JOB_PENDING)
+        # A run that failed after storing its artifact must not insert a second one.
+        versioned = bool(await rpt_repo.get_artifact_by_session(conn, req.session_id))
 
     raw_events = await repo.get_events(conn, req.session_id)
     node_map = get_node_map(session["track"])
@@ -101,6 +109,7 @@ async def generate_report(
         req.session_id,
         dict(session),
         events,
+        versioned=versioned,
     )
 
     return GenerateReportResponse(report_id=job_id, status=REPORT_JOB_PENDING)

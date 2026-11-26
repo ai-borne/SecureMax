@@ -2,6 +2,7 @@
 
 import { useEffect, useState, useRef } from 'react';
 import { useParams, useRouter } from 'next/navigation';
+import Link from 'next/link';
 import { APP, REPORT_STRINGS } from '@/config/strings';
 
 type ReportStatus = 'pending' | 'generating' | 'completed' | 'failed';
@@ -10,6 +11,7 @@ interface StatusPayload {
   status: ReportStatus;
   progress?: number;
   error?: string;
+  session_id?: string;
 }
 
 const POLL_INTERVAL_MS = 3000;
@@ -26,6 +28,8 @@ export default function ReportStatusPage() {
   const pollCount = useRef(0);
   // Polling gave up waiting; the job itself may well still be running.
   const [stalled, setStalled] = useState(false);
+  // Bumped after a retry to start polling again.
+  const [attempt, setAttempt] = useState(0);
 
   useEffect(() => {
     if (!sessionId || stalled) return;
@@ -64,11 +68,29 @@ export default function ReportStatusPage() {
     }, POLL_INTERVAL_MS);
 
     return () => clearInterval(interval);
-  }, [sessionId, router, stalled]);
+  }, [sessionId, router, stalled, attempt]);
 
   const checkAgain = () => {
     pollCount.current = 0;
     setStalled(false);
+  };
+
+  const retry = async () => {
+    // Without a session id the status check itself failed: just check again.
+    if (!status.session_id) return window.location.reload();
+    try {
+      const res = await fetch('/api/report?action=generate', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ session_id: status.session_id }),
+      });
+      if (!res.ok) return;
+    } catch {
+      return; // stay on the failed view so the user can try again
+    }
+    pollCount.current = 0;
+    setStatus({ status: 'pending' });
+    setAttempt((n) => n + 1);
   };
 
   return (
@@ -93,11 +115,10 @@ export default function ReportStatusPage() {
                 />
               </svg>
             </div>
-            <p className="text-sm text-red-600 dark:text-red-400">{status.error}</p>
-            <button
-              onClick={() => window.location.reload()}
-              className="text-sm text-emerald-700 underline"
-            >
+            <p className="text-sm text-red-600 dark:text-red-400">
+              {status.error || REPORT_STRINGS.GENERATION_FAILED}
+            </p>
+            <button onClick={retry} className="text-sm text-emerald-700 underline">
               {REPORT_STRINGS.RETRY}
             </button>
           </div>
@@ -132,6 +153,13 @@ export default function ReportStatusPage() {
             )}
           </div>
         )}
+
+        <Link
+          href="/dashboard"
+          className="block text-sm text-slate-600 dark:text-slate-300 underline"
+        >
+          {REPORT_STRINGS.GO_TO_DASHBOARD}
+        </Link>
       </div>
     </div>
   );

@@ -20,6 +20,7 @@ from report.constants import (
     REPORT_JOB_PROCESSING,
 )
 from report.generator import generate_report_data
+from report.notify import notify_report_finished
 from report.renderer import render_pdf
 from report.schemas import ReportData
 from report.stage_log import log_stage
@@ -97,6 +98,21 @@ async def generate_report_background(
     versioned: bool = False,
 ) -> None:
     """Background task: generate report data, render PDF, encrypt, store."""
+    await _generate_and_store(pool, job_id, session_id, session_data, events, versioned=versioned)
+    # versioned=True is a regeneration of a report the user was already told about.
+    if not versioned:
+        await notify_report_finished(job_id)
+
+
+async def _generate_and_store(
+    pool: asyncpg.Pool,
+    job_id: str,
+    session_id: str,
+    session_data: dict,
+    events: list[dict],
+    *,
+    versioned: bool,
+) -> None:
     if not _enc_key:
         logger.error(
             "Report generation aborted for session %s: encryption key not set",

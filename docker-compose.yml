@@ -57,6 +57,8 @@ services:
       SCRAPER_DATABASE_URL: 'postgresql://scraper_user:${SCRAPER_USER_DB_PASSWORD}@postgres:5432/${POSTGRES_DB:-raivan_global}'
       AI_SERVICE_KEY: ${AI_SERVICE_KEY}
       CORS_ORIGINS: 'http://nextjs:3000'
+      # Finished reports are announced here so the owner can be emailed.
+      WEB_INTERNAL_URL: 'http://nextjs:3000'
     # Read at runtime from /app/../question-graph; outside the ai-service build context.
     volumes:
       - ./question-graph:/question-graph:ro

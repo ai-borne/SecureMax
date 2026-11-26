@@ -40,6 +40,8 @@ _REQUIRED_COLUMNS: list[tuple[str, str]] = [
     ("session_events", "domain_score_delta"),
     ("session_events", "module_score_delta"),
     ("session_events", "created_at"),
+    # report_jobs ─────────────────────────────────────────────────────────────
+    ("report_jobs", "notified_at"),
     # cpp_chunks ──────────────────────────────────────────────────────────────
     ("cpp_chunks", "id"),
     ("cpp_chunks", "domain"),

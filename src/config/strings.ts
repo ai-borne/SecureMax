@@ -173,6 +173,9 @@ export const DASHBOARD = {
   SUBTITLE: 'Your security assessments',
   EMPTY_STATE: 'No assessments yet. Start one above.',
   QUESTIONS_SUFFIX: 'questions',
+  REPORT_GENERATING: 'Generating report',
+  REPORT_READY: 'Report ready',
+  REPORT_FAILED: 'Report failed',
 } as const;
 
 export const QUESTIONNAIRE = {
