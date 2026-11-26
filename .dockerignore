@@ -20,6 +20,8 @@ secrets/
 node_modules
 .next
 tsconfig.tsbuildinfo
+# Host-generated Prisma client (wrong OS engine + host paths); regenerated in-image
+src/generated
 
 # Test & report output
 coverage

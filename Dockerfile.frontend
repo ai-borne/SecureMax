@@ -12,8 +12,13 @@ COPY package*.json ./
 COPY prisma ./prisma
 COPY prisma.config.ts ./
 
+# prisma.config.ts requires DATABASE_URL even for `prisma generate` (which
+# never connects). Placeholder for build-time RUN steps only: it's scoped to
+# those commands, not baked into either image; runtime gets the real value.
+ARG BUILD_DATABASE_URL=postgresql://build:build@localhost:5432/build
+
 # Install dependencies (prisma:generate runs as postinstall)
-RUN npm ci && \
+RUN DATABASE_URL="$BUILD_DATABASE_URL" npm ci && \
     npm cache clean --force
 
 # Copy source code (.dockerignore keeps .env*, .git, node_modules out)
@@ -27,7 +32,7 @@ ENV NEXT_PUBLIC_TURNSTILE_SITE_KEY=$NEXT_PUBLIC_TURNSTILE_SITE_KEY
 # Build Next.js app, then drop devDependencies for the runtime copy.
 # The generated Prisma client (src/generated/prisma) and next.config.ts's
 # imports (src/config) stay in place, which `next start` needs.
-RUN npm run build && \
+RUN DATABASE_URL="$BUILD_DATABASE_URL" npm run build && \
     npm prune --omit=dev --ignore-scripts && \
     npm cache clean --force
 
