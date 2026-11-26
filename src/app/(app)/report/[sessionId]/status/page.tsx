@@ -13,7 +13,8 @@ interface StatusPayload {
 }
 
 const POLL_INTERVAL_MS = 3000;
-const MAX_POLLS = 120;
+// Long questionnaires take well over 6 minutes to generate.
+const MAX_POLLS = (20 * 60_000) / POLL_INTERVAL_MS;
 
 export default function ReportStatusPage() {
   const params = useParams();
@@ -23,18 +24,17 @@ export default function ReportStatusPage() {
     : (params.sessionId ?? '');
   const [status, setStatus] = useState<StatusPayload>({ status: 'pending' });
   const pollCount = useRef(0);
+  // Polling gave up waiting; the job itself may well still be running.
+  const [stalled, setStalled] = useState(false);
 
   useEffect(() => {
-    if (!sessionId) return;
+    if (!sessionId || stalled) return;
 
     const interval = setInterval(async () => {
       pollCount.current += 1;
       if (pollCount.current > MAX_POLLS) {
         clearInterval(interval);
-        setStatus({
-          status: 'failed',
-          error: REPORT_STRINGS.GENERATION_TIMEOUT,
-        });
+        setStalled(true);
         return;
       }
 
@@ -64,7 +64,12 @@ export default function ReportStatusPage() {
     }, POLL_INTERVAL_MS);
 
     return () => clearInterval(interval);
-  }, [sessionId, router]);
+  }, [sessionId, router, stalled]);
+
+  const checkAgain = () => {
+    pollCount.current = 0;
+    setStalled(false);
+  };
 
   return (
     <div className="min-h-screen bg-slate-50 dark:bg-slate-900 flex items-center justify-center p-4">
@@ -114,11 +119,17 @@ export default function ReportStatusPage() {
               </svg>
             </div>
             <p className="text-sm text-slate-600 dark:text-slate-300">
-              {REPORT_STRINGS.GENERATING}
+              {stalled ? REPORT_STRINGS.STILL_WORKING : REPORT_STRINGS.GENERATING}
             </p>
-            <p className="text-xs text-slate-400 dark:text-slate-500">
-              {REPORT_STRINGS.GENERATING_HINT}
-            </p>
+            {stalled ? (
+              <button onClick={checkAgain} className="text-sm text-emerald-700 underline">
+                {REPORT_STRINGS.CHECK_AGAIN}
+              </button>
+            ) : (
+              <p className="text-xs text-slate-400 dark:text-slate-500">
+                {REPORT_STRINGS.GENERATING_HINT}
+              </p>
+            )}
           </div>
         )}
       </div>

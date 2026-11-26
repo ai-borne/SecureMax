@@ -22,6 +22,7 @@ from report.constants import (
 from report.generator import generate_report_data
 from report.renderer import render_pdf
 from report.schemas import ReportData
+from report.stage_log import log_stage
 
 logger = logging.getLogger(__name__)
 _settings = get_settings()
@@ -126,7 +127,8 @@ async def generate_report_background(
                 settings=_settings,
             )
 
-            pdf_bytes = await render_pdf_safe(report_data)
+            with log_stage("render_pdf", session_id):
+                pdf_bytes = await render_pdf_safe(report_data)
             pdf_enc = encrypt_bytes(pdf_bytes, _enc_key) if pdf_bytes else None
 
             if versioned:
@@ -151,6 +153,7 @@ async def generate_report_background(
                 )
             await rpt_repo.update_job_status(conn, job_id, REPORT_JOB_COMPLETED)
             await repo.mark_report_ready(conn, session_id)
+            logger.info("report %s completed", session_id[:8])
 
         except Exception:
             logger.exception(

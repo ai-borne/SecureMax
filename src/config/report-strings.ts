@@ -34,10 +34,12 @@ export const REPORT_STRINGS = {
   UNLOCK_NUDGE_PREFIX: 'Your full report is ready — unlock for ',
 
   // Status page
-  GENERATION_TIMEOUT: 'Report generation timed out. Please contact support.',
+  STILL_WORKING: 'Your report is still being prepared. Check again in a few minutes.',
+  CHECK_AGAIN: 'Check again',
   STATUS_CHECK_FAILED: 'Failed to check status',
   GENERATING: 'Generating your security audit report...',
-  GENERATING_HINT: "This usually takes 30-60 seconds. You'll be redirected automatically.",
+  GENERATING_HINT:
+    'This can take several minutes. Keep this page open to be redirected automatically.',
 
   // Download page
   ACCESS_VERIFY_FAILED: 'Could not verify report access',

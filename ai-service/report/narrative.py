@@ -7,6 +7,7 @@ recommendations. Falls back to rule-based text on any Gemini failure.
 import logging
 
 from gemini_client import GeminiClient, GeminiError
+from report.concurrency import map_bounded
 from report.prompts import (
     BOARD_SUMMARY,
     EXECUTIVE_SUMMARY,
@@ -113,15 +114,16 @@ async def enhance_findings_with_ai(
 ) -> list[dict]:
     """Return a new list of findings with AI-enhanced recommendations.
     Does not mutate the original findings list."""
-    enhanced: list[dict] = []
-    for finding in findings:
+
+    async def enhance(finding: dict) -> dict:
         copy = dict(finding)
         copy["recommendation"] = await generate_finding_recommendation(
             finding, track, gemini=gemini
         )
         copy["requires_physical_verification"] = finding.get("domain", "") in _PHYSICAL_DOMAINS
-        enhanced.append(copy)
-    return enhanced
+        return copy
+
+    return await map_bounded(findings, enhance)
 
 
 def _fallback_executive_summary(findings: list[dict], track: str) -> str:

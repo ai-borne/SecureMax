@@ -9,6 +9,7 @@ import logging
 
 from config import TRACK_HNI
 from gemini_client import GeminiClient, GeminiError
+from report.concurrency import map_bounded
 from report.prompts import COMPLIANCE_MAPPING, sanitize_for_prompt
 from report.schemas import ComplianceMapping
 
@@ -64,11 +65,7 @@ async def generate_compliance_appendix(
     if track == TRACK_HNI or not findings:
         return []
 
-    mappings: list[ComplianceMapping] = []
-    for finding in findings:
-        mapping = await _map_single_finding(finding, gemini)
-        mappings.append(mapping)
-    return mappings
+    return await map_bounded(findings, lambda finding: _map_single_finding(finding, gemini))
 
 
 async def _map_single_finding(
