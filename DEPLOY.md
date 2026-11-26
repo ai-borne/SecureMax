@@ -19,7 +19,7 @@ alias dc='docker compose --env-file .env.docker -f docker-compose.yml -f docker-
 3. From your Mac:
    ```bash
    scp deploy/server-setup.sh root@<VPS_IP>:/root/
-   ssh root@<VPS_IP> 'bash /root/server-setup.sh'
+   ssh -t root@<VPS_IP> 'bash /root/server-setup.sh'
    ```
 4. In a **new** terminal, confirm `ssh deploy@<VPS_IP>` works before closing the root session.
    Root login and password login are now disabled.

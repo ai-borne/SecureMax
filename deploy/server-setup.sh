@@ -2,7 +2,7 @@
 # One-time hardening + Docker install for a fresh Ubuntu 24.04 VPS.
 # Run as root, ONCE, after you can SSH in with your key:
 #   scp deploy/server-setup.sh root@<VPS_IP>:/root/
-#   ssh root@<VPS_IP> 'bash /root/server-setup.sh'
+#   ssh -t root@<VPS_IP> 'bash /root/server-setup.sh'   # -t: passwd needs a TTY
 #
 # What it does:
 #   - creates a non-root `deploy` user (sudo + docker), copying root's SSH keys
@@ -45,7 +45,10 @@ echo "Set a sudo password for '$DEPLOY_USER':"
 passwd "$DEPLOY_USER"
 
 echo "==> Hardening SSH"
-cat > /etc/ssh/sshd_config.d/99-hardening.conf <<'EOF'
+# sshd keeps the FIRST value it reads and includes sshd_config.d/*.conf in
+# lexical order, so this must sort before provider files like 50-cloud-init.conf.
+rm -f /etc/ssh/sshd_config.d/99-hardening.conf
+cat > /etc/ssh/sshd_config.d/00-hardening.conf <<'EOF'
 PasswordAuthentication no
 KbdInteractiveAuthentication no
 PermitRootLogin no
@@ -54,6 +57,14 @@ X11Forwarding no
 MaxAuthTries 3
 EOF
 sshd -t
+EFFECTIVE="$(sshd -T)"
+for want in "passwordauthentication no" "kbdinteractiveauthentication no" "permitrootlogin no"; do
+  if ! grep -qx "$want" <<<"$EFFECTIVE"; then
+    echo "ERROR: effective sshd config is not '$want' — another file overrides it:" >&2
+    grep -ril "${want%% *}" /etc/ssh/sshd_config /etc/ssh/sshd_config.d/ >&2 || true
+    exit 1
+  fi
+done
 systemctl reload ssh
 
 echo "==> Firewall"
