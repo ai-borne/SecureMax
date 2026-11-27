@@ -30,9 +30,7 @@ Last updated: 2026-11-27
 | #   | Task                                                                                                           | Owner        | Notes                                                                      |
 | --- | -------------------------------------------------------------------------------------------------------------- | ------------ | -------------------------------------------------------------------------- |
 | L1  | Razorpay: live keys in `.env.docker` and webhook pointing at production                                        | You          | Test mode until then                                                       |
-| L2  | Publish the Google OAuth consent screen                                                                        | You          | Otherwise only test users can sign in                                      |
 | L3  | Microsoft Entra ID (enterprise SSO): app registration and production redirect URL                              | You          | Not set up yet (2026-11-27). Enterprise users can't use SSO until then     |
-| L5  | Inbound `support@` email forwarding (no root MX yet; outbound via Resend works)                                | You          |                                                                            |
 | L6  | Replace placeholder testimonials in `landing-strings.ts` (`TODO(launch-blocker)`) with real, consented quotes  | You → Claude | You supply quotes; Claude wires them in                                    |
 | L7  | Error and uptime monitoring (alerts when the site or a report job fails)                                       | Claude       | Pick a tool first                                                          |
 | L8  | LinkedIn: company page token (`LINKEDIN_ACCESS_TOKEN`, `LINKEDIN_ORG_ID`), or posting switched off for testing | You          | Not done yet (2026-11-27). Token expires every ~60 days (see Tech debt T2) |
@@ -81,12 +79,14 @@ Last updated: 2026-11-27
 
 ## Done (recent)
 
-| Date       | What                                                                                                                | Ref   |
-| ---------- | ------------------------------------------------------------------------------------------------------------------- | ----- |
-| 2026-11-27 | Turnstile hostname verified: the production site key issues tokens on `raivanglobal.com` (real keys, not test keys) | —     |
-| 2026-11-27 | Admin DB roles deployed to production; forged bypass verified blocked, admin roles see all sessions                 | PR #9 |
-| 2026-11-27 | Admin audit-limit exemption, IST times in alert email and PDF, schema test points at the right DB                   | PR #8 |
-| 2026-11-27 | Local DB brought in line with production (RLS on, least-privilege roles, fresh passwords)                           | —     |
-| 2026-11-26 | Report ready/failed emails live via Resend                                                                          | PR #7 |
-| 2026-11-26 | Production stack on the VPS: Caddy HTTPS, Postgres TLS, hourly encrypted backups to R2                              | PR #7 |
-| 2026-11-24 | Least-privilege DB roles and enforced per-user isolation                                                            | —     |
+| Date       | What                                                                                                                                                                          | Ref   |
+| ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----- |
+| 2026-11-27 | L2: Google OAuth app published (In production; no verification needed for current scopes). Razorpay is still in test mode (L1), so reports can be unlocked without real money | —     |
+| 2026-11-27 | L5: inbound `support@raivanglobal.com` live as a Google Workspace alias (not forwarding), DKIM on; test mail received                                                         | —     |
+| 2026-11-27 | Turnstile hostname verified: the production site key issues tokens on `raivanglobal.com` (real keys, not test keys)                                                           | —     |
+| 2026-11-27 | Admin DB roles deployed to production; forged bypass verified blocked, admin roles see all sessions                                                                           | PR #9 |
+| 2026-11-27 | Admin audit-limit exemption, IST times in alert email and PDF, schema test points at the right DB                                                                             | PR #8 |
+| 2026-11-27 | Local DB brought in line with production (RLS on, least-privilege roles, fresh passwords)                                                                                     | —     |
+| 2026-11-26 | Report ready/failed emails live via Resend                                                                                                                                    | PR #7 |
+| 2026-11-26 | Production stack on the VPS: Caddy HTTPS, Postgres TLS, hourly encrypted backups to R2                                                                                        | PR #7 |
+| 2026-11-24 | Least-privilege DB roles and enforced per-user isolation                                                                                                                      | —     |
