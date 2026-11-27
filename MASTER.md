@@ -24,6 +24,7 @@ Last updated: 2026-11-27
 | N3  | Fix `DEPLOY.md` where it disagrees with reality: §8 says `git pull` (server has no GitHub access, we ship with `git archive`); §2 describes Cloudflare DNS (DNS is actually at Hostinger) | Claude       | Docs only                                                                       |
 | N4  | CI "Deploy to Production" job only prints a message. Remove it, or make it real                                                                                                           | You → Claude | Decide which; real deploys are the manual `DEPLOY.md` steps today               |
 | N5  | Delete merged branches: `fix/rls-admin-roles`, `feat/admin-audit-limit-exempt`, `chore/vps-deploy`                                                                                        | Claude       | Housekeeping, needs your OK                                                     |
+| N6  | Re-check `ai-borne.in` MX status in Google Admin (Account → Domains → Manage domains) from 2026-11-28                                                                                     | You          | Showed "Incorrect" on 2026-11-27 although the record is right. See Notes        |
 
 ## Before pilot clients (launch blockers)
 
@@ -76,6 +77,7 @@ Last updated: 2026-11-27
 - **Backups:** hourly, encrypted, copied to Cloudflare R2. rclone logs a harmless `501` on the first upload attempt; the retry succeeds.
 - **No real users yet** (as of 2026-11-27); production holds test data only.
 - **Production deploys** follow `DEPLOY.md`: backup → `git archive` from `main` → migrate → provision → `up -d --build`.
+- **`ai-borne.in` Workspace email setup (2026-11-27):** added root SPF `v=spf1 include:_spf.google.com ~all` in Cloudflare and ran Activate Gmail. SPF and DKIM show Complete; MX still shows "Incorrect" with `1 SMTP.GOOGLE.COM` (status may lag, up to 72h). If it persists, try retyping the value in lowercase (unproven; edits live mail). Any new service sending as `@ai-borne.in` must be added to SPF.
 
 ## Done (recent)
 
