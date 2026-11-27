@@ -40,6 +40,8 @@ services:
       ADMIN_DATABASE_URL: 'postgresql://web_admin:${WEB_ADMIN_DB_PASSWORD:?WEB_ADMIN_DB_PASSWORD must be set in .env.docker}@postgres:5432/${POSTGRES_DB:-raivan_global}?schema=public'
       AI_SERVICE_URL: 'http://fastapi:8000'
       AI_SERVICE_KEY: ${AI_SERVICE_KEY}
+      # Error reporting (Sentry project securemax-web); empty = off.
+      SENTRY_DSN: ${SENTRY_DSN_WEB:-}
     depends_on:
       postgres:
         condition: service_healthy
@@ -63,6 +65,8 @@ services:
       CORS_ORIGINS: 'http://nextjs:3000'
       # Finished reports are announced here so the owner can be emailed.
       WEB_INTERNAL_URL: 'http://nextjs:3000'
+      # Error reporting (Sentry project securemax-ai); empty = off.
+      SENTRY_DSN: ${SENTRY_DSN_AI:-}
     # Read at runtime from /app/../question-graph; outside the ai-service build context.
     volumes:
       - ./question-graph:/question-graph:ro

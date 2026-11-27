@@ -30,6 +30,7 @@ _settings = get_settings()
 _enc_key = derive_key(_settings.encryption_key) if _settings.encryption_key else None
 
 ERR_ENCRYPTION_NOT_CONFIGURED = "Encryption key not configured — cannot store report"
+ERR_PDF_RENDER_FAILED = "PDF rendering failed"
 
 
 def build_gemini() -> GeminiClient | None:
@@ -145,7 +146,10 @@ async def _generate_and_store(
 
             with log_stage("render_pdf", session_id):
                 pdf_bytes = await render_pdf_safe(report_data)
-            pdf_enc = encrypt_bytes(pdf_bytes, _enc_key) if pdf_bytes else None
+            if not pdf_bytes:
+                # Fail the job: a "ready" report without a PDF 404s on download.
+                raise RuntimeError(ERR_PDF_RENDER_FAILED)
+            pdf_enc = encrypt_bytes(pdf_bytes, _enc_key)
 
             if versioned:
                 await rpt_repo.archive_and_create_versioned_artifact(

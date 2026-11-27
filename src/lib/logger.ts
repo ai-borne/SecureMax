@@ -9,7 +9,7 @@ const IS_PROD = process.env.NODE_ENV === 'production';
 // Emails + phone-like digit runs (10-15 digits covers full E.164 range)
 const PII_PATTERNS = [/\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Z|a-z]{2,}\b/g, /\b\d{10,15}\b/g];
 
-function sanitize(msg: string): string {
+export function sanitize(msg: string): string {
   let clean = msg;
   for (const pattern of PII_PATTERNS) {
     clean = clean.replace(pattern, '[REDACTED]');
@@ -24,8 +24,20 @@ interface LogEntry {
   [key: string]: unknown;
 }
 
+type ErrorReporter = (message: string, context?: string) => void;
+let reportError: ErrorReporter | null = null;
+
+/**
+ * Set by src/lib/monitoring/sentry.ts on the server. Receives only the
+ * sanitized message and context — never `data`, which may hold raw values.
+ */
+export function setErrorReporter(reporter: ErrorReporter | null) {
+  reportError = reporter;
+}
+
 function emit(entry: LogEntry) {
   const safe = { ...entry, message: sanitize(entry.message) };
+  if (entry.level === 'error') reportError?.(safe.message, entry.context);
   if (IS_PROD) {
     const fn = entry.level === 'error' ? console.error : console.info;
     fn(JSON.stringify({ ...safe, timestamp: new Date().toISOString() }));

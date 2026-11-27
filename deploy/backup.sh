@@ -15,6 +15,16 @@ set -a
 source .env.docker
 set +a
 
+# Heartbeat (Better Stack): pinged after a successful off-site copy, /fail on any
+# error. A missing ping also alerts, so a cron that stops running is caught too.
+# The URL holds a secret token: curl -s keeps it out of the log.
+heartbeat() {
+  [[ -n "${BACKUP_HEARTBEAT_URL:-}" ]] || return 0
+  curl -fsS -m 10 --retry 3 -o /dev/null "${BACKUP_HEARTBEAT_URL%/}$1" 2>/dev/null \
+    || echo "$(date -Is) WARNING: heartbeat not delivered" >&2
+}
+trap 'rc=$?; if [[ $rc -ne 0 ]]; then heartbeat /fail; fi; exit $rc' EXIT
+
 BACKUP_DIR="${BACKUP_DIR:-backups}"
 KEEP_DAYS="${KEEP_DAYS:-7}"
 : "${BACKUP_PASSPHRASE_FILE:?BACKUP_PASSPHRASE_FILE must be set in .env.docker}"
@@ -50,6 +60,8 @@ find "$BACKUP_DIR" -name '*.dump.gpg' -mtime +"$KEEP_DAYS" -print -delete
 if [[ -n "${BACKUP_RCLONE_REMOTE:-}" ]]; then
   rclone copy "$OUT" "$BACKUP_RCLONE_REMOTE"
   echo "$(date -Is) OK: copied off-site to $BACKUP_RCLONE_REMOTE"
+  heartbeat ""
 else
   echo "$(date -Is) WARNING: BACKUP_RCLONE_REMOTE not set — backup exists ONLY on this server" >&2
+  heartbeat /fail
 fi

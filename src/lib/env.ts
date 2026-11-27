@@ -142,6 +142,13 @@ export const env = {
   get TURNSTILE_SECRET_KEY(): string {
     return read('TURNSTILE_SECRET_KEY');
   },
+  /** Error reporting; empty = off (see src/lib/monitoring/sentry.ts). */
+  get SENTRY_DSN(): string {
+    return read('SENTRY_DSN');
+  },
+  get SENTRY_ENVIRONMENT(): string {
+    return read('SENTRY_ENVIRONMENT');
+  },
   get UPSTASH_REDIS_REST_URL(): string {
     return read('UPSTASH_REDIS_REST_URL');
   },
