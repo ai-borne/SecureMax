@@ -1,5 +1,6 @@
 """Tests for report/renderer.py — Jinja2 HTML rendering + Playwright PDF."""
 
+from datetime import UTC, datetime
 from unittest.mock import AsyncMock, patch
 
 import pytest
@@ -59,6 +60,15 @@ def _sample_report_data(track: str = "hni") -> ReportData:
 
 
 class TestRenderHTML:
+    def test_generated_at_is_ist_with_date_rollover(self) -> None:
+        # 31 Dec 20:00 UTC is already the next year in India
+        with patch("report.renderer.datetime") as mock_dt:
+            instant = datetime(2026, 12, 31, 20, 0, tzinfo=UTC)
+            mock_dt.now.side_effect = instant.astimezone
+            html = render_html(_sample_report_data())
+        assert "01 Jan 2027 01:30 IST" in html
+        assert "&copy; 2027" in html
+
     def test_returns_string(self) -> None:
         html = render_html(_sample_report_data())
         assert isinstance(html, str)

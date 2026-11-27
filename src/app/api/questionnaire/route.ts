@@ -20,7 +20,7 @@ import {
 import { aiServiceFetch, AIServiceError } from '@/lib/ai-service';
 import { withUserContext } from '@/lib/db/with-user-context';
 import { verifyTurnstile } from '@/lib/security/turnstile';
-import { CAPTCHA, LIMITS, LIMITS_ERR, VALIDATION_ERR } from '@/config/strings';
+import { CAPTCHA, LIMITS, LIMITS_ERR, USER_ROLE, VALIDATION_ERR } from '@/config/strings';
 import { StartSchema, AnswerSchema, ResumeSchema, AbandonSchema } from './schemas';
 
 type Action = 'start' | 'answer' | 'resume' | 'abandon';
@@ -32,6 +32,7 @@ function isAction(value: string | null): value is Action {
 
 async function handleStart(
   userId: string,
+  isAdmin: boolean,
   track: string,
   captchaToken: string | undefined,
   userHeaders: Record<string, string>,
@@ -41,18 +42,19 @@ async function handleStart(
   const captchaOk = await verifyTurnstile(captchaToken);
   if (!captchaOk) return apiError(CAPTCHA.FAILED, 403);
 
-  const startOfMonth = new Date();
-  startOfMonth.setDate(1);
-  startOfMonth.setHours(0, 0, 0, 0);
+  // The monthly cap applies to customers in production; admins test the live flow.
+  const capped = process.env.NODE_ENV === 'production' && !isAdmin;
+  if (capped) {
+    const startOfMonth = new Date();
+    startOfMonth.setDate(1);
+    startOfMonth.setHours(0, 0, 0, 0);
 
-  const sessionCount = await withUserContext(userId, (tx) =>
-    tx.auditSession.count({ where: { userId, createdAt: { gte: startOfMonth } } }),
-  );
-
-  // Dev mode bypass: ignore session cap in development
-  const isDev = process.env.NODE_ENV !== 'production';
-  if (!isDev && sessionCount >= LIMITS.MAX_SESSIONS_PER_USER_PER_MONTH) {
-    return apiError(LIMITS_ERR.SESSION_CAP_REACHED, 429);
+    const sessionCount = await withUserContext(userId, (tx) =>
+      tx.auditSession.count({ where: { userId, createdAt: { gte: startOfMonth } } }),
+    );
+    if (sessionCount >= LIMITS.MAX_SESSIONS_PER_USER_PER_MONTH) {
+      return apiError(LIMITS_ERR.SESSION_CAP_REACHED, 429);
+    }
   }
 
   const result = await aiServiceFetch('/questionnaire/start', {
@@ -87,7 +89,9 @@ export async function POST(request: NextRequest) {
       case 'start': {
         const parsed = validateData(raw, StartSchema);
         if (!parsed.success) return apiValidationError(parsed.errors);
-        return await handleStart(userId, parsed.data.track, parsed.data.captcha_token, userHeaders);
+        const isAdmin = session.user.role === USER_ROLE.ADMIN;
+        const { track, captcha_token } = parsed.data;
+        return await handleStart(userId, isAdmin, track, captcha_token, userHeaders);
       }
       case 'answer': {
         const parsed = validateData(raw, AnswerSchema);
