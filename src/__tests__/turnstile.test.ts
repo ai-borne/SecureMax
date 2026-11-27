@@ -71,14 +71,14 @@ describe('verifyTurnstile', () => {
 
 describe('Content-Security-Policy (Turnstile origins)', () => {
   it('allows the Turnstile origin while staying restrictive', () => {
-    const csp = buildContentSecurityPolicy(true);
+    const csp = buildContentSecurityPolicy(true, 'bm9uY2U=');
     expect(csp).toContain("default-src 'self'");
     expect(csp).toContain("object-src 'none'");
     expect(csp).toContain('challenges.cloudflare.com');
   });
 
   it('keeps unsafe-eval out of production script-src', () => {
-    expect(buildContentSecurityPolicy(true)).not.toContain("'unsafe-eval'");
-    expect(buildContentSecurityPolicy(false)).toContain("'unsafe-eval'");
+    expect(buildContentSecurityPolicy(true, 'bm9uY2U=')).not.toContain("'unsafe-eval'");
+    expect(buildContentSecurityPolicy(false, 'bm9uY2U=')).toContain("'unsafe-eval'");
   });
 });
