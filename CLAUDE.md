@@ -136,6 +136,10 @@ The admin panel auto-signs-out after 30 minutes of inactivity via a client-side 
 
 ---
 
+## Master Tracker
+
+`MASTER.md` is the SSOT for pending tasks, launch blockers, tech debt, parked items, decisions and notes. Read it at the start of planning work. When a task finishes, a decision is made, or something is deliberately postponed, update it in the same change (move items to **Done** with date + PR; add dated rows to **Decisions** / **Parked**). Don't duplicate its content elsewhere.
+
 ## Rules
 
 These rules apply to every task unless explicitly overridden.
