@@ -3,6 +3,11 @@ SSOT for report-specific constants.
 Shared by Python code and Jinja2 templates (passed as template context).
 """
 
+from datetime import timedelta, timezone
+
+# India has no daylight saving, so a fixed offset needs no tz database in the image.
+IST = timezone(timedelta(hours=5, minutes=30), "IST")
+
 SEVERITY_COLORS = {
     "critical": "#DC2626",
     "high": "#EA580C",

@@ -20,6 +20,7 @@ import {
   ADMIN_ENTITY_TYPE,
   SCRAPER_RUN_STATUS,
 } from '@/config/admin-strings';
+import { formatIst } from '@/lib/utils';
 
 async function sendAdminAlert(subject: string, body: string): Promise<void> {
   try {
@@ -111,7 +112,7 @@ export async function sendScraperFailureAlert(run: ScraperRunAlertInput): Promis
     '',
     `Run ID: ${run.id}`,
     `Problem: ${reason}`,
-    `Started: ${run.startedAt.toISOString()}`,
+    `Started: ${formatIst(run.startedAt)}`,
     '',
     'Inspect it: /admin/scraper',
   ].join('\n');

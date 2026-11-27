@@ -14,6 +14,21 @@ export function safeInt(value: string | null | undefined, fallback: number): num
   return Number.isNaN(n) ? fallback : n;
 }
 
+/** Formats an instant as Indian time, e.g. "27 Nov 2026 07:27 IST". */
+export function formatIst(date: Date): string {
+  const parts = new Intl.DateTimeFormat('en-US', {
+    timeZone: 'Asia/Kolkata',
+    day: '2-digit',
+    month: 'short',
+    year: 'numeric',
+    hour: '2-digit',
+    minute: '2-digit',
+    hourCycle: 'h23',
+  }).formatToParts(date);
+  const p = Object.fromEntries(parts.map(({ type, value }) => [type, value]));
+  return `${p.day} ${p.month} ${p.year} ${p.hour}:${p.minute} IST`;
+}
+
 /** Validates that a string is a plausible Prisma CUID (starts with 'c', 25 chars). */
 export function isValidCuid(value: string): boolean {
   return /^c[a-z0-9]{24}$/.test(value);

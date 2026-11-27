@@ -5,7 +5,7 @@ Jinja2 renders ReportData → HTML; Playwright converts HTML → PDF bytes.
 
 import asyncio
 import logging
-from datetime import UTC, datetime
+from datetime import datetime
 from pathlib import Path
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
@@ -15,6 +15,7 @@ from config import TRACK_ENTERPRISE
 from report.constants import (
     CONFIDENTIALITY_NOTICE,
     DEFAULT_WHITE_LABEL,
+    IST,
     SEVERITY_COLORS,
     TEMPLATE_COLORS,
 )
@@ -55,7 +56,7 @@ def render_html(
 
     radar_svg = generate_radar_svg(report.radar_scores) if report.radar_scores else ""
 
-    now = datetime.now(UTC)
+    now = datetime.now(IST)
     return template.render(
         report=report,
         branding=brand,
@@ -63,7 +64,7 @@ def render_html(
         severity_colors=SEVERITY_COLORS,
         confidentiality_notice=CONFIDENTIALITY_NOTICE,
         radar_svg=radar_svg,
-        generated_at=now.strftime("%d %b %Y %H:%M UTC"),
+        generated_at=now.strftime("%d %b %Y %H:%M IST"),
         year=now.year,
         title=f"{brand.get('company_name', 'Raivan Global')} Security Report",
         section_mode=section_mode,

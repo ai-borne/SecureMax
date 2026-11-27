@@ -124,6 +124,16 @@ describe('sendScraperFailureAlert', () => {
     expect(call.body).toContain('status: failed');
   });
 
+  it('reports the start time in IST, including the date rollover', async () => {
+    await sendScraperFailureAlert({
+      id: 'run-3',
+      status: 'failed',
+      articlesFound: 0,
+      startedAt: new Date('2026-06-01T20:00:00Z'),
+    });
+    expect(mockSendLeadEmail.mock.calls[0][0].body).toContain('Started: 02 Jun 2026 01:30 IST');
+  });
+
   it('describes a zero-result run with a distinct, non-failure subject', async () => {
     await sendScraperFailureAlert({
       id: 'run-2',
