@@ -14,6 +14,7 @@ HOW TO RUN:
 """
 
 import asyncio
+import os
 
 import asyncpg
 import pytest
@@ -21,7 +22,11 @@ import pytest
 from schema_guard import _REQUIRED_COLUMNS
 
 # Connect directly to the real public schema, not the test_ai schema.
-_PROD_DSN = "postgresql://postgres@localhost:5432/security_crawler"
+# Override with SCHEMA_PARITY_DSN. Use an owner-level role: information_schema
+# hides columns the connecting role has no privileges on.
+_PROD_DSN = os.environ.get(
+    "SCHEMA_PARITY_DSN", "postgresql://postgres@localhost:5432/raivan_global"
+)
 
 
 @pytest.mark.integration
