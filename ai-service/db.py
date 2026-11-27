@@ -35,8 +35,19 @@ def parse_database_name(raw_url: str) -> str:
 
 async def init_pool(settings: Settings) -> asyncpg.Pool:
     """Create an asyncpg connection pool. Called once at app startup."""
-    dsn = clean_database_dsn(settings.database_url)
+    dsn = clean_database_dsn(settings.get_write_url())
     return await asyncpg.create_pool(dsn, min_size=2, max_size=10)
+
+
+async def init_admin_pool(settings: Settings) -> asyncpg.Pool:
+    """Pool for cross-tenant work — app_admin role, the only one RLS lets see every user.
+
+    Fails loud when unset: a fallback to app_user would see zero tenant rows.
+    """
+    url = settings.get_admin_url()
+    if not url:
+        raise RuntimeError("ADMIN_DATABASE_URL is not set (app_admin role connection)")
+    return await asyncpg.create_pool(clean_database_dsn(url), min_size=1, max_size=3)
 
 
 async def init_scraper_pool(settings: Settings) -> asyncpg.Pool:
@@ -52,11 +63,10 @@ async def get_db(request: Request) -> AsyncGenerator[asyncpg.Connection, None]:
         yield conn
 
 
-# ── Row-Level Security tenant context (migration 006_rls_tenant_isolation) ──
+# ── Row-Level Security tenant context (migration 20261127120000_rls_admin_roles) ──
 # Session-level set_config (is_local=false) so autocommit semantics are
 # unchanged; always cleared in `finally` (and asyncpg's RESET ALL on release).
 _SET_USER = "SELECT set_config('app.current_user_id', $1, false)"
-_SET_BYPASS = "SELECT set_config('app.bypass_rls', $1, false)"
 
 
 @asynccontextmanager
@@ -79,16 +89,6 @@ async def acquire_for_tenant(pool: asyncpg.Pool, user_id: str) -> AsyncIterator[
         yield conn
 
 
-@asynccontextmanager
-async def rls_bypass(conn: asyncpg.Connection) -> AsyncIterator[None]:
-    """Cross-tenant access. Admin/service paths only — document why at call site."""
-    await conn.execute(_SET_BYPASS, "on")
-    try:
-        yield
-    finally:
-        await conn.execute(_SET_BYPASS, "off")
-
-
 async def get_user_db(
     request: Request,
     conn: asyncpg.Connection = Depends(get_db),  # noqa: B008
@@ -100,9 +100,10 @@ async def get_user_db(
         yield conn
 
 
-async def get_bypass_db(
-    conn: asyncpg.Connection = Depends(get_db),  # noqa: B008
-) -> AsyncGenerator[asyncpg.Connection, None]:
-    """get_db with RLS bypassed — admin-only routes (service-key authenticated)."""
-    async with rls_bypass(conn):
+async def get_bypass_db(request: Request) -> AsyncGenerator[asyncpg.Connection, None]:
+    """Cross-tenant connection (app_admin role) — admin-only routes, service-key
+    authenticated. There is no session setting that switches RLS off: only this
+    pool's role has the admin policy (migration 20261127120000_rls_admin_roles)."""
+    pool: asyncpg.Pool = request.app.state.admin_pool
+    async with pool.acquire() as conn:
         yield conn

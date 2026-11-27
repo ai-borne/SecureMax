@@ -5,14 +5,15 @@ All environment variables and constants centralised here.
 
 from pydantic_settings import BaseSettings
 
-_REQUIRED_IN_PROD = ("database_url", "gemini_api_key", "encryption_key")
+_REQUIRED_IN_PROD = ("database_url", "admin_database_url", "gemini_api_key", "encryption_key")
 
 
 class Settings(BaseSettings):
     # Database URLs: separate roles for security isolation
-    database_url: str = ""  # Legacy fallback (don't use in production)
-    database_read_url: str = ""  # ai_readonly role (SELECT only)
+    database_url: str = ""  # app_user role — main pool (DATABASE_WRITE_URL overrides)
+    database_read_url: str = ""  # ai_readonly role — manual/analytics only; no pool uses it
     database_write_url: str = ""  # app_user role (read + audit writes)
+    admin_database_url: str = ""  # app_admin role — cross-tenant pool (RLS admin policy)
     scraper_database_url: str = ""  # scraper_user role (threat_intel writes)
 
     gemini_api_key: str = ""
@@ -47,6 +48,10 @@ class Settings(BaseSettings):
     def get_write_url(self) -> str:
         """Get URL for write queries (INSERT/UPDATE/DELETE)."""
         return self.database_write_url or self.database_url
+
+    def get_admin_url(self) -> str:
+        """Get URL for cross-tenant work (admin-regenerate, startup recovery)."""
+        return self.admin_database_url
 
     def get_scraper_url(self) -> str:
         """Get URL for scraper (threat_intel writes)."""

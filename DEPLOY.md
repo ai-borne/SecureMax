@@ -135,6 +135,25 @@ dc run --rm --build migrate
 dc up -d --build
 ```
 
+### One-time: admin database roles (migration `20261127120000_rls_admin_roles`)
+
+Admin pages and report recovery now connect as separate `web_admin` / `app_admin` roles.
+Before the first deploy that includes this migration:
+
+`set-env.sh` only edits keys that already exist, so first copy the two `*_ADMIN_DB_PASSWORD`
+placeholder lines from `.env.docker.example` into `.env.docker` (e.g. with `nano .env.docker`).
+
+```bash
+openssl rand -hex 32   # run twice; paste one value into each prompt below
+./deploy/set-env.sh WEB_ADMIN_DB_PASSWORD
+./deploy/set-env.sh APP_ADMIN_DB_PASSWORD
+dc run --rm --build migrate
+dc run --rm --build provision   # sets the new passwords, then verifies every role
+dc up -d --build
+```
+
+Until both passwords are in `.env.docker`, `docker compose` refuses to start and names the missing one.
+
 ## Troubleshooting
 
 | Symptom                               | Check                                                                          |

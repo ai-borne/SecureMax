@@ -32,6 +32,8 @@ export function isPlaceholder(value: string | undefined): boolean {
 /** Secrets that MUST be present and real before the app boots in production. */
 export const REQUIRED_IN_PROD = [
   'DATABASE_URL',
+  // web_admin role: every admin page and the report-ready email need it.
+  'ADMIN_DATABASE_URL',
   'NEXTAUTH_URL',
   'NEXTAUTH_SECRET',
   'AI_SERVICE_URL',
@@ -81,6 +83,9 @@ export const env = {
   },
   get DATABASE_URL(): string {
     return read('DATABASE_URL');
+  },
+  get ADMIN_DATABASE_URL(): string {
+    return read('ADMIN_DATABASE_URL');
   },
   get NEXTAUTH_URL(): string {
     return read('NEXTAUTH_URL');

@@ -7,7 +7,6 @@ working on a pending or processing job. Assumes a single FastAPI instance.
 
 import asyncpg
 
-from db import rls_bypass
 from report.constants import (
     REPORT_JOB_COMPLETED,
     REPORT_JOB_FAILED,
@@ -18,11 +17,13 @@ from report.constants import (
 ERR_INTERRUPTED = "Interrupted by a service restart"
 
 
-async def recover_interrupted_jobs(pool: asyncpg.Pool) -> list[str]:
-    """Settle unfinished jobs and return their ids so owners can be told."""
+async def recover_interrupted_jobs(admin_pool: asyncpg.Pool) -> list[str]:
+    """Settle unfinished jobs and return their ids so owners can be told.
+
+    Needs the admin pool (app_admin role): it runs for every owner, with no request user.
+    """
     unfinished = [REPORT_JOB_PENDING, REPORT_JOB_PROCESSING]
-    # RLS bypass: this runs for every owner, with no request user.
-    async with pool.acquire() as conn, rls_bypass(conn), conn.transaction():
+    async with admin_pool.acquire() as conn, conn.transaction():
         # A stored artifact means the work finished before the restart.
         completed = await conn.fetch(
             """

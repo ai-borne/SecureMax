@@ -58,14 +58,18 @@ Verified in CI by `scripts/verify-db-roles.sql`. Passwords are set per environme
 | `web_app`      | Next.js (Prisma)                           | `DATABASE_URL` (root `.env`)         | App tables (CRUD); `admin_actions` insert-only; `session_events` only the 3 DPDPA erasure columns                                                    | DDL, TRUNCATE, DELETE outside auth tables + `report_artifacts`          |
 | `app_user`     | FastAPI main pool                          | `DATABASE_URL`                       | `audit_sessions`, `report_*`, `cpp_chunks`, `question_nodes`, `newsletter*` (I/U); `session_events`, `linkedin_posts` (insert); `users.city/country` | DELETE anything; UPDATE `session_events`; read auth tokens / `api_keys` |
 | `scraper_user` | FastAPI scraper pool                       | `SCRAPER_DATABASE_URL`               | `threat_intel`, `scraper_runs` (I/U)                                                                                                                 | Read or write any other table; DELETE                                   |
-| `ai_readonly`  | Analytics, Claude queries                  | `DATABASE_READ_URL`                  | Nothing (SELECT only)                                                                                                                                | Read auth tokens / `api_keys`                                           |
+| `ai_readonly`  | Analytics, Claude queries (no app pool)    | `DATABASE_READ_URL`                  | Nothing (SELECT only)                                                                                                                                | Read auth tokens / `api_keys`                                           |
+| `web_admin`    | Next.js `withRlsBypass` (admin pages)      | `ADMIN_DATABASE_URL` (root `.env`)   | Same as `web_app` (inherits it), across all tenants                                                                                                  | Same as `web_app`                                                       |
+| `app_admin`    | FastAPI admin pool                         | `ADMIN_DATABASE_URL`                 | Same as `app_user` (inherits it), across all tenants                                                                                                 | Same as `app_user`                                                      |
 | owner          | `prisma migrate deploy`, provisioning only | `MIGRATE_DATABASE_URL` (root `.env`) | Everything                                                                                                                                           | — never given to a running service                                      |
 
 RLS: tenant tables (`audit_sessions`, `session_events`, `report_artifacts`) are isolated per user.
-A query without tenant context sees **zero rows** (fail closed). In FastAPI:
+A query without tenant context sees **zero rows** (fail closed). Only the `web_admin` / `app_admin`
+login roles see every tenant (`20261127120000_rls_admin_roles`); there is no session setting
+that switches RLS off. In FastAPI:
 
 - User routes: `Depends(get_user_db)` — binds `X-User-Id` as the tenant
-- Admin routes: `Depends(get_bypass_db)` — document why in the docstring
+- Admin routes: `Depends(get_bypass_db)` — a connection from the `app_admin` pool; document why in the docstring
 - Background jobs: `acquire_for_tenant(pool, session_owner_id)`
 - Plain `get_db` only for routes that never touch tenant tables
 
@@ -79,6 +83,7 @@ A query without tenant context sees **zero rows** (fail closed). In FastAPI:
 
 ```bash
 DATABASE_URL="postgresql://app_user:<APP_USER_DB_PASSWORD>@localhost:5432/raivan_global"
+ADMIN_DATABASE_URL="postgresql://app_admin:<APP_ADMIN_DB_PASSWORD>@localhost:5432/raivan_global"
 SCRAPER_DATABASE_URL="postgresql://scraper_user:<SCRAPER_USER_DB_PASSWORD>@localhost:5432/raivan_global"
 DATABASE_READ_URL="postgresql://ai_readonly:<AI_READONLY_DB_PASSWORD>@localhost:5432/raivan_global"
 ```
@@ -90,14 +95,17 @@ from config import get_settings
 
 settings = get_settings()
 
-# Use for SELECT queries
-read_url = settings.get_read_url()
-
-# Use for INSERT/UPDATE queries
+# Main pool (app.state.pool): DATABASE_WRITE_URL, else DATABASE_URL
 write_url = settings.get_write_url()
 
-# Use for scraper operations
+# Admin pool (app.state.admin_pool): ADMIN_DATABASE_URL, required in production
+admin_url = settings.get_admin_url()
+
+# Scraper pool (app.state.scraper_pool)
 scraper_url = settings.get_scraper_url()
+
+# ai_readonly — for manual/analytics use only; no app pool connects with it
+read_url = settings.get_read_url()
 ```
 
 ---

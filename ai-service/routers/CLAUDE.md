@@ -7,7 +7,7 @@ FastAPI route handlers: questionnaire, report, scraper, linkedin. Service-layer 
 - **All endpoints (except `/health`) require `X-Service-Key` validation** via `ServiceAuthMiddleware`
 - **Admin-only routes** (`/scraper/*`, `/linkedin/*`, `/admin/report/*`) — verify admin intent in payload or secondary header
 - **`X-User-Id` header** injected by Next.js from server session — treat as trusted; never re-validate against DB on hot path
-- **Tenant tables need `Depends(get_user_db)`** (RLS context from `X-User-Id`); admin-only routes use `get_bypass_db`. Plain `get_db` sees zero tenant rows
+- **Tenant tables need `Depends(get_user_db)`** (RLS context from `X-User-Id`); admin-only routes use `get_bypass_db` (`app_admin` pool). Plain `get_db` sees zero tenant rows
 - **PDF generation uses `BackgroundTasks`** — never block HTTP response for report generation
 - **Routers import from `session_repository.py`, `report_repository.py`** — no raw SQL in router files
 - **Error responses** use consistent FastAPI `HTTPException` with documented status codes — no bare 500s
