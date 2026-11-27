@@ -21,7 +21,8 @@ echo "🔐 Scanning for secrets in staged changes..."
 echo ""
 
 # .env.example templates use placeholder values — exclude from secret scans.
-DIFF=$(git diff --cached -- ':!.env.example' ':!ai-service/.env.example')
+# Review any change to these files by eye: the scan cannot see into them.
+DIFF=$(git diff --cached -- ':!.env.example' ':!ai-service/.env.example' ':!.env.docker.example')
 
 # ============================================================================
 # 1. AWS Keys (AKIA...)
