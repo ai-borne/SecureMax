@@ -2,6 +2,7 @@
 
 import { useEffect, useState, useCallback } from 'react';
 import { useParams } from 'next/navigation';
+import Link from 'next/link';
 import { APP, REPORT_STRINGS } from '@/config/strings';
 import { Button } from '@/components/ui/Button';
 import { ChecklistDownload } from './_components/ChecklistDownload';
@@ -222,6 +223,13 @@ export default function ReportDownloadPage() {
             </button>
           </div>
         )}
+
+        <Link
+          href="/dashboard"
+          className="block text-sm text-slate-600 dark:text-slate-300 underline"
+        >
+          {REPORT_STRINGS.GO_TO_DASHBOARD}
+        </Link>
       </div>
     </div>
   );
