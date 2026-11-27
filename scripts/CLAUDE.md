@@ -23,7 +23,7 @@ Code quality and ops shell scripts: secrets scanning, file length enforcement, Y
 | `rls-verify.sql`        | SQL script to verify Postgres RLS policies are active                          | After migrations touching auth/users                    |
 | `verify-rls.sh`         | Shell wrapper around `rls-verify.sql`                                          | After migrations touching auth/users                    |
 | `verify-db-roles.sql`   | Asserts least-privilege grants for app DB roles (Rule 16)                      | CI after migrations; any migration adding a table       |
-| `provision-db-roles.sh` | Sets LOGIN + passwords on app roles, then runs `verify-db-roles.sql`           | Once per environment after `prisma migrate deploy`      |
+| `provision-db-roles.sh` | Sets LOGIN + passwords on app + admin roles, then runs `verify-db-roles.sql`   | Once per environment after `prisma migrate deploy`      |
 
 ## Running Scripts
 

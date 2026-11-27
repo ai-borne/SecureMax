@@ -3,7 +3,7 @@
 # Row-Level Security verification (live Postgres).
 #
 # Spins up a throwaway database, applies the RLS policies from migration
-# `5_rls_tenant_isolation`, and asserts per-tenant isolation against a
+# `20261127120000_rls_admin_roles`, and asserts per-tenant isolation against a
 # non-owner role (the role class the app uses once RLS is activated).
 # The dev/prod database is never touched. Requires `psql` + `createdb`.
 #

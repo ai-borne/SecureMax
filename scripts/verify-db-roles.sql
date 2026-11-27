@@ -96,6 +96,46 @@ BEGIN
     bad := bad || 'required write privilege missing'::text;
   END IF;
 
+  -- (9) Admin roles (cross-tenant RLS access) — 20261127120000_rls_admin_roles.
+  --     Each inherits exactly one base role and has no grants of its own.
+  FOREACH r IN ARRAY ARRAY['web_admin', 'app_admin'] LOOP
+    IF NOT EXISTS (SELECT 1 FROM pg_roles WHERE rolname = r) THEN
+      bad := bad || format('%s: role missing', r);
+      CONTINUE;
+    END IF;
+    IF EXISTS (SELECT 1 FROM pg_roles WHERE rolname = r
+               AND (rolsuper OR rolbypassrls OR rolcreaterole OR rolcreatedb)) THEN
+      bad := bad || format('%s: has elevated attribute', r);
+    END IF;
+    IF EXISTS (SELECT 1 FROM information_schema.role_table_grants WHERE grantee = r)
+       OR EXISTS (SELECT 1 FROM information_schema.role_column_grants WHERE grantee = r) THEN
+      bad := bad || format('%s: has direct grants (must only inherit its base role)', r);
+    END IF;
+  END LOOP;
+  IF NOT pg_has_role('web_admin', 'web_app', 'USAGE')
+     OR NOT pg_has_role('app_admin', 'app_user', 'USAGE') THEN
+    bad := bad || 'admin role does not inherit its base role'::text;
+  END IF;
+  -- No ordinary app role may reach an admin role (it could SET ROLE into it).
+  FOREACH r IN ARRAY app_roles LOOP
+    IF pg_has_role(r, 'web_admin', 'MEMBER') OR pg_has_role(r, 'app_admin', 'MEMBER') THEN
+      bad := bad || format('%s: is a member of an admin role', r);
+    END IF;
+  END LOOP;
+  -- No policy may honour a session setting as an escape hatch.
+  IF EXISTS (SELECT 1 FROM pg_policies WHERE schemaname = 'public'
+             AND (coalesce(qual, '') LIKE '%bypass_rls%' OR coalesce(with_check, '') LIKE '%bypass_rls%')) THEN
+    bad := bad || 'a policy still honours app.bypass_rls'::text;
+  END IF;
+  FOREACH t IN ARRAY ARRAY['audit_sessions', 'session_events', 'report_artifacts'] LOOP
+    IF NOT EXISTS (SELECT 1 FROM pg_policies WHERE schemaname = 'public' AND tablename = t
+                   AND policyname = t || '_admin_access'
+                   AND roles @> ARRAY['web_admin', 'app_admin']::name[]
+                   AND roles <@ ARRAY['web_admin', 'app_admin']::name[]) THEN
+      bad := bad || format('%s: admin policy missing or granted to the wrong roles', t);
+    END IF;
+  END LOOP;
+
   IF array_length(bad, 1) > 0 THEN
     RAISE EXCEPTION E'DB role verification FAILED (% issue(s)):\n  %',
       array_length(bad, 1), array_to_string(bad, E'\n  ');

@@ -30,7 +30,7 @@ Database schema, migrations, generated client. PostgreSQL + pgvector.
 All queries go through either:
 
 - `withUserContext(userId, fn)` — sets `app.current_user_id` in transaction scope
-- `withRlsBypass(fn)` — admin-only, crosses tenant boundaries (document why it's needed)
+- `withRlsBypass(fn)` — admin-only, crosses tenant boundaries (document why it's needed). Runs on the separate `web_admin` connection (`ADMIN_DATABASE_URL`); since `20261127120000_rls_admin_roles` no session setting can switch RLS off
 
 RLS policies automatically filter by `app.current_user_id` GUC.
 
