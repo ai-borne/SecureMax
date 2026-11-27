@@ -3,7 +3,13 @@
  * Verifies OWASP headers, DPDPA compliance structure, PWA manifest.
  */
 
-import { SECURITY_HEADERS, RATE_LIMITS, ENCRYPTION, SESSION_SECURITY } from '@/config/security';
+import {
+  SECURITY_HEADERS,
+  RATE_LIMITS,
+  ENCRYPTION,
+  SESSION_SECURITY,
+  buildContentSecurityPolicy,
+} from '@/config/security';
 import fs from 'fs';
 import path from 'path';
 import { checkRateLimit } from '@/lib/rate-limit';
@@ -38,7 +44,7 @@ describe('OWASP Security Headers', () => {
   });
 
   it('CSP is defined and restrictive', () => {
-    const csp = SECURITY_HEADERS['Content-Security-Policy'];
+    const csp = buildContentSecurityPolicy(true, 'bm9uY2U=');
     expect(csp).toContain("default-src 'self'");
     expect(csp).toContain("object-src 'none'");
   });
@@ -126,12 +132,18 @@ describe('DPDPA Compliance Structure', () => {
 });
 
 describe('next.config.ts integration', () => {
-  it('imports the header + CSP SSOT from config', () => {
+  it('imports the static header SSOT from config', () => {
     const configPath = path.join(process.cwd(), 'next.config.ts');
     const content = fs.readFileSync(configPath, 'utf-8');
     expect(content).toContain('SECURITY_HEADERS');
-    expect(content).toContain('buildContentSecurityPolicy');
     expect(content).toContain('./src/config/security');
+  });
+
+  it('does not set a static CSP (S1: the proxy sets a per-request nonce CSP)', () => {
+    const configPath = path.join(process.cwd(), 'next.config.ts');
+    const content = fs.readFileSync(configPath, 'utf-8');
+    expect(content).not.toContain('buildContentSecurityPolicy');
+    expect(content).not.toContain("key: 'Content-Security-Policy'");
   });
 
   it('does not duplicate header or CSP definitions inline', () => {

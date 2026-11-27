@@ -3,6 +3,8 @@ import { Inter } from 'next/font/google';
 import './globals.css';
 import { APP } from '@/config/strings';
 import SessionProvider from '@/components/SessionProvider';
+import { headers } from 'next/headers';
+import { NONCE_HEADER } from '@/lib/security/csp';
 
 const inter = Inter({
   variable: '--font-inter',
@@ -27,11 +29,14 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  // Set by src/proxy.ts. Reading headers() also makes every page render per
+  // request, which the nonce-based CSP requires.
+  const nonce = (await headers()).get(NONCE_HEADER) ?? undefined;
   return (
     <html lang="en" className={`${inter.variable} h-full antialiased`}>
       <head>
@@ -47,6 +52,7 @@ export default function RootLayout({
       <body className="min-h-full flex flex-col font-sans bg-white text-slate-900 dark:bg-slate-900 dark:text-slate-100">
         <SessionProvider>{children}</SessionProvider>
         <script
+          nonce={nonce}
           dangerouslySetInnerHTML={{
             __html:
               process.env.NODE_ENV === 'production'

@@ -3,6 +3,7 @@ import { authConfig } from '@/lib/auth/config';
 import { checkRateLimit } from '@/lib/rate-limit';
 import { RATE_LIMITS } from '@/config/security';
 import { USER_ROLE } from '@/config/strings';
+import { nextWithCsp } from '@/lib/security/csp';
 import { NextResponse } from 'next/server';
 import type { NextRequest } from 'next/server';
 
@@ -146,20 +147,18 @@ export default auth(async (req) => {
     }
   }
 
-  const response = NextResponse.next();
+  // S1: every page gets a fresh nonce-based CSP (see src/lib/security/csp.ts).
+  const response = nextWithCsp(req.headers);
   response.headers.set('X-Request-ID', requestId);
   return response;
 });
 
 export const config = {
+  // Every page and API route, so no page is ever served without the nonce CSP.
+  // Skipped: build assets and the fixed files in /public (icons, service worker,
+  // manifest, offline page). They carry no injectable content, and the static
+  // offline page's inline handler would be blocked by a nonce CSP.
   matcher: [
-    '/admin/:path*',
-    '/questionnaire/:path*',
-    '/dashboard/:path*',
-    '/payment/:path*',
-    '/report/:path*',
-    '/enterprise/:path*',
-    '/onboarding/:path*',
-    '/api/:path*',
+    '/((?!_next/static|_next/image|favicon\\.ico|icons/|sw\\.js|manifest\\.json|offline\\.html|[^/]+\\.svg).*)',
   ],
 };

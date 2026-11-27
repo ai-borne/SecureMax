@@ -15,7 +15,13 @@ export { UI, DASHBOARD, QUESTIONNAIRE, SESSION_STATUS_LABEL, REPORT_STRINGS } fr
 export { AUTH, AUTH_ERROR_MESSAGES, ONBOARDING } from './strings';
 export { COLORS, HEADER_STYLES, LANDING_HEADER_STYLES, TRACK_BADGE_STYLES } from './colors';
 export type { ColorToken } from './colors';
-export { SECURITY_HEADERS, RATE_LIMITS, ENCRYPTION, SESSION_SECURITY } from './security';
+export {
+  SECURITY_HEADERS,
+  RATE_LIMITS,
+  ENCRYPTION,
+  SESSION_SECURITY,
+  buildContentSecurityPolicy,
+} from './security';
 export {
   ADMIN_ACTION_TYPE,
   ADMIN_ENTITY_TYPE,
