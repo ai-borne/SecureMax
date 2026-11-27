@@ -26,9 +26,15 @@ const txClient = {
 };
 
 const transactionMock = jest.fn((cb: (tx: unknown) => unknown) => cb(txClient));
+const adminTransactionMock = jest.fn<unknown, [(tx: unknown) => unknown, unknown?]>((cb) =>
+  cb(txClient),
+);
 
 jest.mock('@/lib/prisma', () => ({
   prisma: { $transaction: (cb: (tx: unknown) => unknown) => transactionMock(cb) },
+  getAdminPrisma: () => ({
+    $transaction: (cb: (tx: unknown) => unknown, opts?: unknown) => adminTransactionMock(cb, opts),
+  }),
 }));
 
 import { withUserContext, withRlsBypass } from '@/lib/db/with-user-context';
@@ -36,6 +42,7 @@ import { withUserContext, withRlsBypass } from '@/lib/db/with-user-context';
 beforeEach(() => {
   execRawCalls.length = 0;
   transactionMock.mockClear();
+  adminTransactionMock.mockClear();
 });
 
 describe('withUserContext', () => {
@@ -71,15 +78,46 @@ describe('withUserContext', () => {
 });
 
 describe('withRlsBypass', () => {
-  it('sets app.bypass_rls = on inside a transaction', async () => {
+  it('runs on the web_admin connection, never the web_app one', async () => {
     const result = await withRlsBypass(async () => 'ok');
 
-    expect(transactionMock).toHaveBeenCalledTimes(1);
-    expect(execRawCalls).toHaveLength(1);
-    const sql = execRawCalls[0].strings.join('?');
-    expect(sql).toContain("set_config('app.bypass_rls', 'on', true)");
+    expect(adminTransactionMock).toHaveBeenCalledTimes(1);
+    expect(transactionMock).not.toHaveBeenCalled();
     expect(result).toBe('ok');
   });
+
+  it('does not rely on a session setting (any connection could forge it)', async () => {
+    await withRlsBypass(async () => 'ok');
+    expect(execRawCalls).toHaveLength(0);
+  });
+
+  it('gives admin queries a longer transaction timeout than the default', async () => {
+    await withRlsBypass(async () => 'ok');
+    const opts = adminTransactionMock.mock.calls[0][1] as { timeout: number; maxWait: number };
+    expect(opts.timeout).toBeGreaterThan(5_000);
+    expect(opts.maxWait).toBeGreaterThan(2_000);
+  });
+});
+
+describe('migration 20261127120000_rls_admin_roles', () => {
+  const sql = readFileSync(
+    join(process.cwd(), 'prisma/migrations/20261127120000_rls_admin_roles/migration.sql'),
+    'utf8',
+  );
+  const statements = sql.replace(/^--.*$/gm, '');
+
+  it('removes the app.bypass_rls escape hatch from every policy', () => {
+    expect(statements).not.toContain('bypass_rls');
+  });
+
+  it.each(['audit_sessions', 'session_events', 'report_artifacts'])(
+    'grants full access on %s only to the admin roles',
+    (table) => {
+      expect(statements).toMatch(
+        new RegExp(`${table}_admin_access ON "${table}"\\s+TO web_admin, app_admin`),
+      );
+    },
+  );
 });
 
 describe('migration 006_rls_tenant_isolation', () => {

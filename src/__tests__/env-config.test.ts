@@ -15,6 +15,7 @@ import { validateServerEnv, env } from '@/lib/env';
 const REAL_ENV = {
   NODE_ENV: 'production',
   DATABASE_URL: 'postgresql://u:p@db.internal:5432/raivan?sslmode=require',
+  ADMIN_DATABASE_URL: 'postgresql://a:p@db.internal:5432/raivan?sslmode=require',
   NEXTAUTH_URL: 'https://raivanglobal.com',
   NEXTAUTH_SECRET: 'Zm9vYmFyYmF6cXV4MTIzNDU2Nzg5MGFiY2RlZg==',
   AI_SERVICE_URL: 'https://ai.internal:8000',
@@ -72,6 +73,12 @@ describe('validateServerEnv', () => {
         NEXT_PUBLIC_TURNSTILE_SITE_KEY: undefined,
       }),
     ).toThrow(/TURNSTILE_SECRET_KEY, NEXT_PUBLIC_TURNSTILE_SITE_KEY/);
+  });
+
+  it('fails without the admin connection (admin pages would show zero rows)', () => {
+    expect(() => validateServerEnv({ ...REAL_ENV, ADMIN_DATABASE_URL: undefined })).toThrow(
+      /ADMIN_DATABASE_URL/,
+    );
   });
 
   it('names every missing required var in the error message', () => {

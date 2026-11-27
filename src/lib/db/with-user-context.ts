@@ -1,4 +1,4 @@
-import { prisma } from '@/lib/prisma';
+import { getAdminPrisma, prisma } from '@/lib/prisma';
 
 /**
  * Per-request tenant context for Postgres Row-Level Security.
@@ -40,12 +40,17 @@ export async function withUserContext<T>(
 }
 
 /**
- * Run `fn` with RLS bypassed — for admin and trusted service paths that legitimately
- * span tenants. Use sparingly and only behind an authenticated admin/service check.
+ * Admin queries scan many rows (analytics, reports table), so they get more time
+ * than Prisma's defaults (2s to get a connection, 5s to finish).
+ */
+export const ADMIN_TX_OPTIONS = { maxWait: 5_000, timeout: 20_000 } as const;
+
+/**
+ * Run `fn` across tenants — for admin and trusted service paths only, behind an
+ * authenticated admin/service check. Runs on the separate `web_admin` connection
+ * (migration `20261127120000_rls_admin_roles`): the normal `web_app` connection
+ * has no way to switch RLS off.
  */
 export async function withRlsBypass<T>(fn: (tx: RlsTxClient) => Promise<T>): Promise<T> {
-  return prisma.$transaction(async (tx) => {
-    await tx.$executeRaw`SELECT set_config('app.bypass_rls', 'on', true)`;
-    return fn(tx as RlsTxClient);
-  });
+  return getAdminPrisma().$transaction((tx) => fn(tx as RlsTxClient), ADMIN_TX_OPTIONS);
 }
