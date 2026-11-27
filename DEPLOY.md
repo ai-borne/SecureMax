@@ -154,6 +154,41 @@ dc up -d --build
 
 Until both passwords are in `.env.docker`, `docker compose` refuses to start and names the missing one.
 
+### One-time: error reporting (Sentry)
+
+Two Sentry projects, one per service: `securemax-web` (Next.js) and `securemax-ai` (FastAPI).
+Copy each DSN from Sentry → Project Settings → Client Keys (DSN). First copy the
+`SENTRY_DSN_WEB=` / `SENTRY_DSN_AI=` placeholder lines from `.env.docker.example` into
+`.env.docker`, then:
+
+```bash
+./deploy/set-env.sh SENTRY_DSN_WEB
+./deploy/set-env.sh SENTRY_DSN_AI
+dc up -d --build
+```
+
+Left empty, Sentry stays off. Only server errors are sent, with no request bodies, headers,
+user data or local variables (`src/lib/monitoring/sentry.ts`, `ai-service/monitoring.py`).
+
+Uptime monitors should poll `https://raivanglobal.com/api/health`: `200` means the web app,
+the database and the AI service all answered; `503` means one of them did not.
+
+### One-time: job heartbeats (Better Stack)
+
+Each job pings its heartbeat URL on success and `<url>/fail` on failure; Better Stack alerts on
+a failure ping or a missing one. Create four heartbeats in Better Stack:
+
+| Heartbeat         | Env key                    | Period | Grace   |
+| ----------------- | -------------------------- | ------ | ------- |
+| DB backup         | `BACKUP_HEARTBEAT_URL`     | 1 hour | 30 min  |
+| Daily scraper     | `HEARTBEAT_URL_SCRAPER`    | 1 day  | 2 hours |
+| Weekly newsletter | `HEARTBEAT_URL_NEWSLETTER` | 1 week | 6 hours |
+| LinkedIn briefing | `HEARTBEAT_URL_BRIEFING`   | 1 week | 6 hours |
+
+Copy the four placeholder lines from `.env.docker.example` into `.env.docker`, then set each
+with `./deploy/set-env.sh <KEY>` and run `dc up -d` (FastAPI reads the job URLs at start;
+`backup.sh` reads its URL on every run).
+
 ## Troubleshooting
 
 | Symptom                               | Check                                                                          |

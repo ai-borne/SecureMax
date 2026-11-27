@@ -9,13 +9,15 @@ import os
 from contextlib import asynccontextmanager
 
 from apscheduler.schedulers.asyncio import AsyncIOScheduler
-from fastapi import FastAPI
+from fastapi import FastAPI, Response
 from fastapi.middleware.cors import CORSMiddleware
 
 from auth_middleware import ServiceAuthMiddleware
 from config import get_settings
 from db import init_admin_pool, init_pool, init_scraper_pool
 from gemini_client import GeminiClient
+from heartbeat import ping as heartbeat
+from monitoring import init_sentry
 from report.notify import notify_report_finished
 from report.recovery import recover_interrupted_jobs
 from routers.assistant import router as assistant_router
@@ -29,9 +31,14 @@ from schema_guard import assert_schema_ready
 
 logger = logging.getLogger(__name__)
 
+# Before the app is built so the FastAPI integration hooks in. Off without SENTRY_DSN.
+init_sentry(get_settings())
+
 _ENABLE_OPENAPI = os.environ.get("ENABLE_OPENAPI", "").lower() == "true"
 
 scheduler = AsyncIOScheduler()
+
+HEALTH_DB_TIMEOUT_SECONDS = 2
 
 
 def _get_allowed_origins() -> list[str]:
@@ -83,8 +90,12 @@ async def lifespan(app: FastAPI):
             embed_fn = gemini.embed if gemini else None
             stats = await run_pipeline(scraper_pool, process_fn=process_fn, embed_fn=embed_fn)
             logger.info("Scheduled scraper completed: %s", stats)
+            # Rule 12: zero articles across every source is a failure, not a quiet day.
+            ok = stats.get("fetched", 0) > 0
         except Exception:
             logger.exception("Scheduled scraper failed")
+            ok = False
+        await heartbeat(settings.heartbeat_url_scraper, failed=not ok, job="daily_scraper")
 
     async def scheduled_weekly_briefing():
         """Monday 09:30 IST (04:00 UTC) — derive LinkedIn post from latest newsletter.
@@ -92,6 +103,7 @@ async def lifespan(app: FastAPI):
         Falls back to a deterministic digest from threat_intel if no recent
         newsletter row exists (e.g. newsletter cron failed or was skipped).
         """
+        url = settings.heartbeat_url_briefing
         try:
             async with pool.acquire() as conn:
                 row = await conn.fetchrow(
@@ -120,6 +132,7 @@ async def lifespan(app: FastAPI):
                             "Weekly LinkedIn briefing skipped — "
                             "no newsletter and no threat intel found"
                         )
+                        await heartbeat(url, failed=True, job="weekly_briefing")
                         return
                     lines = ["Security Intelligence Digest\n"]
                     for r in fallback_rows:
@@ -137,8 +150,11 @@ async def lifespan(app: FastAPI):
                     briefing_text,
                 )
             logger.info("Weekly LinkedIn briefing drafted from %s", source_label)
+            ok = True
         except Exception:
             logger.exception("Weekly LinkedIn briefing failed")
+            ok = False
+        await heartbeat(url, failed=not ok, job="weekly_briefing")
 
     scheduler.add_job(
         scheduled_scrape,
@@ -165,17 +181,21 @@ async def lifespan(app: FastAPI):
 
             from routers.newsletter import create_newsletter_draft
 
+            ok = False
             if not gemini:
                 logger.warning("Weekly newsletter skipped — Gemini not configured")
-                return
-            try:
-                result = await create_newsletter_draft(pool, gemini, days=7)
-                logger.info("Weekly newsletter drafted: %s", result["newsletter_id"])
-            except HTTPException as e:
-                # Rule 12: an empty intel week is logged loudly, not swallowed
-                logger.warning("Weekly newsletter not drafted: %s", e.detail)
+            else:
+                try:
+                    result = await create_newsletter_draft(pool, gemini, days=7)
+                    logger.info("Weekly newsletter drafted: %s", result["newsletter_id"])
+                    ok = True
+                except HTTPException as e:
+                    # Rule 12: an empty intel week is logged loudly, not swallowed
+                    logger.warning("Weekly newsletter not drafted: %s", e.detail)
         except Exception:
             logger.exception("Weekly newsletter draft failed")
+            ok = False
+        await heartbeat(settings.heartbeat_url_newsletter, failed=not ok, job="weekly_newsletter")
 
     scheduler.add_job(
         scheduled_weekly_newsletter,
@@ -230,5 +250,14 @@ app.include_router(scraper_router)
 
 
 @app.get("/health")
-async def health_check() -> dict[str, str]:
+async def health_check(response: Response) -> dict[str, str]:
+    """Unauthenticated: reports only healthy/unhealthy, never why."""
+    try:
+        async with asyncio.timeout(HEALTH_DB_TIMEOUT_SECONDS):
+            async with app.state.pool.acquire() as conn:
+                await conn.fetchval("SELECT 1")
+    except Exception as exc:
+        logger.warning("Health check: database unreachable (%s)", type(exc).__name__)
+        response.status_code = 503
+        return {"status": "unhealthy", "service": "raivan-ai"}
     return {"status": "healthy", "service": "raivan-ai"}

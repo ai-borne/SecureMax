@@ -28,13 +28,13 @@ Last updated: 2026-11-27
 
 ## Before pilot clients (launch blockers)
 
-| #   | Task                                                                                                           | Owner        | Notes                                                                      |
-| --- | -------------------------------------------------------------------------------------------------------------- | ------------ | -------------------------------------------------------------------------- |
-| L1  | Razorpay: live keys in `.env.docker` and webhook pointing at production                                        | You          | Test mode until then                                                       |
-| L3  | Microsoft Entra ID (enterprise SSO): app registration and production redirect URL                              | You          | Not set up yet (2026-11-27). Enterprise users can't use SSO until then     |
-| L6  | Replace placeholder testimonials in `landing-strings.ts` (`TODO(launch-blocker)`) with real, consented quotes  | You → Claude | You supply quotes; Claude wires them in                                    |
-| L7  | Error and uptime monitoring (alerts when the site or a report job fails)                                       | Claude       | Pick a tool first                                                          |
-| L8  | LinkedIn: company page token (`LINKEDIN_ACCESS_TOKEN`, `LINKEDIN_ORG_ID`), or posting switched off for testing | You          | Not done yet (2026-11-27). Token expires every ~60 days (see Tech debt T2) |
+| #   | Task                                                                                                           | Owner        | Notes                                                                                                                                                                           |
+| --- | -------------------------------------------------------------------------------------------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| L1  | Razorpay: live keys in `.env.docker` and webhook pointing at production                                        | You          | Test mode until then                                                                                                                                                            |
+| L3  | Microsoft Entra ID (enterprise SSO): app registration and production redirect URL                              | You          | Not set up yet (2026-11-27). Enterprise users can't use SSO until then                                                                                                          |
+| L6  | Replace placeholder testimonials in `landing-strings.ts` (`TODO(launch-blocker)`) with real, consented quotes  | You → Claude | You supply quotes; Claude wires them in                                                                                                                                         |
+| L7  | Error and uptime monitoring (alerts when the site or a report job fails)                                       | You → Claude | Code done on `feat/error-uptime-monitoring` (Sentry, `/api/health`, heartbeats). Still to do: deploy, then DSNs + Better Stack monitor and heartbeats on the server (DEPLOY.md) |
+| L8  | LinkedIn: company page token (`LINKEDIN_ACCESS_TOKEN`, `LINKEDIN_ORG_ID`), or posting switched off for testing | You          | Not done yet (2026-11-27). Token expires every ~60 days (see Tech debt T2)                                                                                                      |
 
 ## Tech debt (known, accepted for now)
 
@@ -59,15 +59,16 @@ Last updated: 2026-11-27
 
 ## Decisions
 
-| Date       | Decision                                                                                                                    | Why                                                                                  |
-| ---------- | --------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
-| 2026-11-27 | DPDP erasure = anonymise in place (option A). Written into CLAUDE.md Rule 15 as the only permitted overwrite                | Keeps the audit trail's outline and proof of erasure while removing personal content |
-| 2026-11-27 | Cross-tenant DB access only through the `web_admin` / `app_admin` login roles; the `app.bypass_rls` setting is gone (PR #9) | Any connection could switch the old setting on                                       |
-| 2026-11-27 | `.env.docker.example` committed; the secrets scan skips it like the other `.env` templates                                  | Fresh server setup copies it; it holds placeholders only                             |
-| 2026-11-27 | Admins are exempt from the monthly audit limit (PR #8)                                                                      | Admins need to test the live flow                                                    |
-| 2026-11-26 | Host on a Hostinger KVM 2 VPS in India with Docker Compose; Postgres + pgvector stays                                       | Latency and Indian data residency; SQLite / Cloudflare D1 don't fit the data model   |
-| 2026-11-26 | Repo `ai-borne/SecureMax` made private                                                                                      | CPP Seven Precis files are in its history                                            |
-| 2026-11-24 | Each service connects with its own least-privilege DB role; no superuser at runtime                                         | Rule 16; a bug or injection can only do what that role allows                        |
+| Date       | Decision                                                                                                                                           | Why                                                                                                                                     |
+| ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| 2026-11-27 | Error reporting: Sentry (US region), server-side only, no browser SDK or session replay; bodies, headers, user data and local variables never sent | Crashlytics is mobile-only. DPDP allows transfer to the US; audit answers are decrypted in memory, so nothing that can hold them leaves |
+| 2026-11-27 | DPDP erasure = anonymise in place (option A). Written into CLAUDE.md Rule 15 as the only permitted overwrite                                       | Keeps the audit trail's outline and proof of erasure while removing personal content                                                    |
+| 2026-11-27 | Cross-tenant DB access only through the `web_admin` / `app_admin` login roles; the `app.bypass_rls` setting is gone (PR #9)                        | Any connection could switch the old setting on                                                                                          |
+| 2026-11-27 | `.env.docker.example` committed; the secrets scan skips it like the other `.env` templates                                                         | Fresh server setup copies it; it holds placeholders only                                                                                |
+| 2026-11-27 | Admins are exempt from the monthly audit limit (PR #8)                                                                                             | Admins need to test the live flow                                                                                                       |
+| 2026-11-26 | Host on a Hostinger KVM 2 VPS in India with Docker Compose; Postgres + pgvector stays                                                              | Latency and Indian data residency; SQLite / Cloudflare D1 don't fit the data model                                                      |
+| 2026-11-26 | Repo `ai-borne/SecureMax` made private                                                                                                             | CPP Seven Precis files are in its history                                                                                               |
+| 2026-11-24 | Each service connects with its own least-privilege DB role; no superuser at runtime                                                                | Rule 16; a bug or injection can only do what that role allows                                                                           |
 
 ## Notes worth remembering
 

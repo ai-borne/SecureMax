@@ -27,6 +27,15 @@ class Settings(BaseSettings):
     admin_email: str = ""
     news_api_key: str = ""
 
+    # Error reporting; empty DSN = off (see monitoring.py)
+    sentry_dsn: str = ""
+    sentry_environment: str = "production"
+
+    # Better Stack heartbeat URLs (secret token inside; never log). Empty = off.
+    heartbeat_url_scraper: str = ""
+    heartbeat_url_newsletter: str = ""
+    heartbeat_url_briefing: str = ""
+
     ai_rate_limit_seconds: int = 15
     max_sessions_per_user_per_month: int = 3
     embedding_dimensions: int = 3072
