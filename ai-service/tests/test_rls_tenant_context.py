@@ -10,7 +10,7 @@ from contextlib import asynccontextmanager
 import pytest
 
 import db
-from db import get_bypass_db, get_db, get_user_db, rls_bypass, tenant_context
+from db import get_bypass_db, get_db, get_user_db, tenant_context
 
 
 class _RecordingConn:
@@ -46,12 +46,31 @@ async def test_missing_user_id_fails_closed_to_empty_tenant():
     assert conn.settings("app.current_user_id")[0] == ""
 
 
-async def test_rls_bypass_turns_on_then_off():
-    conn = _RecordingConn()
-    async with rls_bypass(conn):
-        assert conn.settings("app.bypass_rls") == ["on"]
-    assert conn.settings("app.bypass_rls") == ["on", "off"]
-    assert conn.settings("app.current_user_id") == []
+async def test_bypass_db_uses_admin_pool_and_sets_no_session_flag():
+    """Cross-tenant access comes from the app_admin login role, not a setting any
+    connection could forge."""
+    admin_conn, user_conn = _RecordingConn(), _RecordingConn()
+
+    class _Pool:
+        def __init__(self, conn):
+            self.conn = conn
+
+        @asynccontextmanager
+        async def acquire(self):
+            yield self.conn
+
+    class _Req:
+        class app:  # noqa: N801
+            class state:  # noqa: N801
+                pool = _Pool(user_conn)
+                admin_pool = _Pool(admin_conn)
+
+    gen = get_bypass_db(_Req())  # type: ignore[arg-type]
+    assert await gen.__anext__() is admin_conn
+    with pytest.raises(StopAsyncIteration):
+        await gen.__anext__()
+    assert admin_conn.calls == []
+    assert not hasattr(db, "rls_bypass")
 
 
 async def test_get_user_db_binds_x_user_id_header():

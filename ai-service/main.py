@@ -14,7 +14,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from auth_middleware import ServiceAuthMiddleware
 from config import get_settings
-from db import init_pool, init_scraper_pool
+from db import init_admin_pool, init_pool, init_scraper_pool
 from gemini_client import GeminiClient
 from report.notify import notify_report_finished
 from report.recovery import recover_interrupted_jobs
@@ -51,6 +51,8 @@ async def lifespan(app: FastAPI):
     settings = get_settings()
     pool = await init_pool(settings)
     scraper_pool = await init_scraper_pool(settings)
+    # Tests swap pools per test; the admin role is exercised by live probes instead.
+    admin_pool = None if os.environ.get("IS_TESTING") == "true" else await init_admin_pool(settings)
 
     if os.environ.get("IS_TESTING") != "true":
         await assert_schema_ready(pool)
@@ -58,11 +60,12 @@ async def lifespan(app: FastAPI):
     gemini = GeminiClient(settings) if settings.gemini_api_key else None
     app.state.pool = pool
     app.state.scraper_pool = scraper_pool
+    app.state.admin_pool = admin_pool
     app.state.settings = settings
     app.state.gemini = gemini
 
     if os.environ.get("IS_TESTING") != "true":
-        interrupted = await recover_interrupted_jobs(pool)
+        interrupted = await recover_interrupted_jobs(admin_pool)
         if interrupted:
             logger.warning("Recovered %d interrupted report job(s)", len(interrupted))
         # In the background: the web app may not be up yet. Reference kept on state.
@@ -195,6 +198,8 @@ async def lifespan(app: FastAPI):
 
     scheduler.shutdown(wait=False)
     await scraper_pool.close()
+    if admin_pool is not None:
+        await admin_pool.close()
     await pool.close()
 
 
