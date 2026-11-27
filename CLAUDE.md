@@ -209,6 +209,8 @@ This product audits others' security — our own must be exemplary.
 
 Every session — questions asked, answers given, AI reasoning, findings generated — must be immutably logged with timestamps. The PDF is a summary; the DB log is the truth. Never delete or overwrite session data. Admin social posts must log what was posted, when, and to which platform.
 
+**Exception — DPDP erasure** (the only permitted overwrite): when a user exercises their right to erasure, their answer and AI-reasoning content is overwritten and stamped with `anonymised_at`, their sessions' scores and property/facility type are cleared (status `erased`), their name and email are replaced with placeholders, and their report PDFs are deleted. Question IDs, timestamps, domain citations and the erasure record itself are kept. Implemented in `src/app/api/user/erasure/route.ts`; the DB grants allow exactly these columns (`scripts/verify-db-roles.sql`). Retention period for the anonymised record: to be confirmed with legal before pilot clients.
+
 ### Rule 16 — Database Safety: Role-Based Access Control
 
 Database is split by role to prevent accidental deletion or unauthorized writes:
