@@ -65,6 +65,9 @@ async def lifespan(app: FastAPI):
         await assert_schema_ready(pool)
 
     gemini = GeminiClient(settings) if settings.gemini_api_key else None
+    app.state.ai_mode = settings.ai_mode
+    if settings.ai_mode != "live":
+        logger.warning("AI_MODE=%s: AI output is NOT production quality", settings.ai_mode)
     app.state.pool = pool
     app.state.scraper_pool = scraper_pool
     app.state.admin_pool = admin_pool
@@ -260,4 +263,7 @@ async def health_check(response: Response) -> dict[str, str]:
         logger.warning("Health check: database unreachable (%s)", type(exc).__name__)
         response.status_code = 503
         return {"status": "unhealthy", "service": "raivan-ai"}
-    return {"status": "healthy", "service": "raivan-ai"}
+    body = {"status": "healthy", "service": "raivan-ai"}
+    ai_mode = getattr(app.state, "ai_mode", "live")
+    # Absent in production, where only "live" can start.
+    return body if ai_mode == "live" else {**body, "ai_mode": ai_mode}

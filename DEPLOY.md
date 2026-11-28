@@ -127,6 +127,10 @@ Restore into a fresh or test database first when possible. `--clean` replaces ex
 
 ## 8. Updating the site
 
+Develop and run mock audits locally (`AI_MODE=fake`, see `ai-service/scripts/CLAUDE.md`).
+Production is for a short check after deploy. Never set `AI_MODE` on the server: only `live`
+starts there.
+
 ```bash
 cd ~/app && git pull
 # only if prisma/migrations changed. --build matters: without it the old image

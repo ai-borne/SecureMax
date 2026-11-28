@@ -21,6 +21,9 @@ _DOMAIN_SHORT_NAMES = {
 
 _DEFAULT_SIZE = 400
 _LABEL_OFFSET = 25
+# Extra drawing space on each side so long side labels ("Personnel") are not cut off.
+# The chart scales to fit the same box.
+_LABEL_MARGIN = 40
 
 
 def generate_radar_svg(scores: dict[str, float], size: int = _DEFAULT_SIZE) -> str:
@@ -41,7 +44,8 @@ def generate_radar_svg(scores: dict[str, float], size: int = _DEFAULT_SIZE) -> s
 
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" '
-        f'width="{size}" height="{size}" viewBox="0 0 {size} {size}">\n'
+        f'width="{size}" height="{size}" '
+        f'viewBox="{-_LABEL_MARGIN} 0 {size + 2 * _LABEL_MARGIN} {size}">\n'
         f"  {grid_rings}\n"
         f"  {axis_lines}\n"
         f"  {data_polygon}\n"

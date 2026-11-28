@@ -53,6 +53,8 @@ export default async function RootLayout({
         <SessionProvider>{children}</SessionProvider>
         <script
           nonce={nonce}
+          // Browsers blank the nonce attribute once parsed, which React reports as a mismatch.
+          suppressHydrationWarning
           dangerouslySetInnerHTML={{
             __html:
               process.env.NODE_ENV === 'production'

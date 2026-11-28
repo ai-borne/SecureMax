@@ -3,6 +3,8 @@ SSOT configuration for FastAPI AI service.
 All environment variables and constants centralised here.
 """
 
+from typing import Literal
+
 from pydantic_settings import BaseSettings
 
 _REQUIRED_IN_PROD = ("database_url", "admin_database_url", "gemini_api_key", "encryption_key")
@@ -20,6 +22,9 @@ class Settings(BaseSettings):
     encryption_key: str = ""
     allow_insecure_local: bool = False
     dev_bypass_session_check: bool = False
+    # Local development only: "fake" makes no Gemini calls, "flash" uses the cheap
+    # model for all generation. Production must stay "live" (enforced below).
+    ai_mode: Literal["live", "flash", "fake"] = "live"
 
     gemini_region: str = "asia-south1"
     # Internal address of the web app, used to announce finished reports.
@@ -75,6 +80,11 @@ def get_settings() -> Settings:
             raise RuntimeError(
                 f"Missing required environment variables: {', '.join(missing)}. "
                 "Set ALLOW_INSECURE_LOCAL=true only for local development."
+            )
+        if settings.ai_mode != "live":
+            raise RuntimeError(
+                f"AI_MODE={settings.ai_mode} is for local development only. "
+                "A client must never receive a placeholder or downgraded report."
             )
     return settings
 

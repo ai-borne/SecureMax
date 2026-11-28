@@ -80,3 +80,20 @@ class TestRadarSvgOutput:
         svg = generate_radar_svg(scores)
         root = ET.fromstring(svg)  # noqa: S314
         assert root is not None
+
+
+def test_labels_are_not_clipped_by_the_drawing_edges():
+    """'Personnel' sits at the far left and used to render as 'ersonnel'."""
+    import re
+
+    svg = generate_radar_svg({f"CPP-0{i}": 100.0 for i in range(1, 8)})
+    min_x, _, width, _ = map(float, re.search(r'viewBox="([^"]+)"', svg).group(1).split())
+    labels = re.findall(
+        r'<text x="([-\d.]+)" y="[-\d.]+" text-anchor="(\w+)" font-size="(\d+)"[^>]*>([^<]+)<', svg
+    )
+    assert len(labels) == 14
+    for x, anchor, size, text in labels:
+        length = len(text) * int(size) * 0.65  # generous average glyph width
+        left = float(x) - {"start": 0, "middle": length / 2, "end": length}[anchor]
+        assert left >= min_x, f"{text!r} is cut off on the left"
+        assert left + length <= min_x + width, f"{text!r} is cut off on the right"

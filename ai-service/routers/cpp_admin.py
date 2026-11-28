@@ -55,6 +55,11 @@ async def ingest_cpp_document(
         return {"status": "empty", "inserted": 0, "skipped": 0}
 
     settings = get_settings()
+    if settings.ai_mode == "fake":
+        raise HTTPException(
+            status_code=409,
+            detail="AI_MODE=fake would store meaningless vectors in the knowledge base.",
+        )
     gemini = GeminiClient(settings)
 
     existing_hashes = {

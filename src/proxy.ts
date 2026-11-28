@@ -109,7 +109,8 @@ export default auth(async (req) => {
   // H-1: Redirect unauthenticated users away from protected page routes.
   if (isProtectedPage(pathname) && !isLoggedIn) {
     const signInUrl = new URL('/auth/signin', nextUrl);
-    signInUrl.searchParams.set('callbackUrl', pathname);
+    // Keep the query: ?session=… and ?track= must survive signing in.
+    signInUrl.searchParams.set('callbackUrl', `${pathname}${nextUrl.search}`);
     return NextResponse.redirect(signInUrl);
   }
 
