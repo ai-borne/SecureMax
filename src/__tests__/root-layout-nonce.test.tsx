@@ -28,3 +28,22 @@ describe('RootLayout', () => {
     }
   });
 });
+
+describe('RootLayout hydration', () => {
+  it('silences the false mismatch browsers cause by hiding the nonce attribute', async () => {
+    const { default: RootLayout } = await import('@/app/layout');
+    const tree = await RootLayout({ children: <main /> });
+
+    const find = (node: unknown): { props: Record<string, unknown> }[] => {
+      if (Array.isArray(node)) return node.flatMap(find);
+      const el = node as { type?: unknown; props?: Record<string, unknown> } | null;
+      if (!el?.props) return [];
+      const own = el.type === 'script' ? [{ props: el.props }] : [];
+      return [...own, ...find(el.props.children)];
+    };
+
+    const scripts = find(tree);
+    expect(scripts.length).toBeGreaterThan(0);
+    for (const { props } of scripts) expect(props.suppressHydrationWarning).toBe(true);
+  });
+});

@@ -75,6 +75,13 @@ async def determine_next_node_with_ai(
             ai_used=False,
         )
 
+    if settings.ai_mode == "fake":
+        return BranchResult(
+            target_id=determine_next_node(current_node, answer, node_map) or "",
+            reasoning="Fake AI mode — deterministic routing",
+            ai_used=False,
+        )
+
     valid_targets = [e["target"] for e in edges if e.get("target")]
 
     try:

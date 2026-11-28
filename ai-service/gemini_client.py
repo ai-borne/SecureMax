@@ -5,7 +5,9 @@ Retry with exponential backoff on transient failures.
 """
 
 import asyncio
+import hashlib
 import logging
+import random
 import time
 
 from google import genai
@@ -18,6 +20,7 @@ _DEFAULT_MAX_RETRIES = 3
 _DEFAULT_RETRY_DELAY = 1.0
 _DEFAULT_GENERATION_MODEL = "models/gemini-2.5-pro"
 _DEFAULT_EMBEDDING_MODEL = "models/gemini-embedding-2"
+FAKE_AI_TEXT = "[FAKE AI — development placeholder] No model was called for this text."
 
 
 class GeminiError(Exception):
@@ -35,9 +38,13 @@ class GeminiClient:
         max_retries: int = _DEFAULT_MAX_RETRIES,
         retry_delay: float = _DEFAULT_RETRY_DELAY,
     ) -> None:
-        if not settings.gemini_api_key:
-            raise ValueError("GEMINI_API_KEY must be set in environment")
-        self._client = genai.Client(api_key=settings.gemini_api_key)
+        self._mode = settings.ai_mode
+        if self._mode != "fake":
+            if not settings.gemini_api_key:
+                raise ValueError("GEMINI_API_KEY must be set in environment")
+            self._client = genai.Client(api_key=settings.gemini_api_key)
+        self._flash_model = settings.generation_model_fast
+        self._dimensions = settings.embedding_dimensions
         self._max_retries = max_retries
         self._retry_delay = retry_delay
 
@@ -96,8 +103,19 @@ class GeminiClient:
 
     async def generate(self, prompt: str, model: str = _DEFAULT_GENERATION_MODEL) -> str:
         """Async generation — dispatches to thread pool."""
+        if self._mode == "fake":
+            return FAKE_AI_TEXT
+        if self._mode == "flash":
+            model = self._flash_model
         return await asyncio.to_thread(self._generate_sync, prompt, model)
 
     async def embed(self, text: str, model: str = _DEFAULT_EMBEDDING_MODEL) -> list[float]:
         """Async embedding — dispatches to thread pool."""
+        if self._mode == "fake":
+            return self._fake_embedding(text)
         return await asyncio.to_thread(self._embed_sync, text, model)
+
+    def _fake_embedding(self, text: str) -> list[float]:
+        """Repeatable, non-zero stand-in vector. Similarity results are meaningless."""
+        rng = random.Random(hashlib.sha256(text.encode()).digest())  # noqa: S311 - not security
+        return [rng.uniform(-1.0, 1.0) for _ in range(self._dimensions)]

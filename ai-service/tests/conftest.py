@@ -12,6 +12,8 @@ os.environ["DEV_BYPASS_SESSION_CHECK"] = "false"
 os.environ["AI_SERVICE_KEY"] = "test"
 os.environ["DB_SCHEMA"] = "test_ai"
 os.environ["IS_TESTING"] = "true"
+# A developer's AI_MODE=fake in .env must not change what the tests exercise.
+os.environ["AI_MODE"] = "live"
 
 import asyncpg
 import pytest

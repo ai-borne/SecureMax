@@ -18,6 +18,22 @@ One-time seeding and setup scripts: CPP embeddings, question graph, sample threa
 | `seed_cpp_embeddings_md_sync.py` | CPP PDFs (Markdown) → chunk → Gemini embed → insert (sync, **preferred**) | `python seed_cpp_embeddings_md_sync.py [--dry-run]` |
 | `seed_question_graph.py`         | YAML graphs → validate → upsert `question_nodes`                          | `python seed_question_graph.py`                     |
 | `seed_sample_threat_intel.py`    | Insert hardcoded sample threat articles (idempotent)                      | `python seed_sample_threat_intel.py`                |
+| `dev_run_audit.py`               | **Local only**: fill in an audit via the API and build the report         | `python dev_run_audit.py --email you@x --track hni` |
+
+## Local Mock Audits (no Gemini credits)
+
+Set `AI_MODE=fake` in `ai-service/.env`, restart the AI service, then:
+
+```bash
+python scripts/dev_run_audit.py --email you@example.com --track hni --profile high-risk
+python scripts/dev_run_audit.py --email you@example.com --track enterprise --stop-before 3
+```
+
+- The email must belong to a user in your **local** database (sign in once first).
+- Each run creates a new audit session (not idempotent, unlike the seeds). Local test data only.
+- Refuses non-local URLs, and refuses a non-`fake` server unless `--allow-real-ai` (spends credits).
+- `--abandon-active` closes an unfinished session that would block a new one.
+- `AI_MODE=flash` uses the cheap model for real output; `live` is production behaviour.
 
 ## Initial Setup Workflow
 

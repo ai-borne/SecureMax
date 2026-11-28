@@ -263,8 +263,7 @@ class TestGeminiResponseValidation:
         response.text = None
         mock_client.models.generate_content.return_value = response
         mock_cls.return_value = mock_client
-        settings = MagicMock(spec=Settings)
-        settings.gemini_api_key = "test-key"
+        settings = Settings(_env_file=None, gemini_api_key="test-key", ai_mode="live")
         client = GeminiClient(settings, max_retries=1, retry_delay=0.0)
         with pytest.raises(GeminiError):
             client._generate_sync("prompt")
@@ -278,8 +277,7 @@ class TestGeminiResponseValidation:
         result.embeddings = []
         mock_client.models.embed_content.return_value = result
         mock_cls.return_value = mock_client
-        settings = MagicMock(spec=Settings)
-        settings.gemini_api_key = "test-key"
+        settings = Settings(_env_file=None, gemini_api_key="test-key", ai_mode="live")
         client = GeminiClient(settings, max_retries=1, retry_delay=0.0)
         with pytest.raises(GeminiError):
             client._embed_sync("text")

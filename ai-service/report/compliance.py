@@ -6,6 +6,7 @@ Uses Gemini structured output with deterministic fallback per CPP domain.
 
 import json
 import logging
+import re
 
 from config import TRACK_HNI
 from gemini_client import GeminiClient, GeminiError
@@ -14,6 +15,8 @@ from report.prompts import COMPLIANCE_MAPPING, sanitize_for_prompt
 from report.schemas import ComplianceMapping
 
 logger = logging.getLogger(__name__)
+
+_CODE_FENCE = re.compile(r"^```[a-z]*\n?|\n?```$")
 
 COMPLIANCE_FALLBACK_MAP: dict[str, dict[str, str]] = {
     "CPP-01": {
@@ -84,7 +87,8 @@ async def _map_single_finding(
 
     try:
         raw = await gemini.generate(prompt)
-        parsed = json.loads(raw)
+        # The model sometimes wraps its JSON in a ```json code fence.
+        parsed = json.loads(_CODE_FENCE.sub("", raw.strip()).strip())
         return ComplianceMapping(
             finding_domain=domain,
             iso_clause=parsed["iso_clause"],
