@@ -6,6 +6,7 @@ Uses string.Template ($variable substitution) — never f-strings with user cont
 from string import Template
 
 from newsletter.constants import BRAND_NAME, BRAND_SIGN_OFF, SEGMENT_LABELS
+from untrusted import UNTRUSTED_NOTICE
 
 # --- Editorial voice reference (injected into Pass 3) ---
 
@@ -45,7 +46,8 @@ SEGMENT_CONTEXT = "\n".join(f"- {key}: {SEGMENT_LABELS[key]}" for key in SEGMENT
 CLUSTER_PROMPT = Template(
     "You are an intelligence analyst grouping security news into themes "
     "for a weekly physical security briefing.\n\n"
-    "Articles this week:\n$articles\n\n"
+    + UNTRUSTED_NOTICE
+    + "\n\nArticles this week:\n$articles\n\n"
     "Group these into 3-5 thematic clusters. Each cluster should represent "
     "a distinct security pattern, trend, or vulnerability class.\n\n"
     "Return ONLY valid JSON (no markdown fences):\n"
@@ -67,8 +69,7 @@ CLUSTER_PROMPT = Template(
 
 ENRICH_PROMPT = Template(
     "You are a senior security intelligence analyst writing a threat "
-    "assessment for this theme.\n\n"
-    "Theme: $theme_title\n"
+    "assessment for this theme.\n\n" + UNTRUSTED_NOTICE + "\n\nTheme: $theme_title\n"
     "Summary: $theme_summary\n"
     "Source articles:\n$article_details\n\n"
     "CPP authoritative context (use this to ground your analysis):\n"
@@ -100,8 +101,11 @@ COMPOSE_PROMPT = Template(
     "You are the chief intelligence editor for " + BRAND_NAME + " "
     "composing the weekly security intelligence newsletter.\n\n"
     "Voice and tone guidelines:\n" + VOICE_GUIDELINES + "\n\n"
-    "Brand context:\n" + BRAND_POSITIONING + "\n\n"
-    "This week's analysed themes:\n$themes_json\n\n"
+    "Brand context:\n"
+    + BRAND_POSITIONING
+    + "\n\n"
+    + UNTRUSTED_NOTICE
+    + "\n\nThis week's analysed themes:\n$themes_json\n\n"
     "Compose the newsletter in THREE tiers. Return ONLY valid JSON "
     "(no markdown fences):\n"
     '{"title": "Newsletter title, max 80 chars",'

@@ -19,6 +19,7 @@ from scraper.fetchers import fetch_news_api_tier, fetch_playwright_tier_wrapper,
 from scraper.gatekeeper import compute_composite_score, fallback_scores
 from scraper.models import ProcessedArticle, RawArticle, SourceHealth
 from scraper.sources import SECURITY_KEYWORDS
+from untrusted import has_injection_marker, redact_contacts, sanitize_untrusted
 
 logger = logging.getLogger(__name__)
 
@@ -84,6 +85,7 @@ async def run_pipeline(
             "stored": 0,
             "duplicates": 0,
             "gemini_tagged": 0,
+            "rejected_untrusted": 0,
             "errors": [],
         }
 
@@ -96,6 +98,7 @@ async def run_pipeline(
             "duplicates": 0,
             "stored": 0,
             "gemini_tagged": 0,
+            "rejected_untrusted": 0,
             "errors": [],
         }
 
@@ -106,6 +109,10 @@ async def run_pipeline(
 
         for article in raw_articles:
             stats["fetched"] += 1
+            article = _screen_untrusted(article)
+            if article is None:
+                stats["rejected_untrusted"] += 1
+                continue
             try:
                 if await is_duplicate(article.url, article.content_hash, pool):
                     stats["duplicates"] += 1
@@ -235,6 +242,19 @@ async def _persist_article(
         return True
 
 
+def _screen_untrusted(article: RawArticle) -> RawArticle | None:
+    """S2: strip invisible characters; reject articles carrying AI-aimed instructions.
+
+    Runs before dedup and Gemini so a hostile article is never prompted or stored.
+    """
+    title = redact_contacts(sanitize_untrusted(article.title))
+    content = sanitize_untrusted(article.content)
+    if has_injection_marker(f"{title} {content}"):
+        logger.warning("Rejected article with possible prompt injection: %s", article.url)
+        return None
+    return article.model_copy(update={"title": title, "content": content})
+
+
 def _fallback_process(article: RawArticle) -> ProcessedArticle:
     """Keyword-based tagging when Gemini is unavailable."""
     content_lower = article.content.lower()
@@ -249,7 +269,7 @@ def _fallback_process(article: RawArticle) -> ProcessedArticle:
         title=article.title,
         url=article.url,
         content_hash=article.content_hash,
-        summary=article.content[:300],
+        summary=redact_contacts(article.content[:300]),
         domain_tags=domain_tags,
         industry_tags=["general"],
         source=f"{article.source_name} ({article.source_tier})",

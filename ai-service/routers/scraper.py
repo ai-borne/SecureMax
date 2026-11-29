@@ -10,13 +10,22 @@ import re
 from fastapi import APIRouter, BackgroundTasks, Request
 
 from config import get_settings
+from newsletter.constants import CPP_DOMAIN_LABELS, INDUSTRY_TAGS
 from scraper.embedder import backfill_embeddings
 from scraper.pipeline import get_source_health, get_stored_articles, run_pipeline
+from untrusted import UNTRUSTED_NOTICE, UntrustedOutputError, ensure_clean, wrap_untrusted
 
 router = APIRouter(prefix="/scraper", tags=["scraper"])
 logger = logging.getLogger(__name__)
 
 _FLASH_MODEL = get_settings().generation_model_fast
+_CPP_ID_RE = re.compile(r"\s*(CPP-0[1-7])\b")
+
+
+def _canonical_domains(tags: list) -> list[str]:
+    """Keep only CPP-01…07 ids; Gemini may echo the prompt's 'CPP-05 (Label)' form."""
+    found = [m.group(1) for t in tags if (m := _CPP_ID_RE.match(str(t)))]
+    return [d for d in dict.fromkeys(found) if d in CPP_DOMAIN_LABELS]
 
 
 @router.post("/run")
@@ -98,8 +107,9 @@ def _make_gemini_tagger(gemini):
     async def tag_article(article: RawArticle) -> ProcessedArticle:
         prompt = (
             "Analyze this security news article.\n\n"
-            f"Title: {article.title}\n"
-            f"Content: {article.content[:800]}\n\n"
+            f"{UNTRUSTED_NOTICE}\n\n"
+            + wrap_untrusted(f"Title: {article.title}\nContent: {article.content[:800]}")
+            + "\n\n"
             "Return ONLY valid JSON (no markdown fences):\n"
             '{"summary": "2-3 sentence summary", '
             '"domain_tags": ["CPP-01"], '
@@ -112,10 +122,7 @@ def _make_gemini_tagger(gemini):
             "CPP-05 (Information Security), "
             "CPP-06 (Personnel Security), "
             "CPP-07 (Security Management). Pick 1-3.\n\n"
-            "industry_tags from: warehouse, logistics, retail, "
-            "corporate, residential, hni, technology, "
-            "manufacturing, finance, hospitality, "
-            "data_centre, general."
+            f"industry_tags from: {', '.join(INDUSTRY_TAGS)}."
         )
 
         try:
@@ -124,15 +131,23 @@ def _make_gemini_tagger(gemini):
             cleaned = re.sub(r"\n?```$", "", cleaned).strip()
 
             parsed = json.loads(cleaned)
+            summary = str(parsed["summary"])[:500]
+            ensure_clean(summary, what="tagger summary")
+            domain_tags = _canonical_domains(parsed["domain_tags"])
+            if not domain_tags:
+                raise UntrustedOutputError(
+                    f"tagger returned no valid CPP domain: {str(parsed['domain_tags'])[:80]!r}"
+                )
+            industry_tags = [t for t in parsed["industry_tags"] if t in INDUSTRY_TAGS]
             intel_scores = await score_article(article, gemini=gemini)
             composite = compute_composite_score(intel_scores)
             return ProcessedArticle(
                 title=article.title,
                 url=article.url,
                 content_hash=article.content_hash,
-                summary=parsed["summary"][:500],
-                domain_tags=parsed["domain_tags"],
-                industry_tags=parsed["industry_tags"],
+                summary=summary,
+                domain_tags=domain_tags,
+                industry_tags=industry_tags or ["general"],
                 source=f"{article.source_name} ({article.source_tier})",
                 relevance_score=composite,
                 intel_scores=intel_scores,

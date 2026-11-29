@@ -8,6 +8,7 @@ import logging
 from string import Template
 
 from gemini_client import GeminiClient, GeminiError
+from untrusted import UNTRUSTED_NOTICE, UntrustedOutputError, ensure_clean, wrap_untrusted
 
 logger = logging.getLogger(__name__)
 
@@ -16,7 +17,8 @@ _MAX_CHARS = 3000
 _BRIEFING_PROMPT = Template(
     "You are a Chief Security Advisor writing a weekly LinkedIn security briefing "
     "for physical security professionals in India.\n\n"
-    "This week's intelligence articles:\n$articles\n\n"
+    + UNTRUSTED_NOTICE
+    + "\n\nThis week's intelligence articles:\n$articles\n\n"
     "Write a concise briefing (under 2800 characters) that:\n"
     "1. Opens with a single-sentence hook about this week's security landscape\n"
     "2. Summarises 2-3 key themes from the articles, citing specific incidents\n"
@@ -55,15 +57,16 @@ async def synthesize_weekly_briefing(
         for a in articles[:10]
     )
 
-    prompt = _BRIEFING_PROMPT.safe_substitute(articles=article_text)
+    prompt = _BRIEFING_PROMPT.safe_substitute(articles=wrap_untrusted(article_text))
 
     try:
         result = await gemini.generate(prompt)
+        ensure_clean(result, what="weekly briefing")
         if len(result) > _MAX_CHARS:
             result = result[: _MAX_CHARS - 3] + "..."
         return result
-    except GeminiError:
-        logger.warning("Gemini briefing synthesis failed — using fallback")
+    except (GeminiError, UntrustedOutputError) as e:
+        logger.warning("Gemini briefing synthesis failed (%s) — using fallback", e)
         return _build_fallback_briefing(articles)
 
 

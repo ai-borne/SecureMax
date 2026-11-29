@@ -55,6 +55,23 @@ CPP_DOMAIN_LABELS: dict[str, str] = {
     "CPP-07": "Security Governance & Strategy",
 }
 
+# --- Industry tags the scraper tagger may assign (anything else is dropped, S2) ---
+
+INDUSTRY_TAGS: tuple[str, ...] = (
+    "warehouse",
+    "logistics",
+    "retail",
+    "corporate",
+    "residential",
+    "hni",
+    "technology",
+    "manufacturing",
+    "finance",
+    "hospitality",
+    "data_centre",
+    "general",
+)
+
 # --- Threat keyword → CPP domain mapping (used by pipeline + gatekeeper fallback) ---
 # Every term in PHYSICAL_SECURITY_TERMS that describes a specific threat type
 # must have a domain mapping here so _fallback_process tags articles correctly.

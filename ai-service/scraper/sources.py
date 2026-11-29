@@ -190,14 +190,15 @@ async def fetch_playwright_tier() -> list[RawArticle]:
                             link_el = await el.query_selector(target["selector_link"])
                             if not title_el or not link_el:
                                 continue
-                            title = (await title_el.text_content() or "").strip()
+                            title = (await title_el.inner_text() or "").strip()
                             href = await link_el.get_attribute("href") or ""
                             if not href:
                                 continue
                             if not href.startswith("http"):
                                 base = target["url"].rstrip("/")
                                 href = f"{base}/{href.lstrip('/')}"
-                            content = (await el.text_content() or "").strip()
+                            # S2: inner_text skips hidden text; text_content keeps it
+                            content = (await el.inner_text() or "").strip()
                             if title:
                                 articles.append(
                                     RawArticle(

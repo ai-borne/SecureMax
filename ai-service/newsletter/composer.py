@@ -13,10 +13,19 @@ from newsletter.constants import BRAND_SIGN_OFF
 from newsletter.models import EnrichedTheme, NewsletterContent, SegmentImpact
 from newsletter.prompts import COMPOSE_PROMPT
 from newsletter.utils import domain_label
+from untrusted import ensure_clean, wrap_untrusted
 
 logger = logging.getLogger(__name__)
 
 _FENCE_RE = re.compile(r"^```[a-z]*\n?|\n?```$")
+_TEXT_FIELDS = (
+    "title",
+    "executive_summary",
+    "intelligence_briefing",
+    "full_analysis",
+    "commanders_note",
+    "cta_soft",
+)
 
 
 async def compose_newsletter(
@@ -26,12 +35,16 @@ async def compose_newsletter(
 ) -> NewsletterContent:
     """Compose the final tiered newsletter from enriched themes."""
     themes_json = json.dumps([t.model_dump(mode="json") for t in themes], indent=2)
-    prompt = COMPOSE_PROMPT.substitute(themes_json=themes_json)
+    prompt = COMPOSE_PROMPT.substitute(themes_json=wrap_untrusted(themes_json))
 
     try:
         raw = await gemini.generate(prompt)
         cleaned = _FENCE_RE.sub("", raw.strip()).strip()
         parsed = json.loads(cleaned)
+        ensure_clean(
+            *(str(parsed.get(k, "")) for k in _TEXT_FIELDS),
+            what="newsletter composition",
+        )
 
         return NewsletterContent(
             title=parsed["title"],

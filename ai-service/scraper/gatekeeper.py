@@ -16,6 +16,7 @@ from newsletter.constants import (
     PHYSICAL_SECURITY_TERMS,
 )
 from scraper.models import IntelScores, RawArticle
+from untrusted import UNTRUSTED_NOTICE, wrap_untrusted
 
 logger = logging.getLogger(__name__)
 
@@ -46,7 +47,8 @@ _SCORING_PROMPT = Template(
     "You are an intelligence analyst scoring a security news article "
     "for a weekly security newsletter targeting Indian audiences "
     "(HNIs, enterprises, critical infrastructure operators).\n\n"
-    "Article:\nTitle: $title\nContent: $content\n\n"
+    + UNTRUSTED_NOTICE
+    + "\n\nArticle:\n$article\n\n"
     "Score each dimension from 0.0 to 1.0:\n"
     "- physical_security_relevance: Does this article reveal a threat to life, "
     "assets, or facility operations? This includes: fires, building collapses, "
@@ -92,8 +94,7 @@ def passes_quality_gate(scores: IntelScores) -> bool:
 async def score_article(article: RawArticle, *, gemini) -> IntelScores:
     """Score an article via Gemini Flash. Falls back to keywords on failure."""
     prompt = _SCORING_PROMPT.substitute(
-        title=article.title,
-        content=article.content[:1500],
+        article=wrap_untrusted(f"Title: {article.title}\nContent: {article.content[:1500]}"),
     )
     try:
         raw = await gemini.generate(prompt)
