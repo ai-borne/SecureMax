@@ -1,4 +1,5 @@
 import { prisma } from '@/lib/prisma';
+import { sanitizeNewsletterHtml } from '@/lib/security/sanitize-newsletter-html';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -53,7 +54,8 @@ export default async function IntelligencePage() {
       <div className="max-w-4xl mx-auto px-4 py-12">
         <div
           className="intelligence-content prose prose-invert prose-amber max-w-none"
-          dangerouslySetInnerHTML={{ __html: newsletter.websiteHtml }}
+          // S2: newsletter HTML derives from scraped (untrusted) text
+          dangerouslySetInnerHTML={{ __html: sanitizeNewsletterHtml(newsletter.websiteHtml) }}
         />
         <p className="mt-12 text-center text-slate-500 text-sm">
           Published{' '}

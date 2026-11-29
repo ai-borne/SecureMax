@@ -10,7 +10,7 @@ const config: Config = {
     '^server-only$': '<rootDir>/src/__mocks__/server-only.ts',
   },
   transformIgnorePatterns: [
-    'node_modules/(?!(next-auth|@auth|@panva|jose|oauth4webapi|preact-render-to-string|openid-client)/)',
+    'node_modules/(?!(next-auth|@auth|@panva|jose|oauth4webapi|preact-render-to-string|openid-client|htmlparser2|domhandler|domutils|dom-serializer|entities|domelementtype)/)',
   ],
   transform: {
     '^.+\\.tsx?$': 'ts-jest',

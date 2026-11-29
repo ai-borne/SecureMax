@@ -9,10 +9,12 @@ import re
 
 from newsletter.models import EnrichedTheme, SegmentImpact, ThemeCluster
 from newsletter.prompts import ENRICH_PROMPT
+from untrusted import ensure_clean, wrap_untrusted
 
 logger = logging.getLogger(__name__)
 
 _FENCE_RE = re.compile(r"^```[a-z]*\n?|\n?```$")
+_TEXT_FIELDS = ("situation", "assessment", "implications", "recommendation", "cpp_citation")
 
 
 async def enrich_themes(
@@ -49,7 +51,7 @@ async def _enrich_single(
     prompt = ENRICH_PROMPT.substitute(
         theme_title=cluster.theme_title,
         theme_summary=cluster.theme_summary,
-        article_details=article_details,
+        article_details=wrap_untrusted(article_details),
         cpp_context=cpp_context or "No CPP context available.",
     )
 
@@ -59,6 +61,11 @@ async def _enrich_single(
         parsed = json.loads(cleaned)
 
         seg = parsed.get("segment_impact", {})
+        ensure_clean(
+            *(str(parsed.get(k, "")) for k in _TEXT_FIELDS),
+            *(str(v) for v in seg.values()),
+            what="newsletter enrichment",
+        )
         return EnrichedTheme(
             theme_title=cluster.theme_title,
             situation=parsed["situation"],

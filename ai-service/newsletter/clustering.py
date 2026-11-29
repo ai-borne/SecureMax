@@ -11,6 +11,7 @@ from newsletter.constants import MAX_NEWSLETTER_THEMES
 from newsletter.models import ThemeCluster
 from newsletter.prompts import CLUSTER_PROMPT
 from newsletter.utils import domain_label
+from untrusted import ensure_clean, wrap_untrusted
 
 logger = logging.getLogger(__name__)
 
@@ -30,7 +31,7 @@ async def cluster_articles(
         for a in articles
     )
 
-    prompt = CLUSTER_PROMPT.substitute(articles=article_text)
+    prompt = CLUSTER_PROMPT.substitute(articles=wrap_untrusted(article_text))
 
     try:
         raw = await gemini.generate(prompt)
@@ -41,6 +42,8 @@ async def cluster_articles(
             raise ValueError("Expected non-empty JSON array")
 
         clusters = [ThemeCluster(**c) for c in parsed[:MAX_NEWSLETTER_THEMES]]
+        for c in clusters:
+            ensure_clean(c.theme_title, c.theme_summary, what="newsletter cluster")
         _validate_coverage(clusters, articles)
         return clusters
     except Exception as e:
