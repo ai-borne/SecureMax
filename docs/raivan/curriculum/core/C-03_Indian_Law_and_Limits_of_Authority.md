@@ -28,7 +28,7 @@ Status: ✅ Approved 30 Nov 2026. *Legal content: included in the full-curriculu
 |---|---|
 | Arrest a person who commits a cognizable, non-bailable offence in your presence (BNSS s.40), and hand them to the police within 6 hours | Detain anyone in any other case. That is wrongful restraint or confinement (BNS ss.126–127). |
 | Use the right of private defence of body and property, proportionately (BNS ss.34–44) | Use more force than the threat requires |
-| Carry a weapon you are personally licensed for, within the licence's terms and area (Arms Act 1959) | Carry it on an expired licence, outside the licensed area, or use it beyond private defence |
+| Carry a weapon you are personally licensed for, within the licence's terms and area (Arms Act 1959), with the client's knowledge and within the site's rules | Carry it on an expired licence, outside the licensed area, onto a site that bans arms, or during covert entry, pretext or red-team tests. Use it beyond private defence. |
 | Search people or bags only with their consent and under the client's written policy. Women are searched by women. | Search anyone on your own authority |
 | Enter and test a site under **written authorisation** | Enter without it. That is criminal trespass (BNS s.329). |
 | Run pretext tests on staff under a neutral cover, such as a vendor or visitor | Pose as police, government or a public servant (BNS s.204) |
@@ -88,7 +88,7 @@ Status: ✅ Approved 30 Nov 2026. *Legal content: included in the full-curriculu
 | ISR by any means | Lawful open-source research and consented observation only |
 | Tactical questioning | A voluntary, consented interview (C-07) |
 | Covert ops on orders | A covert test under written authorisation, cleared by counsel |
-| Personal weapon | Carried only on your own valid licence, within its terms and area (Arms Act). Use only within private defence (BNS). |
+| Personal weapon | Carry only on your own valid licence, within its terms and area (Arms Act), with the client's knowledge and within the site's rules. Never during covert or red-team tests. Use only within private defence (BNS). |
 
 **What to unlearn: "the mission justifies the means."** In civil law, the means decide whether the mission is legal.
 
@@ -100,7 +100,7 @@ Status: ✅ Approved 30 Nov 2026. *Legal content: included in the full-curriculu
 | The guard agency's PSARA licence is checked for each state | Assuming one licence covers every site |
 | CCTV is exported with a s.63 certificate and a logged chain of custody | Footage copied to a pen drive and handed over |
 | A pretext test uses a neutral vendor cover | Posing as a police officer or an inspector |
-| A licensed weapon is carried within the licence's terms | Carrying outside the licensed area or on an expired licence |
+| A licensed weapon is carried within the licence's terms, with the client's knowledge | Carrying during a covert test, onto a site that bans arms, or on an expired licence |
 | Data is minimised and deleted after the engagement | Client staff lists left on a personal laptop |
 
 ## 5. Audit checklist (task numbers from the xlsx)
@@ -135,4 +135,4 @@ Status: ✅ Approved 30 Nov 2026. *Legal content: included in the full-curriculu
 4. **What makes CCTV footage admissible in court?** Answer: a BSA s.63 certificate and a logged chain of custody.
 5. **Within how many hours must a cyber incident be reported to CERT-In?** Answer: 6 hours.
 6. **Scenario: a guard agency shows a PSARA licence from Maharashtra for guards posted in Gujarat. What is the finding?** Answer: the agency is not licensed in Gujarat. This is a Critical finding.
-7. **An auditor holds a valid arms licence. May they carry the weapon on an audit?** Answer: yes, but only within the licence's terms and area, and any use must stay within private defence.
+7. **An auditor holds a valid arms licence. May they carry the weapon on an audit?** Answer: yes, but only within the licence's terms and area, with the client's knowledge and within the site's rules, and never during a covert or red-team test. Any use must stay within private defence.

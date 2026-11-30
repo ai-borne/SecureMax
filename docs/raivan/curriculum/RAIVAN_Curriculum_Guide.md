@@ -61,7 +61,7 @@ All paths are inside the SecureMax repo. `~/Downloads/Raivan Docs` holds only fi
 | D16 | **Lesson format:** written documents. Each heading, sub-heading or point gets one short, crisp piece of text. No long prose. |
 | D17 | **The product version is complete.** Nothing is removed: every task in the xlsx, and every lesson including C-11, goes into the curriculum that is sold. |
 | D18 | **Legal review at the end.** The whole curriculum goes to Indian counsel or a legal expert once drafting is finished. Lessons cite statute sections in good faith until then. |
-| D19 | **Weapons policy.** An auditor with a valid personal arms licence may carry the weapon on audits, within the licence's terms and area (Arms Act 1959). Any use must stay within private defence (BNS ss.34–44). |
+| D19 | **Weapons policy.** An auditor with a valid personal arms licence may carry the weapon on audits, within the licence's terms and area (Arms Act 1959). Any use must stay within private defence (BNS ss.34–44). Two limits apply: **(a) no weapons during covert entry, pretext or red-team tests**; **(b) carry only with the client's knowledge, and within the site's own rules.** |
 | D20 | **RAIVAN PSARA licence.** To be obtained within about a year (target: Nov 2027). Lessons describe it as "being obtained". |
 
 ### Standing rules from earlier work (still apply)
@@ -202,3 +202,4 @@ Core Module (all levels; must be passed first)
 | 30 Nov 2026 | All RAIVAN docs moved into the repo under `docs/raivan/`. C-01 approved, including the 26/11 opening case and rows CORE-01 to CORE-04. |
 | 30 Nov 2026 | C-02 approved (Manesar case, ₹ examples kept). |
 | 30 Nov 2026 | C-03 approved. D18 to D20 locked: legal review at the end, weapons policy, PSARA licence target. |
+| 30 Nov 2026 | D19 extended: no weapons in covert or red-team tests; carry only with the client's knowledge and within site rules. |
