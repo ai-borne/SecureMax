@@ -168,7 +168,7 @@ Core Module (all levels; must be passed first)
 | C-04 | Ethics, Confidentiality and Engagement: scope, written authorisation, NDAs, conflicts of interest ✅ approved | All |
 | C-05 | Audit Method I: Planning and Recce ✅ approved | All |
 | C-06 | Audit Method II: Gathering Evidence on Site ✅ approved | All |
-| C-07 | Interviewing for Audit: rapport, not interrogation | All |
+| C-07 | Interviewing for Audit: rapport, not interrogation 📝 drafted, 3 questions pending (see the end of the lesson file) | All |
 | C-08 | Grading Findings: severity, likelihood and impact, root cause | L2, L3 |
 | C-09 | Writing the Report: Condition → Standard → Cause → Consequence → Corrective action | L2, L3 |
 | C-10 | Client Briefing and Follow-up | L2, L3 |
@@ -179,6 +179,8 @@ Core Module (all levels; must be passed first)
 ---
 
 ## 8. Open questions (decide before the related work)
+
+0. **C-07 approval:** three pending questions are listed at the end of `core/C-07_Interviewing_for_Audit.md` (the ISRO case, attribution by role, CORE-18 to CORE-21).
 
 1. **Google Classroom:** not yet created (Sunil is creating it). Still to confirm: the owning account and how trainees enrol (invite or class code).
 2. **Product buyers (recommended):** sell only to vetted organisations, under licence terms that forbid unauthorised testing, because the product includes red-team methods. Also settle the product's branding and licence.
@@ -210,3 +212,4 @@ Core Module (all levels; must be passed first)
 | 30 Nov 2026 | C-04 approved. D21 locked: no vendor commission. CORE-05 to CORE-07 approved; the CORE rows approved so far are CORE-01 to CORE-07. |
 | 30 Nov 2026 | C-05 approved, including the Hosur case and a one-week document request. D22 locked: fact-check pass. CORE-08 to CORE-12 approved; the CORE rows approved so far are CORE-01 to CORE-12. |
 | 30 Nov 2026 | C-06 approved (Noida case, sampling wording). D23–D24 locked. "Core method" sheet added to the xlsx with CORE-01 to CORE-17. The other sheets were checked and are unchanged. |
+| 30 Nov 2026 | C-07 drafted and saved as DRAFT, pending 3 answers. `source/xq.py` added: a catalogue search helper using only the standard library. Session handed over to a new chat. |
