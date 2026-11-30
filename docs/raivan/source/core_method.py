@@ -25,4 +25,8 @@ CORE = [
     ("CORE-15", "Photograph only with client consent, mask faces and any personal data not needed, and keep a photo log", "C-06", "L1", "985, 3096, 3099"),
     ("CORE-16", "Report life-safety and Critical findings to the client contact immediately", "C-06", "L1", ""),
     ("CORE-17", "Hold a daily team wash-up to pool evidence and re-plan Not-verified tasks", "C-06", "L2", ""),
+    ("CORE-18", "Interview each role in scope (management, supervisors, guards from every shift, front-line or household staff) privately, away from their supervisor, in their own language", "C-07", "L1", "3304, 3306"),
+    ("CORE-19", "Open every interview by stating your name, RAIVAN, the purpose, that it is voluntary, and how the notes will be used", "C-07", "L1", "190"),
+    ("CORE-20", "Test guard knowledge with \"show me\" and \"what would you do if\" questions tied to the post orders", "C-07", "L1", "3325"),
+    ("CORE-21", "Corroborate every interview claim used in a finding against an observation, a document or a test", "C-07", "L1", "3291"),
 ]

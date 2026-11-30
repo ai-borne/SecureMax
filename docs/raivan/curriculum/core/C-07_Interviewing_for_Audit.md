@@ -1,7 +1,7 @@
 # C-07 · Interviewing for Audit
 
 **Core Module · All levels · 75 min**
-Status: 📝 DRAFT, awaiting Sunil's answers to the 3 pending questions at the end. Not approved.
+Status: ✅ Approved 30 Nov 2026. *The case facts go through the fact-check pass (D22) before release.*
 
 ---
 
@@ -91,6 +91,7 @@ Status: 📝 DRAFT, awaiting Sunil's answers to the 3 pending questions at the e
 ### Notes
 - **Record what was said,** with key phrases verbatim, the time and the task IDs.
 - **Leave your opinions out.** Do not let the interviewee read your notes during the interview.
+- **Attribute by role, not by name (D25):** "a night-shift guard stated…". Give a name only if the client needs it for corrective action and the person was told this at the start.
 
 ### Legal and ethical limits (from C-03)
 - **Free to leave and consenting.** The interviewee can walk out at any time.
@@ -142,7 +143,7 @@ Status: 📝 DRAFT, awaiting Sunil's answers to the 3 pending questions at the e
 | 189 | Ensure the interviewee is free to leave, to avoid allegations of false imprisonment |
 | 190 | Confirm the interviewee's voluntary consent and legal competence, and tell them consent may be withdrawn |
 
-**Proposed new CORE rows** (not approved, and not yet in xlsx)
+**New CORE rows** (approved; held on the xlsx "Core method" sheet)
 
 | # | Task |
 |---|---|
@@ -162,10 +163,3 @@ Status: 📝 DRAFT, awaiting Sunil's answers to the 3 pending questions at the e
 4. **During an interview, a storekeeper hints that a colleague is stealing. What do you do?** Answer: stop without probing further, and escalate to the Lead Auditor (C-04).
 5. **The manager says, "Our guards patrol every hour." How do you close the task?** Answer: corroborate it against the patrol logs, the guard-tour records or the CCTV.
 
----
-
-## Pending questions for Sunil (answer these before approval)
-
-1. **Opening case:** is the ISRO espionage case (1994) acceptable?
-2. **Attribution:** in reports, statements are attributed by role, not by name (e.g. "a night-shift guard stated…"). A name is given only if the client needs it for corrective action and the person was told at the start. Is this agreed?
-3. **CORE rows:** should CORE-18 to CORE-21 be added?
