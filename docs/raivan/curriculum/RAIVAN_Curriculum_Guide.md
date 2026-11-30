@@ -23,6 +23,7 @@ Build an online training curriculum for RAIVAN Global trainees. It is generated 
 | Source | Role | Location |
 |---|---|---|
 | **RAIVAN_Audit_Task_Catalogue.xlsx** | **The single authority.** All curriculum data lives here as added columns and sheets, never in a separate document. | `docs/raivan/catalogue/` |
+| RAIVAN_Audit_Task_Catalogue_Trainee.xlsx | The trainee copy, built from the same source without the assessor-only sheets (D29) | `docs/raivan/catalogue/` |
 | RAIVAN_Assurance_Framework.html / artifact | A view of the same catalogue (short labels only) | `docs/raivan/catalogue/`, claude.ai artifact |
 | The 7 source manuals (.md / .pdf) | **Background only.** Used to understand a topic, never copied. | `cpp-pdfs/` |
 | Build scripts and working files | Rebuild the xlsx, JSON and artifact | `docs/raivan/source/` |
@@ -70,6 +71,8 @@ All paths are inside the SecureMax repo. `~/Downloads/Raivan Docs` holds only fi
 | D25 | **Attribution by role.** Reports attribute interview statements by role, not by name (e.g. "a night-shift guard stated…"). A name is given only if the client needs it for corrective action and the person was told this at the start of the interview. |
 | D26 | **Grading method.** Severity = likelihood (Almost certain / Likely / Possible / Rare) × impact (Severe / Major / Moderate / Minor) on the RAIVAN 4×4 matrix in C-08. Two overrides: an immediate threat to life is Critical; gaps that form a path are graded as one finding. Fix times: Critical, interim fix within 24 hours; High, 30 days; Medium, 90 days; Low, next review or written risk acceptance. |
 | D27 | **Follow-up review by default.** A one-time Assessment & Strategic Plan engagement includes a follow-up review in its SOW by default, to verify that corrective actions are closed. |
+| D28 | **Case-study exam rules.** 4 hours, open book (lessons and the trainee copy of the catalogue). 100 marks, pass mark 70. Missing either Critical finding in the core case study caps the mark at 60. Each case study has a Trainee Pack and a separate Assessor Pack. |
+| D29 | **Trainee copy of the catalogue.** The build writes `RAIVAN_Audit_Task_Catalogue_Trainee.xlsx` without the assessor-only sheets ("Case studies", and the "Question bank" when it exists). Trainees only ever get the trainee copy; the master xlsx stays internal. |
 
 ### Standing rules from earlier work (still apply)
 
@@ -132,7 +135,7 @@ Core Module (all levels; must be passed first)
 
 - **Lessons.** Lesson ID, title, level, objectives, the Indian case, the SF bridge, time.
 - **Question bank.** Question, type (multiple-choice or scenario), answer, explanation, lesson ID, task IDs.
-- **Case studies.** Scenario, evidence pack contents, the expected findings, and the marking rubric.
+- **Case studies.** Scenario, evidence pack contents, the expected findings, and the marking rubric. ✅ **Sheet exists, holding CS-01 (D28). Assessor-only: left out of the trainee copy (D29). Rows are defined in `source/case_studies.py`.**
 
 ---
 
@@ -141,7 +144,7 @@ Core Module (all levels; must be passed first)
 | Level | Quiz | Case study |
 |---|---|---|
 | L1 | Required. Multiple-choice and scenario questions, pass mark 80% | No |
-| L2 | Required | Required. A written audit of a fictional site, marked against a rubric |
+| L2 | Required | Required. A written audit of a fictional site, marked against a rubric. 4 hours, open book, pass mark 70 (D28) |
 | L3 | Required | Required (specialist scenario) |
 
 **Case study format:**
@@ -177,7 +180,7 @@ Core Module (all levels; must be passed first)
 | C-10 | Client Briefing and Follow-up ✅ approved | L2, L3 |
 | C-11 | Presenting RAIVAN: scoping the client's needs, choosing one of the three engagement models, writing the proposal, and avoiding fear-selling. Prices never appear in published material. ✅ approved | L2, L3 |
 
-**Core case study:** a fictional HNI residence in Mumbai. The trainee submits 6 graded findings, an executive summary and a note on legal limits.
+**Core case study:** CS-01 "Sagar Kinara", a fictional HNI bungalow in Juhu, Mumbai ✅ approved. The trainee submits 6 graded findings, an executive summary and a note on legal limits. Files: `core/case-study/CS-01_Trainee_Pack.md` and `CS-01_Assessor_Pack.md` (assessors only).
 
 ---
 
@@ -216,3 +219,4 @@ Core Module (all levels; must be passed first)
 | 30 Nov 2026 | C-07 drafted and saved as DRAFT, pending 3 answers. `source/xq.py` added: a catalogue search helper using only the standard library. Session handed over to a new chat. |
 | 30 Nov 2026 | C-07 approved (ISRO case kept). D25 locked: attribution by role. CORE-18 to CORE-21 approved and added to the "Core method" sheet; the CORE rows approved so far are CORE-01 to CORE-21. |
 | 30 Nov 2026 | C-08 to C-11 approved in one batch (cases: Bandra 2025, actor not named; Uphaar 1997; Kamala Mills 2017; panic buying after 26/11). D26 locked: grading matrix, overrides and fix times. D27 locked: follow-up review by default. CORE-22 to CORE-37 approved; the CORE rows approved so far are CORE-01 to CORE-37. Lesson checklists quote xlsx task wording exactly. Core module complete; next: case-study pack and quiz bank proposals. |
+| 30 Nov 2026 | Core case study CS-01 (Sagar Kinara, Juhu) approved and saved as a Trainee Pack and an Assessor Pack. D28 locked: case-study exam rules (4 h open book, pass 70, Critical-miss cap at 60). D29 locked: trainee copy of the catalogue without assessor-only sheets. "Case studies" sheet added to the master xlsx. Next: the core quiz bank (about 150 questions; L1 exam 40 from C-01 to C-07, L2/L3 exam 60 from all 11). |

@@ -11,6 +11,7 @@ S = Path(sys.argv[1])
 sys.path.insert(0, str(S / "india"))
 sys.path.insert(0, str(S))
 from core_method import CORE  # noqa: E402
+from case_studies import CASES  # noqa: E402
 from india_overrides import ADD, LEGAL, MOVE, O, RAIVAN_ADD, REMOVE, SUB_RENAME  # noqa: E402
 
 NAMES = {"GOV": "Engagement, legal & compliance", "RISK": "Threat & risk assessment",
@@ -112,7 +113,13 @@ sheet(wb.create_sheet("India changes"), ["#", "Code", "Change", "Task now reads"
 sheet(wb.create_sheet("Removed - not for India"), ["#", "Code", "Sub-category", "Original task", "Source", "Why removed"],
       removed, [6, 7, 28, 60, 22, 50])
 sheet(wb.create_sheet("Dropped"), ["Slice", "Dropped item and reason"], dropped, [10, 120])
+sheet(wb.create_sheet("Case studies"), ["Case", "Section", "Ref", "Item", "Model grade", "Root cause", "Catalogue tasks"],
+      CASES, [8, 16, 7, 90, 30, 10, 24])
 wb.save(S / "RAIVAN_Audit_Task_Catalogue.xlsx")
+# Trainee copy (D29): the same workbook without the assessor-only sheets.
+for name in ["Case studies"]:
+    del wb[name]
+wb.save(S / "RAIVAN_Audit_Task_Catalogue_Trainee.xlsx")
 
 # ---- tree + tasks map + page
 tree = defaultdict(lambda: defaultdict(Counter))
