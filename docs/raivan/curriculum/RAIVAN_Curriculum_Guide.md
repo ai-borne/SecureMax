@@ -65,6 +65,8 @@ All paths are inside the SecureMax repo. `~/Downloads/Raivan Docs` holds only fi
 | D20 | **RAIVAN PSARA licence.** To be obtained within about a year (target: Nov 2027). Lessons describe it as "being obtained". |
 | D21 | **No vendor commission.** RAIVAN takes no commission, referral fee or gift from any vendor it recommends. |
 | D22 | **Fact-check before release.** Every real-world case cited in a lesson (incidents and court judgments) is checked against reliable sources in one pass before release, alongside the legal review (D18). |
+| D23 | **What "nothing is sampled" means.** Every task in scope is audited, and none is skipped or assumed. Inside a task, large record sets are checked on a recorded selection (e.g. the last 30 days plus three random weeks), and that selection is written into the evidence. |
+| D24 | **CORE rows are kept on their own xlsx sheet, "Core method".** They describe how RAIVAN runs an audit, not client audit tasks, so they never change the 6 / 16 / 184 / 4,181 figures. The rows are defined in `source/core_method.py`, and a row is added only once its lesson is approved. |
 
 ### Standing rules from earlier work (still apply)
 
@@ -120,7 +122,7 @@ Core Module (all levels; must be passed first)
 
 **New rows**
 
-- About 30–40 **CORE** method tasks, tagged "RAIVAN addition".
+- About 30–40 **CORE** method tasks, tagged "RAIVAN addition". ✅ **The "Core method" sheet now exists (D24). It holds CORE-01 to CORE-17.**
 - They cover audit craft the manuals don't: planning, evidence, interviewing, grading, reporting and briefing.
 
 **New sheets**
@@ -165,7 +167,7 @@ Core Module (all levels; must be passed first)
 | C-03 | Indian Law and the Limits of Authority: PSARA, BNS/BNSS/BSA, DPDP, IT Act/CERT-In, Arms Act, privacy ✅ approved | All |
 | C-04 | Ethics, Confidentiality and Engagement: scope, written authorisation, NDAs, conflicts of interest ✅ approved | All |
 | C-05 | Audit Method I: Planning and Recce ✅ approved | All |
-| C-06 | Audit Method II: Gathering Evidence on Site | All |
+| C-06 | Audit Method II: Gathering Evidence on Site ✅ approved | All |
 | C-07 | Interviewing for Audit: rapport, not interrogation | All |
 | C-08 | Grading Findings: severity, likelihood and impact, root cause | L2, L3 |
 | C-09 | Writing the Report: Condition → Standard → Cause → Consequence → Corrective action | L2, L3 |
@@ -207,3 +209,4 @@ Core Module (all levels; must be passed first)
 | 30 Nov 2026 | D19 extended: no weapons in covert or red-team tests; carry only with the client's knowledge and within site rules. |
 | 30 Nov 2026 | C-04 approved. D21 locked: no vendor commission. CORE-05 to CORE-07 approved; the CORE rows approved so far are CORE-01 to CORE-07. |
 | 30 Nov 2026 | C-05 approved, including the Hosur case and a one-week document request. D22 locked: fact-check pass. CORE-08 to CORE-12 approved; the CORE rows approved so far are CORE-01 to CORE-12. |
+| 30 Nov 2026 | C-06 approved (Noida case, sampling wording). D23–D24 locked. "Core method" sheet added to the xlsx with CORE-01 to CORE-17. The other sheets were checked and are unchanged. |

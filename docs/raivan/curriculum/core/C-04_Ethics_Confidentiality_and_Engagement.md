@@ -128,7 +128,7 @@ Status: ✅ Approved 30 Nov 2026
 | 74 | Formally notify the compliance council when a colleague breaches the code of ethics |
 | 4154 | Verify POSH compliance: a written policy, an Internal Committee for 10 or more employees, awareness sessions and an annual report |
 
-**New CORE rows (approved; to be added in the xlsx build step)**
+**New CORE rows** (approved; held on the xlsx "Core method" sheet)
 
 | # | Task |
 |---|---|

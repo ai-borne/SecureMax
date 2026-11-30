@@ -87,7 +87,7 @@ Every model runs all six stages. They differ in how often the framework is re-ru
 | All six stages are covered, even on a short engagement | Auditing only the stages you like (usually 3 and 6) |
 
 ## 5. Audit checklist
-*These are new CORE rows. They are approved and will be added to the xlsx in the xlsx build step.*
+*New CORE rows: approved, and held on the xlsx "Core method" sheet.*
 
 - **CORE-01** Confirm the engagement model and scope in writing before any work starts.
 - **CORE-02** Filter the catalogue to the client's applicable sub-categories, and record why each excluded sub-category does not apply.

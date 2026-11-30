@@ -145,7 +145,7 @@ Status: ✅ Approved 30 Nov 2026. *The case facts go through the fact-check pass
 | 3549 | Coordinate all survey tests with the building owner, the manager and outside agencies |
 | 3551 | Verify that security surveys and vulnerability assessments are repeated periodically |
 
-**New CORE rows** (approved; to be added in the xlsx build step)
+**New CORE rows** (approved; held on the xlsx "Core method" sheet)
 
 | # | Task |
 |---|---|

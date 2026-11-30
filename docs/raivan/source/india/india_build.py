@@ -9,6 +9,8 @@ from openpyxl.styles import Alignment, Font, PatternFill
 
 S = Path(sys.argv[1])
 sys.path.insert(0, str(S / "india"))
+sys.path.insert(0, str(S))
+from core_method import CORE  # noqa: E402
 from india_overrides import ADD, LEGAL, MOVE, O, RAIVAN_ADD, REMOVE, SUB_RENAME  # noqa: E402
 
 NAMES = {"GOV": "Engagement, legal & compliance", "RISK": "Threat & risk assessment",
@@ -103,6 +105,8 @@ cnt = Counter((TIER[r["code"]], r["code"], r["sub"]) for r in rows)
 sheet(wb.create_sheet("Summary"), ["RAIVAN stage", "Code", "Category", "Sub-category", "Tasks"],
       [[t, c, NAMES[c], s, n] for (t, c, s), n in sorted(cnt.items(), key=lambda x: (x[0][0], ORDER.index(x[0][1]), x[0][2]))],
       [12, 7, 34, 44, 8])
+sheet(wb.create_sheet("Core method"), ["CORE ID", "Task", "Lesson", "Level", "Related catalogue tasks", "Source"],
+      [[*c, "RAIVAN addition: audit method"] for c in CORE], [10, 90, 8, 7, 22, 30])
 sheet(wb.create_sheet("India changes"), ["#", "Code", "Change", "Task now reads"],
       [[r["id"], r["code"], r["india"], r["task"]] for r in rows if r["india"]], [6, 7, 40, 90])
 sheet(wb.create_sheet("Removed - not for India"), ["#", "Code", "Sub-category", "Original task", "Source", "Why removed"],
@@ -124,4 +128,4 @@ page = (S / "flowchart_template.html").read_text().replace("__DATA__", json.dump
 page = page.replace("__TASKS__", json.dumps(tasks, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
 (S / "raivan-framework.html").write_text(page)
 
-print(f"tasks={len(rows)} adapted={len(O)} legal={sum(r['tag']=='Legal' for r in rows)} added={len(ADD)} removed={len(removed)}")
+print(f"tasks={len(rows)} adapted={len(O)} legal={sum(r['tag']=='Legal' for r in rows)} added={len(ADD)} removed={len(removed)} core={len(CORE)}")
