@@ -1,0 +1,483 @@
+1439|TECH|Alarm monitoring, transmission & control room (SOC)|Verify AC&D reports alarms within milliseconds with no perceptible operator interface delay
+1440|TECH|Alarm monitoring, transmission & control room (SOC)|Verify AC&D operator interface is usable and avoids cognitive overload
+1441|TECH|Alarm monitoring, transmission & control room (SOC)|Verify AC&D subsystems are designed: communication, line supervision, information handling, control and display, assessment and off-line operation
+1442|TECH|Alarm monitoring, transmission & control room (SOC)|Verify AC&D has MTBF targets and zero critical data loss with redundant routing
+1443|TECH|Alarm monitoring, transmission & control room (SOC)|Verify alarm monitoring topology (proprietary, central station or hybrid) and its response protocols
+1444|TECH|Alarm monitoring, transmission & control room (SOC)|Verify multiplexed alarm trunks have redundant paths (alternate copper, backup dialler, RF)
+1445|TECH|Alarm monitoring, transmission & control room (SOC)|Verify TDM synchronisation and FDM channel allocation on alarm transmission
+1446|TECH|Alarm monitoring, transmission & control room (SOC)|Verify transmission media choice and protection: underground conduit for copper; fibre, radio, cellular, microwave, laser or satellite
+1447|TECH|Alarm monitoring, transmission & control room (SOC)|Verify microwave links are FCC-licensed and laser or fibre path interruption triggers an alarm
+1448|TECH|Alarm monitoring, transmission & control room (SOC)|Verify radio links use FM and distributed antenna systems where steel and concrete limit range
+1449|TECH|Alarm monitoring, transmission & control room (SOC)|Verify radio and cellular emergency communications for staff and occupants in routine and emergency conditions
+1450|TECH|Alarm monitoring, transmission & control room (SOC)|Verify the operator console and NVR link to all door and alarm controllers in the control centre
+1451|TECH|Alarm monitoring, transmission & control room (SOC)|Verify the console duplicates primary tools and communications at each operator position
+1452|TECH|Alarm monitoring, transmission & control room (SOC)|Verify console status colours (red, yellow, green) and non-intrusive audible alerts
+1453|TECH|Alarm monitoring, transmission & control room (SOC)|Verify SOC GUI limits: maximum three windows, nested menus of 9 items by 3 levels, button bar of nine
+1454|TECH|Alarm monitoring, transmission & control room (SOC)|Verify SOC maps use 1:5,000 vector layout, maximum 50 sensor icons per view, and worst-case group status
+1455|TECH|Alarm monitoring, transmission & control room (SOC)|Verify SOC colour palette is limited to seven colours, with red, yellow and green reserved for sensor status
+1456|TECH|Alarm monitoring, transmission & control room (SOC)|Verify critical SOC commands execute with a single click or keystroke
+1457|TECH|Alarm monitoring, transmission & control room (SOC)|Verify incoming alarms do not override an active assessment screen
+1458|TECH|Alarm monitoring, transmission & control room (SOC)|Verify video assessment links captured video to triggered sensors for rapid verification
+1459|TECH|Alarm monitoring, transmission & control room (SOC)|Verify SOC supports single-operator monitoring of 3-4 access points where automated posts are used
+1460|TECH|Alarm monitoring, transmission & control room (SOC)|Verify a PSIM or integration platform aggregates multiple security systems into one operator interface
+1461|TECH|Alarm monitoring, transmission & control room (SOC)|Verify SOC has real-time alarm reporting to dispatch or to public fire and police
+1462|TECH|Alarm monitoring, transmission & control room (SOC)|Verify alarm and emergency notifications route to supervised, redundant pathways (IP plus cellular/radio backup)
+1463|TECH|Alarm monitoring, transmission & control room (SOC)|Verify SOC integrates CCTV, access control, fire and life-safety, building management, duress and environmental alarms
+1464|TECH|Alarm monitoring, transmission & control room (SOC)|Verify video feeds are sequenced to limit monitor load and video motion detection alerts are used
+1465|TECH|Alarm monitoring, transmission & control room (SOC)|Verify staff are rotated out of continuous video monitoring to prevent vigilance degradation
+1466|TECH|Alarm monitoring, transmission & control room (SOC)|Verify monitoring displays are ergonomic and support sustained sensory focus
+1467|TECH|Alarm monitoring, transmission & control room (SOC)|Measure false-alarm rates and detection performance to detect "cry wolf" disablement; tune PACS and video alarm sensitivity to reduce nuisance alarms
+1468|TECH|Alarm monitoring, transmission & control room (SOC)|Avoid assigning security officers to passive building-management monitoring without training
+1469|TECH|Alarm monitoring, transmission & control room (SOC)|Verify watch tour monitoring is configured
+1470|TECH|Alarm monitoring, transmission & control room (SOC)|Verify detection capability: CCTV, intrusion detection, motion sensors, patrols and transactional audit flags
+1471|TECH|Alarm monitoring, transmission & control room (SOC)|Verify technical surveillance is backed by policy, human expertise and active monitoring
+1472|TECH|Alarm monitoring, transmission & control room (SOC)|Verify PACS, VSS and IDS interoperate: a door-forced alert triggers camera preset, SOC display and event logging
+1473|TECH|CCTV design & camera specification|Define written VSS purpose and enforce security primacy so secondary business uses do not degrade security
+1474|TECH|CCTV design & camera specification|Define the purpose and job description of each camera, including visible vs covert placement within privacy law
+1475|TECH|CCTV design & camera specification|Document each camera's mounting height, angle, bearing and view on floor plans and site drawings
+1476|TECH|CCTV design & camera specification|Verify camera resolution at the target plane meets the required level (general, monitor, detect, observe, recognise, subject ID, licence plate, facial)
+1477|TECH|CCTV design & camera specification|Verify analog subject identification requires the target to occupy 10-20% of scene width
+1478|TECH|CCTV design & camera specification|Verify lens focal length and type suit working distance; refocus varifocal lenses after any change
+1479|TECH|CCTV design & camera specification|Verify lens format equals or exceeds sensor format to avoid vignetting
+1480|TECH|CCTV design & camera specification|Verify C/CS mount compatibility and the 5 mm adapter to avoid sensor damage
+1481|TECH|CCTV design & camera specification|Verify iris control suits lighting (fixed, DC/LC, AC/EC) and high-contrast scenes do not silhouette subjects
+1482|TECH|CCTV design & camera specification|Verify megapixel cameras use megapixel-rated lenses and day-night cameras use IR-corrected lenses
+1483|TECH|CCTV design & camera specification|Verify camera type (analog, IP edge, thermal, true day-night with IR-cut filter) matches its purpose
+1484|TECH|CCTV design & camera specification|Verify camera minimum illuminance, lux rating, lens f-stop and white balance match site lighting
+1485|TECH|CCTV design & camera specification|Verify AGC, WDR, BLC and backlight settings to avoid noisy or black images
+1486|TECH|CCTV design & camera specification|Verify privacy masks are applied and locked to imager coordinates
+1487|TECH|CCTV design & camera specification|Verify camera housings have heaters in cold climates, fans or A/C in hot climates, and sun shields or visors
+1488|TECH|CCTV design & camera specification|Verify camera-to-subject distance and mounting height calculations for field of view
+1489|TECH|CCTV design & camera specification|Verify a single camera is tasked with no more than two objectives and auto-pan is limited to 45 degrees
+1490|TECH|CCTV design & camera specification|Verify 360-degree coverage uses enough cameras or panoramic units
+1491|TECH|CCTV design & camera specification|Verify video signal is calibrated to 1.0 Vpp
+1492|TECH|CCTV design & camera specification|Verify overlapping camera fields of view at loading docks, accounting for high trailers blocking sightlines
+1493|TECH|CCTV design & camera specification|Verify camera layout avoids redundant cameras per door and uses shared coverage where possible
+1494|TECH|CCTV design & camera specification|Verify colour cameras and licence-plate capture at parking entries and exits
+1495|TECH|CCTV design & camera specification|Verify CCTV is placed in constant light, out of reach and in vandal-resistant domes
+1496|TECH|CCTV design & camera specification|Verify camera placement gives unhindered views and integrates with alarm call-up
+1497|TECH|CCTV design & camera specification|Verify ATM cameras record the user close-up and the area behind, are visible, and are not dummies
+1498|TECH|CCTV design & camera specification|Verify IR illuminators are matched to lens spread and PTZ mechanism
+1499|TECH|CCTV design & camera specification|Verify metal halide or colour-accurate lamps are used for parking CCTV identification
+1500|TECH|CCTV design & camera specification|Verify surveillance supports access control through patrols, lighting, video and natural observation points
+1501|TECH|CCTV design & camera specification|Assess video surveillance purpose and drive design from the site-wide risk assessment
+1502|TECH|CCTV design & camera specification|Select camera style, lens, transmission medium and recording/SOC infrastructure against defined requirements
+1503|TECH|Digital evidence, device handling & TSCM|Decide whether to seize computers and media or examine them on site
+1504|TECH|Digital evidence, device handling & TSCM|Submit only CPUs and internal and external storage media for computer examination
+1505|TECH|Digital evidence, device handling & TSCM|Mark and control printouts and copies so forensic examination can be sterile
+1506|TECH|Digital evidence, device handling & TSCM|Use bit-stream backups and sterile forensic copies to preserve the integrity of computer media
+1507|TECH|Digital evidence, device handling & TSCM|Photograph, label and document computer and cable connections as found before disconnecting; check for data erasure or physical traps
+1508|TECH|Digital evidence, device handling & TSCM|Leave computers off if found off; do not touch keyboards of active computers; note applications and open no files
+1509|TECH|Digital evidence, device handling & TSCM|Note unusual conditions of the computer and its surroundings
+1510|TECH|Digital evidence, device handling & TSCM|Refer networked computer systems to a computer crimes investigator
+1511|TECH|Digital evidence, device handling & TSCM|Remove and process storage media as evidence
+1512|TECH|Digital evidence, device handling & TSCM|Apply tamper-evident tape across drive entrances and case, initialled and dated, until imaging
+1513|TECH|Digital evidence, device handling & TSCM|Seize other storage devices, mobile phones, PDAs, pagers and caller-ID devices found with a computer
+1514|TECH|Digital evidence, device handling & TSCM|Package computers, CPUs, disks and drives so they cannot move, avoiding packing peanuts, shredded paper, plastic bags and loose foam
+1515|TECH|Digital evidence, device handling & TSCM|Transport digital evidence away from radio transmitters and extreme heat or cold
+1516|TECH|Digital evidence, device handling & TSCM|Extract data from mobile devices and examine interception-of-communication devices for operating characteristics and modifications
+1517|TECH|Digital evidence, device handling & TSCM|Apply a computer seizure policy to every computer evidence seizure
+1518|TECH|Digital evidence, device handling & TSCM|Determine whether a mobile device should be seized as evidence and plan for it being unavailable to the investigator
+1519|TECH|Digital evidence, device handling & TSCM|Segregate investigative data from personal content on any mobile device used for investigations
+1520|TECH|Digital evidence, device handling & TSCM|Protect audio-visual and digital evidence from duplication or enhancement that could compromise the originals
+1521|TECH|Digital evidence, device handling & TSCM|Test investigative equipment under varied light, microphone and noise conditions before operational use
+1522|TECH|Digital evidence, device handling & TSCM|Pre-set procedures for marking, logging and storing audio, video, electronic and removable-media evidence
+1523|TECH|Digital evidence, device handling & TSCM|Verify that any device used to capture evidence cannot be confused with personal use or lost to the investigation
+1524|TECH|Digital evidence, device handling & TSCM|Verify surveillance and recording equipment is maintained and tested before deployment
+1525|TECH|Digital evidence, device handling & TSCM|Commission computer forensic examination when digital evidence is involved
+1526|TECH|Digital evidence, device handling & TSCM|Conduct technical surveillance and countersurveillance (TSCM) sweeps as a deterrent, including regular unannounced sweeps of boardrooms, offices, aircraft cabins, hotel suites and residences
+1527|TECH|IT/cyber — Authentication, credentials & encryption|Mandate MFA with two independent factors on remote access, VPNs, privileged accounts, network-connected security systems, admin dashboards and web collaboration tools
+1528|TECH|IT/cyber — Authentication, credentials & encryption|Verify biometric and card systems match the required authentication factor (have, know, are)
+1529|TECH|IT/cyber — Authentication, credentials & encryption|Verify identity verification in PACS uses possession, knowledge and biometric factors appropriate to risk
+1530|TECH|IT/cyber — Authentication, credentials & encryption|Require multi-factor access (card + PIN + biometric) for high-security points such as server rooms and vaults
+1531|TECH|IT/cyber — Authentication, credentials & encryption|Gate access to confidential data with MFA or unique pre-authorised credentials, including encryption at rest, tokenisation, DLP and access logging for PII
+1532|TECH|IT/cyber — Authentication, credentials & encryption|Test multi-factor and one-time-passcode authentication against real-time credential interception and counterfeit-page attacks
+1533|TECH|IT/cyber — Authentication, credentials & encryption|Verify RFID credential risk is mitigated by shielding or dual-factor authentication
+1534|TECH|IT/cyber — Authentication, credentials & encryption|Replace Wiegand reader links with encrypted, mutually authenticated protocols (e.g. OSDP AES-128) that resist sniffing, splicing and falsified credentials
+1535|TECH|IT/cyber — Authentication, credentials & encryption|Verify access-control network traffic is encrypted so badge IDs and configuration cannot be sniffed
+1536|TECH|IT/cyber — Authentication, credentials & encryption|Encrypt data in transit (TLS 1.3, AES-256) and at rest for security systems, video streams, admin credentials, public portals and electronic transactions
+1537|TECH|IT/cyber — Authentication, credentials & encryption|Encrypt sensitive files and credentials on disk with current algorithms
+1538|TECH|IT/cyber — Authentication, credentials & encryption|Encrypt or mask stored cardholder data, encrypt its transmission, and never store passwords or card data in clear text
+1539|TECH|IT/cyber — Authentication, credentials & encryption|Verify digital certificates use asymmetric key exchange to establish trust and encrypted sessions
+1540|TECH|IT/cyber — Authentication, credentials & encryption|Verify digital signatures authenticate senders and ensure integrity for e-mail and e-commerce
+1541|TECH|IT/cyber — Authentication, credentials & encryption|Verify confidentiality controls (strong encryption, MFA, biometrics) restrict access to authorised users
+1542|TECH|IT/cyber — Authentication, credentials & encryption|Change default and weak admin passwords and accounts on deployment; prevent reuse across systems; verify privileged device credentials are secured
+1543|TECH|IT/cyber — Authentication, credentials & encryption|Apply AAA (authentication, authorisation, auditing) to all user and system access
+1544|TECH|IT/cyber — Authentication, credentials & encryption|Verify authorisation rights are granted by role and reviewed
+1545|TECH|IT/cyber — Authentication, credentials & encryption|Restrict administrative privileges and enforce separation of duties so no single administrator can create untraceable credentials or control data systems unchecked
+1546|TECH|IT/cyber — Authentication, credentials & encryption|Verify lockout rules disable accounts after consecutive failed logins on video recorder web ports
+1547|TECH|IT/cyber — Authentication, credentials & encryption|Verify administrative credentials on console workstations are protected from malware capture
+1548|TECH|IT/cyber — Authentication, credentials & encryption|Verify session tokens and credentials are protected against broken authentication
+1549|TECH|IT/cyber — Authentication, credentials & encryption|Verify logical network access control uniquely identifies, authenticates and authorises users and devices
+1550|TECH|IT/cyber — Authentication, credentials & encryption|Assess wireless locks for communications security, battery and hub reliability
+1551|TECH|IT/cyber — Authentication, credentials & encryption|Verify IP cameras and control systems use mutual authentication and transport encryption
+1552|TECH|IT/cyber — Authentication, credentials & encryption|Verify VoIP exposure to sniffing, session hijacking and network exploits is assessed
+1553|TECH|IT/cyber — Authentication, credentials & encryption|Verify legacy PBX RMAT dial-in ports require strong authentication to prevent call-forwarding and billing fraud
+1554|TECH|IT/cyber — Authentication, credentials & encryption|Verify IP alarm communicators encrypt packets (AES-128/256) for off-premises alarms
+1555|TECH|IT/cyber — Authentication, credentials & encryption|Verify advanced line security (variance restriction, quasi-random pulses, IP encryption) is used where basic EOL supervision is inadequate
+1556|TECH|IT/cyber — Authentication, credentials & encryption|Verify radio and cellular voice links are encrypted, cordless phones are avoided for sensitive talk, and police speed-dial is operational
+1557|TECH|IT/cyber — Authentication, credentials & encryption|Verify voice scrambling method and keystream are selected against eavesdropping risk
+1558|TECH|IT/cyber — Authentication, credentials & encryption|Protect the SAN against unauthorised administrative wiping of archives and restrict administrator access to it
+1559|TECH|IT/cyber — Authentication, credentials & encryption|Establish secure guest portals for sharing camera feeds with police or responders without exposing admin credentials
+1560|TECH|IT/cyber — Authentication, credentials & encryption|Lock mobile devices automatically after inactivity (max 5 minutes) with strong PIN or biometric authentication
+1561|TECH|IT/cyber — Authentication, credentials & encryption|Prohibit storage of highly sensitive data (SSNs, card numbers, passwords) unencrypted on mobile devices
+1562|TECH|IT/cyber — Authentication, credentials & encryption|Configure system screens to hide the last logged-in username
+1563|TECH|IT/cyber — Authentication, credentials & encryption|Control electronic case-file access permissions and audit trail via the system administrator; use technology to collect, protect and share employment information securely
+1564|TECH|IT/cyber — Authentication, credentials & encryption|Deactivate building badges, parking transponders, network and VPN access before a termination meeting
+1565|TECH|IT/cyber — Authentication, credentials & encryption|Verify remote traffic across untrusted networks uses an encrypted VPN tunnel
+1566|TECH|IT/cyber — Authentication, credentials & encryption|Verify end-to-end encryption, unique passwords, lobby waiting rooms and host approval for virtual meetings and web conferencing
+1567|TECH|IT/cyber — Hardening, patching, configuration & change control|Enforce automated, formal patch and firmware management for OS, applications, devices and security clients; address zero-day vulnerabilities promptly
+1568|TECH|IT/cyber — Hardening, patching, configuration & change control|Install and keep current antivirus, anti-malware and host firewalls on all servers and client devices; block unauthorised software and keep signatures current
+1569|TECH|IT/cyber — Hardening, patching, configuration & change control|Deploy HIPS and EDR on workstations, servers and endpoints
+1570|TECH|IT/cyber — Hardening, patching, configuration & change control|Scan workstations and devices for malicious code before reuse
+1571|TECH|IT/cyber — Hardening, patching, configuration & change control|Enforce MDM on smartphones and tablets: lock, track and remotely wipe lost or stolen devices
+1572|TECH|IT/cyber — Hardening, patching, configuration & change control|Verify networked mobile and other devices conform to IAP controls
+1573|TECH|IT/cyber — Hardening, patching, configuration & change control|Verify network printers, copiers and MFDs are physically secured and their drives wiped periodically
+1574|TECH|IT/cyber — Hardening, patching, configuration & change control|Inventory and assess all network hosts (servers, workstations, laptops, smartphones, printers, copiers)
+1575|TECH|IT/cyber — Hardening, patching, configuration & change control|Sanitise storage media before reuse or disposal using secure overwrite, degaussing or physical destruction
+1576|TECH|IT/cyber — Hardening, patching, configuration & change control|Enforce formal change management for hardware, software and routing; prohibit independent access-server upgrades; IT consults physical security before OS upgrades
+1577|TECH|IT/cyber — Hardening, patching, configuration & change control|Coordinate patch scheduling for video and access servers in low-risk windows, using temporary backup cameras for critical zones
+1578|TECH|IT/cyber — Hardening, patching, configuration & change control|Acceptance-test security devices before network connection, auditing default and hardcoded passwords, pre-installed vulnerabilities and the network security baseline
+1579|TECH|IT/cyber — Hardening, patching, configuration & change control|Vet all acquired security hardware and software through code review and security configuration tests before deployment
+1580|TECH|IT/cyber — Hardening, patching, configuration & change control|Define security requirements in software specifications; back-ends must re-authenticate requests; test database back-ends for front-end login bypass
+1581|TECH|IT/cyber — Hardening, patching, configuration & change control|Enforce secure SDLC: secure coding, review of application integration for SQL injection, database encryption and patching across the lifecycle
+1582|TECH|IT/cyber — Hardening, patching, configuration & change control|Test web-based security management interfaces against the OWASP Top 10 (injection, XSS, broken authentication, IDOR, CSRF and others)
+1583|TECH|IT/cyber — Hardening, patching, configuration & change control|Verify web management interfaces check authorisation on object references and admin URLs, use anti-CSRF protection, and validate redirects
+1584|TECH|IT/cyber — Hardening, patching, configuration & change control|Verify WAF protects web interfaces against SQL injection and XSS
+1585|TECH|IT/cyber — Hardening, patching, configuration & change control|Test application code for logic errors, race conditions and buffer overflows that bypass checks
+1586|TECH|IT/cyber — Hardening, patching, configuration & change control|Verify access-control OS and database administrative vulnerabilities are patched to prevent user-record modification
+1587|TECH|IT/cyber — Hardening, patching, configuration & change control|Test the access-control system for logical and physical bypass, and test whether unencrypted access-control protocols allow injection of falsified credential commands
+1588|TECH|IT/cyber — Hardening, patching, configuration & change control|Test physical-security devices for DoS and resource exhaustion
+1589|TECH|IT/cyber — Hardening, patching, configuration & change control|Test video feeds for forged pre-recorded injection into the NVR and for in-transit stream modification
+1590|TECH|IT/cyber — Hardening, patching, configuration & change control|Verify door controllers and security systems do not run unsupported operating systems
+1591|TECH|IT/cyber — Hardening, patching, configuration & change control|Verify system architectures are reviewed for misconfigurations
+1592|TECH|IT/cyber — Hardening, patching, configuration & change control|Verify IT staff document and secure firewalls, patching and system hardening to best practice
+1593|TECH|IT/cyber — Hardening, patching, configuration & change control|Verify the startup sequence for IP cameras, switches, NVRs and SANs is documented and followed
+1594|TECH|IT/cyber — Hardening, patching, configuration & change control|Plan emergency shutdown procedures for server rooms (water leak, cooling failure)
+1595|TECH|IT/cyber — Hardening, patching, configuration & change control|Plan for access-control server restart time so monitoring and logging gaps are managed
+1596|TECH|IT/cyber — Hardening, patching, configuration & change control|Automate, test and encrypt backups of access-control databases, video and access archives
+1597|TECH|IT/cyber — Hardening, patching, configuration & change control|Verify communications and operations procedures harden networks, manage backups and control system changes
+1598|TECH|IT/cyber — Hardening, patching, configuration & change control|Verify integrity controls (cryptographic hashes, CRCs, strict access) confirm critical identity, privilege and application files are untampered
+1599|TECH|IT/cyber — Hardening, patching, configuration & change control|Verify CIA of all electronic PHI created, received, maintained or transmitted
+1600|TECH|IT/cyber — Hardening, patching, configuration & change control|Verify the 12 PCI DSS requirements are met (firewall, defaults, protected cardholder data, antivirus, need-to-know, unique IDs, monitoring, testing)
+1601|TECH|IT/cyber — Hardening, patching, configuration & change control|Verify critical security patches, antivirus signatures and system log monitoring are maintained for intrusion detection
+1602|TECH|IT/cyber — Hardening, patching, configuration & change control|Verify network-enabled physical-security hardware and software are protected against direct hacking
+1603|TECH|IT/cyber — Hardening, patching, configuration & change control|Verify PACS maintenance covers panel, communications and database servers
+1604|TECH|IT/cyber — Hardening, patching, configuration & change control|Implement a preventive maintenance programme covering scheduled electromechanical checks, software patches, tuning and calibration
+1605|TECH|IT/cyber — Hardening, patching, configuration & change control|Verify AC&D networks, databases, wiring and configuration software are access-restricted and hardened
+1606|TECH|IT/cyber — Hardening, patching, configuration & change control|Verify security devices are hardened against becoming cyber entry points into the corporate network
+1607|TECH|IT/cyber — Hardening, patching, configuration & change control|Verify two-person rule for configuration changes, key overrides and maintenance on SCIF-grade networks
+1608|TECH|IT/cyber — Hardening, patching, configuration & change control|Verify automated access-control database management, scalability, placement, maintenance and routine inspection
+1609|TECH|IT/cyber — Hardening, patching, configuration & change control|Select replacement platform with 15-20% expansion capacity and HR-database integration
+1610|TECH|IT/cyber — Hardening, patching, configuration & change control|Use the CVE dictionary and NVD to drive systematic vulnerability and patch management
+1611|TECH|IT/cyber — Logs, audit trails, forensics & cyber due diligence|Synchronise clocks (NTP) so physical alarm, video, firewall and access logs correlate for forensic use; verify device time stamps are accurate
+1612|TECH|IT/cyber — Logs, audit trails, forensics & cyber due diligence|Keep immutable access-control audit logs and door transaction records that administrators cannot delete or disable, including system changes
+1613|TECH|IT/cyber — Logs, audit trails, forensics & cyber due diligence|Aggregate and monitor firewall, IDS, host and access logs in real time (SIEM or PSIM) to detect unauthorised access
+1614|TECH|IT/cyber — Logs, audit trails, forensics & cyber due diligence|Monitor IDS sensors for attack signatures and patterns
+1615|TECH|IT/cyber — Logs, audit trails, forensics & cyber due diligence|Record video and log evidence so forensic examiners can correlate physical and logical events
+1616|TECH|IT/cyber — Logs, audit trails, forensics & cyber due diligence|Verify video and log evidence chain of custody is maintained during breach response
+1617|TECH|IT/cyber — Logs, audit trails, forensics & cyber due diligence|Verify physical access log monitoring is performed during a logical intrusion
+1618|TECH|IT/cyber — Logs, audit trails, forensics & cyber due diligence|Track and monitor all access to network resources and cardholder data
+1619|TECH|IT/cyber — Logs, audit trails, forensics & cyber due diligence|Review data storage, identity management and access controls of cloud and third-party backup, warehousing and archival services
+1620|TECH|IT/cyber — Logs, audit trails, forensics & cyber due diligence|Verify company-owned computers and devices are subject to monitoring and review, and staff understand no privacy expectation exists
+1621|TECH|IT/cyber — Logs, audit trails, forensics & cyber due diligence|Verify acquisition, development and upgrade of security systems does not compromise confidentiality, integrity and availability of data streams
+1622|TECH|IT/cyber — Logs, audit trails, forensics & cyber due diligence|Prioritise MFA capability when vetting security vendors
+1623|TECH|IT/cyber — Logs, audit trails, forensics & cyber due diligence|Evaluate cloud and SECaaS providers for access control, video monitoring, guard tours and disaster recovery
+1624|TECH|IT/cyber — Logs, audit trails, forensics & cyber due diligence|Verify vendor's information security and data-protection procedures for screening data
+1625|TECH|IT/cyber — Logs, audit trails, forensics & cyber due diligence|Verify vendor and provider controls for video, VoIP and web-collaboration: transit paths, password policies and security controls
+1626|TECH|IT/cyber — Logs, audit trails, forensics & cyber due diligence|Store electronic case-file copies securely and back them up off-site
+1627|TECH|IT/cyber — Logs, audit trails, forensics & cyber due diligence|Acquire, preserve, retrieve and present electronically stored data using forensically sound methods
+1628|TECH|IT/cyber — Logs, audit trails, forensics & cyber due diligence|Determine computer types, operating systems, network software, server locations and number of machines before examination
+1629|TECH|IT/cyber — Logs, audit trails, forensics & cyber due diligence|Determine whether encryption or password protection is used on computer evidence
+1630|TECH|IT/cyber — Logs, audit trails, forensics & cyber due diligence|Unplug standalone computers rather than shutting down normally; remove laptop battery before disconnecting
+1631|TECH|IT/cyber — Logs, audit trails, forensics & cyber due diligence|Check the area for written passwords and seize attached devices, software and manuals
+1632|TECH|IT/cyber — Logs, audit trails, forensics & cyber due diligence|Collect electronic evidence (email, access requests, logons, file downloads, remote sessions) in misconduct cases
+1633|TECH|IT/cyber — Logs, audit trails, forensics & cyber due diligence|Investigate misuse of computer and IT systems, including inappropriate downloads, unauthorised access, spamming and phishing
+1634|TECH|IT/cyber — Logs, audit trails, forensics & cyber due diligence|Use case management software that holds exhibits, photographs and link analysis, accessible to all investigative staff
+1635|TECH|IT/cyber — Logs, audit trails, forensics & cyber due diligence|Use link-analysis software to chart connections among people, places, communications and events
+1636|TECH|IT/cyber — Logs, audit trails, forensics & cyber due diligence|Collaborate with the CIO and IT staff on pattern analysis, keystroke monitoring and insider-threat identification within legal limits
+1637|TECH|IT/cyber — Logs, audit trails, forensics & cyber due diligence|Assess and secure IT systems that process sensitive investigative information with sound cybersecurity procedures
+1638|TECH|IT/cyber — Logs, audit trails, forensics & cyber due diligence|Review IT policies, electronic record-retention policies and cyber security history of a target
+1639|TECH|IT/cyber — Logs, audit trails, forensics & cyber due diligence|Assess IT infrastructure, data security and cyber preparedness of a target in due diligence
+1640|TECH|IT/cyber — Logs, audit trails, forensics & cyber due diligence|Check for internal investigations, cyber-breach history and data-security weaknesses of a target
+1641|TECH|IT/cyber — Logs, audit trails, forensics & cyber due diligence|Commission threat-intelligence, dark-web, leaked-data, penetration-test and network-vulnerability assessments in cyber due diligence
+1642|TECH|IT/cyber — Logs, audit trails, forensics & cyber due diligence|Build a cyber risk profile with forensic auditors and IT experts
+1643|TECH|IT/cyber — Logs, audit trails, forensics & cyber due diligence|Include cyber experts early and throughout due diligence
+1644|TECH|IT/cyber — Logs, audit trails, forensics & cyber due diligence|Identify sensitive, proprietary, trade-secret and financial information vulnerable in a target's systems
+1645|TECH|IT/cyber — Logs, audit trails, forensics & cyber due diligence|Verify keys are stored in restricted key cabinets and tracked in a database
+1646|TECH|IT/cyber — Logs, audit trails, forensics & cyber due diligence|Verify scheduling and workforce software provides role-based access, time and attendance, overtime control and remote visibility
+1647|TECH|IT/cyber — Logs, audit trails, forensics & cyber due diligence|Verify incident-management software authenticates officers, timestamps entries, assigns sequential event numbers and provides real-time visibility
+1648|TECH|IT/cyber — Security network & server rooms|Segregate security, video and OT networks from corporate networks using VLANs, VPNs and stateful firewalls, and restrict access between zones
+1649|TECH|IT/cyber — Security network & server rooms|Keep access-control controllers, databases and switches off corporate and public-facing networks, with no internet reachability
+1650|TECH|IT/cyber — Security network & server rooms|Place access-control controllers and servers on a dedicated, segmented VLAN behind the firewall, and assess topology exposure
+1651|TECH|IT/cyber — Security network & server rooms|Segregate IP cameras and video servers on a separate subnet, and map the physical-security network architecture to assess video/corporate segregation
+1652|TECH|IT/cyber — Security network & server rooms|Verify network-connected physical-security devices are protected from unauthorised remote access and direct hacking
+1653|TECH|IT/cyber — Security network & server rooms|Verify router and network device authorisation standards govern network access for physical-security devices
+1654|TECH|IT/cyber — Security network & server rooms|Verify server rooms and IDFs have physical access control, CCTV and environmental monitoring, and secure unprotected switches and servers
+1655|TECH|IT/cyber — Security network & server rooms|Limit and monitor physical access to servers, switches, routers and cabling paths, and prevent tampering through unsecured cable paths
+1656|TECH|IT/cyber — Security network & server rooms|Verify the server room houses CPUs, video switching and transmission electronics separate from the console
+1657|TECH|IT/cyber — Security network & server rooms|Verify PACS database and reader configuration matches door and egress modes, including system programming for the configured egress mode (e.g. turnstile free egress)
+1658|TECH|IT/cyber — Security network & server rooms|Verify layer-by-layer OSI controls: WAF, email gateway, TLS, session tokens, port filtering, stateful firewalls, routers, VLANs and 802.1X
+1659|TECH|IT/cyber — Security network & server rooms|Verify switch configurations are hardened and assess MAC spoofing and LAN sniffing risk
+1660|TECH|IT/cyber — Security network & server rooms|Verify routers exchange routing tables securely and WAN paths are protected
+1661|TECH|IT/cyber — Security network & server rooms|Enforce NAC and 802.1X device authentication on Ethernet, wireless and IP camera ports, and assess rogue-device substitution
+1662|TECH|IT/cyber — Security network & server rooms|Verify IPS is tuned so it does not block critical legitimate business services
+1663|TECH|IT/cyber — Security network & server rooms|Evaluate the need for IPS and DLP in high-threat environments to block attacks and data exfiltration
+1664|TECH|IT/cyber — Security network & server rooms|Verify DLP sensors block unauthorised transfer of trade secrets or IP outside the network
+1665|TECH|IT/cyber — Security network & server rooms|Verify the e-mail gateway inspects inbound and outbound mail for spam, phishing and malware
+1666|TECH|IT/cyber — Security network & server rooms|Verify a web gateway or proxy filters outbound web requests and scrubs pages for malware
+1667|TECH|IT/cyber — Security network & server rooms|Enforce WPA3-Enterprise on corporate WLANs, protect wireless from wardriving, and restrict sensitive data over wireless
+1668|TECH|IT/cyber — Security network & server rooms|Configure laptops to disable auto-connection to unsecured wireless access points
+1669|TECH|IT/cyber — Security network & server rooms|Verify internal firewalls isolate the cardholder data zone from the internet
+1670|TECH|IT/cyber — Security network & server rooms|Verify wireless alarm signals use dual-mode transmission and automatic polling
+1671|TECH|IT/cyber — Security network & server rooms|Verify bandwidth utilisation is kept at or below 45% on any port, switch or segment carrying video
+1672|TECH|IT/cyber — Security network & server rooms|Verify integrated systems do not cascade-fail from a single switch or database server
+1673|TECH|IT/cyber — Security network & server rooms|Verify electrical and telecom infrastructure is designed to survive outages and cyber threats
+1674|TECH|IT/cyber — Security network & server rooms|Verify shared IT infrastructure supporting the security system is evaluated for reliability and security
+1675|TECH|IT/cyber — Security network & server rooms|Verify the monitored alarm communication network and visitor/case management databases are integrated
+1676|TECH|IT/cyber — Security network & server rooms|Verify cable lengths and media meet distance and bandwidth limits, using fibre beyond 1,000 ft
+1677|TECH|IT/cyber — Security network & server rooms|Verify UPS and backup generators support critical network and physical-security servers
+1678|TECH|IT/cyber — Security network & server rooms|Verify availability controls: off-site backups, UPS and generators, hardware redundancy and clustered failover
+1679|TECH|IT/cyber — Security network & server rooms|Verify emergency bandwidth and camera-feed access SLAs are codified and bandwidth is pre-planned for threat-event spikes
+1680|TECH|IT/cyber — Security network & server rooms|Track and forecast bandwidth, processing, storage and EDP capacity of security systems as network loads peak
+1681|TECH|IT/cyber — Security network & server rooms|Monitor corporate network loads and scale IT support for remote connections
+1682|TECH|IT/cyber — Security network & server rooms|Verify remote network capacity (VPN bandwidth, remote desktops) and pre-position remote hardware for essential staff
+1683|TECH|IT/cyber — Security network & server rooms|Verify VoIP call servers are fully redundant and QoS is configured
+1684|TECH|IT/cyber — Security network & server rooms|Verify VoIP security policy covers server redundancy, unencrypted voice packets and backup power
+1685|TECH|IT/cyber — Security network & server rooms|Verify converged switches and VoIP routers have battery and generator backup supporting at least 12 hours
+1686|TECH|IT/cyber — Security network & server rooms|Verify electronic multimodal mass notification (mobile, SMS, email) can push alerts and accountability checks simultaneously
+1687|TECH|IT/cyber — Security network & server rooms|Verify smartphone and tablet data transit cannot bypass the physical perimeter
+1688|TECH|IT/cyber — Security network & server rooms|Review SCADA and networked control systems, ensuring internet-exposed control backbones are assessed
+1689|TECH|IT/cyber — Security network & server rooms|Logically and physically segregate outsourced personnel workspaces, with role-based access and monitored network activity logs
+1690|TECH|IT/cyber — Security network & server rooms|Verify security systems run on a dedicated independent network rather than a shared enterprise network
+1691|TECH|IT/cyber — Security network & server rooms|Verify residential electronic systems (IR sensors, smart IP cameras, biometric portals) have automated power backup and secondary network paths
+1692|TECH|Maintenance, lifecycle, procurement & emerging technology|Carry out the preventive maintenance checklist: cabinets, filters, thermal checks, locks, mounting, wiring, grounding, torque and functional tests
+1693|TECH|Maintenance, lifecycle, procurement & emerging technology|Verify door locks, strikes, hinges and alignment plates are inspected and lubricated at each PM visit
+1694|TECH|Maintenance, lifecycle, procurement & emerging technology|Perform periodic point-by-point functional tests of motion, glass-break and door sensors during maintenance
+1695|TECH|Maintenance, lifecycle, procurement & emerging technology|Verify reader and door hardware is inspected for dirt, misreads and malfunction
+1696|TECH|Maintenance, lifecycle, procurement & emerging technology|Maintain continuous chronological maintenance logs for every device on site
+1697|TECH|Maintenance, lifecycle, procurement & emerging technology|Verify CCTV dome, lens and sensor cleaning is performed with approved solutions
+1698|TECH|Maintenance, lifecycle, procurement & emerging technology|Verify camera repairs, cleaning and focus changes are logged
+1699|TECH|Maintenance, lifecycle, procurement & emerging technology|Maintain a spare parts inventory of approximately 5% of system capital cost per year, and a 10-20% on-site spare inventory of critical cameras
+1700|TECH|Maintenance, lifecycle, procurement & emerging technology|Budget recurring maintenance and warranty at about 11% of capital cost in life-cycle cost
+1701|TECH|Maintenance, lifecycle, procurement & emerging technology|Evaluate life-cycle cost (capital plus maintenance) when comparing vendor bids
+1702|TECH|Maintenance, lifecycle, procurement & emerging technology|Assess component failure rates to choose time-and-materials or fixed-price maintenance contract
+1703|TECH|Maintenance, lifecycle, procurement & emerging technology|Use a single qualified system integrator for preventive and remedial maintenance across networked platforms
+1704|TECH|Maintenance, lifecycle, procurement & emerging technology|Verify on-site walk-through matches construction documents, and vet installer device layouts, access controls and sensor locations against drawings before hardware installation
+1705|TECH|Maintenance, lifecycle, procurement & emerging technology|Perform contractor site inspection and document changes or non-functional systems, with written approval before correction
+1706|TECH|Maintenance, lifecycle, procurement & emerging technology|Install and tune systems per manufacturer and electrical/communications standards to facility workflows
+1707|TECH|Maintenance, lifecycle, procurement & emerging technology|Implement a maintenance plan from initial design, prioritising critical-path components (servers, biometric portals)
+1708|TECH|Maintenance, lifecycle, procurement & emerging technology|Vet local maintenance technician availability; budget for spare parts stockpile and on-site certified technicians if unavailable
+1709|TECH|Maintenance, lifecycle, procurement & emerging technology|Follow the six-stage PPS lifecycle: planning/assessment, requirements, design/spec, implementation, acceptance testing, maintenance
+1710|TECH|Maintenance, lifecycle, procurement & emerging technology|Manage security projects within time, cost and scope constraints
+1711|TECH|Maintenance, lifecycle, procurement & emerging technology|Specify independently certified products (e.g. blast-rated glazing, crash-tested bollards) and verify installation matches the tested configuration
+1712|TECH|Maintenance, lifecycle, procurement & emerging technology|Verify electronic systems are robust to environmental extremes and humidity at exterior placements
+1713|TECH|Maintenance, lifecycle, procurement & emerging technology|Verify patrol tour system, bicycle and two-way radios are maintained and supported under the equipment lease
+1714|TECH|Maintenance, lifecycle, procurement & emerging technology|Plan system replacement with IT, HR and Facilities stakeholders, assessing obsolescence, spares and maintenance cost
+1715|TECH|Maintenance, lifecycle, procurement & emerging technology|Evaluate future-proofing (ONVIF, SECaaS, mobile credentials) for a 7-10 year system life
+1716|TECH|Maintenance, lifecycle, procurement & emerging technology|Verify system components are ONVIF or open-standard interoperable
+1717|TECH|Maintenance, lifecycle, procurement & emerging technology|Evaluate emerging technologies (AI analytics, robotics, drones, smart credentials, hybrid devices) before adoption
+1718|TECH|Maintenance, lifecycle, procurement & emerging technology|Assess intrusion detection system cost-competitiveness, upgrades, integration, sensor coverage, maintenance and lifecycle updates
+1719|TECH|Maintenance, lifecycle, procurement & emerging technology|Verify alarm monitoring agreements and hold-harmless clauses are reviewed
+1720|TECH|Maintenance, lifecycle, procurement & emerging technology|Verify intrusion alarm monitoring company certification and access-authorisation protocols
+1721|TECH|Maintenance, lifecycle, procurement & emerging technology|Review failing security technology spend to determine whether continued investment is justified or is an escalation of commitment
+1722|TECH|Maintenance, lifecycle, procurement & emerging technology|Monitor security technology for obsolescence and assess whether lower-cost alternatives would deliver equal or better protection
+1723|TECH|Maintenance, lifecycle, procurement & emerging technology|Assess security vendor lock-in and substitute options for critical electronic security systems before contract renewal
+1724|TECH|Maintenance, lifecycle, procurement & emerging technology|Evaluate robotic augmentation (UAV, UGV, USV) for reconnaissance and patrol, weighing autonomy liability
+1725|TECH|Maintenance, lifecycle, procurement & emerging technology|Verify robots with analytics and sensors are integrated with manned guards and audio prompts for low-level incidents
+1726|TECH|Maintenance, lifecycle, procurement & emerging technology|Review vendor submittals and draft equipment specifications for compatibility and reliability
+1727|TECH|Maintenance, lifecycle, procurement & emerging technology|Recommend and install access control, visitor screening, duress alarms and video monitoring to counter workplace violence
+1728|TECH|Maintenance, lifecycle, procurement & emerging technology|Verify armoured vehicles include secure GPS telemetry and direct-link emergency assistance
+1729|TECH|Maintenance, lifecycle, procurement & emerging technology|Assign robots and drones to repetitive, hazardous perimeter patrols and thermal scans, with humans retained for judgement tasks
+1730|TECH|Maintenance, lifecycle, procurement & emerging technology|Use drones or overhead photography for surveillance and assessment support where lawful
+1731|TECH|PACS hardware, door wiring & access alarms|Verify electronic access control meets objectives: authorised transit, audit logs, contraband, asset protection and alerting
+1732|TECH|PACS hardware, door wiring & access alarms|Verify PACS event alarms (forced door, held open, card rejects) are configured and triaged
+1733|TECH|PACS hardware, door wiring & access alarms|Verify forced-door alarm root causes (user error, malicious, malfunction) are investigated
+1734|TECH|PACS hardware, door wiring & access alarms|Verify held-open alarm delay is set (e.g. 15 min) to focus on significant propped doors
+1735|TECH|PACS hardware, door wiring & access alarms|Verify door position switches, exit devices and alignment are maintained to stop false forced-door alarms
+1736|TECH|PACS hardware, door wiring & access alarms|Verify electrified lockset and exit device wiring, including REX and four-wire transfer hinge
+1737|TECH|PACS hardware, door wiring & access alarms|Verify all access control doors are wired to junction boxes and panels per door elevation (REX, contact, strike, reader)
+1738|TECH|PACS hardware, door wiring & access alarms|Verify PACS features are configured: instant revocation, time zones, holiday schedules, reader groups, anti-passback, alarm management and CCTV call-up
+1739|TECH|PACS hardware, door wiring & access alarms|Verify PACS integrations with visitor, HR, directories (AD/LDAP), contractor billing and biometric templates
+1740|TECH|PACS hardware, door wiring & access alarms|Verify PACS audit logs are retained and reviewed for policy compliance
+1741|TECH|PACS hardware, door wiring & access alarms|Verify PACS interface with elevators, door hardware, fire relays, HVAC and environmental enclosures
+1742|TECH|PACS hardware, door wiring & access alarms|Verify high-rise elevators and stair locks integrate with SOC alarm and camera call-up
+1743|TECH|PACS hardware, door wiring & access alarms|Verify interlocking door (mantrap) logic uses Boolean door-state rules
+1744|TECH|PACS hardware, door wiring & access alarms|Verify automatic access control door unlocking/locking logic is tested end to end
+1745|TECH|PACS hardware, door wiring & access alarms|Verify alarm events from access control can be verified immediately so officers do not learn to ignore them
+1746|TECH|PACS hardware, door wiring & access alarms|Verify silent duress alarms dial police and alert the central station, and let a threatened person call for help discreetly
+1747|TECH|Perimeter & intrusion sensors (PIDS, interior and exterior)|Match IDS elements (sensors, alarms, transmission) to facility type, space and environment; test for false positives and negatives
+1748|TECH|Perimeter & intrusion sensors (PIDS, interior and exterior)|Set PIDS performance envelopes: probability of detection, confidence level, nuisance and false-alarm rates
+1749|TECH|Perimeter & intrusion sensors (PIDS, interior and exterior)|Verify PIDS raises priority alarms for intrusion, process change, power failure, circuit tampering and component failure
+1750|TECH|Perimeter & intrusion sensors (PIDS, interior and exterior)|Verify field equipment operates within specified temperature and humidity envelopes
+1751|TECH|Perimeter & intrusion sensors (PIDS, interior and exterior)|Verify sensors are protected against bypass, path exploitation and spoofing
+1752|TECH|Perimeter & intrusion sensors (PIDS, interior and exterior)|Verify detection occurs before an adversary crosses the critical detection point (remaining delay exceeds response-force time)
+1753|TECH|Perimeter & intrusion sensors (PIDS, interior and exterior)|Verify sensors, card readers and video can detect and assess unauthorised penetration
+1754|TECH|Perimeter & intrusion sensors (PIDS, interior and exterior)|Verify sensor placement and guard patrol routes do not cause system-on-system false alarms (e.g. fence-line patrols triggering perimeter sensors)
+1755|TECH|Perimeter & intrusion sensors (PIDS, interior and exterior)|Verify buried leaky-coax zones are sized and tested for groundwater, metal and frozen-soil effects
+1756|TECH|Perimeter & intrusion sensors (PIDS, interior and exterior)|Verify fence disturbance sensors meet post and fabric rigidity limits, and fence-mounted sensors sit on the inner fence of a double-fence system
+1757|TECH|Perimeter & intrusion sensors (PIDS, interior and exterior)|Verify taut-wire, fibre-optic and capacitance sensor fences are tensioned, supervised and tuned
+1758|TECH|Perimeter & intrusion sensors (PIDS, interior and exterior)|Verify active infrared beams are installed on flat terrain and checked for fog, snow and bird blockage
+1759|TECH|Perimeter & intrusion sensors (PIDS, interior and exterior)|Verify bistatic microwave isolation zone is clear and flat
+1760|TECH|Perimeter & intrusion sensors (PIDS, interior and exterior)|Verify exterior sensor technology is selected for each perimeter: passive/active, covert/visible, LOS/terrain-following, volumetric/line
+1761|TECH|Perimeter & intrusion sensors (PIDS, interior and exterior)|Verify the sensor grade (EN 50131) and masking/range-reduction detection needed for the threat
+1762|TECH|Perimeter & intrusion sensors (PIDS, interior and exterior)|Verify PIDS supervision: EOL resistor inside field device housing and line supervision modes (Class A/B)
+1763|TECH|Perimeter & intrusion sensors (PIDS, interior and exterior)|Verify every sensor has a tamper switch wired to a 24-hour unsupervised zone that stays armed
+1764|TECH|Perimeter & intrusion sensors (PIDS, interior and exterior)|Verify sensors and panels self-test at random and EOL loops are verified
+1765|TECH|Perimeter & intrusion sensors (PIDS, interior and exterior)|Verify interior sensor type matches detection role: trap, spot, channel or volumetric
+1766|TECH|Perimeter & intrusion sensors (PIDS, interior and exterior)|Verify volumetric coverage detects a person moving at 1 ft/s across four 30-inch steps in 3 of 4 tries
+1767|TECH|Perimeter & intrusion sensors (PIDS, interior and exterior)|Verify balanced magnetic switches alarm at 1 in opening and ignore 0.5 in movement
+1768|TECH|Perimeter & intrusion sensors (PIDS, interior and exterior)|Verify high-security switches (UL 634 HSS2) are used for SCIF and high-security installations, with HSS1 replaced at upgrade
+1769|TECH|Perimeter & intrusion sensors (PIDS, interior and exterior)|Verify glass-break sensors cover the windows, use dual-technology AND logic, and are not blinded by curtains or furniture
+1770|TECH|Perimeter & intrusion sensors (PIDS, interior and exterior)|Verify microwave sensors are rigid-mounted, not aimed at fluorescent fixtures, and do not detect movement outside the room
+1771|TECH|Perimeter & intrusion sensors (PIDS, interior and exterior)|Verify PIR sensors suit the thermal background and crosswalk motion, and high ambient temperatures are addressed
+1772|TECH|Perimeter & intrusion sensors (PIDS, interior and exterior)|Verify dual-technology (microwave plus PIR, AND-gate) motion sensors are used to reduce nuisance and false alarms
+1773|TECH|Perimeter & intrusion sensors (PIDS, interior and exterior)|Verify spot sensors (pressure mats, safe capacitance, continuity break-wire grids) protect specific high-value assets
+1774|TECH|Perimeter & intrusion sensors (PIDS, interior and exterior)|Verify magnetic door-position switches and glass-break sensors on secondary exits and windows trigger silent alarms at the central station
+1775|TECH|Perimeter & intrusion sensors (PIDS, interior and exterior)|Assess motion sensors for lighting and machine idling as an alternative to patrol action
+1776|TECH|Power, resilience, fire & building integration|Verify backup power (UPS, generator) for security systems with automatic switchover, confirmed by load test
+1777|TECH|Power, resilience, fire & building integration|Verify power and data buses are isolated and short-circuit protected
+1778|TECH|Power, resilience, fire & building integration|Verify electrical wiring integrity and protection for security circuits
+1779|TECH|Power, resilience, fire & building integration|Verify grounding and shield connections are tested to prevent video noise
+1780|TECH|Power, resilience, fire & building integration|Verify CAN/ULC fire alarm inspection and testing
+1781|TECH|Power, resilience, fire & building integration|Verify high-rise fire alarm, smoke detection, heat detection, sprinkler flow and smoke control are integrated with security
+1782|TECH|Power, resilience, fire & building integration|Verify fire alarm systems are maintained and nuisance alarms are reduced to avoid desensitisation
+1783|TECH|Power, resilience, fire & building integration|Verify door closers and electromagnetic door holders meet ULC-S567, and commissioning meets ULC-S575
+1784|TECH|Power, resilience, fire & building integration|Verify exit signage and path marking meet ULC-S572
+1785|TECH|Power, resilience, fire & building integration|Verify emergency notification (mass communication) is integrated with the alarm system
+1786|TECH|Power, resilience, fire & building integration|Verify audible warning systems are audible given ambient noise and layout; install outdoor sirens or PA for exterior grounds
+1787|TECH|Power, resilience, fire & building integration|Verify visual strobes plus audible alarms where ambient noise exceeds 95 dBA or hearing-impaired occupants are present
+1788|TECH|Power, resilience, fire & building integration|Verify E911 location transmission and public-address messaging are configured for emergency communications
+1789|TECH|Power, resilience, fire & building integration|Verify electronic systems are coordinated with building controls (elevators, lighting, zone lockdown, environmental sensors)
+1790|TECH|Power, resilience, fire & building integration|Verify conduit and cabling are planned for security during building design
+1791|TECH|Power, resilience, fire & building integration|Assess HID lighting restrike and start times as a power-interruption vulnerability; provide backup or two-tube lamps where needed
+1792|TECH|Power, resilience, fire & building integration|Verify architectural, electronic and operational pillars are integrated into a cohesive protective posture
+1793|TECH|Power, resilience, fire & building integration|Verify physical security measures are integrated with technical protective measures as one converged approach
+1794|TECH|Power, resilience, fire & building integration|Design integrated access control, CCTV, intrusion and SOC systems, and integrate barriers, ballistic glass and vestibules in construction
+1795|TECH|Power, resilience, fire & building integration|Audit and test existing cables and signal lines before integration; no disconnection without written customer authorisation
+1796|TECH|Video operations, recording & evidence|Verify video is monitored in real time, digitally recorded and recordings archived
+1797|TECH|Video operations, recording & evidence|Assess CCTV camera layouts, recording systems and digital storage management
+1798|TECH|Video operations, recording & evidence|Verify CCTV in schools runs continuously with archived recordings
+1799|TECH|Video operations, recording & evidence|Verify video analytics (event detection, face and plate search) are assessed and configured
+1800|TECH|Video operations, recording & evidence|Verify camera focus is set at night under operating light, and remote focus calibration is available
+1801|TECH|Video operations, recording & evidence|Verify contingency plans for VSS failure: officers to blind spots or portable temporary cameras
+1802|TECH|Video operations, recording & evidence|Verify video evidence is original, continuous, unaltered and legally admissible, with retention, integrity and chain of custody; commission authenticity examinations where needed
+1803|TECH|Video operations, recording & evidence|Verify surveillance video retention periods are known and video is secured before overwrite
+1804|TECH|Video operations, recording & evidence|Commission audio or video enhancement of recordings
+1805|TECH|Video operations, recording & evidence|Identify and describe the locations of relevant images on original video when submitting for analysis
+1806|TECH|Video operations, recording & evidence|Verify camera recording and video archive integrity are protected by secure data repositories
+1807|TECH|Video operations, recording & evidence|Verify residential CCTV and alarm log custody: named owner for updating, maintaining and auditing logs and video archives
+1808|TECH|Video operations, recording & evidence|Set body-worn camera deployment protocols that define when filming is mandated and who may view footage
+1809|TECH|Cross-filed from other categories|Verify ARC link-failure notification times and dual-link requirements by alarm grade (GOV)
+1810|TECH|Cross-filed from other categories|Verify maintenance visit frequency meets the alarm grade requirement (GOV)
+1811|TECH|Cross-filed from other categories|Reduce SOC noise by tuning detection to avoid false alarms and operator fatigue (METR)
+1812|TECH|Cross-filed from other categories|Measure energy and lamp output decline and plan cleaning and relamping cycles (METR)
+1813|TECH|Cross-filed from other categories|Establish IT and physical security coordination so IT upgrades do not break physical security applications
+1814|TECH|Cross-filed from other categories|Deliver manufacturer-certified operator and technical training at least 30 days before site acceptance testing
+1815|TECH|Cross-filed from other categories|Provide operator manuals, lesson agendas, architectures and admin guides to trainees
+1816|TECH|Cross-filed from other categories|Verify VSS and alarm contingency plans, with officers covering blind spots and portable cameras as backup
+1817|TECH|Cross-filed from other categories|Verify UPS, emergency power and backup generators keep critical systems and physical-security servers running during power failure
+1818|TECH|Cross-filed from other categories|Verify camera feeds and door-controller software fail over to a secure alternate site, with redundant off-site servers able to take over recording and access control
+1819|TECH|Cross-filed from other categories|Verify backup and restore procedures exist for video and access-control data to meet regulatory retention after drive failure
+1820|TECH|Cross-filed from other categories|Verify removed security hardware is reused or disposed of, avoiding duplicated cost during tenant transition
+1821|TECH|Cross-filed from other categories|Verify package and cargo X-ray screening type matches the contraband threat and operator training
+3455|TEST|Acceptance, commissioning & reliability testing|Verify factory acceptance testing (FAT) with mock-up of full system, sensors, cameras, monitors and NVR
+3456|TEST|Acceptance, commissioning & reliability testing|Obtain contractor written certification of calibration before site acceptance testing
+3457|TEST|Acceptance, commissioning & reliability testing|Execute 100% point-by-point site acceptance test (SAT)
+3458|TEST|Acceptance, commissioning & reliability testing|Verify camera sun-aim below horizon, headlight blooming and enclosure tamper alarms in SAT
+3459|TEST|Acceptance, commissioning & reliability testing|Run 24/7 reliability testing in two consecutive 15-day phases with restart on failure
+3460|TEST|Acceptance, commissioning & reliability testing|Enforce a 30-day monitoring trial under live operations before final acceptance
+3461|TEST|Acceptance, commissioning & reliability testing|Perform formal acceptance testing that stresses integrated systems to threat limits with breach simulations
+3462|TEST|Alarm, access & door-hardware functional tests|Test shipping and receiving controls by observing shipments against bills of lading
+3463|TEST|Alarm, access & door-hardware functional tests|Test intrusion alarm response: activate alarm and evaluate monitoring, officer and occupant reaction
+3464|TEST|Alarm, access & door-hardware functional tests|Test server room access by attempting unauthorised entry in working and non-working hours
+3465|TEST|Alarm, access & door-hardware functional tests|Test general facility access by attempting unauthorised entry in working and non-working hours, recording challenges
+3466|TEST|Alarm, access & door-hardware functional tests|Verify alarm and response drills for guard force response (silent duress trigger)
+3467|TEST|Alarm, access & door-hardware functional tests|Run random silent test alarms and measure officer transmission and response times against the SOC log
+3468|TEST|Alarm, access & door-hardware functional tests|Conduct monthly or quarterly operational tests (e.g. trigger alarm by opening a door)
+3469|TEST|Alarm, access & door-hardware functional tests|Conduct post-maintenance operational checks after every repair or preventive maintenance
+3470|TEST|Alarm, access & door-hardware functional tests|Conduct subsystem tests (e.g. alarm call-up triggering video presets)
+3471|TEST|Alarm, access & door-hardware functional tests|Verify automated self-tests of sensors and EOL loops run at random
+3472|TEST|Alarm, access & door-hardware functional tests|Verify high-rise delayed-egress and stair lock release by fire-alarm and power-loss test
+3473|TEST|Alarm, access & door-hardware functional tests|Verify electronic door hardware for failsafe operation on power loss and fire alarm
+3474|TEST|Alarm, access & door-hardware functional tests|Verify contact (door position) and REX function
+3475|TEST|Alarm, access & door-hardware functional tests|Verify delayed-egress release on fire alarm and power loss
+3476|TEST|Alarm, access & door-hardware functional tests|Verify AC&D verified delivery of critical alarms with zero data loss
+3477|TEST|BCM & exercise programme design|Validate response policies, command succession lists and tactical procedures through tabletop, functional and full-scale exercises
+3478|TEST|BCM & exercise programme design|Verify the BCM exercise programme has a top-management-approved schedule at planned intervals and after major change
+3479|TEST|BCM & exercise programme design|Verify each exercise has defined, measurable objectives and does not cause operational disruption or safety hazard
+3480|TEST|BCM & exercise programme design|Conduct post-exercise reviews against objectives and document lessons learned
+3481|TEST|BCM & exercise programme design|Train controllers and evaluators before exercises
+3482|TEST|BCM & exercise programme design|Design worst-case exercise scenarios (e.g., power and communications loss in bad weather)
+3483|TEST|BCM & exercise programme design|Test individual plan components (communication loops, EOC activation) in focused exercises
+3484|TEST|BCM & exercise programme design|Verify exercise simulations strictly reflect the written EOP with no undocumented procedures
+3485|TEST|BCM & exercise programme design|Verify a protocol exists to halt an exercise immediately if a real-world emergency occurs
+3486|TEST|BCM & exercise programme design|Involve alternate CMT decision-makers and practise alternate exits and routes in exercises
+3487|TEST|BCM & exercise programme design|Verify findings from exercises and actual incidents are integrated back into the BCP
+3488|TEST|Camera, video & lighting performance tests|Test exterior lighting levels on a grid with a light meter at commissioning and annually
+3489|TEST|Camera, video & lighting performance tests|Test camera far-field resolution using test targets (1 ft circle, square, triangle; black and white contrast)
+3490|TEST|Camera, video & lighting performance tests|Verify cameras classify a crawling person at the far edge of the zone (6 HTVL per ft)
+3491|TEST|Camera, video & lighting performance tests|Test alarm reporting speed (under 1 second), camera switching latency and hard-drive write speed
+3492|TEST|Camera, video & lighting performance tests|Measure illuminance against recommended levels per area (perimeter, walkways, entrances, parking, loading docks, gatehouse, control room, bank lobby/teller/ATM)
+3493|TEST|Compliance, policy & security audits|Conduct random audits to verify compliance with the IAP policy
+3494|TEST|Compliance, policy & security audits|Conduct random security audits of employee adherence to trade-secret policies
+3495|TEST|Compliance, policy & security audits|Conduct regular privacy programme audits to confirm privacy policies are implemented
+3496|TEST|Compliance, policy & security audits|Verify IAP and ISS controls are regularly audited for trade-secret, privacy and compliance adherence
+3497|TEST|Compliance, policy & security audits|Audit whether the organisation's operating policy and actual work practices match, where routine auditing is impossible
+3498|TEST|Compliance, policy & security audits|Verify vendor QA and performance-feedback mechanisms
+3499|TEST|Compliance, policy & security audits|Conduct compliance and inventory audits at internal manufacturing sites and external distributor networks
+3500|TEST|Compliance, policy & security audits|Conduct on-site physical and logical security audits of outsourcing provider facilities before contract signing and periodically
+3501|TEST|Compliance, policy & security audits|Conduct independent comprehensive audits of technical controls and management processes at least annually
+3502|TEST|Compliance, policy & security audits|Engage independent third-party security auditors to assess and certify security programmes biennially for the consent-order period
+3503|TEST|Compliance, policy & security audits|Conduct regular internal audits and independent third-party ISMS assessments
+3504|TEST|Compliance, policy & security audits|Verify ISMS controls are audited for operating effectiveness and results fed back to management
+3505|TEST|Compliance, policy & security audits|Implement continuous monitoring and quarterly testing of IT controls for SOX compliance
+3506|TEST|Compliance, policy & security audits|Conduct periodic compliance audits: expense account reviews, surprise inventory counts, internal and physical security reviews
+3507|TEST|Compliance, policy & security audits|Conduct post-incident audit of all responses and vulnerabilities
+3508|TEST|Compliance, policy & security audits|Conduct annual WVPI programme audit of physical and electronic safeguards
+3509|TEST|Compliance, policy & security audits|Conduct quarterly or annual process debriefings to audit case handling and programme efficacy
+3510|TEST|Compliance, policy & security audits|Conduct unannounced joint and independent site inspections of contract operations on day and night shifts
+3511|TEST|Cyber & ISS testing|Conduct periodic testing of physical security systems for network compromise
+3512|TEST|Cyber & ISS testing|Verify a target's cyber resilience by penetration testing and network vulnerability assessment
+3513|TEST|Cyber & ISS testing|Conduct ISS risk and vulnerability assessment by vulnerability scanning, penetration testing and configuration reviews
+3514|TEST|Cyber & ISS testing|Conduct management ISS assessment through structured interviews, baseline document review and formal compliance audits
+3515|TEST|Cyber & ISS testing|Conduct ISS risk and vulnerability assessment against PCI DSS, ISO 27001 and HIPAA/HITECH requirements as applicable
+3516|TEST|Emergency drills & live response exercises|Verify evacuation drills are realistic (blocked exits, practice to alternates) and continue until full accountability headcount is complete
+3517|TEST|Emergency drills & live response exercises|Verify bomb threat and HAZMAT drills practise the actual extended standoff distances defined in plans
+3518|TEST|Emergency drills & live response exercises|Test mass notification systems periodically when the facility is occupied to confirm employees recognise signals
+3519|TEST|Emergency drills & live response exercises|Conduct unannounced drills, subject to safety controls, to evaluate readiness
+3520|TEST|Emergency drills & live response exercises|Control and monitor simulated use of force by armed personnel or role-players under non-hazardous conditions
+3521|TEST|Emergency drills & live response exercises|Notify local emergency services of drill date, time and scope even if they do not participate
+3522|TEST|Emergency drills & live response exercises|Run simulated phishing exercises and physical egress drills
+3523|TEST|Emergency drills & live response exercises|Run safe, realistic scenario drills during shifts to test individual and team response
+3524|TEST|Emergency drills & live response exercises|Conduct after-action reviews of real and drilled responses and adjust training to correct deficiencies
+3525|TEST|Emergency drills & live response exercises|Conduct joint active-threat drills with police, fire and EMS
+3526|TEST|Emergency drills & live response exercises|Conduct lobby lock-down drills with receptionists and guards
+3527|TEST|Emergency drills & live response exercises|Conduct annual evacuation and shelter-in-place drills for residents and household staff
+3528|TEST|Emergency drills & live response exercises|Conduct table-top active-shooter exercises with the TMT and security
+3529|TEST|Emergency drills & live response exercises|Test emergency speed-dial to local police for operability
+3530|TEST|Hardware, barrier & structural rating verification|Test stud walls and metal-deck roofs for hand-tool attack resistance
+3531|TEST|Hardware, barrier & structural rating verification|Test concrete wall penetration delay
+3532|TEST|Hardware, barrier & structural rating verification|Verify door, lock and frame assemblies against prying, cutting and thermal tests
+3533|TEST|Hardware, barrier & structural rating verification|Verify vehicle barrier crash ratings (DoS K4/K8/K12, ASTM F2656 M/H, P-ratings, BSI PAS 68)
+3534|TEST|Hardware, barrier & structural rating verification|Verify safe and container ratings through UL 687/1037 burglary and UL 72 fire testing
+3535|TEST|Hardware, barrier & structural rating verification|Verify window and glazing performance under dynamic overpressure (GSA test method)
+3536|TEST|Hardware, barrier & structural rating verification|Verify fence fabric and post rigidity limits by pull tests
+3537|TEST|Hardware, barrier & structural rating verification|Verify fire-alarm and smoke alarm inspection and testing per CAN/ULC S536/S552
+3538|TEST|Investigation & business-record verification|Verify the reliability of informant information through consistency and contradiction tests
+3539|TEST|Investigation & business-record verification|Run frequent verification tests on business records (accuracy, timeliness, completeness), as in financial auditing
+3540|TEST|Sensor, perimeter & detection performance tests|Test performance of perimeter and sensors (probability of detection) with calibrated instruments
+3541|TEST|Sensor, perimeter & detection performance tests|Test sensors against bypass, path exploitation and spoofing
+3542|TEST|Sensor, perimeter & detection performance tests|Walk-test all sensors at walking, running and crawling speeds across the full zone
+3543|TEST|Sensor, perimeter & detection performance tests|Test microwave sensors with a standard aluminium sphere and IR optics attenuation
+3544|TEST|Sensor, perimeter & detection performance tests|Verify detection sensitivity is balanced against false positives and is supported by verification
+3545|TEST|Sensor, perimeter & detection performance tests|Test survey coverage of physical security measures against deter, detect, delay, deny and respond functions
+3546|TEST|Sensor, perimeter & detection performance tests|Test whether layered defence is effective, requiring adversary to defeat each layer in sequence
+3547|TEST|Sensor, perimeter & detection performance tests|Verify design-level performance (balanced delay and detection across all entry paths) by design review
+3548|TEST|Sensor, perimeter & detection performance tests|Test whether security controls can be easily replicated or bypassed by adversaries, eroding any protection advantage
+3549|TEST|Survey, programme & system-effectiveness verification|Coordinate all survey tests with building owner, manager and outside agencies
+3550|TEST|Survey, programme & system-effectiveness verification|Commission annual independent evaluation audits of vulnerability analysis and system effectiveness
+3551|TEST|Survey, programme & system-effectiveness verification|Verify security surveys and vulnerability assessments are repeated periodically
+3552|TEST|Survey, programme & system-effectiveness verification|Verify security measures are tested against the design objectives under the Check phase of PDCA
+3553|TEST|Survey, programme & system-effectiveness verification|Select survey methodology: outside-inward adversary, inside-outward defender, functional discipline, or SWOT
+3554|TEST|Survey, programme & system-effectiveness verification|Evaluate real-world effectiveness of existing security controls through risk monitoring

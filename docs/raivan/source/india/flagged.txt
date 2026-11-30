@@ -1,0 +1,296 @@
+3|GOV|Confidentiality, NDAs & information-protection agreements|Review NDA clauses against sample templates: definition, exclusions, permitted purpose, rights-to-disclose warranty, IP and no-licence, no purchase obligation, liability, governing law|NDA clause template review
+20|GOV|Contracts, consultants & third-party engagement|Verify the contractor's labour relations and union agreements do not bind the client|Contractor union agreements not binding
+32|GOV|Contracts, consultants & third-party engagement|Verify personal-vehicle insurance of at least $250K/$500K bodily injury and $50K property damage before company use|Personal-vehicle insurance minimums for consultants
+34|GOV|Contracts, consultants & third-party engagement|Verify consultant travel complies with coach-class, lodging ($250/night), meal ($75/day), mileage and 50-mile local rules|Consultant travel caps and classes
+36|GOV|Contracts, consultants & third-party engagement|Verify consultant reimbursement requires actual cost with itemised receipts, and receipts above $10|Itemised receipts for consultant reimbursement
+50|GOV|Contracts, consultants & third-party engagement|Ensure contract investigators' licensing, training and weapons qualification meet legal requirements, and that licensing, evidence, release and testimony clauses flow down to subcontractors|Investigator licensing and flow-down clauses
+52|GOV|Contracts, consultants & third-party engagement|Verify licensing, insurance and required permits of any outside investigation agency|Outside investigation agency licensing checks
+60|GOV|Corporate ethics, conduct & regulatory compliance|Comply with SOX and Federal Sentencing Guidelines for a non-retaliatory internal reporting system|SOX non-retaliatory reporting system
+65|GOV|Corporate ethics, conduct & regulatory compliance|Verify compliance with FCPA and USA Patriot Act obligations, and that security policies comply with bribery rules across jurisdictions|FCPA and Patriot Act obligations
+76|GOV|Data privacy, breach notification & information-law compliance|Determine the exact legal and regulatory privacy requirements for employee, partner, vendor and customer data, including federal, state, EU and international guidance|Privacy law mapping for data
+79|GOV|Data privacy, breach notification & information-law compliance|Verify card-reissuance and breach cost recovery exposure for PCI DSS non-compliance in applicable states|PCI card-reissuance cost exposure
+80|GOV|Data privacy, breach notification & information-law compliance|Verify the organisation tracks and complies with PCI DSS when storing, processing or transmitting cardholder data|PCI DSS cardholder-data compliance
+88|GOV|Data privacy, breach notification & information-law compliance|Verify GLBA nonpublic personal information handling meets privacy-notice, opt-out and opt-out-mechanism requirements|GLBA nonpublic data opt-out rules
+89|GOV|Data privacy, breach notification & information-law compliance|Verify GLBA privacy notices are issued at relationship inception and at least annually|GLBA privacy notice timing
+90|GOV|Data privacy, breach notification & information-law compliance|Verify GLBA Safeguards Rule elements: executive oversight, risk-driven measures, written policies, awareness training, third-party vetting, contract control|GLBA Safeguards Rule elements
+91|GOV|Data privacy, breach notification & information-law compliance|Verify HIPAA covered entities and business associates maintain an ISMS with administrative, technical and physical safeguards|HIPAA covered entity safeguards
+96|GOV|Data privacy, breach notification & information-law compliance|Map security controls to applicable federal rules: FTC Safeguards Rule, HIPAA, GLBA, SOX 404, California SB 1386|Mapping controls to federal rules
+122|GOV|Employment screening, testing & personnel law|Comply with FCRA: disclose consumer-report use and obtain separate written authorisation before using an outside screening service|FCRA consent before screening service
+123|GOV|Employment screening, testing & personnel law|Give FCRA pre-adverse action notice with report and rights summary, allow time to dispute, then send adverse decision letter|FCRA pre-adverse action sequence
+124|GOV|Employment screening, testing & personnel law|Obtain legal counsel review and endorsement of the screening programme, including FCRA compliance, before use|Counsel review of screening programme
+125|GOV|Employment screening, testing & personnel law|Comply with privacy laws (PIPEDA, GDPR, FCRA, FOIA) in background checks, including where data resides|Screening privacy and data residency
+129|GOV|Employment screening, testing & personnel law|Obtain legal counsel review of criminal-history question wording and Ban-the-Box timing where applicable|Criminal-history question wording review
+131|GOV|Employment screening, testing & personnel law|Obtain signed written consent to background checks covering criminal, credit, drug, DMV, SSN, reference and fitness checks, per law and customer contracts|Signed consent for background checks
+132|GOV|Employment screening, testing & personnel law|Confirm screening scope matches legal requirements for security-guard licensure|Screening scope for guard licensure
+136|GOV|Employment screening, testing & personnel law|Verify drug testing complies with federal mandates, state marijuana laws, safety-sensitive position rules, jurisdictional limits, collective agreements and the drug-free policy|Drug testing against legal limits
+137|GOV|Employment screening, testing & personnel law|Verify no pre-employment polygraph is used where the Employee Polygraph Protection Act prohibits it|Polygraph limits under EPPA
+146|GOV|Intellectual property & trade-secret protection|Consult qualified local counsel on recording requirements for licensing agreements so IPR is not compromised|Local counsel on licence recording
+158|GOV|Intellectual property & trade-secret protection|Verify copyright licences are not granted until commercial and legal consequences are understood|Copyright licences after legal review
+159|GOV|Intellectual property & trade-secret protection|Verify copyrights and licences revert to the organisation on termination and are not assigned without counsel review|Copyright reversion and assignment review
+170|GOV|Investigations: legal conduct & evidence|Prepare for subpoenas, discovery requests (duces tecum, interrogatories) and sworn depositions for investigation records|Subpoena and deposition readiness
+178|GOV|Investigations: legal conduct & evidence|Check whether data-breach or self-reporting rules require disclosure during or after an undercover operation|Breach disclosure after undercover operations
+179|GOV|Investigations: legal conduct & evidence|Do not investigate lawful or protected activity, including union activity, through undercover methods; never use existing union employees as undercover operatives|No undercover on union activity
+180|GOV|Investigations: legal conduct & evidence|Restrict undercover use where a cheaper form of fact-finding would give the same result|Undercover only as last resort
+181|GOV|Investigations: legal conduct & evidence|Assess undercover risks: exposure, labour dispute, invasion of privacy, entrapment, constructive dismissal and resource intensity|Undercover operation risk assessment
+183|GOV|Investigations: legal conduct & evidence|Consult legal counsel before covert recording of an interview; do not assume a covert recording will stay unknown|Counsel before covert interview recording
+184|GOV|Investigations: legal conduct & evidence|Consult legal counsel on searches (including locker searches) and Fourth Amendment compliance|Counsel on searches, Fourth Amendment
+186|GOV|Investigations: legal conduct & evidence|Know the interview legal requirements of the jurisdiction, including the right to union representation (Weingarten)|Interview rules and Weingarten rights
+191|GOV|Investigations: legal conduct & evidence|Apply union-environment confidentiality rules for interviewed employees, with the four recognised exceptions|Union confidentiality exceptions in interviews
+200|GOV|Legal & regulatory obligations|Verify the IAP policy requires compliance with all applicable local, state, federal and international laws, and is risk-based|Risk-based IAP legal compliance
+205|GOV|Legal & regulatory obligations|Verify system architectures and access boundaries comply with SOX, HIPAA/HITECH and PCI DSS|SOX, HIPAA, PCI architecture boundaries
+206|GOV|Legal & regulatory obligations|Verify SOX 404 internal controls over financial reporting are assessed and certified annually|Annual SOX 404 control certification
+207|GOV|Legal & regulatory obligations|Establish a SOX disclosure committee to review IT controls and document configurations, privileges and network paths|SOX disclosure committee IT review
+209|GOV|Legal & regulatory obligations|Assess whether the organisation falls under GLBA as a financial institution|GLBA financial institution status
+214|GOV|Legal & regulatory obligations|Verify officer selection and licensing complies with jurisdictional rules (US state licensing, CAN/CGSB-133.1-2017, EU, China, India, Nigeria)|Officer licensing by jurisdiction
+215|GOV|Legal & regulatory obligations|Verify officers' licences are current while on duty|Current officer licences on duty
+218|GOV|Legal & regulatory obligations|Map the awareness programme to regulatory and insurer mandates (DEA, DOT, NRC; NISPOM briefings; Bank Protection Act; collective agreements; insurance covenants)|Awareness programme mapped to mandates
+220|GOV|Legal & regulatory obligations|Verify Drug-Free Workplace Act 1988 certification for federal contracts of $25,000 or more|Drug-Free Workplace Act certification
+222|GOV|Legal & regulatory obligations|Verify compliance with private investigator licensing and conduct-of-investigation laws|Private investigator licensing compliance
+223|GOV|Legal & regulatory obligations|Verify licensing of individual investigators and the firm before hiring or assigning them to other jurisdictions|Investigator licensing for out-of-state work
+225|GOV|Legal & regulatory obligations|Identify relevant regulators with enforcement authority over the matter (SEC, FTC, EPA, OSHA, OFAC, FEC, state and local bodies)|Relevant enforcement regulators identified
+233|GOV|Liability, duty of care & insurance|Assess liability of autonomous robots (injury, OSHA, manufacturer vs guard agency) before deployment|Autonomous robot liability before deployment
+238|GOV|Liability, duty of care & insurance|Verify contractor workers' compensation with employer's liability of $1M per occurrence|Contractor workers' compensation minimums
+242|GOV|Liability, duty of care & insurance|Verify the insurance carrier is notified of any weapon deployment|Carrier notice of weapon deployment
+243|GOV|Liability, duty of care & insurance|Verify firearms and use-of-force policies are co-prescribed by client and contractor|Co-prescribed firearms and force policies
+244|GOV|Liability, duty of care & insurance|Verify insurer-required security standards (UL, ISO) are met, as they determine liability-insurance availability and cost|Insurer-required UL and ISO standards
+245|GOV|Liability, duty of care & insurance|Verify insurer-mandated UL hardware and NFPA fire-suppression standards are met where casualty cover is conditional|Insurer UL and NFPA mandates
+250|GOV|Mergers, acquisitions & international expansion|Verify security is engaged in M&A and international-expansion due diligence (physical, cyber, personnel, geopolitical risk) and consulted before enterprise strategy changes are approved|Security in M&A due diligence
+254|GOV|Mergers, acquisitions & international expansion|Verify the target complies with applicable regulatory and licensing requirements during due diligence|Target regulatory compliance diligence
+258|GOV|Standards, codes & certification compliance|Benchmark design against recognised frameworks (UFC 4, FEMA 426/427/430/453, ASCE 59-11) where not legally mandated|Design benchmarks: UFC, FEMA, ASCE
+259|GOV|Standards, codes & certification compliance|Verify alarm installation complies with UL standards (UL 681, 611, 827, 1076, 2050 etc.) and municipal codes|Alarm installation UL compliance
+260|GOV|Standards, codes & certification compliance|Distinguish UL-listed components from a UL-certificated system; verify ASC licence, certificate, annual inspection and defect rectification|UL-listed versus UL-certificated systems
+261|GOV|Standards, codes & certification compliance|Verify SCIF and classified areas meet NISPOM/ICD-705 with UL 2050 certification and UL 2080 detection|SCIF NISPOM and ICD-705
+262|GOV|Standards, codes & certification compliance|Verify fire and alarm wiring complies with NFPA 72, NFPA 731 and NFPA 70 Articles 725/800|NFPA fire and alarm wiring
+265|GOV|Standards, codes & certification compliance|Verify GSA federal facility security standards are applied by security level across perimeter, entry, interior and tenant categories|GSA standards by security level
+268|GOV|Standards, codes & certification compliance|Verify compliance with life-safety codes (NFPA 101, IBC) for all security hardware and egress features|Life-safety code hardware compliance
+269|GOV|Standards, codes & certification compliance|Verify locks, alarms, access control and fire walls are tested against independent standards (e.g. UL) for rated performance|Independent testing of locks, alarms
+272|GOV|Standards, codes & certification compliance|Identify applicable statutory, voluntary and mixed security standards (ISO, UL, NFPA, IES, ISO 22301, OSHA, ISO 27001), distinguish binding from voluntary, and audit compliance|Binding versus voluntary standards audit
+275|GOV|Standards, codes & certification compliance|Verify the workplace-violence programme aligns with federal, state and local law and recognised WVPI guidelines (prevention, intervention, response, aftermath)|Workplace-violence programme legal alignment
+276|GOV|Standards, codes & certification compliance|Verify the employer meets the OSHA General Duty obligation to protect employees from recognised hazards, including workplace violence|OSHA general duty for violence
+278|GOV|Standards, codes & certification compliance|Have qualified personnel determine whether scene material is hazardous waste; use licensed contractors for removal|Hazardous waste determination at scenes
+280|GOV|Standards, codes & certification compliance|Comply with the OSHA respiratory protection standard and confined-space permit rules at scenes|OSHA respiratory and confined-space rules
+287|RISK|Asset identification & valuation|Identify and map critical trade secrets and proprietary information and assign each a business value|Trade-secret business value mapping
+291|RISK|Crime, personal-protection & workplace-violence threats|Conduct executive protection risk and vulnerability assessments covering principal lifestyle, public exposure, transit routes and family|Executive protection vulnerability assessment
+329|RISK|Cyber & network exposure of physical systems|Evaluate IP-based video surveillance risks: feed interception, looping footage, transport encryption and mutual authentication|IP video interception and authentication
+334|RISK|Cyber & network exposure of physical systems|Assess Wiegand reader-to-controller wiring for plaintext interception and replay|Plaintext Wiegand interception and replay
+358|RISK|Investigation, transaction & due-diligence threats|Assess the investigation's threat landscape for undercover operations, including adversary capability, motivation and likely collection methods|Undercover threat landscape assessment
+372|RISK|Natural hazards & location|Assess location setting, transport routes and climatic hazards (tornado, flood, earthquake, wildfire) for the facility|Location and climate hazard assessment
+390|RISK|Residual risk, treatment & insurance|Maintain a comprehensive insurance portfolio mapped to risk: CGL, workers' comp, auto, property, excess/umbrella, fidelity/crime, EPLI, business interruption, D&O, cyber|Insurance portfolio mapped to risk
+400|RISK|Risk calculation, assessment method & governance|Perform risk identification, analysis, evaluation and reporting per ANSI/RIMS RA.1-2015, including SWOT inputs|RIMS RA.1 risk assessment
+472|RISK|Cross-filed from other categories|Select a recognised risk assessment methodology (OCTAVE, ENISA, NIST CSF, COBIT 5, ISO 31000, ANSI/RIMS RA.1) for the design (GOV)|Risk methodology selection for design
+478|RISK|Cross-filed from other categories|Assess organisational situational red flags: profit squeeze, aged inventory, rapid expansion, cash-flow problems, unrealistic quotas, turnover in finance roles|Organisational pressure red flags
+488|PERS|Application form & candidate data|Collect driver's licence, SSN, date of birth and residence details for verification|Licence, SSN and residence verification
+494|PERS|Application form & candidate data|Check résumé claims, references, criminal records, licences and credentials at final selection|Final-stage résumé and credential checks
+500|PERS|Criminal, licence & background checks|Check state regulatory and licensing board records for licence status, complaints, judgments and training of individuals|State licence status and complaints
+512|PERS|Criminal, licence & background checks|Use criminal-history information only for licensure eligibility where that is the stated purpose|Criminal history for licensure only
+514|PERS|Criminal, licence & background checks|Verify SSN against the area where it was claimed to be issued (US)|SSN verified against issue area
+534|PERS|Employment, education & credential verification|Verify licences and professional certifications with the issuing body and confirm they are current and not expired|Professional licence and certification checks
+535|PERS|Employment, education & credential verification|Verify training, licences and alcohol or drug history for high-liability roles such as pilots, doctors and childcare workers|High-liability role training and history
+536|PERS|Honesty, aptitude & medical testing (pre-hire)|Use honesty testing or polygraph in background screening where lawful|Lawful honesty and polygraph testing
+541|PERS|Honesty, aptitude & medical testing (pre-hire)|Apply final-selection tests (drug or alcohol, psychological, aptitude, medical, polygraph, job-related) within legal limits|Final-selection tests within legal limits
+542|PERS|Honesty, aptitude & medical testing (pre-hire)|Consider drug or alcohol screening, psychological and integrity testing, aptitude, medical, polygraph and job-specific tests, subject to legal review|Legal review of test battery
+564|PERS|Misconduct, discipline & termination|Apply zero tolerance for serious misconduct: weapon negligence, excessive force, unjustified post abandonment, on-duty crime, reporting under the influence|Zero tolerance for serious misconduct
+565|PERS|Misconduct, discipline & termination|Maintain a written progressive disciplinary policy to support just-cause terminations where unions or collective agreements apply|Progressive discipline for just-cause terminations
+566|PERS|Misconduct, discipline & termination|Apply the 37 disciplinary grounds, including sleeping on post, falsification, unauthorised phone use, gratuities, post-order violations, weapons, data theft and post abandonment|37 disciplinary grounds catalogue
+621|PERS|Substance abuse: policy, testing & support|Continue marijuana testing for safety-sensitive positions such as drivers and pilots, and be transparent on expectations in legal-marijuana jurisdictions|Marijuana testing in safety-sensitive roles
+632|PERS|Substance abuse: policy, testing & support|Apply zero tolerance for detectable controlled substances in safety-sensitive roles, including security officers, regardless of state law|Zero tolerance for safety-sensitive roles
+641|PERS|Substance abuse: policy, testing & support|Apply ADA obligations: reasonable accommodation for employees in supervised rehabilitation; discipline current illegal drug users|ADA accommodation in rehabilitation
+655|PERS|Substance abuse: policy, testing & support|Verify state workers' compensation premium incentives for a certified drug-free programme, and presumption rules for positive or refused post-accident tests|Workers' compensation drug-free incentives
+658|PERS|Substance abuse: policy, testing & support|Outsource specimen collection, transport and analysis to licensed third parties; never collect specimens in-house|Licensed third parties for specimens
+664|PERS|Substance abuse: policy, testing & support|Track absenteeism, workers' compensation and health-claim patterns linked to substance abuse|Substance-linked absenteeism and claims
+665|PERS|Substance abuse: policy, testing & support|Verify workers' compensation claims for signs of feigned on-the-job injury|Feigned injury in compensation claims
+681|PERS|Third-party vetting, NDAs & separations|Conduct formal exit interviews re-verifying departing employees' lifelong NDA obligations|Exit interviews reaffirming NDA duties
+707|PERS|Workplace violence & threat management|Handle employees with mental-health concerns with legal counsel and HR under ADA and FMLA; keep medical files segregated; use fitness-for-duty evaluations|Mental-health concerns under ADA, FMLA
+709|PERS|Workplace violence & threat management|Verify the WVPI policy defines prohibited conduct, bans weapons on premises and in vehicles to the extent law allows, mandates immediate reporting; weapons are not carried regardless of concealed-carry permits except by authorised security|WVPI weapons ban, mandatory reporting
+735|PERS|Cross-filed from other categories|Assess job-classification risk: access to money or sensitive data, public contact, keys, credentials, firearms, dangerous materials, driving|Job-classification risk, access and firearms
+746|PERS|Cross-filed from other categories|Provide secure concealed parking and escorts to vehicles or transit for the victim|Concealed parking and victim escorts
+752|PERS|Cross-filed from other categories|Require protective eyewear rated for light sources (ANSI-marked goggles; correct laser optical density) during UV or laser use|Eyewear rated for light sources
+754|PERS|Cross-filed from other categories|Require ANSI Z89.1 protective helmets at scenes with possible structural damage|ANSI helmets at structural damage
+769|PERS|Cross-filed from other categories|Require protective footwear meeting ASTM F2412 and F2413 where there are foot or electrical hazards, and use shoe covers where needed|Protective footwear to ASTM standards
+785|INFO|Classification & marking|Default information to Unrestricted unless it meets Internal Use criteria or falls under HIPAA, GLBA or GDPR/CCPA|Unrestricted default; regulated data exceptions
+798|INFO|Classification & marking|Confirm information assets are categorised (PII, proprietary, trade secrets, IP, financial, regulated) and protected per category|Information asset categories and protection
+843|INFO|Handling, storage, transport & travel|Verify voice and cellular communications are encrypted against interception|Encrypted voice and cellular communications
+846|INFO|Handling, storage, transport & travel|Verify encryption protects sensitive data (SSNs, card numbers, passwords) on mobile devices and in transit|Encrypted sensitive mobile device data
+849|INFO|Handling, storage, transport & travel|Verify sensitive documents and media in transit are protected in locked containers, seals, escorts, RFID tags and transport logs|Locked containers and transport logs
+856|INFO|Handling, storage, transport & travel|Verify classified-data handling complies with NISPOM and classified documents are not stored outside authorised facilities without a facility clearance|NISPOM classified-data handling compliance
+887|INFO|IT, cyber & electronic-media safeguards|Verify notebook computers and handheld devices are protected in transit; restrict wireless use outside facilities|Notebook and handheld transit protection
+918|INFO|Investigation information & case files|Withhold sensitive information from complainants, since complaints may lead to undercover operations|Withholding information from complainants
+932|INFO|OPSEC, publications & meetings|Verify slide decks are encrypted in transit and removed from non-company presentation computers|Encrypted slide decks in transit
+938|INFO|OPSEC, publications & meetings|Prohibit discussion of trade secrets or M&A on platforms whose encryption cannot be verified|Unverified platforms banned for secrets
+952|INFO|Privacy & personal data|Audit all PII/PHI held for employees, customers and partners and map which regulations apply (GDPR, CCPA, HIPAA)|PII and PHI regulatory audit
+992|INFO|R&D, trade secrets, IP & counterfeiting|Verify written NDA-backed controls protect trade secrets from disclosure before any transfer|NDA-backed controls before trade-secret transfer
+993|INFO|R&D, trade secrets, IP & counterfeiting|Document identification, valuation and competitive role of each trade secret; maintain a centralised trade-secret registry|Central trade-secret registry and valuation
+998|INFO|R&D, trade secrets, IP & counterfeiting|Assess nation-state and supply-chain backdoor threats to trade secrets|Nation-state and supply-chain backdoors
+1001|INFO|R&D, trade secrets, IP & counterfeiting|Verify protection of intellectual property, trade secrets and proprietary data labelling|IP and proprietary data labelling
+1017|INFO|Third parties, partners & NDAs|Verify licensing, JV and alliance controls prevent loss of proprietary know-how and assess partners' risk of copying security capabilities|Licensing and alliance know-how protection
+1032|INFO|Cross-filed from other categories|Verify licensed software is installed on all company systems (GOV, IT)|Licensed software on all systems
+1083|EXEC|Travel security|Verify travellers treat hotel rooms, cafes and transit as eavesdropping-prone and do not discuss sensitive matters there|No sensitive talk in public
+1084|EXEC|Travel security|Verify travellers use privacy filters and cable locks when working in transit|Privacy filters and cable locks
+1115|SITE|Fencing & perimeter barriers|Verify fence bracing: diagonals for fabric over 6 ft, centre rail for fabric over 12 ft, brace angle limit|Fence bracing and centre rail
+1132|SITE|Landscaping & vegetation|Assess perimeter and landscaping: natural barriers, berms, shrubs, boulders, neighbouring transit fences and vehicle barriers|Natural perimeter barriers assessment
+1135|SITE|Landscaping & vegetation|Trim trees and vegetation that could fall onto power lines or buildings before a hurricane|Trim trees before hurricanes
+1138|SITE|Lighting design & levels|Verify lighting uniformity ratios and standards (IES and other lighting standards)|Lighting uniformity ratio standards
+1160|SITE|Parking & vehicle access|Verify parking lighting meets IES levels: 5-6 fc in stairs, elevators, ramps; 5 fc walkways; 3 fc open lots|Parking lighting levels
+1192|SITE|School & ATM special sites|Verify school walls do not create hiding places and perimeter walls are at least 7 ft with barbed top guard|School walls: height, barbed top
+1199|SITE|Signage & markers|Verify signage letter sizes and glare-free lighting so it reads from 50 ft|Signage readable from 50 ft
+1208|SITE|Vehicle barriers & blast standoff|Verify fixed bollard spacing, foundation, height and ADA access|Bollard spacing and foundation
+1218|SITE|Vehicle barriers & blast standoff|Verify bombing standoff distance (e.g. 100 ft setback) and eliminate lines of vehicular approach perpendicular to the building|Bombing standoff, approach lines
+1262|BLDG|Openings, shafts, HVAC & services|Verify industrial shell openings above 96 sq in and below 18 ft are reinforced|Industrial shell openings reinforcement
+1268|BLDG|Seismic, storm & structural retrofit|Commission an engineering inspection of roof panels and flashing before a hurricane|Roof inspection before hurricanes
+1269|BLDG|Seismic, storm & structural retrofit|Anchor tall bookcases, file cabinets and racks to wall studs before a hurricane, and relocate fragile assets to interior rooms|Anchor tall furniture before hurricanes
+1270|BLDG|Seismic, storm & structural retrofit|Verify seismic sway bracing on sprinkler and suppression lines per NFPA 13|Seismic sway bracing, NFPA 13
+1275|BLDG|Vaults, safes & sensitive rooms|Verify burglary safe rating (UL 687 RSC, TL-15/30, TRTL-30, TXTL-60, B/C-rate, GSA class) matches threat|Burglary safe rating versus threat
+1278|BLDG|Vaults, safes & sensitive rooms|Verify fire-resistive vault wall thickness meets NFPA 232/220 4-hour or 6-hour rating|Fire-resistive vault wall rating
+1293|BLDG|Walls, floors, roofs & structural resistance|Verify progressive collapse risk for buildings of three or more storeys per ASCE/SEI 59-11 and redundant load paths|Progressive collapse risk review
+1295|BLDG|Windows, glazing & storm protection|Install storm shutters or anchor plywood over windows and glass doors before a hurricane|Storm shutters before hurricanes
+1358|ACC|Deliveries, mail, logistics & supply-chain control|Verify security of exported goods across transit, tariff and transhipment points|Exported goods across transit points
+1363|ACC|Entry screening & contraband control|Verify contraband interdiction at entry points for weapons, explosives and other contraband|Contraband interdiction at entry points
+1364|ACC|Entry screening & contraband control|Verify officers report persons attempting to bring contraband, weapons or unauthorised substances onto premises|Officers report contraband attempts
+1365|ACC|Entry screening & contraband control|Verify school main entrances are few and obvious, with weapon detection integrated where used|School entrances, weapon detection
+1408|ACC|Vehicle & pedestrian entry points|Verify parking entries and exits capture licence plates and use roll-down gates after hours|Plate capture, roll-down gates
+1428|ACC|Zoning & entry-point access rules|Verify officers deny entry to unauthorised persons, weapons, explosives, recording devices and unauthorised communication equipment|Officers deny unauthorised entry
+1447|TECH|Alarm monitoring, transmission & control room (SOC)|Verify microwave links are FCC-licensed and laser or fibre path interruption triggers an alarm|Microwave licensing and path interruption
+1476|TECH|CCTV design & camera specification|Verify camera resolution at the target plane meets the required level (general, monitor, detect, observe, recognise, subject ID, licence plate, facial)|Camera resolution at target plane
+1494|TECH|CCTV design & camera specification|Verify colour cameras and licence-plate capture at parking entries and exits|Plate capture at parking entries
+1516|TECH|Digital evidence, device handling & TSCM|Extract data from mobile devices and examine interception-of-communication devices for operating characteristics and modifications|Extract mobile device data
+1532|TECH|IT/cyber — Authentication, credentials & encryption|Test multi-factor and one-time-passcode authentication against real-time credential interception and counterfeit-page attacks|Test MFA against interception
+1536|TECH|IT/cyber — Authentication, credentials & encryption|Encrypt data in transit (TLS 1.3, AES-256) and at rest for security systems, video streams, admin credentials, public portals and electronic transactions|TLS 1.3 and AES-256 encryption
+1589|TECH|IT/cyber — Hardening, patching, configuration & change control|Test video feeds for forged pre-recorded injection into the NVR and for in-transit stream modification|Video injection, stream tampering tests
+1600|TECH|IT/cyber — Hardening, patching, configuration & change control|Verify the 12 PCI DSS requirements are met (firewall, defaults, protected cardholder data, antivirus, need-to-know, unique IDs, monitoring, testing)|PCI DSS 12 requirements check
+1609|TECH|IT/cyber — Hardening, patching, configuration & change control|Select replacement platform with 15-20% expansion capacity and HR-database integration|Replacement platform expansion capacity
+1625|TECH|IT/cyber — Logs, audit trails, forensics & cyber due diligence|Verify vendor and provider controls for video, VoIP and web-collaboration: transit paths, password policies and security controls|Vendor video and VoIP controls
+1664|TECH|IT/cyber — Security network & server rooms|Verify DLP sensors block unauthorised transfer of trade secrets or IP outside the network|DLP blocks IP exfiltration
+1676|TECH|IT/cyber — Security network & server rooms|Verify cable lengths and media meet distance and bandwidth limits, using fibre beyond 1,000 ft|Cable distance and fibre limits
+1687|TECH|IT/cyber — Security network & server rooms|Verify smartphone and tablet data transit cannot bypass the physical perimeter|Smartphone data cannot bypass perimeter
+1731|TECH|PACS hardware, door wiring & access alarms|Verify electronic access control meets objectives: authorised transit, audit logs, contraband, asset protection and alerting|Access control meets objectives
+1766|TECH|Perimeter & intrusion sensors (PIDS, interior and exterior)|Verify volumetric coverage detects a person moving at 1 ft/s across four 30-inch steps in 3 of 4 tries|Volumetric walk-test detection rate
+1768|TECH|Perimeter & intrusion sensors (PIDS, interior and exterior)|Verify high-security switches (UL 634 HSS2) are used for SCIF and high-security installations, with HSS1 replaced at upgrade|High-security switches for SCIF
+1820|TECH|Cross-filed from other categories|Verify removed security hardware is reused or disposed of, avoiding duplicated cost during tenant transition|Reuse or dispose removed hardware
+1823|CRIS|Active threat & bomb threat|Respond to Level 3 active danger or assault: evacuate, call 911 and internal ERT, cooperate with police, apply Run/Hide/Fight|Level 3 active-danger response steps
+1828|CRIS|Active threat & bomb threat|Verify FIGHT as last resort: maximum aggression, improvised weapons, swarming, noise, and securing any disarmed weapon|FIGHT as last resort
+1829|CRIS|Active threat & bomb threat|Verify dispatcher-ready information is captured when calling 911 from a barricaded room|Dispatcher-ready 911 information from barricade
+1839|CRIS|Active threat & bomb threat|Verify active-shooter and hostile-event response follows NFPA 3000|Active-shooter response per NFPA 3000
+1848|CRIS|Active threat & bomb threat|Establish outdoor bomb-threat assembly points at least 300-500 ft outside the blast and fragmentation radius, distinct from fire assembly|Bomb-threat assembly points outside radius
+1853|CRIS|Active threat & bomb threat|High-credibility bomb threat response: full evacuation, call 911 and bomb disposal, external Command Post at standoff, shut HVAC, activate BCP|High-credibility full evacuation response
+1881|CRIS|Civil unrest & cyber-physical attack|Analyse legal differences between general civil unrest, wildcat strikes and formal union protests|Legal differences in unrest types
+1884|CRIS|Civil unrest & cyber-physical attack|Account for child care and transit bottlenecks affecting staff during unrest|Staff child care and transit
+1892|CRIS|Civil unrest & cyber-physical attack|Enable rapid welfare status reporting for all personnel on-site and in transit during unrest|Welfare status reporting during unrest
+1893|CRIS|Civil unrest & cyber-physical attack|Issue real-time security bulletins on road closures, transit delays and curfews|Real-time security bulletins
+1955|CRIS|Continuity plans, recovery & vital records|Consult corporate counsel to prepare for regulatory reviews, OSHA audits and civil litigation|Counsel for regulatory reviews
+1979|CRIS|Crisis communications, media & people support|Coordinate the family and victim support plan with public safety, Red Cross and federal emergency management|Family support plan with agencies
+1985|CRIS|Crisis communications, media & people support|Make structured family notifications and file regulatory reports, including OSHA|Family notifications and OSHA reports
+1998|CRIS|Crisis communications, media & people support|Prepare for extended absenteeism and manage workers' compensation, disability and EAP cases|Extended absenteeism and compensation cases
+2039|CRIS|Emergency operations, ICS & liaison|Verify an ICS-aligned incident structure with Incident Commander, PIO, Safety Officer, Liaison Officer, and Operations, Planning, Logistics and Finance roles|ICS-aligned incident structure roles
+2041|CRIS|Emergency operations, ICS & liaison|Verify the internal incident structure aligns with national frameworks such as NIMS, Gold/Silver/Bronze, ICS Canada and Australian state plans|Alignment with NIMS and Gold/Silver/Bronze
+2095|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Trim trees and foliage that could fall onto power lines or buildings before a hurricane|Trim trees before hurricanes
+2098|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Prevent pipe freezing: drain idle pumps, keep building heat above 40°F and maintain slow flow at vulnerable faucets|Prevent pipe freezing in winter
+2099|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Position space heaters, snow blowers and backup generators in accessible locations during winter storms|Position heaters and generators
+2173|CRIS|Resources, stockpiles & logistics|Assess each external logistics source for quantity, delivery time, 24/7 support, transit time, emergency rates, contacts and review frequency|Assess logistics sources for delivery
+2181|CRIS|Resources, stockpiles & logistics|Maintain a BCM resource directory of hardware, licences, vendors and specialised tools|BCM resource directory maintained
+2276|GRD|Observation, access & screening duties|Verify access-control duties: credential checks, guest logs, package screening and intercepting unauthorised persons|Credential checks and guest logs
+2304|GRD|Patrols & inspections|Verify daily checks of physical protection systems: fire alarms, locks, lighting foot-candles, CCTV fields of view|Daily physical protection system checks
+2326|GRD|Selection, screening & fitness|Verify guard screening, licensing, initial training and recurring emergency exercises meet jurisdictional requirements|Jurisdictional guard licensing and training
+2330|GRD|Selection, screening & fitness|Verify each officer passes criminal, licence and drug screens and is interviewed and approved by the security manager before deployment|Manager interview and final approval
+2332|GRD|Selection, screening & fitness|Verify officers meet physical standards for patrol and evacuation: height-weight, corrected vision, colour, hearing, stamina, 50 lb lift|Physical standards for patrol
+2334|GRD|Selection, screening & fitness|Conduct a standardised physical demands inventory for each post for ADA-compliant screening|Physical demands inventory per post
+2386|GRD|Training & certification|Train officers in civil torts, unlawful detention, force liability, criminal procedure and OSHA, HIPAA and environmental compliance|Civil torts and compliance training
+2394|GRD|Training & certification|Train protective personnel in jurisdictional licensing, civil liability, use-of-force policy and code of ethics|Protective staff licensing and liability
+2396|GRD|Training & certification|Enforce standardised EP training curricula, licence currency and routine compliance audits|Standardised EP curricula and audits
+2399|GRD|Training & certification|Run training needs assessment from legal mandates, standards, insurer guidance, incident data and job task analysis; cover licensing, weapons qualification and audit gaps|Training needs assessment sources
+2428|GRD|Training & certification|Design continuous lifelong training rather than sporadic events|Continuous lifelong training, not events
+2438|GRD|Training & certification|Engage external specialist providers for handcuffs, pepper spray and verbal de-escalation where internal capacity is thin|External specialists for restraint tools
+2442|GRD|Uniform, equipment & conduct|Verify uniform, badges, patches and vehicle lights are pre-approved by the licensing authority and clearly identify "Security"|Uniforms pre-approved by licensing authority
+2452|GRD|Uniform, equipment & conduct|Verify officers report personal criminal convictions to the employer as licensing law requires|Report personal criminal convictions
+2453|GRD|Use of force, weapons & less-lethal|Justify armed deployment: threat assessment, clear life-safety danger without the weapon, reasonable expectation of deadly force, documented|Documented justification for armed deployment
+2455|GRD|Use of force, weapons & less-lethal|Verify armed officers pass psychological evaluation, drug screening and periodic firearm re-qualification|Armed officers' screening and requalification
+2456|GRD|Use of force, weapons & less-lethal|Verify approved firearms and ammunition are standardised and maintained by a certified gunsmith|Standard firearms, certified gunsmith
+2457|GRD|Use of force, weapons & less-lethal|Verify firearms training, qualification, maintenance and accountability records are complete and retained|Firearms training and accountability records
+2458|GRD|Use of force, weapons & less-lethal|Verify weapons are stored unloaded, separated from ammunition, and locked in approved containers|Weapons stored unloaded, separated
+2459|GRD|Use of force, weapons & less-lethal|Verify officers do not carry unauthorised weapons on company or client property|No unauthorised weapons on property
+2465|GRD|Use of force, weapons & less-lethal|Verify non-lethal tools (OC spray, batons, CEW, handcuffs) are issued only with required training and certification, including Tasers, batons and pepper spray|Non-lethal tools need certification
+2467|GRD|Use of force, weapons & less-lethal|Verify use-of-force continuum is applied (presence, verbal, control holds, chemical, intermediate weapons, deadly force), scaling down as threat reduces|Force continuum scaled down
+2485|TRN|Community & public-agency partnerships|Use free public training programmes (Nationwide SAR, DHS, FEMA Independent Study) for staff|Free public training programmes
+2501|TRN|Emergency, evacuation & active-threat response training|Train staff in FIGHT as a last resort: maximum aggression, improvised weapons, swarming, noise|Fight as last resort
+2502|TRN|Emergency, evacuation & active-threat response training|Train staff to secure a disarmed attacker's weapon and not point it at arriving police|Securing a disarmed attacker's weapon
+2529|TRN|Information, cyber & travel security awareness|Train console operators to recognise and refuse credential-phishing and pretext-based technician calls|Console operators refuse phishing calls
+2579|TRN|Substance-abuse & wellbeing training|Train HR staff in ADA compliance, disciplinary protocols and substance-abuse screening|HR on ADA and screening
+2586|TRN|Training programme delivery & tracking|Verify the healthcare workforce is trained and audited for HIPAA compliance|Healthcare HIPAA training audits
+2598|TRN|Cross-filed from other categories|Verify protective personnel are trained in PSO, defensive driving, firearms and medical care|Protective personnel training scope
+2661|INV|Due diligence on transactions, counterparties & corporate records|Verify the validity of contracts, agreements, security plans, licences, registrations, insurance and management practices|Contract, licence and insurance validity
+2709|INV|Due diligence on transactions, counterparties & corporate records|Review unions, union contracts, employee relations history and pension and retiree benefit funding|Union contracts and pension funding
+2711|INV|Due diligence on transactions, counterparties & corporate records|Review property descriptions, acquisitions, spin-offs and expansion plans|Property and expansion plans
+2716|INV|Due diligence on transactions, counterparties & corporate records|Review property, liability, workers' compensation and specialised insurance policies|Insurance policy coverage review
+2725|INV|Due diligence on transactions, counterparties & corporate records|Search SEC filings (10-K, 10-Q) for public companies, licensed broker-dealers and investment funds|SEC filings and broker-dealer searches
+2738|INV|Forensic examination requests & laboratory submission|Commission forensic psychology support and forensic polygraph where lawful|Forensic psychology and polygraph support
+2750|INV|Forensic examination requests & laboratory submission|Use a trained evidence technician for hazardous-material labelling, packaging and shipping under DOT and IATA rules|Trained technicians for hazardous shipments
+2751|INV|Forensic examination requests & laboratory submission|Pack live ammunition separately from firearms, label it ORM-D, and declare package count and gross weight|Live ammunition packing and labelling
+2818|INV|Forensic examination requests & laboratory submission|Use PPE and follow the FBI latent print processing guide when developing prints at scenes|PPE for scene print development
+2828|INV|Forensic examination requests & laboratory submission|Compare persons, firearms, vehicles and clothing in images with known items|Comparing images with known items
+2836|INV|Forensic examination requests & laboratory submission|Protect firearms evidence: confirm unloaded, keep objects out of barrels, protect rifling marks, and pick up cartridges by the open end|Protecting firearm evidence
+2837|INV|Forensic examination requests & laboratory submission|Tag firearm parts with calibre, make, model and serial number, and label containers with date, time, owner, location, collector, case and evidence number|Tagging firearm parts and containers
+2840|INV|Forensic examination requests & laboratory submission|Estimate muzzle-to-garment distance by test-firing the questioned firearm and ammunition|Muzzle-to-garment distance by test-fire
+2917|INV|Information compromise & cyber-incident investigations|Monitor for red-flag categories: consumer reporting alerts, suspicious documents, suspicious identifying information, unusual account activity, notices from victims or law enforcement|Red-flag monitoring for identity misuse
+2921|INV|Information compromise & cyber-incident investigations|Maintain liaison with local, federal and international law enforcement on information compromises|Law enforcement liaison on compromises
+2984|INV|Investigation method, analysis & open-source intelligence|Consult HR, personnel evaluations, awards, disciplinary files, payroll, travel, security files and licensing records as intelligence sources|HR and personnel records
+2989|INV|Investigation method, analysis & open-source intelligence|Use licensed commercial and subscription databases for baseline subject information within legal limits|Subscription databases for baseline checks
+3001|INV|Investigation method, analysis & open-source intelligence|Determine the subject's criminal history through state, county, municipal and federal court searches|Criminal history from court searches
+3004|INV|Investigation method, analysis & open-source intelligence|Search state licensing boards for licence status and disciplinary actions|State licensing board checks
+3009|INV|Investigation method, analysis & open-source intelligence|Search state and county criminal records and federal dockets (PACER) for the subject|Criminal records and PACER dockets
+3017|INV|Investigation method, analysis & open-source intelligence|Use instrumentation such as computer forensics, video surveillance and polygraph where lawful|Forensics, surveillance and polygraph tools
+3029|INV|Reporting, testimony & legal use of findings|Prepare for a sworn deposition on how the investigation was conducted|Prepare for sworn deposition
+3055|INV|Reporting, testimony & legal use of findings|Prepare special reports documenting out-of-routine actions, such as undercover surveillance, that stand on their own|Special reports on out-of-routine actions
+3060|INV|Reporting, testimony & legal use of findings|Write undercover operative narratives in the first person so the activity is understood|Undercover narratives in first person
+3080|INV|Scene processing & evidence collection|Conduct a preliminary scene survey: walkthrough, preliminary photographs, search perimeter, transient evidence and resource needs|Conduct preliminary scene survey
+3081|INV|Scene processing & evidence collection|Identify transient evidence, search for it first and protect it, leaving the least transient evidence for last|Protect transient evidence first
+3142|INV|Surveillance, undercover & covert operations|Use undercover investigation only as an exception, when no other option is available and the return justifies the cost|Undercover only as last exception
+3143|INV|Surveillance, undercover & covert operations|Plan undercover operations as a structured, fully documented plan with time, patience and resources budgeted|Plan undercover with budgeted resources
+3144|INV|Surveillance, undercover & covert operations|Assess undercover-specific risks to the operative: entrapment, personal safety, immunity and privacy|Weigh operative risks, entrapment, privacy
+3145|INV|Surveillance, undercover & covert operations|Consider undercover where reliable misconduct information exists but details are insufficient to identify those involved|Undercover for vague misconduct tips
+3146|INV|Surveillance, undercover & covert operations|Consider undercover where losses in a sector cannot be pinpointed to a method, person or conspiracy|Undercover for unexplained sector losses
+3147|INV|Surveillance, undercover & covert operations|Consider undercover where alcohol, drug use or dealing is strongly suspected|Undercover for suspected drug activity
+3148|INV|Surveillance, undercover & covert operations|Consider undercover where actual work practices must be compared with policy and routine auditing is impossible|Compare practice with policy undercover
+3149|INV|Surveillance, undercover & covert operations|Consider undercover only after all other reasonable options have been ruled out|Undercover after ruling out alternatives
+3151|INV|Surveillance, undercover & covert operations|Define undercover purpose and objectives in advance|Define undercover purpose and objectives
+3152|INV|Surveillance, undercover & covert operations|Select a qualified investigator from a reputable, licensed and insured agency|Select licensed, insured investigation agency
+3155|INV|Surveillance, undercover & covert operations|Set contingencies for exposure or compromise of an undercover operation|Set undercover exposure contingencies
+3156|INV|Surveillance, undercover & covert operations|Restrict knowledge of an undercover operation to those with an absolute need to know|Limit undercover knowledge to need-to-know
+3163|INV|Surveillance, undercover & covert operations|Plan the overt transition to interviews, discipline or law enforcement referral|Plan overt transition to discipline
+3164|INV|Surveillance, undercover & covert operations|Assess the financial and reputational return of the undercover operation before deciding|Weigh undercover return before deciding
+3166|INV|Surveillance, undercover & covert operations|Define undercover objectives: nature, scope and perpetrators; policy enforcement; least disruptive collection; best return on investment; training tools|Set undercover objectives, including ROI
+3167|INV|Surveillance, undercover & covert operations|Evaluate agencies on licensing, training curriculum, operative training files, pre-employment screening and drug testing, experience, references, litigation history, sample reports and police references|Evaluate agencies on credentials, history
+3171|INV|Surveillance, undercover & covert operations|Confirm the duration, all costs and the communication method for an undercover job with the agency|Confirm agency job duration, costs
+3172|INV|Surveillance, undercover & covert operations|Budget undercover operations by weekly rate including cover pay and supervision, with transparent billing|Budget undercover by weekly rate
+3174|INV|Surveillance, undercover & covert operations|Randomly drug-test undercover operatives and require no illegal drug use|Random drug testing of operatives
+3175|INV|Surveillance, undercover & covert operations|Treat an internal undercover operative as any other employee, without special treatment|Treat internal operative as employee
+3206|INV|Surveillance, undercover & covert operations|Prohibit weapons in investigations and keep operatives out of unlawful or unsafe acts|Prohibit weapons in investigations
+3207|INV|Surveillance, undercover & covert operations|Consider visible loss-prevention agents as an alternative to undercover for reducing shrink|Visible loss-prevention agents as alternative
+3213|INV|Surveillance, undercover & covert operations|Investigate abuse and mistreatment of the elderly, childcare abuse and negligence, and hospital theft, diversion and sabotage using undercover where appropriate|Undercover for elder, childcare abuse
+3214|INV|Surveillance, undercover & covert operations|Use undercover operatives to monitor and protect trade secrets and people in technology companies|Undercover to protect trade secrets
+3217|INV|Surveillance, undercover & covert operations|Investigate cybercrime, social media abuse, bullying, child predation and workplace harassment with undercover methods where justified|Undercover for cybercrime, online abuse
+3218|INV|Surveillance, undercover & covert operations|Do not use undercover to collect personal or confidential information or intrude on reasonable privacy expectations|Avoid collecting private undercover information
+3220|INV|Surveillance, undercover & covert operations|Conduct undercover collection in the least disruptive way to operations|Make undercover collection least disruptive
+3338|INV|Witness & victim interviews|Ascertain whether witnesses discussed the incident with each other before separation|Ascertain prior witness discussions
+3363|INV|Cross-filed from other categories|Transition theft/fraud prevention from reactive to proactive, formalised, continuous programme|Make theft prevention proactive, continuous
+3364|INV|Cross-filed from other categories|Use undercover operations where necessary to test compliance|Undercover to test compliance
+3366|INV|Cross-filed from other categories|Choose between a cold hire and a controlled hire for placing an undercover operative|Cold versus controlled undercover hire
+3444|INV|Cross-filed from other categories|Develop better employee training tools from undercover findings|Build training from undercover findings
+3489|TEST|Camera, video & lighting performance tests|Test camera far-field resolution using test targets (1 ft circle, square, triangle; black and white contrast)|Far-field camera resolution test targets
+3505|TEST|Compliance, policy & security audits|Implement continuous monitoring and quarterly testing of IT controls for SOX compliance|Quarterly SOX IT control testing
+3515|TEST|Cyber & ISS testing|Conduct ISS risk and vulnerability assessment against PCI DSS, ISO 27001 and HIPAA/HITECH requirements as applicable|PCI DSS, ISO 27001 assessments
+3520|TEST|Emergency drills & live response exercises|Control and monitor simulated use of force by armed personnel or role-players under non-hazardous conditions|Simulated use-of-force drills
+3533|TEST|Hardware, barrier & structural rating verification|Verify vehicle barrier crash ratings (DoS K4/K8/K12, ASTM F2656 M/H, P-ratings, BSI PAS 68)|Vehicle barrier crash rating verification
+3534|TEST|Hardware, barrier & structural rating verification|Verify safe and container ratings through UL 687/1037 burglary and UL 72 fire testing|Safe and container burglary ratings
+3535|TEST|Hardware, barrier & structural rating verification|Verify window and glazing performance under dynamic overpressure (GSA test method)|Glazing overpressure test verification
+3689|METR|Strategy & objective tracking|Evaluate international expansion resources against VRIO (valuable, rare, costly to imitate) before committing|VRIO test for expansion
+3820|MGMT|ESRM governance, risk ownership and escalation|Identify physical operating-environment factors affecting security (site type, traffic, non-employee access, ICS, critical processes, stored products)|Physical operating-environment risk factors
+3865|MGMT|Information security governance, ISMS and convergence|Establish a comprehensive proactive plan for safeguarding trade secrets and intellectual property|Trade secret safeguarding plan
+3898|MGMT|Investigation unit structure, charter and caseload control|Plan unit expansion or contraction as the business changes, recognise that capability expands and contracts, and consider outsourcing during retrenchment|Unit expansion, contraction and outsourcing
+3922|MGMT|Procurement, contracts, vendors and consultants|Verify vendor procurement avoids vendor bias and includes ongoing costs (staffing, licences, maintenance)|Vendor bias and ongoing costs
+3968|MGMT|Procurement, contracts, vendors and consultants|Verify vendor licensing in every geographic area the investigation may reach|Vendor licensing in all areas
+3978|MGMT|Procurement, contracts, vendors and consultants|Ensure contract terms pass through to subcontractors on evidence handling, information protection, public release, licensing, testimony and liability|Subcontractor pass-through contract terms
+3979|MGMT|Procurement, contracts, vendors and consultants|Verify contract investigators' licensing, training and weapons qualification during source selection|Contract investigator licensing and weapons
+3987|MGMT|Procurement, contracts, vendors and consultants|Verify consultant KSAs against project domain and licence status where registration is required|Consultant KSAs and licence status
+3988|MGMT|Procurement, contracts, vendors and consultants|Verify consultant education, certifications and business licences, and audit references with a structured questionnaire|Consultant credentials and audit references
+4080|MGMT|Security strategy, structure and programme planning|Verify security leadership maintains a strategy-level view of how security supports competitive goals and new client expansion|Strategy view of competitive goals
+4103|MGMT|Security strategy, structure and programme planning|Set executive-protection manager duties: use-of-force and firearms policy input, training, event and residence security, TSCM sweeps, advance work, vendor management|Executive-protection manager duties
+4133|MGMT|Stakeholders, communication and liaison|Build introductory and follow-up relationships with internal contacts (executive office, GC, procurement, HR, facilities, PR, finance, operations, IT, safety, union leaders)|Internal executive and functional contacts

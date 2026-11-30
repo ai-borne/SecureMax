@@ -1,0 +1,407 @@
+1822|Active-assailant flowchart documented and trained
+1823|Level 3 active-danger response steps
+1824|Monitor IT networks during attack
+1825|Vehicle ramming response measures
+1826|RUN response evacuation steps
+1827|HIDE response lockdown steps
+1828|FIGHT as last resort
+1829|Dispatcher-ready 911 information from barricade
+1830|Conduct on police arrival
+1831|Active-threat roles and decision authority
+1832|Threat neutralised before recovery begins
+1833|Preserve crime scene evidence
+1834|Immediate-phase life safety steps
+1835|Short-term scene and reunification steps
+1836|Pre-designate Threat Management Team
+1837|Physical-violence response plan coverage
+1838|Coordinate with crisis mental-health teams
+1839|Active-shooter response per NFPA 3000
+1840|Terrorism response secure perimeters standoff
+1841|Blast and CBR HVAC isolation
+1842|Post-incident guards and access audit
+1843|Pre-positioned threat response kit
+1844|Treat every bomb threat seriously
+1845|Five-step bomb threat system
+1846|Switchboard staff bomb-call checklist
+1847|Mailroom suspicious package training
+1848|Bomb-threat assembly points outside radius
+1849|Threat Evaluation Team composition
+1850|Credibility matrix drives evacuation choice
+1851|Low-credibility bomb threat response
+1852|Medium-credibility bomb threat response
+1853|High-credibility full evacuation response
+1854|Systematic bomb-threat search sequence
+1855|Suspicious object no-touch protocol
+1856|Pre-planned bomb standoff perimeters
+1857|Restock tape and test comms
+1858|Disruption likelihood and consequence estimate
+1859|Estimate MTPD for each function
+1860|Derive RTO and RPO
+1861|Resources to resume within RTO
+1862|Documented BIA methodology, executive-confirmed scope
+1863|Collect BIA data via interviews
+1864|Map interdependencies from BIA data
+1865|Present BIA recommendations to executives
+1866|Translate BIA metrics into strategies
+1867|Standard BIA questionnaire for units
+1868|Manual workarounds and DR sites
+1869|Backlog clearance per downtime day
+1870|Mandatory reporting obligations and owners
+1871|Maximum tolerable outage before harm
+1872|Financial disruption threshold per function
+1873|Quantify impacts over time
+1874|Legal requirements per critical process
+1875|BCP objectives derived from BIA
+1876|BCP responses prioritised by impact
+1877|Document planning assumptions and interdependencies
+1878|Assess civil unrest for strategy
+1879|Prioritise people, property, reputation
+1880|Early contact with protest captains
+1881|Legal differences in unrest types
+1882|Transparent workforce updates during unrest
+1883|Work-from-home on event days
+1884|Staff child care and transit
+1885|Direct police and fire channels
+1886|Decision authority for evacuation, PIO
+1887|Unrest tabletop drills, decision trees
+1888|High-visibility or low-profile posture
+1889|Test PA and mass notification
+1890|Secure assets in vaults
+1891|Remove projectile-prone exterior items
+1892|Welfare status reporting during unrest
+1893|Real-time security bulletins
+1894|Centralise external comms through CMT
+1895|Alternate evacuation routes from crowds
+1896|Board up windows before protests
+1897|Isolate upper floors on breach
+1898|Intelligence-led OSINT unrest posture
+1899|Civil-unrest plan coverage
+1900|Post-unrest damage sweep before re-entry
+1901|Biohazard and debris clean-up teams
+1902|Restock kits and barrier materials
+1903|Cyber-physical crisis plan coverage
+1904|CISO and physical security partnership
+1905|Classify IP and OT assets
+1906|Pre-arranged mutual aid, forensic firms
+1907|Convene CIRT and CMT
+1908|Isolate infected systems selectively
+1909|Manual control for compromised systems
+1910|Cyber comms without alerting attackers
+1911|Scan restored systems for backdoors
+1912|Breach notification within legal windows
+1913|Root-cause analysis with forensic experts
+1914|Harden defences after cyber incident
+1915|Backup plans for CSIRT elements
+1916|BCP readiness, response, recovery phases
+1917|Information asset protection within BCP
+1918|Pre, active and post checklists
+1919|Alternate locations or transport resources
+1920|Specific first-hours disruption steps
+1921|Flexible response to unanticipated threats
+1922|Predefined, actionable BCP responses
+1923|Scenario-specific BCP hazard annexes
+1924|Restoration levels and recovery strategies
+1925|Off-site backups and recovery sites
+1926|Redundancy against disasters, hardware failure
+1927|ISS recovery capability
+1928|Recovery after information loss
+1929|Redundant contact lists at alternates
+1930|Emergency backups before flooding
+1931|Vital records backed up off-site
+1932|Legal records in fire-rated vaults
+1933|Encrypted financial backups, read-only
+1934|Dual-custody cloud asset records
+1935|RBAC-encrypted HR records
+1936|Engineering records with HQ copies
+1937|Seal non-digitised records off-site
+1938|Continuity planning key questions
+1939|Portable equipment in deployment containers
+1940|Relocate high-value assets from hazards
+1941|Pre-arranged alternate facilities
+1942|Redundant telecoms for alternate sites
+1943|Reroute lines, satellite phones
+1944|Relocation site briefing, press space
+1945|Redundant networks at relocation site
+1946|Life support at relocation site
+1947|Generators and fuel at relocation
+1948|Access control at relocation site
+1949|Displaced-staff logistics with IT DR
+1950|Salvage priority list for equipment
+1951|Restoration and payroll team plans
+1952|Structured damage and impact assessment
+1953|Phased re-occupancy after certification
+1954|Photo and video scene documentation
+1955|Counsel for regulatory reviews
+1956|Declare temporary site closure
+1957|Honest, transparent crisis communications
+1958|Tailored messages per stakeholder group
+1959|Crisis comms team within CMT
+1960|Crisis comms team role staffing
+1961|Scenario-specific audience and message docs
+1962|CCP activation matches CMT triggers
+1963|Annual media training for spokespeople
+1964|Draft recovery communications during response
+1965|Single centralised spokesperson for releases
+1966|Structured CMT updates to PR
+1967|Press releases on arrival
+1968|Avoid "no comment" responses
+1969|Transparent media access restrictions
+1970|Withhold names until family notified
+1971|Pre-arranged media logistics and credentials
+1972|Consistent statements across all channels
+1973|Staff barred from social media
+1974|Notify customers on site closure
+1975|Designate evacuee update authority
+1976|Update employee hotline with status
+1977|Victim and family communications
+1978|Single corporate family contact
+1979|Family support plan with agencies
+1980|Pre-arranged victim support services
+1981|Isolated family support centre
+1982|Separate EOC and media centre
+1983|Deploy counsellors and CISD specialists
+1984|Psychological first aid, all phases
+1985|Family notifications and OSHA reports
+1986|EAP support for distressed staff
+1987|Communication trees and message templates
+1988|Notification protocols within BCP
+1989|Plan protects brand and finances
+1990|Reputation risk assessment in BCM
+1991|Pre-crisis reputation research
+1992|Brand-preservation strategies in plan
+1993|Brand equity and trust assessment
+1994|Anonymised resolutions to workforce
+1995|Welfare supplies for stranded staff
+1996|Long-term psychological and relief support
+1997|Long-term debriefs and EAP support
+1998|Extended absenteeism and compensation cases
+1999|Rehiring campaigns for displaced staff
+2000|Memorial removal timeline and protocol
+2001|Rebuild stakeholder relationships transparently
+2002|Crisis team functional composition
+2003|CMT senior leaders' decision authority
+2004|Roles by position, not name
+2005|BCM appointments with alternates
+2006|BCM activation and reporting knowledge
+2007|CMT role succession pathways
+2008|CMT leadership structure coverage
+2009|Operational, tactical, strategic crisis tiers
+2010|Separate CMT from executives
+2011|Activation triggers defined in plan
+2012|Standardised CMT notification method
+2013|Activation authority by named positions
+2014|Pre-established CMT meeting locations
+2015|Formal corporate-wide crisis declaration
+2016|Multi-site escalation thresholds
+2017|Plan documents activation thresholds
+2018|Alert board on CMT activation
+2019|Board-authorised crisis succession list
+2020|On-site representative initiates plan
+2021|Succession provisions with corporate counsel
+2022|Convene CMT on notification
+2023|Escalate disruptive events immediately
+2024|Crisis-mode entry and exit method
+2025|Two tested alternates per role
+2026|Functional areas support response
+2027|Recruit response teams on skills
+2028|PR, legal on HAZMAT CMT
+2029|Threat Management Team coordination
+2030|Overarching multi-site EOP
+2031|Universal elements and hazard annexes
+2032|Select EOP format by risk
+2033|Unambiguous EOP responsibilities under stress
+2034|Single Emergency Coordinator appointment
+2035|Emergency committee membership
+2036|Reuse existing structure for emergencies
+2037|Teams with tasks across phases
+2038|Pre-established response teams and command
+2039|ICS-aligned incident structure roles
+2040|Unified Command for multi-agency incidents
+2041|Alignment with NIMS and Gold/Silver/Bronze
+2042|Liaison roles documented in EOPs
+2043|Liaison channels with all stakeholders
+2044|Mutual-aid agreements with blueprints
+2045|Radio interoperability with responders
+2046|Private-line dispatch numbers preloaded
+2047|Responder SMS and charged batteries
+2048|Access-controlled EOC with tools
+2049|Secure Virtual Command Post setup
+2050|Primary and alternate EOC locations
+2051|Alternate EOC multi-day resilience
+2052|Building Emergency Response Team training
+2053|BERT duties and escalation
+2054|Officers execute emergency plans
+2055|Protective gear for responders
+2056|Pre-positioned suppression and barriers
+2057|EOC backup activation on damage
+2058|Rapid-entry key vaults for responders
+2059|Officers' first-responder coordination
+2060|Charged devices and spare batteries
+2061|Evacuation routes, wardens, accountability
+2062|Low-level glow-in-the-dark exit signage
+2063|Coded, neutral muster point names
+2064|Short and extended evacuation scenarios
+2065|Exits marked and unobstructed
+2066|Exit use for non-fire emergencies
+2067|Redundant multi-modal occupant alerts
+2068|Pre-established evacuation and lockdown alerts
+2069|Assisted evacuation for disabilities
+2070|Short-term assembly areas designated
+2071|Sheltered extended assembly facilities
+2072|Weather-proof shelter for evacuees
+2073|Accountability for all personnel, visitors
+2074|Vehicles trapped inside perimeter
+2075|Fortified shelter-in-place zones
+2076|Central evacuee contact point
+2077|Move non-essential occupants to safety
+2078|Remove injury-risk facility conditions
+2079|Pre-planned rescue and first aid
+2080|Indoor earthquake response training
+2081|Outdoor and driving earthquake training
+2082|Post-earthquake accounting and first aid
+2083|No open flames after earthquake
+2084|Geographically tailored weather plan
+2085|Weather advisories with safety instructions
+2086|Shift coverage check before storms
+2087|VPN access before severe weather
+2088|Generator load tests, fuel levels
+2089|Pre-tested equipment shutdown scripts
+2090|Secure exterior objects before storms
+2091|Sandbags and flood barriers placed
+2092|Relocate inventory to higher shelving
+2093|Extra guards during power outages
+2094|Utility power restoration timelines
+2095|Trim trees before hurricanes
+2096|Snow and ice contractors standby
+2097|Service boilers before winter
+2098|Prevent pipe freezing in winter
+2099|Position heaters and generators
+2100|Clear walkways of snow, ice
+2101|Inspect access roads after flooding
+2102|Evacuate on flood advisories
+2103|Dismiss non-essential staff before flooding
+2104|Lock elevators out during floods
+2105|Flood vents and sewer plugs
+2106|Secure hazardous chemicals before flooding
+2107|Verify water safety after flooding
+2108|Warn of floodwater, power lines
+2109|Map and secure utility shut-offs
+2110|Assigned equipment shutdown responsibilities
+2111|Fortified shelters for high-hazard crews
+2112|Unplug electronics before power returns
+2113|Item-by-item power restoration procedure
+2114|Redirect corporate lines during floods
+2115|Hazardous materials risk assessments
+2116|Structured HAZMAT response steps
+2117|Large chemical spill protocol
+2118|Small chemical spill protocol
+2119|Medical response procedures documented
+2120|Medical emergency steps verified
+2121|Post-incident medical care monitoring
+2122|Industry-specific response protocols
+2123|Operations under 40% absenteeism
+2124|Remote work for high-risk staff
+2125|Pandemic delegations and succession lists
+2126|Pandemic Response Manager, WHO phases
+2127|Tier-one supplier continuity testing
+2128|Virtual meetings in Phases 4-5
+2129|Pandemic-phase stakeholder status updates
+2130|Adjust pandemic message templates
+2131|Decontamination contracts, visitor restrictions
+2132|Mandate remote work, counselling
+2133|Guard staffing in border closures
+2134|All-hazard contingency planning scope
+2135|Companywide crisis programme scope
+2136|Consistent BCP across divisions
+2137|Review historical facility incidents
+2138|Macro-shock resilience plans
+2139|Unstable-country operation resilience plans
+2140|Crisis scope in organisational terms
+2141|Continual plan testing framework
+2142|Predefined crisis evaluation procedures
+2143|Regional regulatory requirements identified
+2144|Mitigation through recovery coverage
+2145|Response plan supports mission
+2146|Mitigation measures reduce impact
+2147|Recalls, legal and financial crises
+2148|BCP objectives, life safety first
+2149|Measurable BCM objectives and targets
+2150|KPIs aligned with BCM objectives
+2151|BCM defined early in programme
+2152|BCM adapted to organisation culture
+2153|ISO 22301 conformance check
+2154|Benchmark against BCI and DRI
+2155|Formal risk assessment underpinning BCM
+2156|Define BCM context and stakeholders
+2157|BCP as living process
+2158|BCM input to annual reviews
+2159|Revise plans from lessons learned
+2160|Run the BCM planning cycle
+2161|Written, drilled crisis management plan
+2162|Draft and test recovery procedures
+2163|Emergency, crisis and BCM coverage
+2164|After-action reviews and playbook updates
+2165|Post-pandemic impact review
+2166|Chronological incident log maintained
+2167|Existing and additional event resources
+2168|Emergency-only inventory and procurement plan
+2169|Logistics manager and alternate assigned
+2170|Vehicle fleet inventory maintained
+2171|Assets designated for crisis redeployment
+2172|Pre-arranged vehicle and equipment hire
+2173|Assess logistics sources for delivery
+2174|Primary and secondary logistics vendors
+2175|Vendor transport and emergency POs
+2176|Logistics vendor list verification
+2177|CMT emergency spending authority named
+2178|Emergency funds and credit lines
+2179|Emergency purchasing and claims guidelines
+2180|BCP resource and supply requirements
+2181|BCM resource directory maintained
+2182|Alternate transport for critical staff
+2183|Redeploy security staff without delay
+2184|Emergency response kits staged
+2185|Universal supplies at EOC
+2186|Water and three-day food stock
+2187|AED and trauma supplies stocked
+2188|NOAA radios and satellite phones
+2189|Extinguishers, detectors, spare fuel
+2190|Hard-copy contacts and backup keys
+2191|Personal emergency kit at desk
+2192|Backup vendors on standby
+2193|Fuel vendors after earthquake
+2194|Training on likely site scenarios
+2195|Hazard-specific training and equipment
+2196|BCM team role training
+2197|BCM team exercise participation
+2198|All staff exercise assigned duties
+2199|Realistic continuous active-threat drills
+2200|First aid and shut-off training
+2201|CCT in CMT exercises
+2202|Exercises to build liaison
+2203|Preparedness through training and protocols
+2204|Interoperability with first responders
+2205|IAP guidelines within BCP
+2206|Off-site backups and recovery sites
+2207|Access audit and PPE stockpile
+2208|Daily disinfection per CDC guidance
+2209|Structural sweep and re-entry bar
+2210|Qualified post-incident structural survey
+2211|HVAC filtration upgrades after pandemic
+2212|Restrict travel, prepare repatriation
+2213|Strap servers, seismic racks
+2214|Train CMT on tactical execution
+2215|Indoor earthquake drop-cover training
+2216|Outdoor earthquake response training
+2217|Pandemic Phase 3 hygiene campaigns
+2218|Workforce welfare monitoring in pandemic
+2219|Continuous training for recovery roles
+2220|Joint physical-logical response teams
+2221|CSIRT 19-step CERT process
+2222|CSIRT incident-handling policies and procedures
+2223|CIRT within incident procedures
+2224|Incident response policy contents
+2225|IR team equipment authority
+2226|Incident prioritisation and severity criteria
+2227|Incident reporting to regulators, police
+2228|Incident response capability maintained

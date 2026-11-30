@@ -1,0 +1,6 @@
+2818|CFPB|US federal agency (Consumer Financial Protection Bureau) cited as a practice reference
+2914|HHS; PHI breach notification|US federal agency (Dept of Health and Human Services) and US health-data breach-notification regime (HIPAA-style)
+3043|jury|US jury trial institution; Indian courts do not use juries as written
+3044|juror reactions|US jury trial institution; Indian courts do not use juries as written
+3068|premises-liability and negligent-security cases|US tort doctrine terminology for landowner/security liability litigation
+3385|CFE, CFI|US-origin certifications (Certified Fraud Examiner, ACFE); low-confidence flag, widely used globally

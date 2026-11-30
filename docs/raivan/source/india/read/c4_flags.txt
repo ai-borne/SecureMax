@@ -1,0 +1,6 @@
+2188|NOAA radio|NOAA is a US federal agency and its weather radio service is US-only; an Indian site would use IMD or NDMA alert channels.
+2208|CDC guidance|US Centers for Disease Control; Indian sites follow MoHFW/ICMR directives.
+2221|19-step CERT process|CERT methodology from Carnegie Mellon's US CERT/CC; the name also collides with India's CERT-In.
+2418|IFPO CPO and CPOI, IAHSS, AHLA|AHLA (American Hotel & Lodging Association) and IAHSS are US-based bodies, and the IFPO credentials are US-origin.
+2420|CPOI credential|CPOI is an IFPO-issued credential from a US-based body.
+2595|Private Security Officer Selection and Training Guideline|US voluntary standard (ANSI/ASIS PSO.1) from ASIS International; not an Indian or international standard.

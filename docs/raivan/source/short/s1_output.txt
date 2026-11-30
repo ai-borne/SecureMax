@@ -1,0 +1,479 @@
+1|NDAs before any third-party access
+2|NDAs classify communications as records
+3|NDA clause template review
+4|NDA undertakings, duration, breach notice
+5|NDA derived-work IP assignment
+6|NDA parties, term and signatures
+7|IAP obligations before sensitive engagements
+8|Trusted-relationship agreement scope and validity
+9|Third-party confidentiality after relationship ends
+10|Extended-enterprise access needs active NDA
+11|Prototype holders' NDAs and destruction
+12|Production-line contractors sign specialised NDAs
+13|Event suppliers' confidentiality practices
+14|Employee NDA as employment condition
+15|Employee NDAs acknowledge IAP policies
+16|Archive IAP training acknowledgements
+17|Due diligence on vendor claims
+18|Express written security contract terms
+19|Contractor sole employer of officers
+20|Contractor union agreements not binding
+21|Operating-agreement enforcement from day one
+22|EEO and wage-hour contract terms
+23|Consultant credentials and insurance certificates
+24|Consultant agreement with SOW exhibit
+25|Itemised, net-30 consultant invoices
+26|30-day convenience termination clause
+27|Scope creep needs signed addendum
+28|SOW scope limits inspections
+29|Formal solicitation summary document
+30|Consultant claims against travel policy
+31|Written justification for off-site travel
+32|Personal-vehicle insurance minimums for consultants
+33|Rental-car accident reporting steps
+34|Consultant travel caps and classes
+35|Non-reimbursable consultant expenses list
+36|Itemised receipts for consultant reimbursement
+37|Guard provider SLA operating agreement
+38|Internal project coordinator for consultants
+39|Partner due diligence before sharing
+40|Careful outsourced IT partner selection
+41|Vetting providers before data access
+42|Contractual standards for data access
+43|Third-party standards before data sharing
+44|Business associate identical-standard agreements
+45|SLAs mirroring internal IT standards
+46|Video-archiving provider bandwidth commitments
+47|On-site audits of outsourced providers
+48|Screening vendor regulatory compliance
+49|Screening vendor regulatory updates
+50|Investigator licensing and flow-down clauses
+51|Agency litigation history and testimony
+52|Outside investigation agency licensing checks
+53|Police references from outside agencies
+54|Integrity review of security partners
+55|Oversight of outsourced security providers
+56|Security roles in JV agreements
+57|Client-mandated standards in commercial contracts
+58|Effective compliance and ethics programme
+59|Compliance code and remediation alignment
+60|SOX non-retaliatory reporting system
+61|Code of conduct topic coverage
+62|Conflict-of-interest awareness for affiliates
+63|Cooperating with law enforcement investigations
+64|OFAC sanctions list screening
+65|FCPA and Patriot Act obligations
+66|Anonymous ethics hotline effectiveness
+67|Code of Ethics personnel compliance
+68|Disclosure to verified parties only
+69|Written conflict disclosure and approval
+70|Fair, truthful professional representation
+71|Avoid association with unethical colleagues
+72|Decline tasks beyond competence
+73|Indefinite confidentiality, no personal gain
+74|Notify council of ethics breaches
+75|No false colleague competence comments
+76|Privacy law mapping for data
+77|State breach-disclosure law compliance
+78|Massachusetts 201 CMR 17.00 requirements
+79|PCI card-reissuance cost exposure
+80|PCI DSS cardholder-data compliance
+81|EU personal-data protection obligations
+82|Safe Harbor principles for transfers
+83|Onward transfer contractual safeguards
+84|Privacy enforcement and complaint recourse
+85|Written information security programme safeguards
+86|Risk-based customer data safeguards
+87|Privacy-policy security claims accuracy
+88|GLBA nonpublic data opt-out rules
+89|GLBA privacy notice timing
+90|GLBA Safeguards Rule elements
+91|HIPAA covered entity safeguards
+92|Under-13 privacy policy disclosure
+93|COPPA parental consent before collection
+94|Written identity-theft prevention programme
+95|Red Flags Rule covered accounts
+96|Mapping controls to federal rules
+97|Counsel on outsourcing cross-border data
+98|Legal review of cross-border transfers
+99|Privacy officer and written policies
+100|Tested breach-response notification workflow
+101|Periodic regulator guidance review
+102|CCTV privacy masking compliance
+103|Biometric collection and disposal rules
+104|Body-worn camera privacy compliance
+105|ESRM versus siloed security
+106|ESRM governance body membership
+107|ESRM alignment with board oversight
+108|Written ESRM policies cascaded
+109|Culture readiness for ESRM change
+110|Strategic seat in enterprise planning
+111|Residual risk acceptance approval
+112|Stakeholder coverage in security strategy
+113|Retain core security competencies in-house
+114|Executive commitment to IAP resourcing
+115|IAP policy mandatory for all
+116|Interdisciplinary IAP integration strategy
+117|IAP coordination with 16 units
+118|HR, procurement and legal channel
+119|Security strategy aligned with mission
+120|Investigative charter issued by CEO
+121|Convergence formally integrates physical resources
+122|FCRA consent before screening service
+123|FCRA pre-adverse action sequence
+124|Counsel review of screening programme
+125|Screening privacy and data residency
+126|Prohibited screening inquiries by jurisdiction
+127|Statutory screening for regulated industries
+128|ADA applicant qualification rules
+129|Criminal-history question wording review
+130|Signed consent for ongoing screening
+131|Signed consent for background checks
+132|Screening scope for guard licensure
+133|Lawfulness of screening practices
+134|Applicant release before employment reference
+135|At-will acknowledgement and variation authority
+136|Drug testing against legal limits
+137|Polygraph limits under EPPA
+138|Physical ability test disparate-impact review
+139|Counsel before psychological testing
+140|Application form lawful-question review
+141|Screening law by job class
+142|Employee acknowledgement of hardware ownership
+143|IP and trade-secret compliance
+144|Partnership IP dispute risk
+145|Foreign IP counsel and inventory
+146|Local counsel on licence recording
+147|OSAC advice on infringement trends
+148|IP enforcement damages calculation
+149|IP protection status per country
+150|Proactive IP registration per jurisdiction
+151|CBP IPR e-Recordation registration
+152|Trademark registration in neighbouring markets
+153|Trademark marking and registration checks
+154|Pre-border IPR rights understanding
+155|Patent or trade secret choice
+156|US ITC for import disputes
+157|Copyright clauses in partner contracts
+158|Copyright licences after legal review
+159|Copyright reversion and assignment review
+160|Copyright registration and enforcement tools
+161|Time-phased R&D loss evaluation
+162|Reasonable-measures trade-secret standard
+163|Defining investigation outcomes upfront
+164|Written policy on investigation outcomes
+165|Labour contracts before investigation outcomes
+166|Counsel oversight of investigation communications
+167|Employment attorney from investigation planning
+168|Early HR coordination on misconduct
+169|Privileged reports under counsel direction
+170|Subpoena and deposition readiness
+171|Daubert expert evidence reliability
+172|Evidence retention per limitation period
+173|Referral and standalone tort defence
+174|Counsel approval for informant payments
+175|Police involvement only if necessary
+176|Police approval for drug purchases
+177|Justifying covert methods legally
+178|Breach disclosure after undercover operations
+179|No undercover on union activity
+180|Undercover only as last resort
+181|Undercover operation risk assessment
+182|Covert surveillance legal verification
+183|Counsel before covert interview recording
+184|Counsel on searches, Fourth Amendment
+185|Admissions obtained with due process
+186|Interview rules and Weingarten rights
+187|Voluntary confession admissibility checks
+188|Avoid promises in interviews
+189|Interviewee free to leave
+190|Interviewee consent and withdrawal notice
+191|Union confidentiality exceptions in interviews
+192|Proof standard met for outcome
+193|Legitimate subject of discipline test
+194|Offence determination and police referral
+195|Termination independent of prosecution
+196|Preventing executive override of referrals
+197|Tracking jurisdictional legal obligations
+198|Trade and IP-protection framework compliance
+199|Host-country requirements for foreign sites
+200|Risk-based IAP legal compliance
+201|Counsel on multi-jurisdiction information law
+202|Counsel in ISS programme audits
+203|ISS legislative and due-care obligations
+204|Legal compliance as control objective
+205|SOX, HIPAA, PCI architecture boundaries
+206|Annual SOX 404 control certification
+207|SOX disclosure committee IT review
+208|Commercially reasonable wire transfer procedures
+209|GLBA financial institution status
+210|Monitoring pending privacy legislation
+211|ESRM asset protection regulatory alignment
+212|Primary legal sources before policy
+213|CPTED zoning and lighting compliance
+214|Officer licensing by jurisdiction
+215|Current officer licences on duty
+216|Justifying peace-officer or deputised status
+217|Consultant local rules for assignments
+218|Awareness programme mapped to mandates
+219|Corporate EP under IRS 132
+220|Drug-Free Workplace Act certification
+221|Investigation legal frameworks across jurisdictions
+222|Private investigator licensing compliance
+223|Investigator licensing for out-of-state work
+224|Regulatory reporting of investigation matters
+225|Relevant enforcement regulators identified
+226|Securities regulators per target jurisdiction
+227|International investigator law knowledge
+228|Foreign agency tech-case assistance
+229|Diplomatic relations and cross-border cooperation
+230|Premises liability reasonable-care benchmark
+231|Negligent-security exposure from violence
+232|Defamation and false-arrest exposure
+233|Autonomous robot liability before deployment
+234|Surveillance technology liability forecast
+235|Contract transfer of premises liability
+236|Agency boundaries for contract officers
+237|Non-cancellable insurance, 15-day notice
+238|Contractor workers' compensation minimums
+239|Pre-engagement liability insurance verification
+240|Vendor insurance for dishonesty, breaches
+241|Raise liability limits before arming
+242|Carrier notice of weapon deployment
+243|Co-prescribed firearms and force policies
+244|Insurer-required UL and ISO standards
+245|Insurer UL and NFPA mandates
+246|Agency additional-insured certificate
+247|Audit policy gaps and deductibles
+248|Insurance channel and carrier strength
+249|Admitted status and guaranty funds
+250|Security in M&A due diligence
+251|Post-closing security integration plan
+252|Independent acquisition security liability review
+253|Security risk before acquisitions
+254|Target regulatory compliance diligence
+255|Prudent-person standard for transactions
+256|Documented due-diligence due care
+257|Project codes, permits and contracts
+258|Design benchmarks: UFC, FEMA, ASCE
+259|Alarm installation UL compliance
+260|UL-listed versus UL-certificated systems
+261|SCIF NISPOM and ICD-705
+262|NFPA fire and alarm wiring
+263|CAN/ULC fire and alarm equipment
+264|EN 50131 mixed-grade rating
+265|GSA standards by security level
+266|Delayed-egress hardware AHJ approval
+267|Crime-prevention business certification criteria
+268|Life-safety code hardware compliance
+269|Independent testing of locks, alarms
+270|ISO 27001 ISMS compliance
+271|GAISP principles in ISS
+272|Binding versus voluntary standards audit
+273|ISO 9001 and 14001 processes
+274|ISO 31000 consultant methodology
+275|Workplace-violence programme legal alignment
+276|OSHA general duty for violence
+277|Environmental law at incident scenes
+278|Hazardous waste determination at scenes
+279|Chemical hazard rules at scenes
+280|OSHA respiratory and confined-space rules
+281|Agree asset definition with owner
+282|Prioritise assets by mission criticality
+283|Asset valuation across cost types
+284|Total loss cost per asset
+285|Asset types under protection
+286|Value each information asset class
+287|Trade-secret business value mapping
+288|Information loss risk by lifecycle
+289|Tangible, intangible and mixed classification
+290|Site crime and patrol patterns
+291|Executive protection vulnerability assessment
+292|Crime pattern analysis of breaches
+293|Occupant risk and breach-time measures
+294|Principal physical-vector threat assessment
+295|Principal SIM-swap and cyber exposure
+296|Reputational threats to principal
+297|Principal attractiveness to attackers
+298|High-risk travel zone assessment
+299|Principal-specific TVRA, four vectors
+300|Violence exposure from BLS statistics
+301|Five workplace-violence threat actors
+302|WVPI security needs assessment
+303|Culture as worker-on-worker risk
+304|Immediate harm assessment for subjects
+305|Threshold assessment before formal investigation
+306|Comprehensive threat assessment, pathway analysis
+307|Identifying anonymous threat authors
+308|Residential TVRA for protection design
+309|Risk from disclosed warning signs
+310|Police response-time audit, 8 minutes
+311|Cyber threats to security systems
+312|Bomb-threat and cyber enterprise risk
+313|Ransomware and DDoS extortion exposure
+314|Organised-crime exposure to stolen records
+315|Anti-forensic risk to investigations
+316|Rogueware and mobile-banking malware exposure
+317|Online bank-credential theft on endpoints
+318|Malware defeating authentication tokens
+319|Operational impact of DoS, breaches
+320|Legitimate-user endpoint command threats
+321|Endpoint spyware and Trojan scanning
+322|USB, port and phishing footholds
+323|DoS on networked security devices
+324|Looping video and spoofed logs
+325|Configuration theft exposing blueprints
+326|Tampered access-permission risk
+327|Deleted logs and archives risk
+328|Access-control database hijacking risk
+329|IP video interception and authentication
+330|Switch disruption blinding SOC
+331|Compromised NVR evidence alteration
+332|Analytics tampering and alarm fatigue
+333|Legacy proximity card weaknesses
+334|Plaintext Wiegand interception and replay
+335|Access-control component compromise
+336|Access-control subnet denial-of-service
+337|Physical-security protocol network exposure
+338|Hardening embedded security nodes
+339|SCADA internet exposure review
+340|Physical and logical network cross-risk
+341|Unsupported door-controller operating systems
+342|Physical-to-logical compromise risk
+343|ePHI protection against threats
+344|Corporate-network exposure of security devices
+345|Convergence risk by CIA triad
+346|Business and physical risk interdependencies
+347|ATM robbery liability exposure
+348|Comparative loss impact across programmes
+349|Impact of information loss events
+350|Information-systems theft and brand erosion
+351|Layered financial costs of incidents
+352|Prevention spend due-care test
+353|Class-action exposure from data compromise
+354|Workplace violence financial consequences
+355|Business impact of information loss
+356|Adversary info-gathering on investigations
+357|Investigator routine predictability risk
+358|Undercover threat landscape assessment
+359|Rushed investigation liability impact
+360|Investigation leak harm assessment
+361|Organised retail crime exposure
+362|Trafficking risk in retail conditions
+363|Inventory and accounting anomaly indicators
+364|Assets at risk in transactions
+365|Transaction failure cost by party
+366|Transaction within risk appetite
+367|Counterparty facility physical security
+368|Remediation cost in target diligence
+369|Target cyber risk and preparedness
+370|Undetected breaches affecting valuation
+371|Long-term natural hazard evaluation
+372|Location and climate hazard assessment
+373|Natural versus human-caused hazards
+374|Backup systems hazard resilience
+375|Early warning for natural threats
+376|Off-site backups for natural hazards
+377|Hazardous materials on-site assessments
+378|Tactical and strategic mitigation plans
+379|Residual risk against tolerance
+380|Controls inventory per information risk
+381|Control effectiveness across domains
+382|Information security legal obligations
+383|Per-threat residual risk after countermeasures
+384|Total residual ISS risk
+385|ISS risk register terminology
+386|Gaps exposing critical information
+387|Risk treatment option selection
+388|Justifying risk acceptance decisions
+389|Risk transfer arrangements documented
+390|Insurance portfolio mapped to risk
+391|Evaluation levels set by committee
+392|Risk calculation and ranking
+393|Risk ranking by mission consequence
+394|Annual loss expectancy calculation
+395|Prioritised asset and risk registers
+396|Risk assessment before selecting measures
+397|Information-loss scenario likelihood
+398|BCM context and stakeholders defined
+399|Multidisciplinary threat evaluation team
+400|RIMS RA.1 risk assessment
+401|Risk criteria and tolerance register
+402|Concise risk report to manager
+403|Disruption likelihood and consequence
+404|Risk assessment tied to objectives
+405|Real-time threat intelligence updates
+406|Testing risk baseline assumptions
+407|Uncertainty decisions with documented estimates
+408|Regular risk-acceptance criteria assessments
+409|Continuous risk monitoring programme
+410|Annual internal and external reviews
+411|Prompt IAP incident management
+412|Scheduled theft and fraud assessments
+413|ISS capability assessment against CIA
+414|Needs assessment before RFP
+415|Consultant risk assessments and analyses
+416|Internal resource audit against threats
+417|On-site survey for deficiencies
+418|Risk software as aid only
+419|Combined risk assessment and BIA
+420|Incident data targets precautions
+421|Physical and logical environment assessment
+422|Programme risk profile by tolerance
+423|Business risk bucket classification
+424|Talent, IP and pandemic risks
+425|Data-driven macro trend analysis
+426|Geopolitical risk for global facilities
+427|Macro-economic risk to security budgets
+428|Industry incident precedents for baseline
+429|Security SWOT with candid weaknesses
+430|Peer incidents driving strategic pivots
+431|External opportunities and threats
+432|Proportionate security to asset value
+433|Host-country geopolitical site risks
+434|Dispersed versus concentrated facilities
+435|Single-source manufacturing hub exposure
+436|Competitor espionage in key markets
+437|Standardised tools across sites
+438|Macro disruption exposure assessment
+439|Critical infrastructure dependency assessment
+440|Macro-environment emerging-risk scanning
+441|Threat sources identified and prioritised
+442|Inadvertent threats from lax practice
+443|Adversary capability and intent
+444|Adversary-perspective threat simulation
+445|Observable indicators of strategic plans
+446|Data-mining exposure assessment
+447|Insider, hacker and spy threats
+448|Foreign insider recruitment exposure
+449|Counterfeit and organised-crime product risks
+450|Continuous counterfeit monitoring
+451|Target-market infringement investigations
+452|Demonstration-route threat monitoring
+453|Strategic threat trend analysis
+454|Design Basis Threat profile
+455|Blast threat (IED, VBIED) assessment
+456|Neighbouring property hazard assessment
+457|Activist and labour-unrest threats
+458|Vulnerability by observability, exploitability
+459|Single points of failure
+460|Facility-purpose tailored security design
+461|Incident root-cause weakness analysis
+462|Conditions placing assets at risk
+463|Existing and projected IAP vulnerabilities
+464|Infrastructure configuration and patch gaps
+465|User susceptibility to phishing
+466|Custodian permissions and admin gaps
+467|Management accountability and vendor gaps
+468|Patch, change and BCP gaps
+469|Security needs versus reality gaps
+470|Adversary-perspective vulnerability assessment
+471|Access, lighting and blind-spot gaps
+472|Risk methodology selection for design
+473|Posture gaps against protection level
+474|Redundant controls cost-benefit check
+475|Theft and fraud motive assessment
+476|Situational fraud red flags
+477|Fraud opportunity red flags
+478|Organisational pressure red flags
+479|Organisational opportunity red flags

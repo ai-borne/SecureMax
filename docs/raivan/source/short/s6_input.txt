@@ -1,0 +1,422 @@
+1044|EXEC|Advance work, venue & site surveys|Pre-check venue entries and secure walking corridors to limit crowd exposure
+1045|EXEC|Advance work, venue & site surveys|Plan crowd control, egress route advances and de-escalation for high-density public venues
+1046|EXEC|Advance work, venue & site surveys|Conduct advance work: physical route advances, hotel surveys, local police liaison and verification of medical corridors
+1047|EXEC|Advance work, venue & site surveys|Survey every venue: entry and exit paths, utility disconnects, generators, fire escapes and nearest hospital response times
+1048|EXEC|Advance work, venue & site surveys|Designate a sterile, defensible hold room at every venue
+1049|EXEC|Advance work, venue & site surveys|Define and verify arrival and departure corridors, with alternate corridors and abort criteria
+1050|EXEC|Advance work, venue & site surveys|Map and survey the path of travel from vehicle to hold room and back to motorcade
+1051|EXEC|Advance work, venue & site surveys|Review run-of-show and trip itinerary for security coverage, contacts and manifests
+1052|EXEC|Advance work, venue & site surveys|Deploy explosive detection dog sweeps of perimeters, docks, backstages and arrival corridors before principal arrives
+1053|EXEC|Close-protection posture & protective operations|Verify executive close protection for high-profile or high-risk leaders
+1054|EXEC|Close-protection posture & protective operations|Review executive security arrangements for lavish double standards that undermine staff-facing security cost discipline
+1055|EXEC|Close-protection posture & protective operations|Determine whether each principal category (corporate leaders, public figures, controversial figures, UHNWIs) needs structured close protection
+1056|EXEC|Close-protection posture & protective operations|Align detail size and visibility to the principal's actual risk profile to avoid overkill
+1057|EXEC|Close-protection posture & protective operations|Apply graduated protection tiers to C-suite members based on individual exposure
+1058|EXEC|Close-protection posture & protective operations|Use discreet management of public approaches to preserve principal privacy
+1059|EXEC|Close-protection posture & protective operations|Apply cover-and-evacuate conditioned response; use armour and alarms only to buy defensive time
+1060|EXEC|Close-protection posture & protective operations|Apply the core protective mandate: avoid putting the principal in harm's way through advance planning; flee and evacuate when threatened
+1061|EXEC|Meeting, event & attendee security|Verify secure meeting rooms are provided for sensitive discussions
+1062|EXEC|Meeting, event & attendee security|Profile high-risk attendees (key researchers, developers, executives) and give personalised security briefings
+1063|EXEC|Motorcade, vehicles & security drivers|Verify security drivers conduct primary and alternate route advances, traffic checks and secure pick-up and drop-off points
+1064|EXEC|Motorcade, vehicles & security drivers|Coordinate motorcade vehicle selection and branding for corporate visits
+1065|EXEC|Motorcade, vehicles & security drivers|Rehearse motorcade route surveys on primary and alternate routes under identical timing and traffic
+1066|EXEC|Motorcade, vehicles & security drivers|Choose protective formation (box, diamond, V, loose, covert) to match threat level and crowd density
+1067|EXEC|Motorcade, vehicles & security drivers|Verify security drivers do not double as close protection agents during events and remain with the vehicle ready to depart
+1068|EXEC|Motorcade, vehicles & security drivers|Distinguish tactically trained security drivers from customer-service chauffeurs when staffing details
+1069|EXEC|Motorcade, vehicles & security drivers|Specify armoured vehicle features (ballistic glass, run-flat tyres, protected fuel tanks, dual batteries) and blend with corporate fleet
+1070|EXEC|Motorcade, vehicles & security drivers|Initiate coded routing check-ins with the SOC when the vehicle moves; escalate missed check-ins
+1071|EXEC|Motorcade, vehicles & security drivers|Verify vehicle sterility: locked, alarmed garage, and a systematic search after any unattended period
+1072|EXEC|Protective intelligence & digital threat monitoring|Conduct executive lifestyle and financial inquiries as part of protection and integrity checks
+1073|EXEC|Protective intelligence & digital threat monitoring|Apply intelligence analysis to executive protection operations (static, local movement and travel)
+1074|EXEC|Protective intelligence & digital threat monitoring|Integrate protective-intelligence monitoring of social media, fan mail and digital communications for fixated persons
+1075|EXEC|Protective intelligence & digital threat monitoring|Plan protection against fixated, delusional or hostile persons targeting faith or high-profile leaders
+1076|EXEC|Protective intelligence & digital threat monitoring|Apply integrated brand, digital and protective-intelligence management to hybrid high-profile executives
+1077|EXEC|Protective intelligence & digital threat monitoring|Deploy EP specialist resources: digital protection, doxing and dark-web monitoring, TSCM sweeps, explosive detection K9, secure driving and route vetting
+1078|EXEC|Residential & executive site protection|Verify executive corridors and areas are hardened
+1079|EXEC|Residential & executive site protection|Design residential defence-in-depth: CPTED perimeter, electronic middle layer, physical inner core with panic room
+1080|EXEC|Travel security|Brief travellers on current travel advisories and obtain official pre-departure security briefings
+1081|EXEC|Travel security|Verify travellers carry no items (luggage tags, apparel) advertising corporate affiliation or personal wealth
+1082|EXEC|Travel security|Verify travellers carry only the files, prototypes and records strictly needed for the trip
+1083|EXEC|Travel security|Verify travellers treat hotel rooms, cafes and transit as eavesdropping-prone and do not discuss sensitive matters there
+1084|EXEC|Travel security|Verify travellers use privacy filters and cable locks when working in transit
+1085|EXEC|Travel security|Apply restrictions on wireless devices and networks used outside company facilities
+1086|EXEC|Travel security|Report any security issue, suspicious activity or targeting encountered during travel immediately
+1087|EXEC|Travel security|Coordinate travel logistics: flight manifests, FBO transfers, hotel security audits and local medical contingencies
+1088|EXEC|Travel security|Verify FBO access control, tarmac security and passenger screening before flights
+1089|EXEC|Travel security|Make all lodging, transport and venue reservations discreetly, using non-descript names
+1090|EXEC|Travel security|Complete international advance: advisories, time-zone shifts, tier-one trauma centres, secure transport, vaccination compliance and embassy contacts
+1091|EXEC|Travel security|Coordinate host-nation liaison with embassies, vetted regional drivers and local authorities
+1092|EXEC|Travel security|Set low-profile travel parameters and avoid high-density Western gathering places in high-risk zones
+2229|GRD|Contracts & procurement|Verify bid specifications require minimum wage scales, benefits, training and performance standards, not lowest rate alone
+2230|GRD|Contracts & procurement|Specify hourly officer wage rates (not only bill rates) in guard service RFPs
+2231|GRD|Contracts & procurement|Run guard procurement: needs analysis and site survey, RFP, bidders' conference with facility walk-through, evaluation on price, quality and experience
+2232|GRD|Contracts & procurement|Verify contracted guard providers hold the credentials and quality attributes they market to clients
+2233|GRD|Contracts & procurement|Verify contract fixed-post and roving schedules are enforced: no unmanned posts, no unauthorised shift changes
+2234|GRD|Contracts & procurement|Verify removed officers are replaced by a fully qualified, approved officer within eight hours of notification
+2235|GRD|Contracts & procurement|Verify contractor deploys a nonresident roving supervisor to inspect all posts unannounced at least nightly and files an Officer's Daily Report
+2236|GRD|Contracts & procurement|Verify contractor guarantees 100% post coverage through strikes, unrest and emergencies, with client right to hire backup at contractor cost
+2237|GRD|Contracts & procurement|Verify contract relief guards are familiar with the facility and periodically rotated to site
+2238|GRD|Force model, staffing, scheduling & fatigue|Decide per post whether a human is required or automation (person-traps, card access, remote video) is sufficient
+2239|GRD|Force model, staffing, scheduling & fatigue|Design the officer force: staffing levels, hours, rotations, equipment, post orders, patrols, QC and supervision
+2240|GRD|Force model, staffing, scheduling & fatigue|Select proprietary, contract or hybrid force model against control, cost, flexibility, asset value and risk exposure
+2241|GRD|Force model, staffing, scheduling & fatigue|Assess guard-model risks: turnover, loyalty dilution, dependence on agency standards, coordination boundaries
+2242|GRD|Force model, staffing, scheduling & fatigue|Verify the guard force covers access control, patrol, escort, fire inspection, monitoring, emergency response, de-escalation and observe-and-report
+2243|GRD|Force model, staffing, scheduling & fatigue|Determine officer numbers from risk profile, layout, occupancy, operating hours, access points, asset value and escort frequency
+2244|GRD|Force model, staffing, scheduling & fatigue|Calculate post staffing from weekly hours (168/40 = 4.2 FTE), planning 4.5 per 24/7 post and up to 5.0 with leave and training
+2245|GRD|Force model, staffing, scheduling & fatigue|Calculate officer complement: annual straight-time hours, FTE, and a 7.5-8.0 officer pool for leave and refresher training
+2246|GRD|Force model, staffing, scheduling & fatigue|Size supervisory, clerical, communications, training and supply support to force size and complexity
+2247|GRD|Force model, staffing, scheduling & fatigue|Verify guard staffing and skills match post requirements (static vs SOC dispatch) and surge needs, avoiding mismatches that cause failed response
+2248|GRD|Force model, staffing, scheduling & fatigue|Assess guard staffing capacity utilisation against post requirements to find idle or over-deployed hours
+2249|GRD|Force model, staffing, scheduling & fatigue|Assign dedicated guards to monitor meeting entryways and protect meeting rooms and hardware around the clock
+2250|GRD|Force model, staffing, scheduling & fatigue|Chart 24/7 activity to set cost-effective post operating hours, and verify schedules list exact staffed shift hours per day
+2251|GRD|Force model, staffing, scheduling & fatigue|Schedule to avoid premium overtime under wage-and-hour rules; track overtime burn rates against fatigue and poor judgement
+2252|GRD|Force model, staffing, scheduling & fatigue|Verify rotating shifts give officers at least three consecutive days off
+2253|GRD|Force model, staffing, scheduling & fatigue|Plan schedules around paid holidays and winter sick-leave spikes; assess overtime cost and fatigue
+2254|GRD|Force model, staffing, scheduling & fatigue|Verify planned shift overlaps at peak periods and log meal periods to confirm officer location
+2255|GRD|Force model, staffing, scheduling & fatigue|Verify contract post schedule and weekly hours reconcile to staffing counts
+2256|GRD|Force model, staffing, scheduling & fatigue|Verify monthly shift schedules are submitted five days before implementation; rotations no more than every six weeks unless approved
+2257|GRD|Force model, staffing, scheduling & fatigue|Verify officers do not work concurrent contractor accounts, exceed 12 continuous hours, 48 weekly hours (Sat-Fri) or two shifts per week
+2258|GRD|Force model, staffing, scheduling & fatigue|Verify night-shift fatigue controls: at least two full nights' sleep between rotations and limited consecutive workdays
+2259|GRD|Force model, staffing, scheduling & fatigue|Apply vigilance countermeasures: scheduled rest or naps, duty rotation, status check-ins, environmental control of control rooms
+2260|GRD|Force model, staffing, scheduling & fatigue|Assess vigilance fatigue, monotony and isolation; vary duties and provide relief in monitoring roles
+2261|GRD|Force model, staffing, scheduling & fatigue|Assess and address attention drift, high responsibility with low activity, and skill degradation in monitoring posts
+2262|GRD|Force model, staffing, scheduling & fatigue|Assess work-area conditions (seating, ergonomics, climate) and their effect on officer vigilance
+2263|GRD|Force model, staffing, scheduling & fatigue|Verify officers' visual and auditory health supports observation duties
+2264|GRD|Logs, records & reporting|Verify officers document incidents accurately and objectively and preserve evidence for legal proceedings
+2265|GRD|Logs, records & reporting|Verify officers submit correct, timely reports, logs and timesheets
+2266|GRD|Logs, records & reporting|Verify manual logs are written in ink, chronological and never altered; corrections are new numbered entries
+2267|GRD|Logs, records & reporting|Verify each log entry carries entry number, day, hour, category, description and reference
+2268|GRD|Logs, records & reporting|Verify post orders mandate positive reporting for routine events: contractor escorts, key logs, visitor sign-outs
+2269|GRD|Logs, records & reporting|Train officers to record actions taken to make an area secure, not passive entries such as "nothing unusual"
+2270|GRD|Logs, records & reporting|Verify automated incident management and visitor logging are used by officers
+2271|GRD|Logs, records & reporting|Verify officers report maintenance defects and managers review logs daily with prompt corrective action
+2272|GRD|Logs, records & reporting|Maintain main/control logs and post logs of significant events and alarms
+2273|GRD|Logs, records & reporting|Log lock bypasses and authorised entries with time, name and reason
+2274|GRD|Logs, records & reporting|Maintain a personnel database of skills, certifications, weekly hour limits, shift preferences, leave, training days and post exclusions
+2275|GRD|Logs, records & reporting|Maintain a work-site database: unique post IDs, shift start and stop times, staffing count, site-specific training prerequisites
+2276|GRD|Observation, access & screening duties|Verify access-control duties: credential checks, guest logs, package screening and intercepting unauthorised persons
+2277|GRD|Observation, access & screening duties|Verify traffic control duties: pedestrian and vehicle flow, dock arrivals, parking enforcement and gate arms
+2278|GRD|Observation, access & screening duties|Verify screening points are staffed by trained operators in pairs, with same-sex screeners for intrusive searches
+2279|GRD|Observation, access & screening duties|Verify entry guards are trained for secondary pedestrian containment when vehicle gates open
+2280|GRD|Observation, access & screening duties|Verify officers detect and report unauthorised persons and detain only where legally authorised
+2281|GRD|Observation, access & screening duties|Verify access-control officers check body temperature and clothing and spot erratic behaviour during public-health emergencies
+2282|GRD|Observation, access & screening duties|Verify officers are tasked to detect subtle concerning behaviour that may indicate an emerging threat, not only infractions
+2283|GRD|Observation, access & screening duties|Verify officers observe, document and photograph suspicious behaviour and pre-attack indicators and hostile surveillance per policy
+2284|GRD|Observation, access & screening duties|Verify officers report and document safety hazards and suspicious packages
+2285|GRD|Observation, access & screening duties|Verify specially trained officers escort only high-value cash, property or documents, staff to parking at night, and persons needing assistance
+2286|GRD|Observation, access & screening duties|Verify escort services for visitors, valuables in transport and employees to parking in high-risk hours
+2287|GRD|Observation, access & screening duties|Verify officers are not used to escort visitors routinely; the host employee escorts visitors (CONFLICT with M01 L3705, see NOTES)
+2288|GRD|Patrols & inspections|Conduct randomised patrols (foot, vehicle, bicycle, robotic) that detect hazards such as open fire doors, leaks and failed lights
+2289|GRD|Patrols & inspections|Use automated tour data to verify high-risk areas are visited at set intervals
+2290|GRD|Patrols & inspections|Verify patrol checkpoints are completed and not skipped; electronic intrusion systems are not a substitute for human patrol
+2291|GRD|Patrols & inspections|Verify roving officers carry an electronic patrol recorder and radio for continuous SOC contact
+2292|GRD|Patrols & inspections|Verify patrols are systematic, backtrack, and vary routes and timing so routines cannot be predicted
+2293|GRD|Patrols & inspections|Verify patrols actively observe and evaluate anything unusual and take appropriate action
+2294|GRD|Patrols & inspections|Verify patrols inspect perimeters, gates, doors, windows and lock assemblies
+2295|GRD|Patrols & inspections|Verify patrol checklist covers unsecured doors, windows, gates or openings; suspicious persons and vehicles; erratic behaviour; hazards; equipment running at wrong times; faulty equipment; policy violations
+2296|GRD|Patrols & inspections|Verify patrols report hazards (water leaks, electrical, fire risks, machinery at improper times) and that officers record and correct housekeeping hazards
+2297|GRD|Patrols & inspections|Verify patrols report deficiencies in firefighting, first-aid and electronic security equipment
+2298|GRD|Patrols & inspections|Verify patrols and officers prevent unauthorised removal, damage or conversion of company and employee assets
+2299|GRD|Patrols & inspections|Verify patrols identify unsecured tools or property left at end of shift, employees in restricted areas, loiterers at fences or windows, and defective, bypassed or propped doors
+2300|GRD|Patrols & inspections|Verify unauthorised key duplication is reported to management
+2301|GRD|Patrols & inspections|Verify vehicle patrol safety: slip-and-fall hazards in darkness and restricted field of vision and hearing in cabins
+2302|GRD|Patrols & inspections|Conduct documented foot and vehicle patrols of parking structures, docks and exterior alcoves
+2303|GRD|Patrols & inspections|Verify fixed residential posts are subject to strict post audits, roving patrols, activity tracking and frequent rotation
+2304|GRD|Patrols & inspections|Verify daily checks of physical protection systems: fire alarms, locks, lighting foot-candles, CCTV fields of view
+2305|GRD|Patrols & inspections|Verify inspections look for fire hazards, unlocked safes and safety concerns, and that extinguishers are pressurised and unobstructed
+2306|GRD|Post & general orders|Write post orders for each post: access rules, lighting controls, key logs and emergency contacts
+2307|GRD|Post & general orders|Verify general, post and special orders exist for all posts and events, are reviewed for consistency, and are single-subject, concise and indexed
+2308|GRD|Post & general orders|Verify post orders are physically present at each fixed post and carried by roving and vehicle patrols
+2309|GRD|Post & general orders|Verify general-order conduct: no unnecessary fraternisation, no smoking, vaping or eating on duty, professional bearing, honesty, alertness, prompt obedience to lawful orders
+2310|GRD|Post & general orders|Verify officers remain at posts until properly relieved and posts are never left unattended
+2311|GRD|Post & general orders|Verify departing officers fully brief the oncoming relief on active logs, intelligence and temporary instructions
+2312|GRD|Post & general orders|Verify officers notify the contract supervisor or client representative for any emergency not covered by general or special orders
+2313|GRD|Post & general orders|Verify post, desk and booth are kept clean and free of personal items, loiterers and off-duty personnel
+2314|GRD|Post & general orders|Verify telephone protocol: officer states post, rank and name and confirms caller identity
+2315|GRD|Response & emergency duties|Verify officers coordinate evacuation, shelter-in-place and emergency vehicle arrival
+2316|GRD|Response & emergency duties|Measure guard response time from sensor activation to officer arrival
+2317|GRD|Response & emergency duties|Verify guard response SLA using drills and silent duress alarm triggers
+2318|GRD|Response & emergency duties|Verify responding officers' roles, post orders, equipment, tactics, training and reporting protocol for CPTED response
+2319|GRD|Response & emergency duties|Verify officers direct and execute management's emergency response plans for fire, bomb threats, explosions, suspicious mail, HAZMAT, medical, power failure, active assailant and evacuation
+2320|GRD|Response & emergency duties|Brief all security shifts on high-risk terminations and have patrol officers review photo and vehicle details
+2321|GRD|Response & emergency duties|Coordinate officers with process, technology and law-enforcement liaison; verify officer competency monitoring and training
+2322|GRD|Response & emergency duties|Train officers to take authoritative charge in initial emergency response
+2323|GRD|Response & emergency duties|Train specialised security personnel in complex tactical incidents such as active assailants
+2324|GRD|Response & emergency duties|Instruct officers on de-escalation, low-profile defensive posture, and no arrest or suppression of protesters
+2325|GRD|Response & emergency duties|Maintain canine explosives detection teams with rest and handler training
+2326|GRD|Selection, screening & fitness|Verify guard screening, licensing, initial training and recurring emergency exercises meet jurisdictional requirements
+2327|GRD|Selection, screening & fitness|Verify officer pre-employment background checks: employment, military, education and references
+2328|GRD|Selection, screening & fitness|Verify criminal records and fingerprint checks for officers
+2329|GRD|Selection, screening & fitness|Verify officer pre-employment and randomised ongoing drug testing
+2330|GRD|Selection, screening & fitness|Verify each officer passes criminal, licence and drug screens and is interviewed and approved by the security manager before deployment
+2331|GRD|Selection, screening & fitness|Verify armed and high-risk officers undergo psychological evaluation or profiling
+2332|GRD|Selection, screening & fitness|Verify officers meet physical standards for patrol and evacuation: height-weight, corrected vision, colour, hearing, stamina, 50 lb lift
+2333|GRD|Selection, screening & fitness|Verify medical examination within 90 days before deployment and annual re-certification within 30 days of anniversary
+2334|GRD|Selection, screening & fitness|Conduct a standardised physical demands inventory for each post for ADA-compliant screening
+2335|GRD|Selection, screening & fitness|Verify minimum experience: officers one year of satisfactory security work; supervisors two years of supervisory work
+2336|GRD|Selection, screening & fitness|Define officer qualifications in written job descriptions (honesty, courage, communication, appearance, coachability) and select against them
+2337|GRD|Selection, screening & fitness|Screen security staff for required skills, initiative, learning aptitude and cultural fit against each position
+2338|GRD|Selection, screening & fitness|Match candidate personality and cognitive traits to post demands using structured assessments
+2339|GRD|Selection, screening & fitness|Match introverts to monitoring posts and extroverts to roving patrol through detailed job analysis
+2340|GRD|Selection, screening & fitness|Verify pre-employment vetting and screening tiers apply to all security staff before access
+2341|GRD|Supervision, QA & performance|Verify supervisor coverage and quality assurance protocols for the force
+2342|GRD|Supervision, QA & performance|Adapt supervision style to each direct report and to frontline guard-force performance
+2343|GRD|Supervision, QA & performance|Verify supervisors provide on-the-job mentoring with immediate feedback when officers are unsure or err
+2344|GRD|Supervision, QA & performance|Verify shift briefings or roll calls occur at start and end of each shift, reviewing new post orders and core themes
+2345|GRD|Supervision, QA & performance|Verify new officers are paired with a supervisor or experienced officer for an extended period
+2346|GRD|Supervision, QA & performance|Conduct unannounced post visits with targeted questions, direct observation and hypothetical drills on post orders
+2347|GRD|Supervision, QA & performance|Verify supervisors remain mobile and do not stay in the command centre or a fixed post for most of the shift
+2348|GRD|Supervision, QA & performance|Verify supervisors provide post relief where permitted to observe real conditions
+2349|GRD|Supervision, QA & performance|Record structured performance ratings at every post visit: grooming, post hygiene, resource readiness, competency
+2350|GRD|Supervision, QA & performance|Verify supervisors coach officers through two-way constructive communication to reduce turnover
+2351|GRD|Supervision, QA & performance|Make achieved career milestones mandatory, with transparent criteria for supervisory promotion
+2352|GRD|Supervision, QA & performance|Monitor informal peer culture to prevent spread of cynical or complacent attitudes
+2353|GRD|Supervision, QA & performance|Treat officers as capable professionals; avoid condescension by instructors and stereotypes
+2354|GRD|Supervision, QA & performance|Audit field security staff performance records against actual performance, including reviews and merit increases
+2355|GRD|Supervision, QA & performance|Verify security staff and manager incentives are tied to measurable outcomes such as shrink reduction, investigations closed, asset recovery and policy revisions
+2356|GRD|Supervision, QA & performance|Verify security incentive schemes are objective, fair, short-payout, results-based and transparent with published metrics
+2357|GRD|Supervision, QA & performance|Verify security staff incentives reward cost-saving suggestions without compromising security standards
+2358|GRD|Supervision, QA & performance|Review security performance filters such as forced ranking or up-or-out rules for fairness and morale impact
+2359|GRD|Supervision, QA & performance|Review retention incentives, promotion and performance management, coaching average performers and removing persistent underperformers
+2360|GRD|Supervision, QA & performance|Track guard turnover and recruitment cost against loss trends, and verify guard force is adequately trained, paid and retained
+2361|GRD|Supervision, QA & performance|Assess performance measurement of remote and control-room staff on outcomes rather than activity
+2362|GRD|Supervision, QA & performance|Empower guards and frontline staff to take initiative and propose solutions within defined authority
+2363|GRD|Supervision, QA & performance|Assess officer needs and motivators (physiological, safety, social, esteem, self-actualisation) and hygiene factors such as pay and supervision
+2364|GRD|Supervision, QA & performance|Conduct formal performance appraisals at least annually, with a mid-year review of task performance and general-order compliance
+2365|GRD|Training & certification|Verify basic training passing score (80%) and cover use-of-force, legal and report-writing content; train security staff on the same
+2366|GRD|Training & certification|Verify officers hold current CPR/AED, first aid and fire extinguisher certifications; train all security personnel in first aid, CPR and AED
+2367|GRD|Training & certification|Verify on-the-job training under a certified field training officer, with supervised task checklists signed and filed
+2368|GRD|Training & certification|Verify scenario and simulation training with standardised response checklists
+2369|GRD|Training & certification|Maintain training coverage so officers taken off posts do not leave gaps
+2370|GRD|Training & certification|Verify pre-assignment training: 8 hours classroom and 16 hours supervised OJT before active duty, at contractor expense
+2371|GRD|Training & certification|Verify pre-assignment training covers arrest, search, detention and force law; fire and sprinkler operation; incident reporting; appearance and lines of authority
+2372|GRD|Training & certification|Require agency-funded site-specific pre-assignment training hours for replacement officers
+2373|GRD|Training & certification|Provide site supervisors 24 hours of specialised SOC and emergency-management instruction
+2374|GRD|Training & certification|Verify officers are fully proficient in every item of equipment and procedure they must execute
+2375|GRD|Training & certification|Verify structured site orientation is completed before independent duty
+2376|GRD|Training & certification|Verify officers know location and operation of executive and safety contacts, post phones, call boxes, fire pull boxes, smoke detectors and exits
+2377|GRD|Training & certification|Verify officers know stairs, doors, service corridors and restricted-area routing
+2378|GRD|Training & certification|Verify officers know firefighting equipment, electrical breakers, generators, HVAC, water and sprinkler valves, and machinery controls
+2379|GRD|Training & certification|Verify officers know patrol-area details: shortcuts, dead ends, utility shut-offs and construction
+2380|GRD|Training & certification|Verify written policy and trained verbal de-escalation and crisis intervention for disruptive or distressed persons; officers know when to call EMS
+2381|GRD|Training & certification|Train officers in de-escalation and crisis intervention for mentally ill, intoxicated or traumatised persons, with gender and cultural awareness
+2382|GRD|Training & certification|Refresh officers' detection and recognition skills by frequently reviewing expected threat scenarios
+2383|GRD|Training & certification|Train officers in customer service, public relations and corporate culture
+2384|GRD|Training & certification|Train officers in fundamentals of investigation, cognitive interviewing and objective report writing
+2385|GRD|Training & certification|Train officers in voluntary-compliance communication, conflict resolution and the limits of their authority to document, collect evidence and testify
+2386|GRD|Training & certification|Train officers in civil torts, unlawful detention, force liability, criminal procedure and OSHA, HIPAA and environmental compliance
+2387|GRD|Training & certification|Train officers in employee privacy, progressive discipline and collective-agreement boundaries
+2388|GRD|Training & certification|Train officers in biometric and card access, intrusion and alarm monitoring, and intelligent video analytics
+2389|GRD|Training & certification|Train officers in run-hide-fight, tactical first aid, evacuation coordination, crowd management, hostile surveillance detection, open-source monitoring, AI and robotics
+2390|GRD|Training & certification|Train officers in advanced medical first response (EMT or TCCC) where emergency response times are long
+2391|GRD|Training & certification|Train officers in five roles: management representative, intelligence agent, enforcement and compliance agent, legal consultant, physical security specialist
+2392|GRD|Training & certification|Deliver reality-based role-play and scenario training for community protection and public-private partnership roles
+2393|GRD|Training & certification|Train protective personnel in integrity, judgement, communication and de-escalation
+2394|GRD|Training & certification|Train protective personnel in jurisdictional licensing, civil liability, use-of-force policy and code of ethics
+2395|GRD|Training & certification|Train protective personnel in fitness, defensive tactics, advance work, threat assessment, tactical driving, medical first response and incident management
+2396|GRD|Training & certification|Enforce standardised EP training curricula, licence currency and routine compliance audits
+2397|GRD|Training & certification|Study the principal's industry and corporate culture to communicate with business stakeholders
+2398|GRD|Training & certification|Benchmark training standards against adjacent or similar local facilities
+2399|GRD|Training & certification|Run training needs assessment from legal mandates, standards, insurer guidance, incident data and job task analysis; cover licensing, weapons qualification and audit gaps
+2400|GRD|Training & certification|Analyse after-action reports, incident logs and appraisals to identify recurring tactical errors and knowledge gaps
+2401|GRD|Training & certification|Conduct job task analysis by surveying line officers, and review operating procedures against it
+2402|GRD|Training & certification|Confirm training is the right fix for a documented knowledge or skill gap, not job design, equipment, wage or morale
+2403|GRD|Training & certification|Choose off-the-shelf or external training when timeline is immediate; build internal capability when timeline allows
+2404|GRD|Training & certification|Tailor training content separately for new recruits and advanced veterans
+2405|GRD|Training & certification|Design training on andragogy: task-oriented, self-directed, avoiding low-value mandates
+2406|GRD|Training & certification|Write behavioural objectives with task, conditions and measurable criteria for each module
+2407|GRD|Training & certification|Verify instructor credentials reflect genuine teaching ability and experience, not paper certificates alone
+2408|GRD|Training & certification|Deliver lectures with active-learning reinforcement and practical exercises
+2409|GRD|Training & certification|Use interactive case studies for ethics, conflict resolution, crisis management and use-of-force decisions
+2410|GRD|Training & certification|Provide job aids only as supplements to structured training
+2411|GRD|Training & certification|Use distance learning and centralised academies with audited quizzes for consistent training across dispersed sites
+2412|GRD|Training & certification|Use contractor academies and guest-lecture networks through professional alliances to deliver certified instruction
+2413|GRD|Training & certification|Deliver officer training by lecture, distance learning, job aids and OJT, using cost-saving options
+2414|GRD|Training & certification|Establish mentoring where mentors teach but do not evaluate, and reward mentors
+2415|GRD|Training & certification|Establish field-training-officer programmes in which the evaluator recommends retain, retrain or terminate
+2416|GRD|Training & certification|Structure each training episode into introduction, body and closure with supervisor validation
+2417|GRD|Training & certification|Use pass-along media, LMS, written procedures and routing slips to train officers across shifts
+2418|GRD|Training & certification|Encourage and support professional certifications (IFPO CPO and CPOI, CIPS, IAHSS, AHLA)
+2419|GRD|Training & certification|Build a three-part training structure: manager, dedicated training coordinator maintaining records, external resources
+2420|GRD|Training & certification|Sponsor a staff member for the CPOI credential to build in-house instructional capacity
+2421|GRD|Training & certification|Sponsor officers for recognised technical certifications and build structured career paths for a leadership pipeline
+2422|GRD|Training & certification|Run voluntary off-duty seminars with certificates
+2423|GRD|Training & certification|Fund certifications through tuition reimbursement completed outside working hours, with cost-stretching strategies
+2424|GRD|Training & certification|Run a progressive recognition programme (patches, pins, promotion-in-place, one-time bonuses)
+2425|GRD|Training & certification|Enrol security officers in parent-company corporate training (customer service, business writing, report writing)
+2426|GRD|Training & certification|Produce site-specific training videos through in-house, college or public-agency collaboration
+2427|GRD|Training & certification|Use internships and externships for research, curriculum design and recruitment
+2428|GRD|Training & certification|Design continuous lifelong training rather than sporadic events
+2429|GRD|Training & certification|Evaluate instructional design sourcing: internal director, multidisciplinary team, off-the-shelf or external consultants
+2430|GRD|Training & certification|Design security training as an internal education hub, including certified crisis-intervention training for other departments
+2431|GRD|Training & certification|Apply cognitive, affective and psychomotor methods with pre-tests, post-tests and refresher schedules based on skill degradation
+2432|GRD|Training & certification|Design training to reflect real post conditions to ensure transfer of learning
+2433|GRD|Training & certification|Cross-train officers to build flexibility and cover emergency staffing shortages
+2434|GRD|Training & certification|Use targeted training as a remedial tool for performance issues before relying on discipline
+2435|GRD|Training & certification|Identify supervisor-level training gaps and correct them with targeted instruction tailored to individual learning rates
+2436|GRD|Training & certification|Review insurer underwriting guidelines for mandated training levels for high-risk operations
+2437|GRD|Training & certification|Meet accreditation-mandated continuous education for healthcare and hospitality security
+2438|GRD|Training & certification|Engage external specialist providers for handcuffs, pepper spray and verbal de-escalation where internal capacity is thin
+2439|GRD|Training & certification|Maintain legally defensible training records: signed rosters, lesson plans, signed test papers, tamper-proof database, OJT checklists, refresher records
+2440|GRD|Training & certification|Verify training log sheets track site tasks with trainer and trainee initials, and derive pocket patrol checklists
+2441|GRD|Training & certification|Train officers in the Run, Hide, Fight active assailant protocol and lockdown controls with front-desk emergency procedures
+2442|GRD|Uniform, equipment & conduct|Verify uniform, badges, patches and vehicle lights are pre-approved by the licensing authority and clearly identify "Security"
+2443|GRD|Uniform, equipment & conduct|Verify uniform and grooming: clean, pressed, in good repair, polished shoes, cap worn squared
+2444|GRD|Uniform, equipment & conduct|Verify uniforms are issued in complete seasonal sets, sized for duty type and laundry cycle, and fitted to each officer
+2445|GRD|Uniform, equipment & conduct|Decide whether uniforms may be worn off duty, including commuting, to limit adverse publicity
+2446|GRD|Uniform, equipment & conduct|Verify plainclothes or blazer-style attire is used where uniform is judged too authoritarian
+2447|GRD|Uniform, equipment & conduct|Verify officer equipment matches duty type: lobby desk minimal; roving patrol with flashlight, comms, defensive tools, notebook and specialised keys
+2448|GRD|Uniform, equipment & conduct|Verify officers are issued rechargeable LED flashlights, two-way radios or smartphones, electronic tour devices and ergonomic duty belts
+2449|GRD|Uniform, equipment & conduct|Verify officer equipment and communications gear are reliable
+2450|GRD|Uniform, equipment & conduct|Verify courteous public-relations conduct, with no arguments with employees or visitors and disputes reported to a supervisor
+2451|GRD|Uniform, equipment & conduct|Verify attention to duty: no reading, television, personal music or non-official personal mobile use on duty
+2452|GRD|Uniform, equipment & conduct|Verify officers report personal criminal convictions to the employer as licensing law requires
+2453|GRD|Use of force, weapons & less-lethal|Justify armed deployment: threat assessment, clear life-safety danger without the weapon, reasonable expectation of deadly force, documented
+2454|GRD|Use of force, weapons & less-lethal|Verify armed deployment is weighed against bystander danger and layered with barriers, fencing and hardened posts
+2455|GRD|Use of force, weapons & less-lethal|Verify armed officers pass psychological evaluation, drug screening and periodic firearm re-qualification
+2456|GRD|Use of force, weapons & less-lethal|Verify approved firearms and ammunition are standardised and maintained by a certified gunsmith
+2457|GRD|Use of force, weapons & less-lethal|Verify firearms training, qualification, maintenance and accountability records are complete and retained
+2458|GRD|Use of force, weapons & less-lethal|Verify weapons are stored unloaded, separated from ammunition, and locked in approved containers
+2459|GRD|Use of force, weapons & less-lethal|Verify officers do not carry unauthorised weapons on company or client property
+2460|GRD|Use of force, weapons & less-lethal|Verify less-than-lethal devices are used only in self-defence, never offensively, to intimidate or to apprehend
+2461|GRD|Use of force, weapons & less-lethal|Conduct a multidisciplinary legal and operational risk-benefit analysis before equipping less-than-lethal devices
+2462|GRD|Use of force, weapons & less-lethal|Verify stun guns, CEDs and batons are used only where stand-off and risk are assessed, and secondary fall injury is considered
+2463|GRD|Use of force, weapons & less-lethal|Verify batons are restricted to large muscle groups and strikes to joints, spine or head are prohibited
+2464|GRD|Use of force, weapons & less-lethal|Verify chemical irritant carriage is restricted where bystander cross-contamination is high
+2465|GRD|Use of force, weapons & less-lethal|Verify non-lethal tools (OC spray, batons, CEW, handcuffs) are issued only with required training and certification, including Tasers, batons and pepper spray
+2466|GRD|Use of force, weapons & less-lethal|Verify a use-of-force policy defines force boundaries, complies with statute, applies a minimum-necessary continuum and is backed by documented training
+2467|GRD|Use of force, weapons & less-lethal|Verify use-of-force continuum is applied (presence, verbal, control holds, chemical, intermediate weapons, deadly force), scaling down as threat reduces
+2468|GRD|Use of force, weapons & less-lethal|Verify immediate aftercare and medical attention is provided to any subject subjected to force
+2469|GRD|Use of force, weapons & less-lethal|Verify handcuffs are carried or used only after formal initial and recurring training and applied safely to avoid positional asphyxia
+2470|GRD|Use of force, weapons & less-lethal|Verify officers follow the deadly-force restriction: drawn or discharged only in self-defence or to protect others from imminent grave harm
+2471|GRD|Cross-filed from other categories|Evaluate security officer utilisation periodically within an integrated protection plan alongside hardware and electronic systems
+2472|GRD|Cross-filed from other categories|Identify precise security-force tasks before designing an in-house or contract organisation
+2473|GRD|Cross-filed from other categories|Evaluate vertical versus network organisational models against communication speed, adaptability and accountability
+2474|GRD|Cross-filed from other categories|Analyse the mix of automation and human posts and prioritise automation where human judgement is not required
+2475|GRD|Cross-filed from other categories|Review, customise and formally approve general orders, special orders and special instructions
+2476|GRD|Cross-filed from other categories|Establish written use-of-physical-force policy and ensure insurance covers enterprise and officers
+2477|GRD|Cross-filed from other categories|Obtain current Certificates of Insurance from vendor carrier with written undertaking to notify of cancellation or change
+2478|GRD|Cross-filed from other categories|Maintain one coordinated, consistent set of post orders with no contradictory instructions in circulation
+2479|GRD|Cross-filed from other categories|Classify officer directives into general orders, special orders and special instructions
+2480|GRD|Cross-filed from other categories|Determine precise post and staffing needs from the facility risk profile before setting staffing levels
+2481|GRD|Cross-filed from other categories|Conduct residential post audits with physical roving patrols and activity tracking
+2482|GRD|Cross-filed from other categories|Verify command-centre lighting and climate support alertness during evening hours
+2483|GRD|Cross-filed from other categories|Identify operational hazards on patrol: unsecured valuables, lights, machinery, doors/windows, temperature, pressure, fluid levels
+2484|GRD|Cross-filed from other categories|Verify officers notify the contract supervisor or client representative of any emergency not covered by orders
+2485|TRN|Community & public-agency partnerships|Use free public training programmes (Nationwide SAR, DHS, FEMA Independent Study) for staff
+2486|TRN|Community & public-agency partnerships|Develop business watch and neighbourhood-style training with police crime prevention officers
+2487|TRN|Customer & public awareness|Train customers and ATM users on discreet cash handling, vestibule checks, companions at night and shoulder surfing
+2488|TRN|Customer & public awareness|Train sales, distributor and customer-service staff to recognise counterfeit products
+2489|TRN|Customer & public awareness|Train sales, logistics and QA staff to recognise counterfeits and suspect supply sources
+2490|TRN|Emergency, evacuation & active-threat response training|Deliver active shooter, evacuation, IT compliance and workplace violence prevention training to employees; track completion against 100% target
+2491|TRN|Emergency, evacuation & active-threat response training|Train staff to understand crisis communication, fire safety and active threat response protocols
+2492|TRN|Emergency, evacuation & active-threat response training|Train responders and general staff so ignorance or panic does not increase hazard exposure
+2493|TRN|Emergency, evacuation & active-threat response training|Train general employees on plan existence, alarms, evacuation routes and shelter-in-place, reinforced by drills
+2494|TRN|Emergency, evacuation & active-threat response training|Brief or sign visitors with emergency signage, escape maps or a check-in safety briefing
+2495|TRN|Emergency, evacuation & active-threat response training|Deliver realistic active-threat training and drills to the workforce
+2496|TRN|Emergency, evacuation & active-threat response training|Train employees and responders in Run/Hide/Fight options-based response
+2497|TRN|Emergency, evacuation & active-threat response training|Train staff to keep hands empty and visible and to follow law enforcement instructions during an active threat
+2498|TRN|Emergency, evacuation & active-threat response training|Train staff in HIDE response: lock and barricade doors with heavy furniture, move out of sight of doors and windows
+2499|TRN|Emergency, evacuation & active-threat response training|Train staff to silence all mobile devices (not vibrate) and turn off lights during lockdown
+2500|TRN|Emergency, evacuation & active-threat response training|Train staff to distinguish cover from concealment and prioritise hard cover
+2501|TRN|Emergency, evacuation & active-threat response training|Train staff in FIGHT as a last resort: maximum aggression, improvised weapons, swarming, noise
+2502|TRN|Emergency, evacuation & active-threat response training|Train staff to secure a disarmed attacker's weapon and not point it at arriving police
+2503|TRN|Emergency, evacuation & active-threat response training|Train staff on conduct when law enforcement arrives: hands visible, drop items, no sudden movement, expect detention
+2504|TRN|Emergency, evacuation & active-threat response training|Train all staff in active assailant (Run, Hide, Fight) protocols, including physical tactics for evacuation and barricade
+2505|TRN|Emergency, evacuation & active-threat response training|Train employees in workplace safety: violence prevention, bullying and emergency response paths
+2506|TRN|Family, household & personal security|Train executives and families in personal cyber hygiene and social-media privacy
+2507|TRN|Family, household & personal security|Train all household staff and residents in security protocols and annual evacuation and shelter-in-place drills
+2508|TRN|Family, household & personal security|Train personal and household staff in conversational OPSEC
+2509|TRN|Family, household & personal security|Explain to employees how cyber and physical hygiene protects their own finances and families
+2510|TRN|Family, household & personal security|Verify training on family and personal cyber safety for staff families
+2511|TRN|Family, household & personal security|Sponsor family outreach: home security clinics, property marking, family cybersecurity and child ID kits
+2512|TRN|Family, household & personal security|Run family-oriented security engagement programmes: home security clinics, cyber for families, child ID kits
+2513|TRN|Fraud, ethics & misconduct awareness|Deliver a continuous fraud awareness initiative to all employees and encourage reporting
+2514|TRN|Fraud, ethics & misconduct awareness|Deliver periodic employee communications using anonymised case histories of caught violators
+2515|TRN|Fraud, ethics & misconduct awareness|Train employees to recognise code violations and know whom to report them to
+2516|TRN|Fraud, ethics & misconduct awareness|Train staff in loss prevention, asset protection, employee theft prevention and workplace violence prevention
+2517|TRN|Information, cyber & travel security awareness|Deliver IAP and trade-secret security training at orientation, inspections, all-hands, intranet, newsletters and IT/HR training
+2518|TRN|Information, cyber & travel security awareness|Document all IAP awareness and training efforts
+2519|TRN|Information, cyber & travel security awareness|Provide periodic security awareness on current information-asset risks and defensive measures through newsletters, desktop reminders and web resources
+2520|TRN|Information, cyber & travel security awareness|Ensure each employee understands the business case for controls and the practical IAP steps
+2521|TRN|Information, cyber & travel security awareness|Complete pre-travel security briefings and consult travel advisories before international or sensitive travel, covering destination environment and secure storage media
+2522|TRN|Information, cyber & travel security awareness|Deliver pre-show IAP briefings to expo attendees on recognising and defusing structured elicitation and NDA requirements
+2523|TRN|Information, cyber & travel security awareness|Train employees on all information classification levels and handling procedures
+2524|TRN|Information, cyber & travel security awareness|Train all employees on the organisation's ISS policies and procedures
+2525|TRN|Information, cyber & travel security awareness|Verify employees and contractors receive regular training on security policies and social-engineering threats
+2526|TRN|Information, cyber & travel security awareness|Deliver ongoing training to all personnel on policy responsibilities
+2527|TRN|Information, cyber & travel security awareness|Educate travellers on public Wi-Fi hotspot risks and verify laptops disable auto-connection to unsecured access points
+2528|TRN|Information, cyber & travel security awareness|Deliver continuous user awareness on remote access, mobile networking and public wireless risks
+2529|TRN|Information, cyber & travel security awareness|Train console operators to recognise and refuse credential-phishing and pretext-based technician calls
+2530|TRN|Information, cyber & travel security awareness|Provide training to counter insider and phishing risks and run phishing tests
+2531|TRN|Information, cyber & travel security awareness|Deliver continuous cyber hygiene training on social engineering, spear-phishing, ransomware lures, with a suspicious-email reporting mechanism
+2532|TRN|Information, cyber & travel security awareness|Train employees in information security: social engineering, phishing and clean-desk practice
+2533|TRN|Information, cyber & travel security awareness|Adapt awareness to remote work: home-office cyber hardening, VPN and remote device hygiene
+2534|TRN|Information, cyber & travel security awareness|Train employees in travel security: mobile device safety, geodigital precautions, foreign laws
+2535|TRN|Information, cyber & travel security awareness|Integrate IAP scenarios into onboarding, annual refreshers and leadership development
+2536|TRN|Information, cyber & travel security awareness|Assess employee security behaviour (knowledge, attitudes, instincts), not only training completion, to close the policy-behaviour gap
+2537|TRN|Information, cyber & travel security awareness|Require all staff to follow IAP procedures, take part in incident management and risk assessments, and apply access controls to information they handle
+2538|TRN|Information, cyber & travel security awareness|Provide cultural integration opportunities beyond negative touchpoints such as password resets and locked accounts
+2539|TRN|Management & supervisor development|Deliver career-long security training, skill-stretching assignments and functional or geographic rotation for security staff
+2540|TRN|Management & supervisor development|Train security staff in new capabilities required by strategy shifts, and develop holistic business skills for security managers
+2541|TRN|Management & supervisor development|Verify security values and conduct expectations are embedded in security onboarding, manager training and performance appraisals
+2542|TRN|Management & supervisor development|Train supervisors in structured performance coaching and constructive feedback
+2543|TRN|Management & supervisor development|Train supervisors before promotion in management, human relations, labour law, criminal law and emergency response
+2544|TRN|Management & supervisor development|Train supervisors in basic supervision and people management
+2545|TRN|Management & supervisor development|Train managers and supervisors in WVPI: identify performance slippage, document changes, handle disclosures, make mandatory TMT reports
+2546|TRN|Management & supervisor development|Train first-line supervisors to escalate security reports immediately
+2547|TRN|Management & supervisor development|Train officers and managers in the contractor-academy and e-learning channels to deliver certified instruction
+2548|TRN|Physical access, tailgating & visitor awareness|Train staff on access procedures, ID badge wearing and visitor procedures
+2549|TRN|Physical access, tailgating & visitor awareness|Train staff to distinguish legitimate users from threats and to respond to alarms
+2550|TRN|Physical access, tailgating & visitor awareness|Train staff on operation of access control so they do not prop doors open
+2551|TRN|Physical access, tailgating & visitor awareness|Train employees in physical security awareness: access control, visitor vetting and reporting tailgating
+2552|TRN|Physical access, tailgating & visitor awareness|Train employees to resist tailgating and piggybacking and to protect passwords
+2553|TRN|Physical access, tailgating & visitor awareness|Train all employees and visitors on the purpose of guest badges and escorts to improve compliance
+2554|TRN|Physical access, tailgating & visitor awareness|Deliver awareness on tailgating and piggybacking, social engineering, cyber hygiene and visitor guidelines
+2555|TRN|Reporting & workplace-violence awareness|Train employees on workplace violence warning signs, reporting channels and Run/Hide/Fight protocols
+2556|TRN|Reporting & workplace-violence awareness|Train employees, supervisors and intake staff to recognise red-flag clusters: mood change, aggression, performance collapse, conflict, substance abuse, life stressors
+2557|TRN|Reporting & workplace-violence awareness|Run an awareness programme for employee reporting channels, with top-management endorsement
+2558|TRN|Reporting & workplace-violence awareness|Run public and workforce campaigns that enlist people to report suspicious activity
+2559|TRN|Reporting & workplace-violence awareness|Train employees and executives on the advantages and use of anonymous reporting channels
+2560|TRN|Reporting & workplace-violence awareness|Train all employees on immediate reporting of suspicious persons and former coworkers
+2561|TRN|Reporting & workplace-violence awareness|Foster a reporting culture without monetary incentives and recognise employees who report
+2562|TRN|Reporting & workplace-violence awareness|Train staff on the consequences and reporting of inappropriate approaches and suspicious activity
+2563|TRN|Reporting & workplace-violence awareness|Build trust through shared corporate training so non-security staff are more likely to report suspicious activity
+2564|TRN|Reporting & workplace-violence awareness|Provide general employee WVPI training: warning signs, immediate reporting, emergency response actions
+2565|TRN|Reporting & workplace-violence awareness|Deliver tiered WVPI training: general employees, managers and supervisors, specialised TMT training from qualified forensic experts
+2566|TRN|Reporting & workplace-violence awareness|Train intake personnel (receptionists, operators, customer service, supervisors) in 24/7 intake procedures
+2567|TRN|Security awareness for all staff|Deliver security awareness and crime-prevention training to all staff, integrated into new-hire orientation and department meetings
+2568|TRN|Security awareness for all staff|Develop an employee awareness-of-security ("eyes and ears") programme with enfranchised employees
+2569|TRN|Security awareness for all staff|Establish security awareness as a systematic, continuing programme, tailored to five audiences: C-suite, middle managers, first-line supervisors, employees and non-employees
+2570|TRN|Security awareness for all staff|Tailor awareness topics to the threat landscape: physical, information, workplace safety and travel security
+2571|TRN|Security awareness for all staff|Deliver awareness championed by executives who model compliance
+2572|TRN|Security awareness for all staff|Adapt security awareness content to local cultural norms and to customer and staff demographics in each country
+2573|TRN|Security awareness for all staff|Identify and address employees who bypass controls through lack of understanding, by targeted training
+2574|TRN|Security awareness for all staff|Train employees on situational crime prevention
+2575|TRN|Security awareness for all staff|Train employees on human trafficking risks and provide awareness
+2576|TRN|Security awareness for all staff|Train personnel on scenario-based refresher training of front-line policies
+2577|TRN|Substance-abuse & wellbeing training|Train supervisors and managers in workplace substance-abuse detection and prevention
+2578|TRN|Substance-abuse & wellbeing training|Train supervisors in objective performance evaluation, symptom-cluster recognition and intervention mechanics
+2579|TRN|Substance-abuse & wellbeing training|Train HR staff in ADA compliance, disciplinary protocols and substance-abuse screening
+2580|TRN|Substance-abuse & wellbeing training|Provide recurring supervisor training to recognise impairment indicators
+2581|TRN|Substance-abuse & wellbeing training|Provide regular employee education on drug and alcohol dangers, the policy and EAP access, including confidential help-seeking channels
+2582|TRN|Training programme delivery & tracking|Track employee training completion against 100% target
+2583|TRN|Training programme delivery & tracking|Use case-specific e-learning for repeatable regulatory and system-operator training with tracked logs
+2584|TRN|Training programme delivery & tracking|Document training outcomes to justify budget (reduced liability, retention)
+2585|TRN|Training programme delivery & tracking|Provide periodic internal training sessions to review policies, procedures, protocols and issues
+2586|TRN|Training programme delivery & tracking|Verify the healthcare workforce is trained and audited for HIPAA compliance
+2587|TRN|Training programme delivery & tracking|Deliver personalised policy and procedure training using scenario questions on misconduct
+2588|TRN|Cross-filed from other categories|Maintain training budgets and time allocations for investigators
+2589|TRN|Cross-filed from other categories|Build a shared training framework so the programme does not depend on a single individual
+2590|TRN|Cross-filed from other categories|Justify training budgets with direct costs and contrast with long-term liability of inaction
+2591|TRN|Cross-filed from other categories|Calculate direct and strategic ROI of training to justify budget
+2592|TRN|Cross-filed from other categories|Identify and budget all direct and indirect training costs including overtime cover and instructor fees
+2593|TRN|Cross-filed from other categories|Pursue cost controls: off-the-shelf programmes, academic partnerships, grant funding, association discounts, shared resources, in-house SMEs
+2594|TRN|Cross-filed from other categories|Evaluate selling certified training to external parties to fund internal programmes
+2595|TRN|Cross-filed from other categories|Adopt voluntary professional training standards (e.g. Private Security Officer Selection and Training Guideline) where regulation is weak or background-only
+2596|TRN|Cross-filed from other categories|Verify written and check-off tests of training outcomes using external experts or commercial programmes
+2597|TRN|Cross-filed from other categories|Verify property-specific orientation for new residential agents: alarms, log and CCTV custody, duress codes, responder times, access points
+2598|TRN|Cross-filed from other categories|Verify protective personnel are trained in PSO, defensive driving, firearms and medical care
+2599|TRN|Cross-filed from other categories|Verify EP personnel are trained in de-escalation, professional report writing and business alignment
+2600|TRN|Cross-filed from other categories|Maintain an awareness programme for internal reporting channels
+2601|TRN|Cross-filed from other categories|Assess and respond to social-engineering attempts against console operators, including refusing credential requests from callers posing as IT

@@ -1,0 +1,495 @@
+1093|Critical point delay versus response
+1094|CPTED 3-D space review
+1095|CPTED survey outcomes check
+1096|CPTED parking vulnerability review
+1097|CPTED site selection analysis
+1098|CPTED zoning for visitors
+1099|CPTED site design principles
+1100|CPTED lighting and landscaping
+1101|Layered defence-in-depth controls
+1102|Deterrence signs, lighting, cameras
+1103|Denial barriers, vaults, access systems
+1104|Four Ds physical design
+1105|Independent mutually supporting layers
+1106|CPTED through landscape and layout
+1107|Fence setback inside boundary
+1108|Chain-link height and gauge
+1109|Chain-link selvage treatment
+1110|Fabric tension and bottom clearance
+1111|Culvert and stream fence crossings
+1112|Fabric wire breaking strength
+1113|Line post footing and backfill
+1114|Post installation in rock
+1115|Fence bracing and centre rail
+1116|Top guard orientation and rating
+1117|Clear zone climbing aids
+1118|Gate frame and lock type
+1119|Fence coating and privacy screening
+1120|Decorative fencing and masonry walls
+1121|Fence type matched to threat
+1122|Wooden fence picket spacing
+1123|No-cut, no-climb fencing specification
+1124|Camera towers and climbing bridges
+1125|Isolation zone between parallel fences
+1126|Secured drainage without blocking flow
+1127|Fence integrated with intrusion detection
+1128|Landscaping graded toward facility
+1129|Trees blocking camera fields
+1130|Landscaping safe design standards
+1131|Berms obstructing police views
+1132|Natural perimeter barriers assessment
+1133|Landscaping maintenance for cameras
+1134|Landscaping blocking dock visibility
+1135|Trim trees before hurricanes
+1136|Lighting adequacy and wiring integrity
+1137|Exterior lighting levels by area
+1138|Lighting uniformity ratio standards
+1139|Security-first lighting, not energy
+1140|Lighting spill and glare control
+1141|Lighting not blinding officers, cameras
+1142|Lighting for neighbouring bright sites
+1143|Lamp colour rendering for CCTV
+1144|Lighting under trees and shrubs
+1145|Pole spacing and lighting overlap
+1146|High-mast and floodlight selection
+1147|Backup power for security lighting
+1148|Photosensors, timers, outage detection
+1149|Perimeter fence lighting minimum
+1150|Building approaches without hiding places
+1151|Lighting for deterrence and liability
+1152|Interior lighting not visible outside
+1153|Uniformity for work and roads
+1154|School grounds dusk-to-dawn lighting
+1155|Parking visible from road
+1156|Parking screens and overshoot cable
+1157|Pedestrian paths separated from vehicles
+1158|Vehicle access points minimised
+1159|Parking in view of rooms
+1160|Parking lighting levels
+1161|Parking entrance and fence lighting
+1162|Pedestrian-level parking lighting
+1163|Parking signage lit, graffiti-free
+1164|Mixed-use parking territoriality
+1165|Car park CPTED behaviour factors
+1166|Sequential survey from neighbourhood inward
+1167|Barrier operability and compliance
+1168|Ingress and egress patterns
+1169|Neighbour barriers close bypass routes
+1170|Zoning to control ingress
+1171|Natural features for perimeter control
+1172|Detection-to-delay site layout
+1173|Equal delay for all approaches
+1174|Sensor placement against hostile observers
+1175|Rear isolation for hazardous storage
+1176|Neighbouring driveways bypass check
+1177|Assess detected events first
+1178|Deterrence that looks impenetrable
+1179|Reassess after nearby changes
+1180|Visible functions at perimeter
+1181|Exterior sensor siting, flat terrain
+1182|Visibility from occupied facilities
+1183|Clear site ownership markers
+1184|Separate industrial site paths
+1185|Boundary markers for trespass claims
+1186|Residential outer perimeter design
+1187|Regular surveys and CPTED audits
+1188|Outer perimeter LPR CCTV
+1189|School campus boundary assessment
+1190|School traffic calming and parking
+1191|School sightlines from classrooms
+1192|School walls: height, barbed top
+1193|ATM site risk and sightlines
+1194|Entrances visible from street
+1195|Natural surveillance views and lighting
+1196|Reception sightlines across lobbies
+1197|Guard booth sightlines and climate
+1198|Standardised, legible, lit signage
+1199|Signage readable from 50 ft
+1200|Signage not revealing sensitive areas
+1201|Utilities secured and hardened
+1202|Redundant utility feeds, two entries
+1203|Utility meters and shut-offs
+1204|Utility portal grates and sensors
+1205|Telecom conduits secured and monitored
+1206|Trash access without leaving building
+1207|Vehicle barriers matched to threat
+1208|Bollard spacing and foundation
+1209|Planter and Jersey barrier anchoring
+1210|Angled posts, tyre barriers
+1211|Wedge barrier depth and rating
+1212|Active barriers monitored and attended
+1213|Maximised standoff from vehicles
+1214|Buffer walls screening docks, generators
+1215|Concentric blast standoff zones
+1216|Serpentine routes slow vehicles
+1217|Hazmat storage away from routes
+1218|Bombing standoff, approach lines
+1219|Blast design review cycle
+1220|Asymmetric attack barriers, response plans
+1221|Physical security survey deficiencies
+1222|Single points of failure
+1223|Swift, certain, severe deterrence
+1224|Foreign facility design review
+1225|Design to recognised requirements
+1226|Door classification matched to threat
+1227|Exterior door minimum specification
+1228|Door frame prying resistance
+1229|Hollow steel frame grouting
+1230|Astragal lock gap cover
+1231|Outward-opening hinge securing
+1232|Door thermal-attack resistance
+1233|Panic and crash bar protection
+1234|Door construction and lock throws
+1235|Hardening building openings
+1236|Integrate barriers into building plans
+1237|Residential panic room provision
+1238|Shelter-in-place rooms, life-support
+1239|Target hardening buys response time
+1240|Exterior doors and glass-break sensors
+1241|Stairwell lock fail-safe behaviour
+1242|Stair terminations and roof exits
+1243|High-rise fire-security conflicts
+1244|Stairwell egress, no re-entry
+1245|Elevator credential hardening
+1246|Separate freight, personnel elevators
+1247|Delayed-egress hardware installation
+1248|Fail-safe or fail-secure locks
+1249|No maglock battery on egress
+1250|No electric deadbolts on egress
+1251|Continuous-duty electric strikes
+1252|Electromagnetic lock bond sensors
+1253|Premium locks on flimsy structures
+1254|Unattended openings four inches
+1255|Tunnel and duct steel grates
+1256|Riser closets and trunk pathways
+1257|HVAC intake baffles and sensors
+1258|Intake dampers controlled from SOC
+1259|Manholes, skylights, roof hatches
+1260|Hardened core for utility intakes
+1261|Thorny plants, hinges, roof access
+1262|Industrial shell openings reinforcement
+1263|Emergency exits alarmed, under CCTV
+1264|Service doors under surveillance
+1265|Dock inside, driver waiting area
+1266|Shipping, receiving separation, cages
+1267|R&D away from circulation
+1268|Roof inspection before hurricanes
+1269|Anchor tall furniture before hurricanes
+1270|Seismic sway bracing, NFPA 13
+1271|Bolt heavy cabinets and racks
+1272|Strap water heaters, flexible connections
+1273|Safe type and anchoring
+1274|Fire-rated safe media temperatures
+1275|Burglary safe rating versus threat
+1276|Vault location, six-face delay
+1277|Vault wall concrete and rebar
+1278|Fire-resistive vault wall rating
+1279|Vault two-person access procedures
+1280|Locksmith vault door inspection
+1281|Twelve-inch vault wall rebar
+1282|Separate storage by classification
+1283|Biometric PACS on high-value spaces
+1284|Wall breach-time testing
+1285|Two reinforced walls in series
+1286|Roof and floor penetration resistance
+1287|No loose ballast on roofs
+1288|Hand-tool attack resistance walls
+1289|Layered construction for sensitive zones
+1290|Hardened executive corridors
+1291|Blast-resistant building envelope
+1292|Facade geometry blast reflection
+1293|Progressive collapse risk review
+1294|Anchor equipment and ceilings
+1295|Storm shutters before hurricanes
+1296|Glazing type versus delay
+1297|Windows engineered as a system
+1298|Window bars versus egress codes
+1299|Fragment retention film, blast shutters
+1300|Laminated glass in storm zones
+1301|Window bite and frame engineering
+1302|Central catch bars for retrofits
+1303|Blast film for executive areas
+1304|Window accessibility from ground
+1305|School window self-engaging locks
+1306|Extra ground-floor door, window protection
+1307|Meeting rooms: visual, acoustic security
+1308|Central high-security zone placement
+1309|Open-plan versus compartmentalised layout
+1310|Lobby compartmentation, check desk
+1311|Emergency exits kept clear
+1312|Reception and cash office design
+1313|Entrances signal correct entry
+1314|Security adaptable to occupancy
+1315|Warehouse and tool room design
+1316|Parking structure design features
+1317|Documented building operating modes
+1318|Delay barriers slow adversaries
+1319|Lockable interior doors, active assailant
+1320|Isolate upper floors after breach
+1321|Concentric trust-level access controls
+1322|Secure perimeters for servers, utilities
+1323|Staff trained on utility shut-offs
+1324|Fire and life-safety conflicts resolved
+1325|Asset removal controls
+1326|Officers question property removal
+1327|Signed property pass required
+1328|Segregated ordering and receiving duties
+1329|Dual-authorisation limits and locks
+1330|ATM withdrawal limits, site choice
+1331|ATM vestibule and duress alarms
+1332|Cash-handling access procedures
+1333|Credential type matched to level
+1334|Secure badge production controls
+1335|Exchange badges kept in zone
+1336|Card encoding and facility codes
+1337|Smart or mobile credentials
+1338|Credential grants confirmed to identity
+1339|PIN keypad scrambling and lockout
+1340|Tokens and hardware credentials
+1341|Employees display badges, comply
+1342|Staff badge display policy
+1343|Identity verification per standard
+1344|Mail accountability and tracking
+1345|Mailroom layout and controls
+1346|Suspicious-package sterile receiving
+1347|Package spot checks, receipt audits
+1348|Parcels and bags checked
+1349|Shipments against bills of lading
+1350|Physical cargo segregation
+1351|High-value goods in locked cages
+1352|Trash and compactor route control
+1353|Dock intercoms require ID
+1354|Reroute deliveries before severe weather
+1355|Logistics and supply route security
+1356|Direct-to-store carrier delivery controls
+1357|Supplier co-location security impact
+1358|Exported goods across transit points
+1359|Alternative pickup point security
+1360|Touchless pandemic pickup procedures
+1361|Pandemic visitor access restrictions
+1362|Officers screen for pandemic symptoms
+1363|Contraband interdiction at entry points
+1364|Officers report contraband attempts
+1365|School entrances, weapon detection
+1366|CT and X-ray nuisance alarms
+1367|Explosives trace detection method choice
+1368|Trace portal footprint and cost
+1369|Chemical and biological detection plan
+1370|Access for authorised persons only
+1371|Unique pre-authorised credentials
+1372|Need-to-know, not corporate position
+1373|Restricted information by job role
+1374|Highly Restricted named individuals only
+1375|Restricted access lists maintained
+1376|Quarterly Highly Restricted list review
+1377|Role-based access rights review
+1378|Key and card control records
+1379|Re-keying after turnover or theft
+1380|Written key policy, door numbering
+1381|Interchangeable-core locks for re-keying
+1382|Master-key hierarchy and sidebar cylinders
+1383|Lock types resisting picking, bumping
+1384|Lever locks on lockers, desks
+1385|Wafer lock limits
+1386|Obsolete warded locks phased out
+1387|Dial combination lock strength
+1388|ALOA-certified locksmith work
+1389|Knox-style rapid-entry key vault
+1390|Safe combination and key control
+1391|Lock quality and maintenance assessment
+1392|Master key duplication, rekeying costs
+1393|Evidence storage keys restricted
+1394|Evidence chain of custody
+1395|Terminated-employee register, banishment
+1396|Recover badges, devices on termination
+1397|Block terminated access at gates
+1398|Records returned on termination
+1399|Vehicle gate pedestrian barrier
+1400|Retractable barriers, gate arms
+1401|Minimised entries, control portals
+1402|Employee entrances to parking
+1403|Vehicle entry monitored and logged
+1404|Full-height turnstiles against climbing
+1405|High-rise optical turnstiles
+1406|Tailgating and piggybacking controls
+1407|Attendant booth 360-degree view
+1408|Plate capture, roll-down gates
+1409|Dedicated visitor and contractor entry
+1410|Visitor sign-in, identification badges
+1411|Visitor passes via permit process
+1412|Escorted visitors, high-visibility badges
+1413|Vendor vetting via access registry
+1414|Consultant access and logistics
+1415|Reception CCTV and door-release switch
+1416|Access control at all entrances
+1417|Organised, mechanical, natural methods
+1418|Access assigned per security zone
+1419|Warehouse access-controlled separation
+1420|Access limited by zone, shift
+1421|Access profile and lockdown constraints
+1422|Usability to stop door propping
+1423|Biometric locks for restricted zones
+1424|Escorted utility access inside perimeter
+1425|High-rise closed-mode credential checks
+1426|Card rules inside elevator cabs
+1427|Automated access points, no judgement
+1428|Officers deny unauthorised entry
+1429|Vetted access control list governance
+1430|Production access by duty need
+1431|Branch access-control standards
+1432|Camera-phone controls in restricted areas
+1433|Meeting-room access, officer protection
+1434|Written locking policy, key accountability
+1435|Manufacturing, cleanroom access by duty
+1436|Electrified lock emergency release
+1437|Key recovery after incidents
+1438|Audits of high-value inventory
+3555|Benchmark against peer programmes
+3556|Weighted key success factor scoring
+3557|ISACA CMM maturity levels
+3558|Maturity rating and target gap
+3559|Rolling budget forecasts, scenarios
+3560|Budget derived from strategy
+3561|Budget not driven by incidents
+3562|Zero-base budget justification
+3563|Fixed versus variable security spend
+3564|Currency exposure in budget forecasts
+3565|Line-by-line budget review
+3566|Finance validates budget projections
+3567|Efficiency of spending requests
+3568|Documented cost-saving opportunities
+3569|Cost cuts degrading control effectiveness
+3570|Quantitative guard cost goals
+3571|Make-versus-buy guard services
+3572|Purchasing volume price negotiation
+3573|Vendor performance and inflated cost
+3574|Resource fit per business unit
+3575|Headcount growth against risk need
+3576|Services versus willingness to pay
+3577|Cost-efficiency in lean businesses
+3578|Security cost per square foot
+3579|Patrol correction cost avoidance
+3580|Security spend as sales percentage
+3581|Hard and soft incident costs
+3582|Data-driven business cases
+3583|ROI for budget justification
+3584|Objective ROI for executives
+3585|Metrics for senior management
+3586|Quarterly dashboard to CEO, board
+3587|Eight-section business case structure
+3588|Cost of doing nothing
+3589|Non-financial benefits in business cases
+3590|Realistic implementation timelines
+3591|Loss impacts justify IAP resources
+3592|IAP value to business
+3593|IAP as a business enabler
+3594|Information-compromise impact reporting
+3595|Regular written security reports
+3596|Balanced risk options for executives
+3597|Standardised risk metrics for board
+3598|Breach notification cost per record
+3599|Cyber-fraud financial exposure
+3600|Earned value project tracking
+3601|Consultant milestones and minutes
+3602|Final consulting report requirements
+3603|After-action reports after incidents
+3604|CHECK-phase control audits
+3605|Sitewide standardisation of solutions
+3606|Exercise outcomes to executives
+3607|Re-open persistent security decisions
+3608|Closing report systemic causes
+3609|Corrective action effectiveness check
+3610|Sequential recommendation numbering
+3611|Investigations unit measurable objectives
+3612|Case cycle time, IU KPIs
+3613|Investigative cost by case type
+3614|Investigations value justification
+3615|Investigation results refine policy
+3616|Outsourcing versus in-house IU
+3617|Intelligence function cost-effectiveness
+3618|Investigator efficiency from reports
+3619|Closed-case benefit review
+3620|Investigation outcomes against objectives
+3621|Cost-benefit of improvements
+3622|Cost-effective risk reduction
+3623|Annual loss expectancy justifies investment
+3624|ROI, NPV and IRR appraisal
+3625|Invest, protect or reduce posture
+3626|Attractiveness-strength investment grid
+3627|New countermeasure cost-effectiveness
+3628|Lowest-cost countermeasure choice
+3629|Asset protection versus insurance cost
+3630|Losses avoided and ROI formula
+3631|Comms failures, lifecycle ROI
+3632|Consolidation proposal full costs
+3633|Pilot test against control group
+3634|Record incidental cost avoidances
+3635|ROI of investigation options
+3636|CPTED and security cost savings
+3637|System cost-effectiveness, insurance premiums
+3638|Total loss beyond stolen revenue
+3639|Theft and fraud profitability impact
+3640|Ten-element theft prevention model
+3641|Loss symptoms and variance logging
+3642|Theft hidden in shrinkage variance
+3643|Diversion losses versus guard changes
+3644|Asset losses before, after changes
+3645|Enterprise loss-reporting database
+3646|Compromise business impacts
+3647|Mean time to mitigate vulnerabilities
+3648|Assessment coverage completion rates
+3649|Preventive maintenance inspection rate
+3650|Alarm rates reducing SOC noise
+3651|Integrator SLA response tracking
+3652|Badge and key request response
+3653|Programme effectiveness and efficiency
+3654|Alarm and video assessment times
+3655|Policy compliance and broken processes
+3656|Security MET criteria evaluation
+3657|Start with small core metrics
+3658|Guard overtime and turnover metrics
+3659|Hardware failure rates, lifecycle
+3660|Camera and alarm uptime
+3661|Ethics messaging effect on fraud
+3662|Executive protection metrics tracking
+3663|Substance-policy enforcement metrics
+3664|Breach rates over alarm counts
+3665|Stakeholder satisfaction survey
+3666|Guard-force trends to leadership
+3667|Daily log review of hazards
+3668|Trend analysis of repeated alarms
+3669|Guard log threat pattern analysis
+3670|Operational efficiency metrics
+3671|Measurable security metrics set
+3672|Unit cost and success metrics
+3673|Baseline metrics for tuning
+3674|Incidents by asset, hot-spot
+3675|Review categories above 20% other
+3676|Mean time to detect, contain
+3677|CSIRT performance metrics
+3678|ISMS performance against objectives
+3679|Continual-improvement objective metrics
+3680|Time-bound security objectives
+3681|Refresh security SWOT periodically
+3682|Intended versus realised strategy
+3683|Strategy fitness and competitiveness tests
+3684|Strategy versus execution diagnosis
+3685|Triple-bottom-line security assessment
+3686|Comparative advantage from loss reduction
+3687|Compliance as client differentiator
+3688|Strategic plans to pursue, avoid
+3689|VRIO test for expansion
+3690|Survey findings accuracy and framing
+3691|Results into actionable intelligence
+3692|Survey reports in incident database
+3693|Multidisciplinary expert assessment
+3694|Risk results in priority order
+3695|Core physical security functions
+3696|Learning contact and training completion
+3697|Training effectiveness beyond satisfaction
+3698|Phishing and physical drill performance
+3699|Security staff training scores
+3700|Outward-facing training completion
+3701|Training return on investment
+3702|KPIs for systems, guard effectiveness
+3703|Executive protection metrics tracked

@@ -1,0 +1,495 @@
+1093|SITE|CPTED & layered defence|Design for critical detection point: ensure delay time after detection exceeds response time
+1094|SITE|CPTED & layered defence|Apply CPTED 3-D review: designation, definition and design of each space
+1095|SITE|CPTED & layered defence|Verify CPTED survey outcomes against natural access control, surveillance and territoriality
+1096|SITE|CPTED & layered defence|Verify CPTED-based parking vulnerability assessment
+1097|SITE|CPTED & layered defence|Verify CPTED site analysis at site selection: topography, vegetation, adjacent uses, sightlines, utilities and lighting
+1098|SITE|CPTED & layered defence|Verify CPTED zoning: high-visitor areas near perimeter, restricted facilities isolated
+1099|SITE|CPTED & layered defence|Apply CPTED principles to site design: territoriality, natural surveillance, natural access control, maintenance, legitimate activity support
+1100|SITE|CPTED & layered defence|Assess CPTED features: lighting, landscaping and natural access-control corridors
+1101|SITE|CPTED & layered defence|Verify layered Defense-in-Depth controls are applied rather than isolated measures
+1102|SITE|CPTED & layered defence|Assess deterrence measures: warning signs, security lighting, visible cameras, uniformed officers
+1103|SITE|CPTED & layered defence|Verify denial measures: physical barriers, locked doors, vaults, access control systems
+1104|SITE|CPTED & layered defence|Design all physical security measures around Deter, Detect, Delay and Deny
+1105|SITE|CPTED & layered defence|Engineer layered defence: each layer must be independent yet mutually supporting (perimeter, doors, sensors, CCTV, response)
+1106|SITE|CPTED & layered defence|Apply CPTED: territoriality, natural surveillance and natural access control via landscape, lighting, layout and organisational measures
+1107|SITE|Fencing & perimeter barriers|Verify fence line is set back inside the property boundary for maintenance access and to prevent climbing aids
+1108|SITE|Fencing & perimeter barriers|Verify chain-link fence height, fabric gauge and mesh size meet the security level
+1109|SITE|Fencing & perimeter barriers|Verify chain-link selvage treatment is correct for fence height and mesh size
+1110|SITE|Fencing & perimeter barriers|Verify fabric tension, tie spacing, bottom clearance, concrete apron or staking
+1111|SITE|Fencing & perimeter barriers|Verify culverts, troughs and streams crossing the fence are protected with grates or bars
+1112|SITE|Fencing & perimeter barriers|Verify fabric wire gauge meets required breaking strength
+1113|SITE|Fencing & perimeter barriers|Verify line post spacing, footing depth and diameter, and concrete backfill strength
+1114|SITE|Fencing & perimeter barriers|Verify post installation in rock or with driven anchors meets specification
+1115|SITE|Fencing & perimeter barriers|Verify fence bracing: diagonals for fabric over 6 ft, centre rail for fabric over 12 ft, brace angle limit
+1116|SITE|Fencing & perimeter barriers|Verify top guard (outrigger) is correctly oriented, angled and load-rated
+1117|SITE|Fencing & perimeter barriers|Verify fence clear zone is free of climbing aids and overhanging branches on both sides
+1118|SITE|Fencing & perimeter barriers|Verify gate construction (welded tubular frame, fabric tie spacing, lock type)
+1119|SITE|Fencing & perimeter barriers|Verify fence coating and privacy screening meet environmental and visual needs
+1120|SITE|Fencing & perimeter barriers|Assess decorative fencing and masonry walls for delay, visibility, blind spots and camera integration
+1121|SITE|Fencing & perimeter barriers|Select fence type (cable, expanded metal, welded wire, wood, electric, chain link) to match threat
+1122|SITE|Fencing & perimeter barriers|Verify wooden fence pickets and rail spacing for low-security use
+1123|SITE|Fencing & perimeter barriers|Verify no-cut/no-climb fencing is specified where high security and delay are required
+1124|SITE|Fencing & perimeter barriers|Verify fence-line and camera towers are positioned to avoid climbing bridges (camera towers 1-2 yd inside outer fence)
+1125|SITE|Fencing & perimeter barriers|Verify the clear isolation zone between parallel fences (10-40 yd) balances sensor and camera needs
+1126|SITE|Fencing & perimeter barriers|Verify culvert and drainage openings are secured without blocking water flow
+1127|SITE|Fencing & perimeter barriers|Verify fencing is integrated with a perimeter intrusion detection system (vibration, fibre-optic, infrared, laser/LiDAR)
+1128|SITE|Landscaping & vegetation|Verify landscaping is graded down in size toward the facility and high growth is kept from the perimeter
+1129|SITE|Landscaping & vegetation|Verify trees and foliage do not block camera or PIDS fields of view; prune and add cross-coverage cameras
+1130|SITE|Landscaping & vegetation|Verify landscaping meets safe design standards: setbacks, shrub heights, tree limbing, vandal-resistant hard landscaping
+1131|SITE|Landscaping & vegetation|Verify berms and plantings do not obstruct police or camera views
+1132|SITE|Landscaping & vegetation|Assess perimeter and landscaping: natural barriers, berms, shrubs, boulders, neighbouring transit fences and vehicle barriers
+1133|SITE|Landscaping & vegetation|Verify landscaping maintenance keeps camera fields of view clear and avoids blind spots
+1134|SITE|Landscaping & vegetation|Verify landscaping and fences do not block loading dock or entrance visibility
+1135|SITE|Landscaping & vegetation|Trim trees and vegetation that could fall onto power lines or buildings before a hurricane
+1136|SITE|Lighting design & levels|Verify interior and exterior lighting adequacy, emergency backup and wiring integrity
+1137|SITE|Lighting design & levels|Verify exterior lighting levels by area: perimeter, walkways, roads, entrances, facades, parking, loading docks, gatehouse, control room, bank areas
+1138|SITE|Lighting design & levels|Verify lighting uniformity ratios and standards (IES and other lighting standards)
+1139|SITE|Lighting design & levels|Verify lighting is designed for security objectives, not only energy saving
+1140|SITE|Lighting design & levels|Verify lighting spill, light trespass and glare are controlled with full-cutoff, directional fixtures
+1141|SITE|Lighting design & levels|Verify lighting does not blind officers, response forces or cameras; balance interior and exterior light
+1142|SITE|Lighting design & levels|Verify lighting for neighbouring bright sites and remote sites is set to the actual context
+1143|SITE|Lighting design & levels|Verify lighting colour rendering (CRI) and lamp type suit CCTV identification
+1144|SITE|Lighting design & levels|Verify ground lighting of trees and shrubs to remove hiding places
+1145|SITE|Lighting design & levels|Verify pole spacing gives lighting overlap (twice mast height) and secondary restraint in vibration areas
+1146|SITE|Lighting design & levels|Verify high-mast, Fresnel and floodlight selection suits perimeter purpose
+1147|SITE|Lighting design & levels|Verify backup power (batteries, generators, UPS) for security lighting on high-security areas and egress routes
+1148|SITE|Lighting design & levels|Verify lighting is operated by photosensors or timers and that outages are detected
+1149|SITE|Lighting design & levels|Verify perimeter fence lighting meets regulatory minimum (e.g. 0.2 fc) at the fence and clear zone
+1150|SITE|Lighting design & levels|Verify building exterior and approaches are illuminated and free of hiding places
+1151|SITE|Lighting design & levels|Assess lighting for deterrence, detection and CCTV support, and for public/private space and liability
+1152|SITE|Lighting design & levels|Verify exterior and interior lighting balance so interior is not visible from outside
+1153|SITE|Lighting design & levels|Verify lighting uniformity ratios for working areas, walkways and roadways
+1154|SITE|Lighting design & levels|Verify school grounds are lit dusk-to-dawn
+1155|SITE|Parking & vehicle access|Verify parking facilities are visible from the road and occupied buildings
+1156|SITE|Parking & vehicle access|Verify ground-level parking protection (metal screens, barriers) and open-sided upper floors with overshoot cable
+1157|SITE|Parking & vehicle access|Verify pedestrian paths are separated from vehicle paths and pass the attendant station
+1158|SITE|Parking & vehicle access|Verify vehicle access points are minimised and parking is controlled or removed beneath facilities
+1159|SITE|Parking & vehicle access|Verify parking is placed far from the building within view of occupied rooms
+1160|SITE|Parking & vehicle access|Verify parking lighting meets IES levels: 5-6 fc in stairs, elevators, ramps; 5 fc walkways; 3 fc open lots
+1161|SITE|Parking & vehicle access|Verify parking entrance lighting (10 fc or twice surrounding), fence illumination at least half average on both sides, and pathway lighting (3 fc, max 4:1)
+1162|SITE|Parking & vehicle access|Verify pedestrian-level lighting in parking to reduce car-glass reflection and shadows; light-coloured garage interior
+1163|SITE|Parking & vehicle access|Verify parking signage is lit with letters at least 8 in tall and graffiti removed promptly
+1164|SITE|Parking & vehicle access|Assess mixed-use parking (retail frontage) to increase territoriality
+1165|SITE|Parking & vehicle access|Assess CPTED behaviour and place factors in car parks and public areas (open structures, call boxes, shadow-free lighting)
+1166|SITE|Perimeter layout, detection & ingress|Survey the neighbourhood, perimeter, building envelope and interior rings in sequence
+1167|SITE|Perimeter layout, detection & ingress|Assess barriers (fences, fence-top guards, bollards, access barriers, natural barriers) for operability, age, maintenance and compliance
+1168|SITE|Perimeter layout, detection & ingress|Assess vehicle and pedestrian ingress/egress patterns, vehicle registration, parking controls and secure perimeter gates
+1169|SITE|Perimeter layout, detection & ingress|Coordinate perimeter barriers with neighbouring owners to close bypass routes
+1170|SITE|Perimeter layout, detection & ingress|Verify grounds, zoning and layout to control ingress by design (zoning) and area vs point security
+1171|SITE|Perimeter layout, detection & ingress|Verify natural features (berms, terrain, water) are used for perimeter control where appropriate
+1172|SITE|Perimeter layout, detection & ingress|Verify perimeter detection-to-delay layout at site scale with delay barriers in remote settings (serpentine roads, crash-rated fence)
+1173|SITE|Perimeter layout, detection & ingress|Verify site and perimeter are designed so all approaches to critical assets have equal delay
+1174|SITE|Perimeter layout, detection & ingress|Verify sensors and cameras are placed to prevent hostile observers seeing critical assets
+1175|SITE|Perimeter layout, detection & ingress|Verify a dedicated rear, fenced or isolated area for restricted buildings and hazardous storage
+1176|SITE|Perimeter layout, detection & ingress|Verify neighbours' driveways and approaches are checked for bypass of site barriers
+1177|SITE|Perimeter layout, detection & ingress|Confirm physical protection system can assess detected events before initiating emergency response
+1178|SITE|Perimeter layout, detection & ingress|Verify deterrence measures (signs, lighting, visible barriers, patrols) make facility appear difficult to penetrate
+1179|SITE|Perimeter layout, detection & ingress|Reassess site controls when nearby changes (e.g. new rail station) increase pedestrian cut-throughs; add walls, signage or staffed portals
+1180|SITE|Perimeter layout, detection & ingress|Verify the site layout places visible, low-risk functions at the perimeter and restricted buildings at the rear
+1181|SITE|Perimeter layout, detection & ingress|Verify exterior sensors are sited on flat terrain and clear of obstructions (active IR, microwave)
+1182|SITE|Perimeter layout, detection & ingress|Verify the facility is visible from other occupied facilities and has unobstructed views around it
+1183|SITE|Perimeter layout, detection & ingress|Verify site has clear ownership markers: signage, hedges, edging, boundary definition
+1184|SITE|Perimeter layout, detection & ingress|Define traffic, perimeter and separate paths for public, private, service and pedestrian in industrial sites
+1185|SITE|Perimeter layout, detection & ingress|Maintain clear physical, symbolic (signage) and verbal indicators of unauthorised boundaries to support civil trespass claims
+1186|SITE|Perimeter layout, detection & ingress|Verify residential outer perimeter: natural barriers, defensive landscaping, clear zones, warning signage and specialised perimeter lighting
+1187|SITE|Perimeter layout, detection & ingress|Conduct regular physical security surveys and CPTED audits
+1188|SITE|Perimeter layout, detection & ingress|Verify outer perimeter has clear zones, warning signage, fencing, gates and LPR CCTV
+1189|SITE|School & ATM special sites|Verify school campus boundaries, gathering areas, bus and car conflicts, and blind spots are assessed
+1190|SITE|School & ATM special sites|Verify school parking and traffic calming: few long runs, speed and stop signs maintained
+1191|SITE|School & ATM special sites|Verify school sightlines from classrooms and admin offices to entry roads and parking
+1192|SITE|School & ATM special sites|Verify school walls do not create hiding places and perimeter walls are at least 7 ft with barbed top guard
+1193|SITE|School & ATM special sites|Verify ATM sites are not in high-risk locations and have clear sightlines
+1194|SITE|Sightlines & natural surveillance|Verify site entrances and pedestrian entries are visible from the street and direct
+1195|SITE|Sightlines & natural surveillance|Verify natural surveillance: unobstructed views, windows, lighting and activity areas
+1196|SITE|Sightlines & natural surveillance|Verify natural surveillance and receptionist sightlines across lobbies and suites
+1197|SITE|Sightlines & natural surveillance|Verify guard booths and shacks give clear sightlines and hearing, with heating, cooling and ventilation
+1198|SITE|Signage & markers|Verify signage is standardised, legible, unobstructed, well lit and placed at critical areas
+1199|SITE|Signage & markers|Verify signage letter sizes and glare-free lighting so it reads from 50 ft
+1200|SITE|Signage & markers|Review signage so it does not reveal sensitive locations or attack points
+1201|SITE|Utilities & services|Verify utilities (electric, gas, oil, water) are secured and physically hardened
+1202|SITE|Utilities & services|Verify looped, redundant utility feeds from two separate entry points for critical facilities
+1203|SITE|Utilities & services|Verify utility meters and shut-offs are located and controlled to balance maintenance access with sabotage risk
+1204|SITE|Utilities & services|Verify utility portals (storm drains, sewers, large intakes, crawlspaces) have heavy grates, locks and sensors
+1205|SITE|Utilities & services|Verify telecom and data backbone conduits are secured, monitored and protected
+1206|SITE|Utilities & services|Verify trash and compactor access does not require leaving the building
+1207|SITE|Vehicle barriers & blast standoff|Verify vehicle barriers (passive or active) at perimeter and entry control points match VBIED or forced-entry threat
+1208|SITE|Vehicle barriers & blast standoff|Verify fixed bollard spacing, foundation, height and ADA access
+1209|SITE|Vehicle barriers & blast standoff|Verify planters and Jersey barriers are anchored into foundation and not free-standing
+1210|SITE|Vehicle barriers & blast standoff|Verify angled posts and half-buried tire barriers are installed to specification
+1211|SITE|Vehicle barriers & blast standoff|Verify wedge barrier installation depth, operating speed and duty-cycle rating
+1212|SITE|Vehicle barriers & blast standoff|Verify active barriers are monitored, access-controlled and attended
+1213|SITE|Vehicle barriers & blast standoff|Verify standoff distance from vehicles and blast sources is maximised for critical assets
+1214|SITE|Vehicle barriers & blast standoff|Verify decorative buffer walls screen loading docks, compactors and generators from view and vehicle impact
+1215|SITE|Vehicle barriers & blast standoff|Verify concentric blast standoff zones: clear zone, crash-rated fence, serpentine drive, retractable bollards
+1216|SITE|Vehicle barriers & blast standoff|Verify serpentine access routes with planters or bollards force slow vehicle approach
+1217|SITE|Vehicle barriers & blast standoff|Verify hazardous materials are stored away from evacuation routes and key roads
+1218|SITE|Vehicle barriers & blast standoff|Verify bombing standoff distance (e.g. 100 ft setback) and eliminate lines of vehicular approach perpendicular to the building
+1219|SITE|Vehicle barriers & blast standoff|Verify the blast, standoff and hardening design is appropriate for the site and reviewed as threats change
+1220|SITE|Vehicle barriers & blast standoff|Deploy rigorous physical barriers and emergency response plans against asymmetric attacks (vehicle ramming, IEDs, active shooter)
+1221|SITE|Cross-filed from other categories|Conduct a physical security survey: examine facility, systems and procedures; document posture and deficiencies (METR)
+1222|SITE|Cross-filed from other categories|Identify and evaluate single points of failure and collocation of critical systems in surveys (METR)
+1223|SITE|Cross-filed from other categories|Verify deterrence is swift, certain and severe in monitored areas, with overt cameras and signage in high-risk areas
+1224|BLDG|Design standards & new builds|Assess security design of greenfield or newly acquired foreign facilities before occupation
+1225|BLDG|Design standards & new builds|Verify physical infrastructure design meets recognised security design requirements to resist identified threats
+1226|BLDG|Doors & frames|Verify door classification matches threat level: personnel, attack-resistant, bullet-resistant, vehicle, vault, blast
+1227|BLDG|Doors & frames|Verify exterior personnel doors meet minimum spec: thickness, steel gauge, non-hollow composite core, internal channels
+1228|BLDG|Doors & frames|Verify door frame, strike and lock frame are reinforced against prying (frame separation limit)
+1229|BLDG|Doors & frames|Verify hollow steel door frames are grouted to at least 18 in above strike plates
+1230|BLDG|Doors & frames|Verify astragal covers the lock gap to specified size and overlap
+1231|BLDG|Doors & frames|Verify outward-opening door hinges are secured: security studs, welded pins, piano hinge or Z-strip
+1232|BLDG|Doors & frames|Verify door thermal-attack resistance (e.g. redwood core between steel plates)
+1233|BLDG|Doors & frames|Verify panic-bar and crash-bar protection: drill-resistant shield, exterior knobs and cylinders removed on exit-only doors
+1234|BLDG|Doors & frames|Assess door construction, swing direction, frames, astragals, hinges, hinge pins, locks and lock throws
+1235|BLDG|Hardening & safe rooms|Specify physical hardening: barriers, locking mechanisms and high-security glazing for building openings
+1236|BLDG|Hardening & safe rooms|Integrate vehicle barriers, ballistic glass and secure vestibules into building plans before finalisation
+1237|BLDG|Hardening & safe rooms|Verify residential high-security panic (shelter-in-place) room is provided
+1238|BLDG|Hardening & safe rooms|Provide secure shelter-in-place rooms with emergency communications and life-support where EMS response is slow
+1239|BLDG|Hardening & safe rooms|Verify target hardening/delay measures (reinforced doors, security glass, delay-rated barriers) buy response time
+1240|BLDG|Hardening & safe rooms|Verify exterior building has reinforced doors/locks, glass-break and vibration sensors and outer badge readers
+1241|BLDG|High-rise & stairwell egress|Verify stairwell (hightower) locks are energised on stair side and fail-safe on fire or power loss
+1242|BLDG|High-rise & stairwell egress|Verify stairwell terminations at lowest level have no hiding spots and roof exits are secured
+1243|BLDG|High-rise & stairwell egress|Verify high-rise fire and smoke systems do not conflict with security (smoke control, stairwell pressurisation)
+1244|BLDG|High-rise & stairwell egress|Verify stairwell and exit doors allow free egress while preventing re-entry to tenant floors
+1245|BLDG|High-rise & stairwell egress|Verify elevator hardening: elevator access requires credentials, freight elevators locked at sensitive floors
+1246|BLDG|High-rise & stairwell egress|Verify elevators: separate freight and personnel cars; elevator lobby and shafts designed for access control
+1247|BLDG|Locks, electrified hardware & egress|Verify delayed-egress hardware is installed where code permits (15-30 s delay, local alarm, release on fire or power loss)
+1248|BLDG|Locks, electrified hardware & egress|Verify electrified door locks are fail-safe or fail-secure per egress code and asset need
+1249|BLDG|Locks, electrified hardware & egress|Verify no battery backup on electromagnetic locks along emergency egress paths
+1250|BLDG|Locks, electrified hardware & egress|Verify electric deadbolts are not used on emergency egress doors
+1251|BLDG|Locks, electrified hardware & egress|Verify electric strikes are continuous-duty where physical attack resistance is required
+1252|BLDG|Locks, electrified hardware & egress|Verify electromagnetic locks have bond sensors and shear-lock or multi-magnet holding force
+1253|BLDG|Locks, electrified hardware & egress|Verify structural balance: premium locks are not fitted to flimsy doors, frames, sheetrock or open ceiling tiles over doors
+1254|BLDG|Openings, shafts, HVAC & services|Verify unattended openings (vents, ducts, windows) are 4 in or less in new construction
+1255|BLDG|Openings, shafts, HVAC & services|Verify tunnels and large HVAC ducts have steel grates, locked hatches and IDS sensors
+1256|BLDG|Openings, shafts, HVAC & services|Verify riser closets and trunk pathways are concrete or high-resistivity conduit with tamper-supervised covers
+1257|BLDG|Openings, shafts, HVAC & services|Verify HVAC fresh-air intakes are elevated or protected by 90-degree baffle, grille and intrusion sensors
+1258|BLDG|Openings, shafts, HVAC & services|Verify HVAC intakes have fast-acting isolation dampers controllable from the SOC
+1259|BLDG|Openings, shafts, HVAC & services|Assess other openings: manholes, skylights, roof hatches, vents/shafts, penthouse and roof/veranda access
+1260|BLDG|Openings, shafts, HVAC & services|Verify HVAC air intakes, exhaust vents and water lines for sensitive facilities are secured within a hardened interior core
+1261|BLDG|Openings, shafts, HVAC & services|Verify natural access control: thorny plants under low windows, non-exterior door hinges, secured rooftop access
+1262|BLDG|Openings, shafts, HVAC & services|Verify industrial shell openings above 96 sq in and below 18 ft are reinforced
+1263|BLDG|Openings, shafts, HVAC & services|Verify exterior emergency exits are alarmed and under CCTV
+1264|BLDG|Openings, shafts, HVAC & services|Verify service doors open directly to service areas and are under surveillance
+1265|BLDG|Openings, shafts, HVAC & services|Verify dock is inside the building with driver waiting area
+1266|BLDG|Openings, shafts, HVAC & services|Verify separation of shipping and receiving areas and locked valuables cages on dock
+1267|BLDG|Openings, shafts, HVAC & services|Verify R&D and sensitive activities are located away from normal circulation
+1268|BLDG|Seismic, storm & structural retrofit|Commission an engineering inspection of roof panels and flashing before a hurricane
+1269|BLDG|Seismic, storm & structural retrofit|Anchor tall bookcases, file cabinets and racks to wall studs before a hurricane, and relocate fragile assets to interior rooms
+1270|BLDG|Seismic, storm & structural retrofit|Verify seismic sway bracing on sprinkler and suppression lines per NFPA 13
+1271|BLDG|Seismic, storm & structural retrofit|Bolt heavy bookcases, file cabinets, racks, industrial shelving and chemical cabinets to slabs or wall studs
+1272|BLDG|Seismic, storm & structural retrofit|Strap water heaters to structural walls and install flexible gas connections
+1273|BLDG|Vaults, safes & sensitive rooms|Verify safe or container type, classification and weight/anchoring suit the stored asset
+1274|BLDG|Vaults, safes & sensitive rooms|Verify fire-rated safes match media: paper (350 F), magnetic (150 F, RH limit), digital (125 F)
+1275|BLDG|Vaults, safes & sensitive rooms|Verify burglary safe rating (UL 687 RSC, TL-15/30, TRTL-30, TXTL-60, B/C-rate, GSA class) matches threat
+1276|BLDG|Vaults, safes & sensitive rooms|Verify vault location (interior wall, not basement) and balanced delay on all six faces
+1277|BLDG|Vaults, safes & sensitive rooms|Verify vault wall construction: reinforced concrete thickness, rebar size and spacing
+1278|BLDG|Vaults, safes & sensitive rooms|Verify fire-resistive vault wall thickness meets NFPA 232/220 4-hour or 6-hour rating
+1279|BLDG|Vaults, safes & sensitive rooms|Verify vault procedures: two-person access, combination set-up by locksmith, internal escape release, two-way audio CCTV
+1280|BLDG|Vaults, safes & sensitive rooms|Verify vault doors, hinges and locksets are inspected periodically by a certified locksmith
+1281|BLDG|Vaults, safes & sensitive rooms|Verify vault wall construction: 12 in reinforced concrete, No. 4 or larger rebar at 6 in centres, wired and centred
+1282|BLDG|Vaults, safes & sensitive rooms|Verify information of different classifications is stored in separate rooms, cabinets or vaults
+1283|BLDG|Vaults, safes & sensitive rooms|Verify interior high-value spaces have biometric PACS on server/vault doors, interior motion sensors and locked enclosures
+1284|BLDG|Walls, floors, roofs & structural resistance|Verify walls resist penetration: avoid wood sheathing, corrugated, hollow block; test concrete walls for breach time
+1285|BLDG|Walls, floors, roofs & structural resistance|Specify two reinforced concrete walls in series with rebar grid spacing, diameter and anchoring for delay
+1286|BLDG|Walls, floors, roofs & structural resistance|Verify roof and floor penetration resistance; embed steel mesh under membrane where roof is soft
+1287|BLDG|Walls, floors, roofs & structural resistance|Verify roofs in high-threat zones avoid loose ballast and use adhered or paver systems
+1288|BLDG|Walls, floors, roofs & structural resistance|Verify interior walls and metal-deck roof assemblies resist hand-tool attack for the required time
+1289|BLDG|Walls, floors, roofs & structural resistance|Verify interior protection of sensitive zones (vault, records, control rooms) by layered construction
+1290|BLDG|Walls, floors, roofs & structural resistance|Verify executive corridors are hardened with masonry or steel-reinforced drywall
+1291|BLDG|Walls, floors, roofs & structural resistance|Verify building envelope blast resistance: reinforced façades, steel frame, standoff
+1292|BLDG|Walls, floors, roofs & structural resistance|Verify building façade geometry is considered for blast reflection and loading
+1293|BLDG|Walls, floors, roofs & structural resistance|Verify progressive collapse risk for buildings of three or more storeys per ASCE/SEI 59-11 and redundant load paths
+1294|BLDG|Walls, floors, roofs & structural resistance|Verify equipment and ceilings are anchored against blast and seismic loads
+1295|BLDG|Windows, glazing & storm protection|Install storm shutters or anchor plywood over windows and glass doors before a hurricane
+1296|BLDG|Windows, glazing & storm protection|Assess glazing type (annealed, tempered, wired, laminated, polycarbonate, acrylic, composite) against delay and fragment-retention needs
+1297|BLDG|Windows, glazing & storm protection|Verify windows are engineered as a system: anchored sashes, fixed preferred, locks shielded from outside
+1298|BLDG|Windows, glazing & storm protection|Verify window bars comply with building and fire egress codes
+1299|BLDG|Windows, glazing & storm protection|Verify fragment retention film, blast curtains or shutters on glazing where blast or storm risk exists
+1300|BLDG|Windows, glazing & storm protection|Verify glass uses laminated or tempered material with fragment retention in blast and storm zones
+1301|BLDG|Windows, glazing & storm protection|Verify window bite and frame engineering match the glass pressure rating
+1302|BLDG|Windows, glazing & storm protection|Specify central catch bars for retrofit window projects
+1303|BLDG|Windows, glazing & storm protection|Verify glazing and window film for blast and storm risk in executive or high-risk areas
+1304|BLDG|Windows, glazing & storm protection|Assess window accessibility from ground, glazing, locks, frames and protection (bars, screens, grilles)
+1305|BLDG|Windows, glazing & storm protection|Verify school windows have self-engaging locks and are sized to prevent crawl-through
+1306|BLDG|Windows, glazing & storm protection|Verify ground-floor doors and windows receive extra protection
+1307|BLDG|Zoning, lobby & interior access layering|Select meeting rooms by visual and acoustic security parameters
+1308|BLDG|Zoning, lobby & interior access layering|Verify high-security zones are central and mailrooms or high-risk areas are on reinforced exterior walls or off site
+1309|BLDG|Zoning, lobby & interior access layering|Verify open-plan versus compartmentalised layout trade-off for sightlines, cover, shelter-in-place and egress
+1310|BLDG|Zoning, lobby & interior access layering|Verify lobby compartmentation: meeting areas outside check desk, elevator lobby behind desk
+1311|BLDG|Zoning, lobby & interior access layering|Verify emergency exit paths are kept free of furniture and displays
+1312|BLDG|Zoning, lobby & interior access layering|Verify reception desk, cash office and sensitive areas are designed for view and access control
+1313|BLDG|Zoning, lobby & interior access layering|Verify building entrances are designed to signal the correct entry point and minimised in number
+1314|BLDG|Zoning, lobby & interior access layering|Verify building design allows security features to be removed or installed as occupancy changes
+1315|BLDG|Zoning, lobby & interior access layering|Verify warehouse and tool room design (ceiling enclosures, controlled doors)
+1316|BLDG|Zoning, lobby & interior access layering|Verify parking structure design: round columns, exterior loop ramps, screened portholes, visible glazed stairwells
+1317|BLDG|Zoning, lobby & interior access layering|Verify building operating modes and access sectors (common, tenant, maintenance) are documented
+1318|BLDG|Zoning, lobby & interior access layering|Verify delay barriers (locks, vaults, fences, reinforced walls) slow adversary progress
+1319|BLDG|Zoning, lobby & interior access layering|Verify robust access control layers and lockable interior doors for active assailant survivability
+1320|BLDG|Zoning, lobby & interior access layering|Verify perimeter layers (outer fence, shutters, locked elevators, secured stairwells) can isolate upper floors if the lobby is breached
+1321|BLDG|Zoning, lobby & interior access layering|Verify concentric trust-level access applied to physical spaces and server directories
+1322|BLDG|Zoning, lobby & interior access layering|Verify physical and environmental security establishes secure perimeters, barriers and hardware controls, and protects servers, network closets, power supplies and utility lines
+1323|BLDG|Cross-filed from other categories|Train security and facility personnel in utility shut-off locations and operation
+1324|BLDG|Cross-filed from other categories|Verify fire and life-safety conflicts are resolved and coordinated with fire engineers
+1325|ACC|Asset removal, segregation of duties & authorisation|Verify asset removal controls for sensitive assets
+1326|ACC|Asset removal, segregation of duties & authorisation|Verify officers question persons removing company property and require administrative authorisation
+1327|ACC|Asset removal, segregation of duties & authorisation|Verify no company property, blueprints, photographs or proprietary documents leave without a valid signed property pass
+1328|ACC|Asset removal, segregation of duties & authorisation|Verify shipping, receiving, ordering and warehousing duties are segregated so no single person both orders and receives goods
+1329|ACC|Asset removal, segregation of duties & authorisation|Verify dual-authorisation limits and physical locks are implemented per loss analysis, without excessive bureaucracy
+1330|ACC|Cash, ATM & cash-handling access|Verify ATM daily cash-withdrawal limits and site selection
+1331|ACC|Cash, ATM & cash-handling access|Verify ATM vestibule and entrance access controls, including duress alarms with real response
+1332|ACC|Cash, ATM & cash-handling access|Verify ATM and cash-handling access procedures for staff and customers
+1333|ACC|Credentials, badges & identity verification|Verify credential type (photo badge, exchange badge, stored-image, coded) matches security level
+1334|ACC|Credentials, badges & identity verification|Verify secure badge production: locked blank stock, two-person issue, anti-forgery features, photo refresh
+1335|ACC|Credentials, badges & identity verification|Verify exchange badges stay in the controlled zone, with personal badges held at the guard post
+1336|ACC|Credentials, badges & identity verification|Verify card encoding uses high-coercivity stripes, proprietary encoding and facility codes
+1337|ACC|Credentials, badges & identity verification|Verify smart card or mobile (NFC/BLE) credentials are used where encryption is required
+1338|ACC|Credentials, badges & identity verification|Verify credential-based access grants are confirmed to identity, biometrically where positive ID is needed
+1339|ACC|Credentials, badges & identity verification|Verify PIN keypads use scrambling, 4-6 digit PINs, no predictable PINs, duress codes and lockout
+1340|ACC|Credentials, badges & identity verification|Manage tokens and hardware credentials for physical access
+1341|ACC|Credentials, badges & identity verification|Verify employees display badges and comply with identity verification protocols
+1342|ACC|Credentials, badges & identity verification|Verify staff wear and display identification badges per policy
+1343|ACC|Credentials, badges & identity verification|Verify identity verification and access-management methods follow defined secure methods per a recognised standard
+1344|ACC|Deliveries, mail, logistics & supply-chain control|Verify package and mail accountability, tracking and protection, incoming and outgoing
+1345|ACC|Deliveries, mail, logistics & supply-chain control|Verify mailroom layout and controls
+1346|ACC|Deliveries, mail, logistics & supply-chain control|Verify suspicious-package procedures, inspection equipment and sterile receiving (scan, audit, sweep) are in place
+1347|ACC|Deliveries, mail, logistics & supply-chain control|Verify package spot checks and receipt audits are performed
+1348|ACC|Deliveries, mail, logistics & supply-chain control|Verify parcels, bags and mail entering or leaving the facility are checked
+1349|ACC|Deliveries, mail, logistics & supply-chain control|Verify shipping and receiving uses physical observation of shipments against bills of lading or inventory
+1350|ACC|Deliveries, mail, logistics & supply-chain control|Verify incoming and outgoing cargo is physically segregated to prevent theft and errors
+1351|ACC|Deliveries, mail, logistics & supply-chain control|Verify high-value goods are kept in locked cages
+1352|ACC|Deliveries, mail, logistics & supply-chain control|Verify trash removal and compactor access routes are controlled
+1353|ACC|Deliveries, mail, logistics & supply-chain control|Verify A/V intercoms at delivery docks and secondary doors require ID before remote access
+1354|ACC|Deliveries, mail, logistics & supply-chain control|Cancel, postpone or reroute deliveries and shipments before severe weather or flooding
+1355|ACC|Deliveries, mail, logistics & supply-chain control|Assess security of inbound and outbound logistics and supply routes against theft, diversion and tampering
+1356|ACC|Deliveries, mail, logistics & supply-chain control|Verify security controls on direct-to-store and third-party carrier deliveries that bypass distribution centres
+1357|ACC|Deliveries, mail, logistics & supply-chain control|Assess security impact of suppliers co-locating facilities adjacent to company sites, including access, perimeter and goods control
+1358|ACC|Deliveries, mail, logistics & supply-chain control|Verify security of exported goods across transit, tariff and transhipment points
+1359|ACC|Deliveries, mail, logistics & supply-chain control|Verify security controls at alternative pickup or delivery points where local infrastructure is limited
+1360|ACC|Emergency & pandemic access restrictions|Establish touchless pickup and delivery procedures and alternate supply vendors for pandemic
+1361|ACC|Emergency & pandemic access restrictions|Notify external visitors of access restrictions and strictly restrict visitor access during pandemic
+1362|ACC|Emergency & pandemic access restrictions|Verify officers screen access points for symptoms, body temperature and clothing during public health emergencies where tasked
+1363|ACC|Entry screening & contraband control|Verify contraband interdiction at entry points for weapons, explosives and other contraband
+1364|ACC|Entry screening & contraband control|Verify officers report persons attempting to bring contraband, weapons or unauthorised substances onto premises
+1365|ACC|Entry screening & contraband control|Verify school main entrances are few and obvious, with weapon detection integrated where used
+1366|ACC|Entry screening & contraband control|Assess CT and dual-energy X-ray nuisance alarm rates and capital cost before procurement
+1367|ACC|Entry screening & contraband control|Verify explosives trace detection method suits sampling (swipe vs vapour), sensitivity (LOD) and selectivity
+1368|ACC|Entry screening & contraband control|Assess trace portal footprint and cost before deployment
+1369|ACC|Entry screening & contraband control|Verify chemical agent point sensors at perimeters and a biological detection plan for post-exposure response
+1370|ACC|Information & restricted-data access rights|Restrict access to facilities and systems holding company information to authorised persons and approved visitors, at all times
+1371|ACC|Information & restricted-data access rights|Require unique, pre-authorised physical and logical credentials for access to internal or confidential information
+1372|ACC|Information & restricted-data access rights|Grant information access by current job function and need-to-know, not corporate position
+1373|ACC|Information & restricted-data access rights|Grant Restricted information access by job role, with non-employee access only for NDA-covered approved persons
+1374|ACC|Information & restricted-data access rights|Restrict Highly Restricted information to named need-to-know individuals with signed NDA, executive approval and specific contracts
+1375|ACC|Information & restricted-data access rights|Verify Restricted and Highly Restricted access lists are maintained by content owners
+1376|ACC|Information & restricted-data access rights|Review Highly Restricted access lists quarterly
+1377|ACC|Information & restricted-data access rights|Verify access rights reflect role-based operational requirements and are reviewed
+1378|ACC|Key & lock control|Verify key and card control records, inventory, accountability, protocol and recovery procedures
+1379|ACC|Key & lock control|Verify keys and locks are re-keyed on turnover of key personnel or after theft or burglary
+1380|ACC|Key & lock control|Verify key and lock policy is written, assigns responsibility and accountability, and defines door numbering
+1381|ACC|Key & lock control|Verify interchangeable-core locks are used so keys can be re-keyed quickly
+1382|ACC|Key & lock control|Verify master-key hierarchy is justified, split-pin master keying is limited, and sidebar cylinders prevent duplication where needed
+1383|ACC|Key & lock control|Verify lock types match application and resist picking, bumping and duplication (pin-tumbler, high-security, wafer, lever)
+1384|ACC|Key & lock control|Verify lever locks on lockers, safe deposit boxes and desks resist picking
+1385|ACC|Key & lock control|Verify wafer locks are limited where easily picked (cars, desks, cabinets)
+1386|ACC|Key & lock control|Verify obsolete warded locks are phased out
+1387|ACC|Key & lock control|Verify dial combination locks are set and used correctly and combination strength is adequate
+1388|ACC|Key & lock control|Verify locks, keys and locksmith work are performed by ALOA-certified locksmiths
+1389|ACC|Key & lock control|Verify a Knox-style rapid-entry key vault exists where the AHJ requires it and is IDS-monitored
+1390|ACC|Key & lock control|Verify safe and container combination and key control
+1391|ACC|Key & lock control|Assess lock types, quality, security level, adequacy and maintenance
+1392|ACC|Key & lock control|Verify a single master key set is never duplicated or removed, and rekeying costs are recovered after loss or unauthorised copy
+1393|ACC|Key & lock control|Restrict keys, lock combinations and ciphers for evidence storage to a few named individuals
+1394|ACC|Key & lock control|Maintain chain of custody through access control to evidence storage areas
+1395|ACC|Personnel termination & access removal|Maintain a terminated-employee register (photos, vehicle details) and enforce banishment without written authorisation and escort
+1396|ACC|Personnel termination & access removal|Recover keys, ID badges, parking permits, corporate cards, laptops and mobile devices during termination
+1397|ACC|Personnel termination & access removal|Verify terminated-employee access is blocked at gates and entry posts using current rosters
+1398|ACC|Personnel termination & access removal|Verify notebooks and records are returned on termination or transferred with ongoing research
+1399|ACC|Vehicle & pedestrian entry points|Verify vehicle gate has a pedestrian barrier and guards are trained for pedestrian containment
+1400|ACC|Vehicle & pedestrian entry points|Verify restricted or retractable barriers and gate arms control vehicle entry
+1401|ACC|Vehicle & pedestrian entry points|Verify building entry points are minimised and pedestrian flow is directed through control portals
+1402|ACC|Vehicle & pedestrian entry points|Verify employee entrances connect directly to employee parking and are supervised
+1403|ACC|Vehicle & pedestrian entry points|Verify vehicles entering the property (trains, heavy equipment, cars, delivery trucks) are monitored and logged
+1404|ACC|Vehicle & pedestrian entry points|Verify turnstiles are full-height where tailgating or climbing must be prevented
+1405|ACC|Vehicle & pedestrian entry points|Verify high-rise lobby optical turnstiles with card or biometric readers deter tailgating
+1406|ACC|Vehicle & pedestrian entry points|Verify tailgating and piggybacking controls are in place at access points
+1407|ACC|Vehicle & pedestrian entry points|Verify attendant booth has 360-degree view, security glazing, duress alarm and drop safe with signage
+1408|ACC|Vehicle & pedestrian entry points|Verify parking entries and exits capture licence plates and use roll-down gates after hours
+1409|ACC|Visitor, contractor & pass control|Verify a dedicated entry is used for visitors, deliveries and contractors
+1410|ACC|Visitor, contractor & pass control|Verify visitors sign in and out through an automated system or manual log and wear identification badges
+1411|ACC|Visitor, contractor & pass control|Verify visitors are issued passes and their movements are regulated through a permit process
+1412|ACC|Visitor, contractor & pass control|Verify visitors sign in via visitor management and stay escorted in production areas, with high-visibility authorisation badges
+1413|ACC|Visitor, contractor & pass control|Verify temporary vendors, visitors and deliveries are vetted through an access-control registry with approvals
+1414|ACC|Visitor, contractor & pass control|Coordinate consultant site access, security badges and travel logistics in advance
+1415|ACC|Visitor, contractor & pass control|Verify reception desk has eye-level CCTV monitors and an under-counter door-release switch
+1416|ACC|Zoning & entry-point access rules|Verify access control at all site and building entrances, exits and restricted internal points
+1417|ACC|Zoning & entry-point access rules|Verify access control combines organised, mechanical and natural methods at each access point
+1418|ACC|Zoning & entry-point access rules|Verify security zones (unrestricted, controlled, restricted) and sensitive areas (vaults, records, chemicals, control rooms, labs) have access assigned per zone
+1419|ACC|Zoning & entry-point access rules|Verify warehousing is separated from operations by access-controlled doors
+1420|ACC|Zoning & entry-point access rules|Verify access rules limit entry to authorised zones, shifts and times
+1421|ACC|Zoning & entry-point access rules|Define the access profile (public, private or mixed), business hours and dual-egress lockdown constraints
+1422|ACC|Zoning & entry-point access rules|Verify access-control usability so staff do not prop doors open
+1423|ACC|Zoning & entry-point access rules|Verify high-security portals and biometric locks deny entry to restricted zones
+1424|ACC|Zoning & entry-point access rules|Verify secure power and utility access, with visitor escort for utility areas inside the perimeter
+1425|ACC|Zoning & entry-point access rules|Verify high-rise closed-mode checks: credential validation at lobby and visitor vetting at registration desk
+1426|ACC|Zoning & entry-point access rules|Verify card access rules for high-security floors apply inside elevator cabs
+1427|ACC|Zoning & entry-point access rules|Verify automated access points that need no human judgement (mantrap, card readers, intercom, remote CCTV) are used
+1428|ACC|Zoning & entry-point access rules|Verify officers deny entry to unauthorised persons, weapons, explosives, recording devices and unauthorised communication equipment
+1429|ACC|Zoning & entry-point access rules|Verify a vetted access control list governs entry to secure perimeters, backstage and private offices
+1430|ACC|Zoning & entry-point access rules|Verify production area access is limited to employees who need it for their duties
+1431|ACC|Zoning & entry-point access rules|Verify branch facilities meet access-control standards and physical-security guidance
+1432|ACC|Zoning & entry-point access rules|Prohibit or strictly control mobile devices with embedded cameras in R&D, manufacturing and restricted meeting areas
+1433|ACC|Zoning & entry-point access rules|Restrict meeting-room access and post officers for round-the-clock protection if required
+1434|ACC|Cross-filed from other categories|Hold a written locking policy and key control accountability
+1435|ACC|Cross-filed from other categories|Restrict access to manufacturing floors, cleanrooms and chemical areas to staff whose duties require presence
+1436|ACC|Cross-filed from other categories|Verify emergency release of electrified locks on fire alarm and power loss
+1437|ACC|Cross-filed from other categories|Verify recovery procedures for keys and access after an incident
+1438|ACC|Cross-filed from other categories|Verify focused accountability and regular audits of high-value inventory and operations
+3555|METR|Benchmarking & maturity assessment|Benchmark security performance and costs against industry-leading or peer security programmes to identify efficiency and cost gaps
+3556|METR|Benchmarking & maturity assessment|Score the security programme against weighted key success factors and compare with peer or industry benchmarks
+3557|METR|Benchmarking & maturity assessment|Assess ISS management maturity using ISACA CMM levels 0-5 as snapshot, target, gap analysis, roadmap and audit tool
+3558|METR|Benchmarking & maturity assessment|Rate current ISS management maturity (Nonexistent to Optimised) and identify the gap to the target level
+3559|METR|Budget & cost control|Verify security budget projects base, incremental, forecast and contingency needs, explains one-time expenditure, and is delivered as rolling forecasts and scenarios
+3560|METR|Budget & cost control|Verify security budget is derived from long-term strategy objectives, and review each budget line against business goals (budget is not the strategy)
+3561|METR|Budget & cost control|Verify security budget allocation is not driven by the most recent incident and reflects long-term threat-trend data
+3562|METR|Budget & cost control|Require each security budget item to be justified from a zero base, showing prevented losses, disruption and litigation exposure
+3563|METR|Budget & cost control|Classify security spend as fixed or variable and as capital or operating expenditure, and reconcile it to P&L and cash-flow reporting
+3564|METR|Budget & cost control|Include currency exposure in multi-country security budget forecasts and cost comparisons
+3565|METR|Budget & cost control|Conduct a line-by-line review of the security budget during strategic shifts, trimming non-core costs and closing obsolete projects
+3566|METR|Budget & cost control|Involve finance professionals to validate security budget projections and business cases
+3567|METR|Budget & cost control|Evaluate all security spending requests and staff time for efficiency and effectiveness against stated goals
+3568|METR|Budget & cost control|Search security activities for cost-saving opportunities and document each cost-reduction decision
+3569|METR|Budget & cost control|Assess whether security cost reductions have degraded control effectiveness (over-zealous cost cutting)
+3570|METR|Budget & cost control|Verify security management control systems set quantitative cost goals and track guard labour and inventory costs against them
+3571|METR|Budget & cost control|Evaluate make-versus-buy and in-house versus contracted guard and security services on cost, quality, control and specialist capability
+3572|METR|Budget & cost control|Use purchasing volume to negotiate security equipment and service prices, and benchmark supplier pricing
+3573|METR|Budget & cost control|Audit security technology and vendor services for supplier performance, quality and inflated cost
+3574|METR|Budget & cost control|Check security resource fit (staff, budget, capabilities) across each business unit
+3575|METR|Budget & cost control|Test security headcount and budget growth requests against documented risk need to detect empire-building
+3576|METR|Budget & cost control|Assess security services against internal customers' needs and willingness to pay, to avoid overspending
+3577|METR|Budget & cost control|Demonstrate security is cost-efficient through documented process efficiency and loss reduction in lean-cost businesses
+3578|METR|Budget & cost control|Track security cost per square foot and cost per employee
+3579|METR|Budget & cost control|Quantify cost avoided by patrol corrections (energy, wear, process failure) and document cumulative housekeeping savings
+3580|METR|Budget & cost control|Quantify security spend as a percentage of sales and the opportunity cost of expenditure
+3581|METR|Budget & cost control|Classify incident costs into hard and soft costs (productivity, response time, fines, wear, injury, frustration)
+3582|METR|Business cases, budget justification & executive reporting|Build data-driven business cases for spend and new positions, showing backlog, loss reduction, liability avoidance and client cost-of-ownership impact, using objective loss data
+3583|METR|Business cases, budget justification & executive reporting|Use ROI and quantified metrics to justify the security budget and spend against enterprise goals
+3584|METR|Business cases, budget justification & executive reporting|Present ROI answering "what is the organisation getting for its money", with objective, non-exaggerated forecasts
+3585|METR|Business cases, budget justification & executive reporting|Present security metrics to senior management: aligned to objectives, statistically sound, short graphical summary, regular timely data
+3586|METR|Business cases, budget justification & executive reporting|Present a quarterly security dashboard of systems, personnel and compliance metrics against targets to the CEO and board
+3587|METR|Business cases, budget justification & executive reporting|Write a security business case with eight sections: executive summary, project description, business impact, justification, cost-benefit, intangibles, alternatives, approvals and next steps
+3588|METR|Business cases, budget justification & executive reporting|Include the cost of doing nothing and the quantitative risk of inactivity, and compare full adoption, phased and do-nothing alternatives, in business cases
+3589|METR|Business cases, budget justification & executive reporting|Include non-financial benefits (culture, morale, awareness, workflow, productivity, safety) in business cases
+3590|METR|Business cases, budget justification & executive reporting|Set realistic implementation timelines, risk delays and continuous-improvement provisions in project plans
+3591|METR|Business cases, budget justification & executive reporting|Build a business case articulating loss impacts (reputation, competitive advantage, lost returns, technology theft) to obtain IAP resources
+3592|METR|Business cases, budget justification & executive reporting|Demonstrate IAP value to the business via fiduciary oversight, strategic alignment, resource optimisation and insurance premium leverage
+3593|METR|Business cases, budget justification & executive reporting|Justify the IAP programme as a business enabler: fiduciary oversight, insurance leverage, regulatory reporting, asset identification
+3594|METR|Business cases, budget justification & executive reporting|Report information-compromise impact objectively to executive leadership and the board, and deliver comprehensive compromise impact reports
+3595|METR|Business cases, budget justification & executive reporting|Issue regular written reports on security progress, staff performance, spend and IAP risk metrics to all management levels
+3596|METR|Business cases, budget justification & executive reporting|Present risk and solution options to executives with balanced probabilities and options, not a single framing
+3597|METR|Business cases, budget justification & executive reporting|Use standardised risk and business-impact metrics to justify security budgets to the board
+3598|METR|Business cases, budget justification & executive reporting|Quantify productivity loss and breach-notification cost per compromised record to build the ISS business case
+3599|METR|Business cases, budget justification & executive reporting|Assess the financial exposure of cyber-fraud and breach liabilities to inform the ISS budget
+3600|METR|Consultant & project performance tracking|Track project earned value (budgeted vs actual cost of work) for security and consulting projects
+3601|METR|Consultant & project performance tracking|Track consultant project progress with milestone charts and progress meetings; record minutes with decisions and action deadlines
+3602|METR|Consultant & project performance tracking|Require a final consulting report with executive summary, methodology, assessment and analysis, and prioritised cost-justified recommendations; each project concludes with actionable guidelines
+3603|METR|Corrective action & post-incident follow-up|Produce After-Action Reports after incidents, exercises and plan activations to review performance and update plans
+3604|METR|Corrective action & post-incident follow-up|Conduct audits and metric reviews of security and BCM controls in the CHECK phase
+3605|METR|Corrective action & post-incident follow-up|Standardise successful solutions sitewide and adjust procedures in the ACT phase
+3606|METR|Corrective action & post-incident follow-up|Submit written exercise outcomes and recommended corrective actions to executive management
+3607|METR|Corrective action & post-incident follow-up|Evaluate security decisions after implementation and re-open them if the problem persists
+3608|METR|Corrective action & post-incident follow-up|Use the closing report for corrective-action follow-up on systemic causes
+3609|METR|Corrective action & post-incident follow-up|Check whether corrective actions after an investigation were implemented and effective
+3610|METR|Corrective action & post-incident follow-up|Assign a unique sequential number to each recommendation to track implementation and approve individual projects
+3611|METR|Investigations unit performance|Set specific, measurable IU objectives for finance, case resolution, information flow and inquiries, reviewed at least annually, and measure progress against each
+3612|METR|Investigations unit performance|Measure time taken to complete cases as an effectiveness indicator; set and monitor IU KPIs (productivity, cycle times, recovery rates, process improvements)
+3613|METR|Investigations unit performance|Track investigative costs by case type, location and business unit, and bill costs to other accounts where applicable
+3614|METR|Investigations unit performance|Justify IU value with needs assessment, quantified risk avoidance, recoveries and restitution figures
+3615|METR|Investigations unit performance|Use investigation results to evaluate investigative and security programme effectiveness and refine policy
+3616|METR|Investigations unit performance|Use the cost-benefit analysis to decide whether to outsource or keep the IU in-house
+3617|METR|Investigations unit performance|Evaluate the cost-effectiveness of the intelligence function
+3618|METR|Investigations unit performance|Measure investigator efficiency and effectiveness from interim reports and case status
+3619|METR|Investigations unit performance|Verify each closed case is evaluated for other ways its findings can benefit the organisation
+3620|METR|Investigations unit performance|Check investigation outcomes against established objectives and analyse results
+3621|METR|Investment appraisal & cost-effectiveness|Perform cost-benefit analysis of recommended improvements against savings, lifecycle cost and risk reduction
+3622|METR|Investment appraisal & cost-effectiveness|Recommend cost-effective improvements to reduce risk
+3623|METR|Investment appraisal & cost-effectiveness|Determine annual loss expectancy and its impact to justify investments
+3624|METR|Investment appraisal & cost-effectiveness|Evaluate proposed security investments using ROI, NPV or IRR against a risk-adjusted hurdle rate before approval
+3625|METR|Investment appraisal & cost-effectiveness|Synthesise external and competitive findings into a documented security investment posture: invest, protect or reduce
+3626|METR|Investment appraisal & cost-effectiveness|Prioritise security investment across sites or units using an attractiveness-versus-strength grid tied to risk and loss exposure
+3627|METR|Investment appraisal & cost-effectiveness|Verify the cost-effectiveness of each new countermeasure against potential loss and asset value
+3628|METR|Investment appraisal & cost-effectiveness|Evaluate whether each security resource is the lowest-cost, most cost-effective countermeasure for the stated risk (e.g. padlock suitability for trailers)
+3629|METR|Investment appraisal & cost-effectiveness|Weigh the cost of asset protection against risk, like insurance
+3630|METR|Investment appraisal & cost-effectiveness|Calculate losses avoided (with vs without programme) and ROI as (avoided loss minus investment cost) divided by investment cost
+3631|METR|Investment appraisal & cost-effectiveness|Assess comms system failures and dead spots for avoided losses and lifecycle ROI over useful life
+3632|METR|Investment appraisal & cost-effectiveness|Evaluate consolidation proposals (e.g. surveillance centres) on deterrence, displacement, design, install, operate, IT, maintenance and replacement costs
+3633|METR|Investment appraisal & cost-effectiveness|Pilot-test new protection measures against an unprotected control group, and discontinue or extend countermeasures enterprise-wide based on loss results
+3634|METR|Investment appraisal & cost-effectiveness|Record incidental cost avoidances and asset recoveries as part of cost-effectiveness reporting
+3635|METR|Investment appraisal & cost-effectiveness|Calculate the ROI of each investigation's options, and the time and money cost of each investigation, before committing
+3636|METR|Investment appraisal & cost-effectiveness|Track CPTED and security cost savings (officers, CCTV scope, insurance)
+3637|METR|Investment appraisal & cost-effectiveness|Verify the security system is cost-effective and reduces incidents over time, and document reduced insurance premiums, claims and retention
+3638|METR|Loss, incident & theft analytics|Measure total loss including lost sales, downtime and insurance premium impact, not only stolen revenue
+3639|METR|Loss, incident & theft analytics|Quantify theft and fraud impact on profitability to demonstrate ROI of security initiatives
+3640|METR|Loss, incident & theft analytics|Track the 10-element theft/fraud prevention model: prevention programmes, incident tracking, reporting, investigation, action, resolution
+3641|METR|Loss, incident & theft analytics|Log and track loss symptoms, operational anomalies and reported variances systematically to establish trends
+3642|METR|Loss, incident & theft analytics|Assess whether theft/fraud losses are hidden inside accepted shrinkage variance thresholds
+3643|METR|Loss, incident & theft analytics|Correlate product theft and diversion losses against changes in guard staffing or service model
+3644|METR|Loss, incident & theft analytics|Track asset losses, security breaches and IP leaks before and after programme changes
+3645|METR|Loss, incident & theft analytics|Maintain an enterprise-wide loss-reporting database to support ROI reporting
+3646|METR|Loss, incident & theft analytics|Quantify the immediate and long-term business impacts of a compromise (direct losses, R&D delay, disruption, brand, shareholder, legal)
+3647|METR|Security KPIs & operational metrics|Track mean time to mitigate vulnerabilities (MTTMV), and the percentage of mitigations deployed with average cost and time per audit finding
+3648|METR|Security KPIs & operational metrics|Track facility security assessment coverage and completion rates against plan
+3649|METR|Security KPIs & operational metrics|Track preventive maintenance inspection rate for facilities with active systems
+3650|METR|Security KPIs & operational metrics|Track systems metrics: forced-door, held-open and card-reject alarm rates, to reduce SOC noise
+3651|METR|Security KPIs & operational metrics|Track systems integrator response against SLA (service calls within 24 hours or next business day)
+3652|METR|Security KPIs & operational metrics|Track customer service response time for badge, card and key requests
+3653|METR|Security KPIs & operational metrics|Measure programme performance on effectiveness, efficiency and strategic improvement
+3654|METR|Security KPIs & operational metrics|Measure response performance to alarms, incidents and customer requests, including alarm response and assessment times and video assessment performance
+3655|METR|Security KPIs & operational metrics|Measure internal compliance with organisational policies and detect broken processes
+3656|METR|Security KPIs & operational metrics|Evaluate each metric against Security MET criteria (cost, manipulation, ROI, communication)
+3657|METR|Security KPIs & operational metrics|Start the metrics programme with a small controlled core set and refine data collection
+3658|METR|Security KPIs & operational metrics|Track guard performance and cost metrics: overtime, contract burn rate, turnover, response, report accuracy
+3659|METR|Security KPIs & operational metrics|Track component and hardware failure rates, failed items and preventive maintenance to inform lifecycle and identify substandard hardware
+3660|METR|Security KPIs & operational metrics|Track alarm or camera uptime and performance degradation
+3661|METR|Security KPIs & operational metrics|Measure whether leadership ethics messaging reduces unethical conduct and fraud
+3662|METR|Security KPIs & operational metrics|Track EP metrics: threats detected and mitigated, executive hours saved, high-risk trips executed, readiness and budget variance
+3663|METR|Security KPIs & operational metrics|Track substance-policy enforcement metrics, incident logs and EAP usage to optimise the programme
+3664|METR|Security KPIs & operational metrics|Track security KPIs (incident rates, response times, defects, staff productivity) and evaluate effectiveness using breach rates, not alarm-trigger counts alone
+3665|METR|Security KPIs & operational metrics|Survey internal stakeholders on satisfaction with security services as a measure of client retention
+3666|METR|Security KPIs & operational metrics|Verify guard-force performance trends and training-related turnover are reported to leadership
+3667|METR|Security KPIs & operational metrics|Review security logs daily and arrange prompt corrective action on reported hazards
+3668|METR|Security KPIs & operational metrics|Run trend analysis on logs and alarms to detect anomalies (e.g. repeated access alarms at one door) and adjust protection
+3669|METR|Security KPIs & operational metrics|Analyse guard logs for threat patterns, response times and programme effectiveness
+3670|METR|Security KPIs & operational metrics|Track operational efficiency metrics (nuisance alarm rate, officer headcount, response times, patrol frequency, cost per incident)
+3671|METR|Security KPIs & operational metrics|Establish measurable security metrics: losses, recoveries, incidents by location, cost per sq ft, doors unsecured, investigations, risk assessments
+3672|METR|Security KPIs & operational metrics|Answer key metric questions: objectives, success criteria, unit cost, cost of success and failure
+3673|METR|Security KPIs & operational metrics|Maintain baseline metrics and use them to fine-tune protection measures and test their effectiveness
+3674|METR|Security KPIs & operational metrics|Track incidents by vulnerable asset, hot-spot location, countermeasure effectiveness, cost type, liability and H&S violations
+3675|METR|Security KPIs & operational metrics|Review incident classification and create new categories when more than 20% of monthly reports are 'other'
+3676|METR|Security KPIs & operational metrics|Track incident response KPIs such as mean time to detect and mean time to contain
+3677|METR|Security KPIs & operational metrics|Define CSIRT performance metrics and evaluation methods
+3678|METR|Security KPIs & operational metrics|Measure ISMS operational performance against policies and objectives
+3679|METR|Security KPIs & operational metrics|Measure continual-improvement performance against objective metrics
+3680|METR|Strategy & objective tracking|Verify security objectives are specific, measurable and time-bound, and tracked with both lagging and leading indicators
+3681|METR|Strategy & objective tracking|Refresh the security SWOT and strategy assumptions periodically, since point-in-time analysis becomes obsolete
+3682|METR|Strategy & objective tracking|Reconcile intended and realised security strategy and document emergent security measures at review intervals
+3683|METR|Strategy & objective tracking|Apply fitness, competitiveness and performance tests to the security strategy using loss, liability and market-standing evidence
+3684|METR|Strategy & objective tracking|Test whether security meets its performance targets, has a competent strategy and executes it effectively; analyse whether poor results stem from strategy or execution
+3685|METR|Strategy & objective tracking|Assess security performance against triple-bottom-line (financial, social, environmental) criteria
+3686|METR|Strategy & objective tracking|Demonstrate security creates a comparative advantage by reducing losses or liabilities at lower operating cost
+3687|METR|Strategy & objective tracking|Verify security and data-privacy compliance is documented as a client-facing differentiator where premium pricing depends on it
+3688|METR|Strategy & objective tracking|Evaluate strategic plans for what to pursue and avoid, with competitive-advantage justification
+3689|METR|Strategy & objective tracking|Evaluate international expansion resources against VRIO (valuable, rare, costly to imitate) before committing
+3690|METR|Survey & assessment findings quality|Verify survey findings are accurate, clear, concise, timely and objectively framed
+3691|METR|Survey & assessment findings quality|Communicate results to decision-makers and convert them into actionable intelligence
+3692|METR|Survey & assessment findings quality|Store survey reports in the same database as incident management for correlation
+3693|METR|Survey & assessment findings quality|Assess security survey results with multidisciplinary subject-matter experts to justify ratings
+3694|METR|Survey & assessment findings quality|Present risk results in priority order to guide decisions
+3695|METR|Survey & assessment findings quality|Evaluate the core functions of physical security: protect assets, prevent, prepare, mitigate and respond to unauthorised access
+3696|METR|Training & staff performance metrics|Track learning contact (proportion of staff completing each module) and audit training completion rates, enrolment and average training cost per employee
+3697|METR|Training & staff performance metrics|Evaluate training effectiveness at levels beyond satisfaction: valid tests, supervisor check-off, drills and after-action reviews
+3698|METR|Training & staff performance metrics|Measure simulated phishing and physical drill performance and collect employee feedback surveys
+3699|METR|Training & staff performance metrics|Track training completion, test scores and exercise performance for security staff
+3700|METR|Training & staff performance metrics|Track outward-facing training completion against a 100% target
+3701|METR|Training & staff performance metrics|Evaluate whether recommended training and corrective measures give the highest return on investment
+3702|METR|Cross-filed from other categories|Verify KPIs and metrics evaluate effectiveness of security systems and guard forces
+3703|METR|Cross-filed from other categories|Verify executive protection metrics are tracked: threats mitigated, executive hours saved, high-risk trips executed, readiness drills

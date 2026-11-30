@@ -1,0 +1,479 @@
+1|GOV|Confidentiality, NDAs & information-protection agreements|Require enforceable NDAs from all employees, vendors, contractors, subcontractors, consultants, JV partners, venue/AV/catering suppliers and outsourcers before access or disclosure, including in preliminary negotiations
+2|GOV|Confidentiality, NDAs & information-protection agreements|Ensure NDAs state that business communications and transaction records are official company records handled under IAP guidelines
+3|GOV|Confidentiality, NDAs & information-protection agreements|Review NDA clauses against sample templates: definition, exclusions, permitted purpose, rights-to-disclose warranty, IP and no-licence, no purchase obligation, liability, governing law
+4|GOV|Confidentiality, NDAs & information-protection agreements|Verify NDA recipient undertakings cover a defined duration, need-to-know disclosure, written undertakings from downstream recipients, breach notification and return of loaned materials
+5|GOV|Confidentiality, NDAs & information-protection agreements|Verify the NDA assigns IP in derived work to the owner and bars recipient IP filings on the information
+6|GOV|Confidentiality, NDAs & information-protection agreements|Verify the NDA names parties, purpose, term and jurisdiction, and is signed and dated by authorised signatories before disclosure
+7|GOV|Confidentiality, NDAs & information-protection agreements|Document IAP obligations in written agreements before any contract, consulting engagement or business relationship involving sensitive information
+8|GOV|Confidentiality, NDAs & information-protection agreements|Verify trusted-relationship agreements specify information types, parties, purpose and validity period, and reference the IAP policy
+9|GOV|Confidentiality, NDAs & information-protection agreements|Verify third-party confidentiality obligations survive the end of the business relationship or project
+10|GOV|Confidentiality, NDAs & information-protection agreements|Verify extended-enterprise access to Internal Use or higher information requires an active NDA
+11|GOV|Confidentiality, NDAs & information-protection agreements|Verify contractors and suppliers holding prototypes are bound by NDA and IP agreements, with written return or destruction instructions
+12|GOV|Confidentiality, NDAs & information-protection agreements|Verify contractors and technicians with production-line access sign specialised NDAs before site access
+13|GOV|Confidentiality, NDAs & information-protection agreements|Verify third-party event suppliers (AV, caterers, interpreters) follow confidentiality practices
+14|GOV|Confidentiality, NDAs & information-protection agreements|Verify a standard employee NDA is a condition of employment, declaring company information proprietary
+15|GOV|Confidentiality, NDAs & information-protection agreements|Verify employee NDAs include acknowledgement of IAP policies
+16|GOV|Confidentiality, NDAs & information-protection agreements|Document all IAP awareness, training and policy acknowledgements and archive them
+17|GOV|Contracts, consultants & third-party engagement|Apply contracting due diligence: verify vendor claims independently, define objective needs, compare total cost of ownership, avoid panic contracting after incidents
+18|GOV|Contracts, consultants & third-party engagement|Define the security contract as an express written document with defined terms, not implied agreements
+19|GOV|Contracts, consultants & third-party engagement|Verify the contractor is sole employer of its officers and bears wages, G&A, benefits and payroll taxes
+20|GOV|Contracts, consultants & third-party engagement|Verify the contractor's labour relations and union agreements do not bind the client
+21|GOV|Contracts, consultants & third-party engagement|Verify contract enforcement of all operating-agreement terms from day one
+22|GOV|Contracts, consultants & third-party engagement|Verify EEO and wage-hour compliance is written into contract terms
+23|GOV|Contracts, consultants & third-party engagement|Verify consultant applications include professional references, E&O certificate, CGL certificate and CV
+24|GOV|Contracts, consultants & third-party engagement|Execute an independent consultant agreement with defined term, SOW exhibit, termination clause and IP terms
+25|GOV|Contracts, consultants & third-party engagement|Verify consultant invoices are itemised and net-30 payable, and that cap changes are made only by signed amendment
+26|GOV|Contracts, consultants & third-party engagement|Verify 30-day convenience termination and immediate delivery of work products on termination
+27|GOV|Contracts, consultants & third-party engagement|Control scope creep: record changes to objectives, timelines or caps in a signed written addendum with adjusted fees
+28|GOV|Contracts, consultants & third-party engagement|Define SOW boundaries, objectives and deliverables as the basis for all inspections and interviews
+29|GOV|Contracts, consultants & third-party engagement|Issue a formal solicitation summary with statement of purpose, procurement rules and administrative details
+30|GOV|Contracts, consultants & third-party engagement|Verify consultant fee, expense and travel claims comply with the travel policy before finance approval
+31|GOV|Contracts, consultants & third-party engagement|Require written justification for off-site work, travel and car rentals in consultant claims
+32|GOV|Contracts, consultants & third-party engagement|Verify personal-vehicle insurance of at least $250K/$500K bodily injury and $50K property damage before company use
+33|GOV|Contracts, consultants & third-party engagement|Verify rental-car accidents are reported to police, the rental agency and the SOC
+34|GOV|Contracts, consultants & third-party engagement|Verify consultant travel complies with coach-class, lodging ($250/night), meal ($75/day), mileage and 50-mile local rules
+35|GOV|Contracts, consultants & third-party engagement|Exclude non-reimbursable consultant expenses (lost property, fines, tolls, luxury vehicles, alcohol)
+36|GOV|Contracts, consultants & third-party engagement|Verify consultant reimbursement requires actual cost with itemised receipts, and receipts above $10
+37|GOV|Contracts, consultants & third-party engagement|Draft an operating agreement with precise responsibilities and SLA metrics for contract guard providers
+38|GOV|Contracts, consultants & third-party engagement|Assign an internal Project Coordinator to liaise with the consultant and review intermediate deliverables
+39|GOV|Contracts, consultants & third-party engagement|Conduct financial, legal and reputational due diligence on outsourcing providers, JV partners and other partners before sharing proprietary information, incl. breach history and foreign-state ties
+40|GOV|Contracts, consultants & third-party engagement|Select outsourced technical-security and IT service partners with extreme care given their access to sensitive environments
+41|GOV|Contracts, consultants & third-party engagement|Verify service providers and data purchasers are vetted before data access is granted
+42|GOV|Contracts, consultants & third-party engagement|Contractually bind contractors, consultants, vendors and outsourced providers with data or network access to equivalent, verified security standards and NDAs
+43|GOV|Contracts, consultants & third-party engagement|Verify third parties receiving sensitive data maintain equivalent security standards before data is shared
+44|GOV|Contracts, consultants & third-party engagement|Bind business associates and third parties to identical security standards by business associate agreement
+45|GOV|Contracts, consultants & third-party engagement|Bind all third-party service providers to formal written SLAs mirroring internal IT operational standards
+46|GOV|Contracts, consultants & third-party engagement|Require outsourced video-archiving providers to commit contractually to secure 24/7 bandwidth for HD feeds without loss
+47|GOV|Contracts, consultants & third-party engagement|Conduct on-site physical and logical audits of outsourced providers before contract signature and annually
+48|GOV|Contracts, consultants & third-party engagement|Verify screening vendors' regulatory and legal compliance for both client and applicant
+49|GOV|Contracts, consultants & third-party engagement|Obtain the screening vendor's regulatory guidance and legal updates
+50|GOV|Contracts, consultants & third-party engagement|Ensure contract investigators' licensing, training and weapons qualification meet legal requirements, and that licensing, evidence, release and testimony clauses flow down to subcontractors
+51|GOV|Contracts, consultants & third-party engagement|Review agency litigation and claims history and confirm operatives will testify through case completion
+52|GOV|Contracts, consultants & third-party engagement|Verify licensing, insurance and required permits of any outside investigation agency
+53|GOV|Contracts, consultants & third-party engagement|Obtain police references and cases from any outside agency where law enforcement assisted
+54|GOV|Contracts, consultants & third-party engagement|Assess prospective security partners and collaborators for integrity, governance and management style before joint work
+55|GOV|Contracts, consultants & third-party engagement|Verify retained security management competence and oversight of any outsourced security service provider
+56|GOV|Contracts, consultants & third-party engagement|Verify security roles, standards and liability allocation are written into joint-venture or strategic-alliance agreements
+57|GOV|Contracts, consultants & third-party engagement|Confirm client-mandated security standards are written into commercial contracts and used as audit benchmarks where a contract or insurer requires them
+58|GOV|Corporate ethics, conduct & regulatory compliance|Maintain an effective compliance and ethics programme; self-report or cooperate to reduce culpability
+59|GOV|Corporate ethics, conduct & regulatory compliance|Verify the organisation's compliance code is aligned with regulatory violation reporting and remediation
+60|GOV|Corporate ethics, conduct & regulatory compliance|Comply with SOX and Federal Sentencing Guidelines for a non-retaliatory internal reporting system
+61|GOV|Corporate ethics, conduct & regulatory compliance|Ensure the code of conduct covers EEO, harassment, safety, confidentiality, IP, records, IT use, conflicts, government dealings, antitrust, political activity and securities
+62|GOV|Corporate ethics, conduct & regulatory compliance|Ensure all employees and affiliates (contractors, vendors) know conflict-of-interest definitions and consequences
+63|GOV|Corporate ethics, conduct & regulatory compliance|Cooperate with law enforcement and regulatory investigations of the organisation
+64|GOV|Corporate ethics, conduct & regulatory compliance|Screen counterparties and beneficiaries against OFAC economic sanctions lists
+65|GOV|Corporate ethics, conduct & regulatory compliance|Verify compliance with FCPA and USA Patriot Act obligations, and that security policies comply with bribery rules across jurisdictions
+66|GOV|Corporate ethics, conduct & regulatory compliance|Verify corporate governance standards and an anonymous ethics hotline exist and work without retaliation
+67|GOV|Corporate ethics, conduct & regulatory compliance|Verify Code of Ethics compliance for personnel: law, integrity, diligence, competence, confidentiality, reputation
+68|GOV|Corporate ethics, conduct & regulatory compliance|Verify disclosure of relevant information only to parties with a verified right to know, without misleading statements
+69|GOV|Corporate ethics, conduct & regulatory compliance|Verify written disclosure and explicit principal approval for conflicts of interest, including consultant conflict declarations and mitigation
+70|GOV|Corporate ethics, conduct & regulatory compliance|Verify professional services are represented fairly and truthfully
+71|GOV|Corporate ethics, conduct & regulatory compliance|Verify members do not knowingly associate with colleagues who breach law or ethical standards
+72|GOV|Corporate ethics, conduct & regulatory compliance|Decline tasks beyond professional competence and avoid claiming competence not held
+73|GOV|Corporate ethics, conduct & regulatory compliance|Maintain confidentiality of principal information indefinitely and never use it for personal gain
+74|GOV|Corporate ethics, conduct & regulatory compliance|Formally notify the internal compliance council when a colleague breaches the code of ethics
+75|GOV|Corporate ethics, conduct & regulatory compliance|Verify security personnel do not falsely or maliciously comment on colleagues' competence
+76|GOV|Data privacy, breach notification & information-law compliance|Determine the exact legal and regulatory privacy requirements for employee, partner, vendor and customer data, including federal, state, EU and international guidance
+77|GOV|Data privacy, breach notification & information-law compliance|Verify compliance with state breach-disclosure notification laws in every jurisdiction where customers reside
+78|GOV|Data privacy, breach notification & information-law compliance|Verify Massachusetts 201 CMR 17.00 requirements: written programme, designated security officer, user access controls, staff training, encryption, vendor contract safeguards
+79|GOV|Data privacy, breach notification & information-law compliance|Verify card-reissuance and breach cost recovery exposure for PCI DSS non-compliance in applicable states
+80|GOV|Data privacy, breach notification & information-law compliance|Verify the organisation tracks and complies with PCI DSS when storing, processing or transmitting cardholder data
+81|GOV|Data privacy, breach notification & information-law compliance|Verify EU personal-data protection obligations for data about EU citizens
+82|GOV|Data privacy, breach notification & information-law compliance|Verify Safe Harbor self-certification and its seven principles for US transfers of EU personal data where applicable
+83|GOV|Data privacy, breach notification & information-law compliance|Verify onward transfers to third parties apply Notice, Choice and equivalent protection by agreement
+84|GOV|Data privacy, breach notification & information-law compliance|Verify effective enforcement and independent complaint-recourse mechanisms exist for privacy principles
+85|GOV|Data privacy, breach notification & information-law compliance|Verify a written information security programme with administrative, technical and physical safeguards suited to size and complexity
+86|GOV|Data privacy, breach notification & information-law compliance|Conduct a risk-based analysis of customer information sensitivity and implement risk-based safeguards
+87|GOV|Data privacy, breach notification & information-law compliance|Verify published privacy-policy security claims (encryption, reasonable safeguards) are actually implemented
+88|GOV|Data privacy, breach notification & information-law compliance|Verify GLBA nonpublic personal information handling meets privacy-notice, opt-out and opt-out-mechanism requirements
+89|GOV|Data privacy, breach notification & information-law compliance|Verify GLBA privacy notices are issued at relationship inception and at least annually
+90|GOV|Data privacy, breach notification & information-law compliance|Verify GLBA Safeguards Rule elements: executive oversight, risk-driven measures, written policies, awareness training, third-party vetting, contract control
+91|GOV|Data privacy, breach notification & information-law compliance|Verify HIPAA covered entities and business associates maintain an ISMS with administrative, technical and physical safeguards
+92|GOV|Data privacy, breach notification & information-law compliance|Verify online services collecting data from under-13 users post a conspicuous privacy policy describing collection
+93|GOV|Data privacy, breach notification & information-law compliance|Obtain verifiable parental consent before collecting, using or disclosing under-13 personal data; assess COPPA exposure for child-directed sites and apps
+94|GOV|Data privacy, breach notification & information-law compliance|Verify a written identity-theft prevention programme identifies, detects and responds to red flags, and is updated by regular risk assessment
+95|GOV|Data privacy, breach notification & information-law compliance|Identify covered accounts subject to the Red Flags Rule
+96|GOV|Data privacy, breach notification & information-law compliance|Map security controls to applicable federal rules: FTC Safeguards Rule, HIPAA, GLBA, SOX 404, California SB 1386
+97|GOV|Data privacy, breach notification & information-law compliance|Consult international counsel on cross-border technology transfer, import/export and data-privacy (e.g. GDPR) compliance for outsourcing
+98|GOV|Data privacy, breach notification & information-law compliance|Obtain legal review of cross-border data transfer against export controls, encryption rules and GDPR
+99|GOV|Data privacy, breach notification & information-law compliance|Appoint a privacy officer and maintain written privacy policies
+100|GOV|Data privacy, breach notification & information-law compliance|Establish and test a breach-response workflow with legal notification timelines
+101|GOV|Data privacy, breach notification & information-law compliance|Review regulator guidance periodically to keep privacy policies current
+102|GOV|Data privacy, breach notification & information-law compliance|Verify video surveillance and privacy masking comply with applicable privacy law
+103|GOV|Data privacy, breach notification & information-law compliance|Verify biometric collection, storage and disposal comply with biometric privacy and data-protection law
+104|GOV|Data privacy, breach notification & information-law compliance|Verify body-worn camera privacy and audio/video filming complies with local law, after counsel and police consultation
+105|GOV|ESRM governance & strategic mandate|Verify the security approach is ESRM (asset-owner decision-making) rather than siloed traditional security
+106|GOV|ESRM governance & strategic mandate|Establish an ESRM governance body, mainly non-security members, that sets policy, allocates resources and ensures compliance
+107|GOV|ESRM governance & strategic mandate|Verify ESRM governance aligns with organisational governance, board and audit oversight
+108|GOV|ESRM governance & strategic mandate|Verify written ESRM policies, standards, guidelines and procedures exist and are cascaded
+109|GOV|ESRM governance & strategic mandate|Assess organisational culture readiness for ESRM: change handling, risk appetite, willing business-unit allies
+110|GOV|ESRM governance & strategic mandate|Confirm the security function has a strategic seat in enterprise planning
+111|GOV|ESRM governance & strategic mandate|Define acceptable residual risk and approve mitigation based on cost-benefit analysis
+112|GOV|ESRM governance & strategic mandate|Verify security strategy considers all stakeholders: employees, suppliers, customers, communities, regulators, associations
+113|GOV|ESRM governance & strategic mandate|Verify core security competencies (investigations, risk assessment, policy) are retained in-house
+114|GOV|ESRM governance & strategic mandate|Verify executive commitment and resourcing to IAP, with business units aligned to protective standards
+115|GOV|ESRM governance & strategic mandate|Verify IAP policy is mandatory for all staff, temps, vendors, consultants, contractors and partners
+116|GOV|ESRM governance & strategic mandate|Build an interdisciplinary IAP strategy integrating physical, personnel, technical and administrative security
+117|GOV|ESRM governance & strategic mandate|Coordinate IAP with the 16 cross-functional business units (Legal, HR, R&D, Procurement, Marketing, PR, supply chain, finance, facilities)
+118|GOV|ESRM governance & strategic mandate|Establish a communication channel with HR, Procurement and Legal so security requirements are embedded in hiring and contracting
+119|GOV|ESRM governance & strategic mandate|Align security strategies and resource use with broad business goals and mission
+120|GOV|ESRM governance & strategic mandate|Confirm the investigative unit charter is issued by a CEO-level executive defining purpose, authority and reporting lines
+121|GOV|ESRM governance & strategic mandate|Verify the convergence programme integrates physical security resources formally and strategically
+122|GOV|Employment screening, testing & personnel law|Comply with FCRA: disclose consumer-report use and obtain separate written authorisation before using an outside screening service
+123|GOV|Employment screening, testing & personnel law|Give FCRA pre-adverse action notice with report and rights summary, allow time to dispute, then send adverse decision letter
+124|GOV|Employment screening, testing & personnel law|Obtain legal counsel review and endorsement of the screening programme, including FCRA compliance, before use
+125|GOV|Employment screening, testing & personnel law|Comply with privacy laws (PIPEDA, GDPR, FCRA, FOIA) in background checks, including where data resides
+126|GOV|Employment screening, testing & personnel law|Avoid screening inquiries prohibited in the relevant jurisdiction (gender, ethnicity, age, disability)
+127|GOV|Employment screening, testing & personnel law|Apply statutory screening requirements for regulated industries (banking, transport, childcare, education, security)
+128|GOV|Employment screening, testing & personnel law|Comply with the Americans with Disabilities Act when defining applicant qualifications for employers of 15 or more
+129|GOV|Employment screening, testing & personnel law|Obtain legal counsel review of criminal-history question wording and Ban-the-Box timing where applicable
+130|GOV|Employment screening, testing & personnel law|Obtain signed applicant consent to pre-employment screening, including future retention, promotion or reassignment checks
+131|GOV|Employment screening, testing & personnel law|Obtain signed written consent to background checks covering criminal, credit, drug, DMV, SSN, reference and fitness checks, per law and customer contracts
+132|GOV|Employment screening, testing & personnel law|Confirm screening scope matches legal requirements for security-guard licensure
+133|GOV|Employment screening, testing & personnel law|Verify each screening practice or test is lawful in each jurisdiction, including its timing, before adoption
+134|GOV|Employment screening, testing & personnel law|Verify an applicant release is obtained before giving or obtaining an employment reference
+135|GOV|Employment screening, testing & personnel law|Verify the at-will acknowledgement, and that only the Chairman or CEO can vary it in writing
+136|GOV|Employment screening, testing & personnel law|Verify drug testing complies with federal mandates, state marijuana laws, safety-sensitive position rules, jurisdictional limits, collective agreements and the drug-free policy
+137|GOV|Employment screening, testing & personnel law|Verify no pre-employment polygraph is used where the Employee Polygraph Protection Act prohibits it
+138|GOV|Employment screening, testing & personnel law|Have legal counsel review physical ability test programmes for discrimination and disparate-impact risk
+139|GOV|Employment screening, testing & personnel law|Seek legal counsel before starting any psychological testing programme
+140|GOV|Employment screening, testing & personnel law|Review application forms for lawful questions and adverse impact with legal counsel
+141|GOV|Employment screening, testing & personnel law|Apply pre-employment screening law on criminal history, credit and medical information to each job class
+142|GOV|Employment screening, testing & personnel law|Verify employees acknowledge in writing that corporate hardware and its data are employer property
+143|GOV|Intellectual property & trade-secret protection|Verify compliance with copyright, trademark, trade-secret and patent laws
+144|GOV|Intellectual property & trade-secret protection|Evaluate the IP dispute risk arising from contractual partnerships with active business partners
+145|GOV|Intellectual property & trade-secret protection|Engage experienced foreign-market IP counsel and inventory IP assets to draft customised protection plans
+146|GOV|Intellectual property & trade-secret protection|Consult qualified local counsel on recording requirements for licensing agreements so IPR is not compromised
+147|GOV|Intellectual property & trade-secret protection|Use OSAC country advice and infringement trend reports when operating abroad
+148|GOV|Intellectual property & trade-secret protection|Consult legal counsel on enforcement actions for patent, copyright and trademark infringement, and calculate lost profits and restitution using current law
+149|GOV|Intellectual property & trade-secret protection|Evaluate IPR protection status and violation frequency in each country of planned operation
+150|GOV|Intellectual property & trade-secret protection|Register patents, copyrights and trademarks proactively in each relevant jurisdiction with expert counsel, including copyright registration with the relevant authority
+151|GOV|Intellectual property & trade-secret protection|Register corporate trademarks and copyrights with the CBP IPR e-Recordation programme
+152|GOV|Intellectual property & trade-secret protection|Register host-country-language trademark versions and neighbouring-country marks to block confusingly similar marks
+153|GOV|Intellectual property & trade-secret protection|Apply TM or R marks to corporate materials; verify trademarks are registered before market entry, marked and registered locally
+154|GOV|Intellectual property & trade-secret protection|Verify pre-border IPR rights are understood before products cross international borders
+155|GOV|Intellectual property & trade-secret protection|Decide per invention whether to use patent or trade-secret protection, and file patents in all manufacturing and sales jurisdictions
+156|GOV|Intellectual property & trade-secret protection|Consider the US ITC as a venue for import-related IP disputes
+157|GOV|Intellectual property & trade-secret protection|Embed copyright ownership and usage clauses in contracts with agents, suppliers, developers, distributors and marketing partners
+158|GOV|Intellectual property & trade-secret protection|Verify copyright licences are not granted until commercial and legal consequences are understood
+159|GOV|Intellectual property & trade-secret protection|Verify copyrights and licences revert to the organisation on termination and are not assigned without counsel review
+160|GOV|Intellectual property & trade-secret protection|Pursue copyright registration and select the infringement response tool by jurisdiction and infringement source
+161|GOV|Intellectual property & trade-secret protection|Treat R&D project information as a time-phased asset, evaluating loss impact against the project's lifecycle phase
+162|GOV|Intellectual property & trade-secret protection|Verify trade-secret claims meet the reasonable-measures standard: documented, communicated and consistently enforced
+163|GOV|Investigations: legal conduct & evidence|Define the investigation's purpose and acceptable outcome (prosecution, restitution, employment action) before work starts
+164|GOV|Investigations: legal conduct & evidence|Establish written corporate policies on investigative outcomes and resulting corporate action where advisable
+165|GOV|Investigations: legal conduct & evidence|Check legal requirements and organised-labour contracts before deciding investigation outcomes
+166|GOV|Investigations: legal conduct & evidence|Engage legal counsel in planning and oversight of investigations; route all investigation communications through counsel
+167|GOV|Investigations: legal conduct & evidence|Involve an employment-law attorney from planning onward to protect work product and address prosecution-disclosure duties
+168|GOV|Investigations: legal conduct & evidence|Coordinate misconduct and workplace-violence matters early with HR and corporate counsel
+169|GOV|Investigations: legal conduct & evidence|Protect investigation, interview and consultant reports as privileged work product under counsel direction, including custodian of record and distribution via counsel
+170|GOV|Investigations: legal conduct & evidence|Prepare for subpoenas, discovery requests (duces tecum, interrogatories) and sworn depositions for investigation records
+171|GOV|Investigations: legal conduct & evidence|Ensure expert opinion evidence meets Daubert, Joiner and Kumho scientific-reliability requirements
+172|GOV|Investigations: legal conduct & evidence|Retain evidence and records for the period required by the statute of limitations
+173|GOV|Investigations: legal conduct & evidence|Refer to law enforcement where warranted and ensure the investigation record stands on its own merits against tort claims
+174|GOV|Investigations: legal conduct & evidence|Consult legal counsel before any payment is offered for information in any country
+175|GOV|Investigations: legal conduct & evidence|Involve law enforcement only when necessary; report findings to law enforcement if a conspiracy or crime is uncovered
+176|GOV|Investigations: legal conduct & evidence|Obtain law enforcement approval before any workplace drug purchase and involve police in supervision where required
+177|GOV|Investigations: legal conduct & evidence|Prepare to justify covert methods legally and ethically to avoid cover-up allegations
+178|GOV|Investigations: legal conduct & evidence|Check whether data-breach or self-reporting rules require disclosure during or after an undercover operation
+179|GOV|Investigations: legal conduct & evidence|Do not investigate lawful or protected activity, including union activity, through undercover methods; never use existing union employees as undercover operatives
+180|GOV|Investigations: legal conduct & evidence|Restrict undercover use where a cheaper form of fact-finding would give the same result
+181|GOV|Investigations: legal conduct & evidence|Assess undercover risks: exposure, labour dispute, invasion of privacy, entrapment, constructive dismissal and resource intensity
+182|GOV|Investigations: legal conduct & evidence|Verify legal requirements for covert surveillance and recording equipment, and that no rule prohibits the intended steps, before each deployment
+183|GOV|Investigations: legal conduct & evidence|Consult legal counsel before covert recording of an interview; do not assume a covert recording will stay unknown
+184|GOV|Investigations: legal conduct & evidence|Consult legal counsel on searches (including locker searches) and Fourth Amendment compliance
+185|GOV|Investigations: legal conduct & evidence|Ensure admissions and statements are obtained in line with due process and discovery rules
+186|GOV|Investigations: legal conduct & evidence|Know the interview legal requirements of the jurisdiction, including the right to union representation (Weingarten)
+187|GOV|Investigations: legal conduct & evidence|Ensure any confession or sworn statement is voluntary, competent, material and relevant to be admissible
+188|GOV|Investigations: legal conduct & evidence|Avoid promises or implied favourable outcomes in interviews; confirm any promise is lawful and approved by client or senior management
+189|GOV|Investigations: legal conduct & evidence|Ensure the interviewee is free to leave; avoid false imprisonment allegations
+190|GOV|Investigations: legal conduct & evidence|Confirm voluntary consent and legal competence of the interviewee; tell them consent may be withdrawn
+191|GOV|Investigations: legal conduct & evidence|Apply union-environment confidentiality rules for interviewed employees, with the four recognised exceptions
+192|GOV|Investigations: legal conduct & evidence|Verify the legal standard of proof is met for the intended outcome
+193|GOV|Investigations: legal conduct & evidence|Determine whether the conduct under investigation is a legitimate subject of discipline (on or off premises, duty hours, representation)
+194|GOV|Investigations: legal conduct & evidence|Determine whether an offence occurred, whether to report to law enforcement, and how to communicate with the employee during adjudication
+195|GOV|Investigations: legal conduct & evidence|Verify discharge and termination decisions are made independently of the criminal justice process where appropriate
+196|GOV|Investigations: legal conduct & evidence|Ensure the escalation and prosecution-decision policy prevents executive override of criminal referrals in fraud cases
+197|GOV|Legal & regulatory obligations|Verify the security programme tracks political-legal, regulatory and OHS obligations for each operating jurisdiction
+198|GOV|Legal & regulatory obligations|Verify compliance with trade and IP-protection frameworks affecting shipments, products and intellectual property
+199|GOV|Legal & regulatory obligations|Verify host-country security, safety and environmental requirements are identified for each foreign site
+200|GOV|Legal & regulatory obligations|Verify the IAP policy requires compliance with all applicable local, state, federal and international laws, and is risk-based
+201|GOV|Legal & regulatory obligations|Consult legal counsel or the IAP Program Manager where multi-jurisdiction information laws apply
+202|GOV|Legal & regulatory obligations|Engage legal counsel in ISS programme development and periodic compliance audits
+203|GOV|Legal & regulatory obligations|Verify the ISS programme meets legislative, contractual/tort and professional due-care obligations
+204|GOV|Legal & regulatory obligations|Verify the ISS programme treats laws, regulations and contractual obligations as a control objective
+205|GOV|Legal & regulatory obligations|Verify system architectures and access boundaries comply with SOX, HIPAA/HITECH and PCI DSS
+206|GOV|Legal & regulatory obligations|Verify SOX 404 internal controls over financial reporting are assessed and certified annually
+207|GOV|Legal & regulatory obligations|Establish a SOX disclosure committee to review IT controls and document configurations, privileges and network paths
+208|GOV|Legal & regulatory obligations|Verify bank-facing security procedures are commercially reasonable and documented for wire and ACH transfers (UCC 4A-202)
+209|GOV|Legal & regulatory obligations|Assess whether the organisation falls under GLBA as a financial institution
+210|GOV|Legal & regulatory obligations|Monitor pending privacy and IP legislation and assess its impact on the compliance profile
+211|GOV|Legal & regulatory obligations|Verify the asset-protection ESRM programme aligns with legal and regulatory requirements
+212|GOV|Legal & regulatory obligations|Obtain corporate legal counsel interpretation of statutes, ordinances and case law before forming security policy, grounded in primary legal sources rather than trade publications
+213|GOV|Legal & regulatory obligations|Verify CPTED and security designs satisfy local zoning and lighting ordinances
+214|GOV|Legal & regulatory obligations|Verify officer selection and licensing complies with jurisdictional rules (US state licensing, CAN/CGSB-133.1-2017, EU, China, India, Nigeria)
+215|GOV|Legal & regulatory obligations|Verify officers' licences are current while on duty
+216|GOV|Legal & regulatory obligations|Decide whether peace-officer or deputised status is justified; limit deputised authority strictly to actual officer duties
+217|GOV|Legal & regulatory obligations|Verify consultant knowledge of local customs, visa, labour and regulatory rules for international assignments
+218|GOV|Legal & regulatory obligations|Map the awareness programme to regulatory and insurer mandates (DEA, DOT, NRC; NISPOM briefings; Bank Protection Act; collective agreements; insurance covenants)
+219|GOV|Legal & regulatory obligations|Verify Corporate EP is documented as bona fide business security under IRS Section 132(a)(5)
+220|GOV|Legal & regulatory obligations|Verify Drug-Free Workplace Act 1988 certification for federal contracts of $25,000 or more
+221|GOV|Legal & regulatory obligations|Review the investigation's policy and legal framework across all jurisdictions where the organisation operates, and anticipate venues
+222|GOV|Legal & regulatory obligations|Verify compliance with private investigator licensing and conduct-of-investigation laws
+223|GOV|Legal & regulatory obligations|Verify licensing of individual investigators and the firm before hiring or assigning them to other jurisdictions
+224|GOV|Legal & regulatory obligations|Report investigation matters to regulatory agencies when required in every applicable jurisdiction
+225|GOV|Legal & regulatory obligations|Identify relevant regulators with enforcement authority over the matter (SEC, FTC, EPA, OSHA, OFAC, FEC, state and local bodies)
+226|GOV|Legal & regulatory obligations|Identify the relevant national and international securities regulatory body for each target jurisdiction, incl. cross-border checks
+227|GOV|Legal & regulatory obligations|Know the laws, regulations and customs of each international arena where investigators operate
+228|GOV|Legal & regulatory obligations|Assess whether foreign agencies' legal rules and capability allow them to assist technology-related investigations
+229|GOV|Legal & regulatory obligations|Assess diplomatic relations between governments before relying on cross-border cooperation
+230|GOV|Liability, duty of care & insurance|Assess whether physical security meets the "reasonable and ordinary" care standard for premises liability and negligence defence, benchmarked against comparable companies
+231|GOV|Liability, duty of care & insurance|Assess exposure to negligent-security lawsuits arising from workplace violence and the security duty of care
+232|GOV|Liability, duty of care & insurance|Assess civil and criminal exposure from defamation, false imprisonment, false arrest, retaliation and harassment claims
+233|GOV|Liability, duty of care & insurance|Assess liability of autonomous robots (injury, OSHA, manufacturer vs guard agency) before deployment
+234|GOV|Liability, duty of care & insurance|Forecast civil, criminal and regulatory liabilities before deploying advanced surveillance technology
+235|GOV|Liability, duty of care & insurance|Verify the contract legally transfers premises liability to the contractor
+236|GOV|Liability, duty of care & insurance|Verify the contract defines the boundaries of agency so the client is not liable for contractor officers' unauthorised or negligent acts
+237|GOV|Liability, duty of care & insurance|Verify contractor non-cancellable insurance with 15-day notice; obtain COIs before commencement and annually
+238|GOV|Liability, duty of care & insurance|Verify contractor workers' compensation with employer's liability of $1M per occurrence
+239|GOV|Liability, duty of care & insurance|Verify contractor and consultant liability insurance (CGL, E&O, auto, umbrella, fidelity bond, indemnity) is in place before engagement
+240|GOV|Liability, duty of care & insurance|Verify vendor liability insurance covers employee dishonesty, E&O and data breaches, with COIs and cancellation notice
+241|GOV|Liability, duty of care & insurance|Verify liability insurance limits are raised before security staff are armed
+242|GOV|Liability, duty of care & insurance|Verify the insurance carrier is notified of any weapon deployment
+243|GOV|Liability, duty of care & insurance|Verify firearms and use-of-force policies are co-prescribed by client and contractor
+244|GOV|Liability, duty of care & insurance|Verify insurer-required security standards (UL, ISO) are met, as they determine liability-insurance availability and cost
+245|GOV|Liability, duty of care & insurance|Verify insurer-mandated UL hardware and NFPA fire-suppression standards are met where casualty cover is conditional
+246|GOV|Liability, duty of care & insurance|Verify the agency's certificate of insurance names the organisation as additional insured, on an occurrence basis
+247|GOV|Liability, duty of care & insurance|Verify insurance covers each exposure, and audit policy forms, exclusions and deductibles for hidden gaps
+248|GOV|Liability, duty of care & insurance|Select the insurance channel and evaluate carrier financial strength (A.M. Best, S&P, Moody's)
+249|GOV|Liability, duty of care & insurance|Verify admitted vs non-admitted carrier status, guaranty fund coverage and diligent-search records for E&S placements
+250|GOV|Mergers, acquisitions & international expansion|Verify security is engaged in M&A and international-expansion due diligence (physical, cyber, personnel, geopolitical risk) and consulted before enterprise strategy changes are approved
+251|GOV|Mergers, acquisitions & international expansion|Verify the security integration plan covers policies, systems, reporting lines and liabilities of acquired businesses after closing
+252|GOV|Mergers, acquisitions & international expansion|Obtain independent review of security-related liabilities and asset quality before committing to acquisitions
+253|GOV|Mergers, acquisitions & international expansion|Assess security risk, cost of entry and synergy before any acquisition, diversification or new-industry entry
+254|GOV|Mergers, acquisitions & international expansion|Verify the target complies with applicable regulatory and licensing requirements during due diligence
+255|GOV|Mergers, acquisitions & international expansion|Establish the due-care standard a prudent person would apply when evaluating transaction risks
+256|GOV|Mergers, acquisitions & international expansion|Document due diligence steps to demonstrate due care
+257|GOV|Standards, codes & certification compliance|Identify and comply with all applicable codes, standards, permits and contractual obligations for a project
+258|GOV|Standards, codes & certification compliance|Benchmark design against recognised frameworks (UFC 4, FEMA 426/427/430/453, ASCE 59-11) where not legally mandated
+259|GOV|Standards, codes & certification compliance|Verify alarm installation complies with UL standards (UL 681, 611, 827, 1076, 2050 etc.) and municipal codes
+260|GOV|Standards, codes & certification compliance|Distinguish UL-listed components from a UL-certificated system; verify ASC licence, certificate, annual inspection and defect rectification
+261|GOV|Standards, codes & certification compliance|Verify SCIF and classified areas meet NISPOM/ICD-705 with UL 2050 certification and UL 2080 detection
+262|GOV|Standards, codes & certification compliance|Verify fire and alarm wiring complies with NFPA 72, NFPA 731 and NFPA 70 Articles 725/800
+263|GOV|Standards, codes & certification compliance|Verify fire alarm, egress-door, smoke, signalling and mass-notification equipment against CAN/ULC standards
+264|GOV|Standards, codes & certification compliance|Verify intrusion alarm grade (EN 50131 grades 1-4) and that mixed-grade systems are rated to the lowest component
+265|GOV|Standards, codes & certification compliance|Verify GSA federal facility security standards are applied by security level across perimeter, entry, interior and tenant categories
+266|GOV|Standards, codes & certification compliance|Confirm delayed-egress hardware is approved by the Authority Having Jurisdiction
+267|GOV|Standards, codes & certification compliance|Verify crime prevention business certification criteria are met: written policies, staff training, CPTED survey, liaison POC
+268|GOV|Standards, codes & certification compliance|Verify compliance with life-safety codes (NFPA 101, IBC) for all security hardware and egress features
+269|GOV|Standards, codes & certification compliance|Verify locks, alarms, access control and fire walls are tested against independent standards (e.g. UL) for rated performance
+270|GOV|Standards, codes & certification compliance|Verify compliance with ISO/IEC 27001 ISMS requirements and ISO/IEC 27002 controls, including the ISO 27001 compliance clause
+271|GOV|Standards, codes & certification compliance|Verify ISS practices reflect GAISP principles for strategic management and operational delivery
+272|GOV|Standards, codes & certification compliance|Identify applicable statutory, voluntary and mixed security standards (ISO, UL, NFPA, IES, ISO 22301, OSHA, ISO 27001), distinguish binding from voluntary, and audit compliance
+273|GOV|Standards, codes & certification compliance|Assess the security programme against ISO 9001 and ISO 14001 management-system standards for documented, repeatable processes
+274|GOV|Standards, codes & certification compliance|Verify consultant methods follow recognised risk-assessment standards, IAPSC forensic practice and ISO 31000
+275|GOV|Standards, codes & certification compliance|Verify the workplace-violence programme aligns with federal, state and local law and recognised WVPI guidelines (prevention, intervention, response, aftermath)
+276|GOV|Standards, codes & certification compliance|Verify the employer meets the OSHA General Duty obligation to protect employees from recognised hazards, including workplace violence
+277|GOV|Standards, codes & certification compliance|Consult environmental, occupational health and safety and waste-disposal laws for incident scene work
+278|GOV|Standards, codes & certification compliance|Have qualified personnel determine whether scene material is hazardous waste; use licensed contractors for removal
+279|GOV|Standards, codes & certification compliance|Apply Safety Data Sheet and chemical-hazard rules to materials encountered at scenes
+280|GOV|Standards, codes & certification compliance|Comply with the OSHA respiratory protection standard and confined-space permit rules at scenes
+281|RISK|Asset identification & valuation|Agree with the asset owner what constitutes an asset before assessment
+282|RISK|Asset identification & valuation|Identify and prioritise assets by criticality to mission, using management guidance and asset-owner input
+283|RISK|Asset identification & valuation|Value assets using direct, operational (BIA), indirect and intangible costs
+284|RISK|Asset identification & valuation|Calculate total cost of loss for each asset, net of insurance or indemnity
+285|RISK|Asset identification & valuation|Assess the asset types under protection: people, IP, events, conveyances, data and IT, property
+286|RISK|Asset identification & valuation|Assign a quantitative or qualitative value to each information asset class
+287|RISK|Asset identification & valuation|Identify and map critical trade secrets and proprietary information and assign each a business value
+288|RISK|Asset identification & valuation|Assess the risk of information asset loss relative to project lifecycle phase
+289|RISK|Asset identification & valuation|Classify protected assets as tangible, intangible and mixed
+290|RISK|Crime, personal-protection & workplace-violence threats|Assess crime patterns, police patrol patterns, concealment and emerging threats (e.g. flash mobs) for the site
+291|RISK|Crime, personal-protection & workplace-violence threats|Conduct executive protection risk and vulnerability assessments covering principal lifestyle, public exposure, transit routes and family
+292|RISK|Crime, personal-protection & workplace-violence threats|Conduct crime analysis of past breaches: temporal and spatial pattern (time, day, location, frequency)
+293|RISK|Crime, personal-protection & workplace-violence threats|Appraise risk to employees, tenants and visitors and evaluate the physical, electronic and procedural measures in place at time of breaches
+294|RISK|Crime, personal-protection & workplace-violence threats|Assess physical-vector risks: targeted violence, stalkers, random street crime, protest and workplace violence exposure near principal's offices, residences and destinations
+295|RISK|Crime, personal-protection & workplace-violence threats|Assess technical and cyber vector: SIM-swapping, account hijack, smishing, impersonation exposure of principal and household staff
+296|RISK|Crime, personal-protection & workplace-violence threats|Assess reputational vector: smear campaigns, fraudulent banking or unemployment claims, public provocation
+297|RISK|Crime, personal-protection & workplace-violence threats|Assess principal's attractiveness and likelihood of success from visibility, wealth, asset access, habits and travel gaps
+298|RISK|Crime, personal-protection & workplace-violence threats|Assess high-risk travel zones for terrorism, political instability and predictable high-density targets
+299|RISK|Crime, personal-protection & workplace-violence threats|Conduct a principal-specific TVRA covering physical, technical and cyber, reputational, and health and welfare vectors
+300|RISK|Crime, personal-protection & workplace-violence threats|Quantify workplace violence exposure using BLS homicide statistics by perpetrator type
+301|RISK|Crime, personal-protection & workplace-violence threats|Classify workplace violence threat actors into five types (criminal, client, worker-on-worker, personal relationship, ideological) for each threat
+302|RISK|Crime, personal-protection & workplace-violence threats|Conduct WVPI security risk and needs assessment: threat landscape, culture vulnerabilities, response preparedness, physical gaps
+303|RISK|Crime, personal-protection & workplace-violence threats|Assess workplace culture (understaffing, unfair policy, restructuring) as a worker-on-worker violence risk factor
+304|RISK|Crime, personal-protection & workplace-violence threats|Perform initial assessment of immediate risk of harm to a reported subject; activate emergency plan if imminent
+305|RISK|Crime, personal-protection & workplace-violence threats|Perform threshold assessment using HR records, security logs and supervisor interviews to decide if formal investigation is warranted
+306|RISK|Crime, personal-protection & workplace-violence threats|Perform comprehensive threat assessment: criminal history, public social media, coworker and family interviews, pathway-to-violence, stabilisers and destabilisers
+307|RISK|Crime, personal-protection & workplace-violence threats|Establish identity of anonymous threat authors with law enforcement while escalating physical safeguards
+308|RISK|Crime, personal-protection & workplace-violence threats|Conduct TVRA on residential and fixed-venue exposure to inform EP protective design
+309|RISK|Crime, personal-protection & workplace-violence threats|Assess the risk of workplace violence from disclosed warning signs and threats
+310|RISK|Crime, personal-protection & workplace-violence threats|Audit local police, fire and EMT response times for principal locations; apply enhanced in-house mitigation where response exceeds about 8 minutes
+311|RISK|Cyber & network exposure of physical systems|Assess cyber and information-system threats (cloud, analytics, AI) to physical security systems and data
+312|RISK|Cyber & network exposure of physical systems|Assess bomb-threat and cyber risks as part of the enterprise risk assessment
+313|RISK|Cyber & network exposure of physical systems|Assess cyber threat exposure from automated website compromise, malware redirection, signature evasion and ransomware/DDoS extortion
+314|RISK|Cyber & network exposure of physical systems|Assess organised-crime and external threat-actor exposure to stolen records
+315|RISK|Cyber & network exposure of physical systems|Assess anti-forensic (log wiping, memory-only) risk that hampers incident investigation
+316|RISK|Cyber & network exposure of physical systems|Assess rogueware and mobile-banking malware exposure to staff and customers
+317|RISK|Cyber & network exposure of physical systems|Assess exposure to online bank-credential theft (keyloggers, MITM, financial Trojans) on corporate endpoints
+318|RISK|Cyber & network exposure of physical systems|Assess the risk that trusted authentication tokens can be defeated by malware, not just brute force
+319|RISK|Cyber & network exposure of physical systems|Assess denial-of-service and database-compromise impact on business operations (shipments, trades, payroll)
+320|RISK|Cyber & network exposure of physical systems|Assess the threat from legitimate actors on endpoints and devices: malware installation, C2 communication and unauthorised command execution
+321|RISK|Cyber & network exposure of physical systems|Assess endpoints for spyware, keyloggers, worms and financial Trojans
+322|RISK|Cyber & network exposure of physical systems|Assess intrusion foothold vectors: USB or peripheral code loading, unpatched open ports, drive-by downloads, phishing
+323|RISK|Cyber & network exposure of physical systems|Assess network-enabled physical security exposure to denial of service (camera feeds, remote door release, control consoles)
+324|RISK|Cyber & network exposure of physical systems|Assess risk of inserted inaccurate data (looping video, spoofed access logs) against physical security
+325|RISK|Cyber & network exposure of physical systems|Assess data theft of system configurations exposing blueprints, camera locations and user lists
+326|RISK|Cyber & network exposure of physical systems|Assess risk of modified access-control permissions granting unauthorised access
+327|RISK|Cyber & network exposure of physical systems|Assess risk of deleted system logs or recorded archives preventing forensic analysis
+328|RISK|Cyber & network exposure of physical systems|Assess risk of network hijacking of the access-control database from any compromised workstation
+329|RISK|Cyber & network exposure of physical systems|Evaluate IP-based video surveillance risks: feed interception, looping footage, transport encryption and mutual authentication
+330|RISK|Cyber & network exposure of physical systems|Evaluate risk of network switch disruption blinding the security operations centre
+331|RISK|Cyber & network exposure of physical systems|Evaluate risk that a compromised NVR could delete or alter video evidence
+332|RISK|Cyber & network exposure of physical systems|Evaluate risk that analytics parameters are altered to ignore intrusions or induce alarm fatigue
+333|RISK|Cyber & network exposure of physical systems|Assess legacy proximity cards for lack of mutual authentication and plaintext facility-code transmission
+334|RISK|Cyber & network exposure of physical systems|Assess Wiegand reader-to-controller wiring for plaintext interception and replay
+335|RISK|Cyber & network exposure of physical systems|Assess electronic access control components (card reader, door controller, database server) for remote and local compromise
+336|RISK|Cyber & network exposure of physical systems|Assess access-control subnet for DoS that blocks lockout commands and database updates
+337|RISK|Cyber & network exposure of physical systems|Assess physical-security communication protocols (proprietary, Wiegand, TCP/IP) and the network exposure of each
+338|RISK|Cyber & network exposure of physical systems|Assess hardening of embedded and host-based physical-security nodes against remote compromise
+339|RISK|Cyber & network exposure of physical systems|Review SCADA and networked control systems for internet exposure and increased access population
+340|RISK|Cyber & network exposure of physical systems|Assess risk of networked physical-security hardware weakening the logical network, and logical intrusions disabling physical defences
+341|RISK|Cyber & network exposure of physical systems|Assess exposure from outdated, unsupported operating systems on door controllers
+342|RISK|Cyber & network exposure of physical systems|Assess the risk that a physical intrusion leads to logical compromise of unprotected switches or servers
+343|RISK|Cyber & network exposure of physical systems|Verify protection against reasonably anticipated threats or hazards to ePHI
+344|RISK|Cyber & network exposure of physical systems|Assess the expanded risk profile of physical-security devices connected to corporate networks
+345|RISK|Cyber & network exposure of physical systems|Categorise convergence ISS risk by CIA triad to select countermeasures
+346|RISK|Cyber & network exposure of physical systems|Identify interdependencies between business functions and physical security risks in converged environments
+347|RISK|Impact & financial exposure|Assess financial liability exposure (e.g. ATM robbery civil liability) and align security measures to it
+348|RISK|Impact & financial exposure|Assess comparative loss impact (e.g. intellectual property theft) across research programmes or business units
+349|RISK|Impact & financial exposure|Assess the impact of unauthorised disclosure, alteration or destruction for each information loss event
+350|RISK|Impact & financial exposure|Assess information-systems risk exposure to theft, fraud, incident response cost, legal expense and brand erosion
+351|RISK|Impact & financial exposure|Assess the financial cost layers of an incident: cleaning, productivity loss, IP theft, compliance and legal liability
+352|RISK|Impact & financial exposure|Estimate probability and loss of incidents to determine prevention spend meeting due-care standard (B < P x L test)
+353|RISK|Impact & financial exposure|Assess shareholder derivative and consumer class-action exposure arising from data compromise
+354|RISK|Impact & financial exposure|Quantify business and financial consequences of WPV incidents: liability, disruption, premiums, brand damage
+355|RISK|Impact & financial exposure|Articulate business impacts of information loss (reputation, competitive advantage, returns, core processes, IP) at start of assessment
+356|RISK|Investigation, transaction & due-diligence threats|Assess the risk that adversaries will collect information about an investigation, by means legal or illegal
+357|RISK|Investigation, transaction & due-diligence threats|Assess vulnerabilities in investigator routines (predictable patterns) that adversaries could exploit
+358|RISK|Investigation, transaction & due-diligence threats|Assess the investigation's threat landscape for undercover operations, including adversary capability, motivation and likely collection methods
+359|RISK|Investigation, transaction & due-diligence threats|Assess the impact of a rushed or prematurely closed investigation on liability risk
+360|RISK|Investigation, transaction & due-diligence threats|Assess whether an investigation's leak risk would harm the workforce, customers or suppliers
+361|RISK|Investigation, transaction & due-diligence threats|Assess organised retail crime exposure across shoplifting, fraud, supply-chain, warehouse, return, cyber and identity theft
+362|RISK|Investigation, transaction & due-diligence threats|Assess whether investigation outcomes and retail or facility conditions facilitate human trafficking or other criminal activity
+363|RISK|Investigation, transaction & due-diligence threats|Investigate the origins of inventory discrepancies, shrinkage trends, performance variations and accounting anomalies as risk indicators
+364|RISK|Investigation, transaction & due-diligence threats|Identify what is at risk in a transaction (assets, reputation, market share)
+365|RISK|Investigation, transaction & due-diligence threats|Assess the risks and cost to each party if a transaction fails
+366|RISK|Investigation, transaction & due-diligence threats|Assess whether a transaction objective is within the organisation's risk appetite, tolerance and capacity
+367|RISK|Investigation, transaction & due-diligence threats|Assess physical security of counterparty storage and distribution facilities
+368|RISK|Investigation, transaction & due-diligence threats|Assess environmental remediation and compliance cost exposure in target due diligence
+369|RISK|Investigation, transaction & due-diligence threats|Assess cyber risk profile and incident-preparedness of a target
+370|RISK|Investigation, transaction & due-diligence threats|Assess the risk of data breaches, even undetected, affecting the target's valuation
+371|RISK|Natural hazards & location|Evaluate natural hazards from long-term historical data and verify all-hazard contingency planning
+372|RISK|Natural hazards & location|Assess location setting, transport routes and climatic hazards (tornado, flood, earthquake, wildfire) for the facility
+373|RISK|Natural hazards & location|Categorise hazards as natural or human-caused (technological, sabotage, workplace violence, terrorism)
+374|RISK|Natural hazards & location|Assess natural-hazard resilience of backup systems (generators, HVAC, communications)
+375|RISK|Natural hazards & location|Verify early warning capability for natural threats
+376|RISK|Natural hazards & location|Assess natural-hazard risk to records and servers; verify off-site backups and recovery sites
+377|RISK|Natural hazards & location|Conduct regular risk assessments of all hazardous materials stored or used on site
+378|RISK|Residual risk, treatment & insurance|Develop short-term tactical and long-term strategic mitigation plans for critical vulnerability gaps
+379|RISK|Residual risk, treatment & insurance|Compare pre- and post-treatment risk levels against tolerance to confirm residual risk is acceptable
+380|RISK|Residual risk, treatment & insurance|Inventory existing and planned security controls countering each identified information risk
+381|RISK|Residual risk, treatment & insurance|Evaluate effectiveness of administrative, technical and physical controls, governance, classification, lifecycle, access control, awareness, personnel security and third-party assurance
+382|RISK|Residual risk, treatment & insurance|Determine information security needs, legal, ethical and brand obligations
+383|RISK|Residual risk, treatment & insurance|Identify residual threat risk per individual threat after countermeasures
+384|RISK|Residual risk, treatment & insurance|Assess total residual risk after all combined ISS countermeasures
+385|RISK|Residual risk, treatment & insurance|Define and maintain ISS threat, vulnerability, risk and countermeasure terminology in the risk register
+386|RISK|Residual risk, treatment & insurance|Identify risks of ISS programme gaps leaving critical information exposed
+387|RISK|Residual risk, treatment & insurance|Evaluate each identified risk and select a treatment option: eliminate, reduce, transfer (insurance/outsourcing) or accept, with cost-benefit justification
+388|RISK|Residual risk, treatment & insurance|Verify risk-acceptance decisions are justified where cost of treatment exceeds potential loss
+389|RISK|Residual risk, treatment & insurance|Verify risk transfer arrangements (insurance, outsourced contractor) are in place and documented for applicable risks
+390|RISK|Residual risk, treatment & insurance|Maintain a comprehensive insurance portfolio mapped to risk: CGL, workers' comp, auto, property, excess/umbrella, fidelity/crime, EPLI, business interruption, D&O, cyber
+391|RISK|Risk calculation, assessment method & governance|Determine evaluation levels for threat, vulnerability and impact by a multidisciplinary committee and document justification
+392|RISK|Risk calculation, assessment method & governance|Calculate risk (threat x vulnerability x impact, or V x T x AV) and rank risks in priority order
+393|RISK|Risk calculation, assessment method & governance|Rank risks by consequence to enterprise mission and objectives
+394|RISK|Risk calculation, assessment method & governance|Calculate annual loss expectancy from loss history, frequency and impact
+395|RISK|Risk calculation, assessment method & governance|Update prioritised asset and risk registers as business, technology and threats change
+396|RISK|Risk calculation, assessment method & governance|Conduct the risk assessment before selecting any security measure or design
+397|RISK|Risk calculation, assessment method & governance|Estimate the likelihood of specific information-loss threat scenarios
+398|RISK|Risk calculation, assessment method & governance|Define the BCM context: mission, corporate goals, critical functions, vital assets and risk-decision stakeholders
+399|RISK|Risk calculation, assessment method & governance|Establish a multidisciplinary threat evaluation team for complex threat environments
+400|RISK|Risk calculation, assessment method & governance|Perform risk identification, analysis, evaluation and reporting per ANSI/RIMS RA.1-2015, including SWOT inputs
+401|RISK|Risk calculation, assessment method & governance|Verify risk criteria, risk tolerance and a risk register are defined and maintained
+402|RISK|Risk calculation, assessment method & governance|Deliver a concise risk assessment report to the risk manager after post-assessment review
+403|RISK|Risk calculation, assessment method & governance|Estimate disruption likelihood and consequence from security profile, mitigations, geography and asset criticality
+404|RISK|Risk calculation, assessment method & governance|Verify the risk assessment is grounded in business objectives and refreshed as business drivers change
+405|RISK|Risk calculation, assessment method & governance|Verify threat assessments are updated with real-time intelligence and not left anchored to an initial report
+406|RISK|Risk calculation, assessment method & governance|Test whether assumptions behind the current security risk baseline remain valid given changes in the business environment
+407|RISK|Risk calculation, assessment method & governance|Verify security decisions under risk and uncertainty use historical data, benchmarks and documented probability estimates
+408|RISK|Risk calculation, assessment method & governance|Conduct regular risk assessments that identify, quantify and prioritise threats against the organisation's risk acceptance criteria
+409|RISK|Risk calculation, assessment method & governance|Maintain continuous risk monitoring as assets, adversaries, vulnerabilities and business impacts change
+410|RISK|Risk calculation, assessment method & governance|Conduct annual risk assessments identifying internal and external vulnerabilities
+411|RISK|Risk calculation, assessment method & governance|Ensure risk assessments are conducted as needed and incidents are managed promptly under the IAP policy
+412|RISK|Risk calculation, assessment method & governance|Conduct regular scheduled risk assessments for theft and fraud rather than only after incidents
+413|RISK|Risk calculation, assessment method & governance|Assess protection, detection, recovery and compliance capability against CIA objectives in an ISS assessment
+414|RISK|Risk calculation, assessment method & governance|Conduct an objective needs assessment (risk assessment) to define protection needs before drafting an RFP
+415|RISK|Risk calculation, assessment method & governance|Conduct security risk assessments and vulnerability analyses as management consultants
+416|RISK|Risk calculation, assessment method & governance|Audit internal resources and capabilities against external threats
+417|RISK|Risk calculation, assessment method & governance|Conduct security survey on site by interviews, observation and document review to find deficiencies and excesses and recommend improvements
+418|RISK|Risk calculation, assessment method & governance|Use software risk tools only as an aid; do not rely on them alone for intangible or character-of-risk factors
+419|RISK|Risk calculation, assessment method & governance|Perform risk assessment and Business Impact Analysis assessing likelihood and consequence of threats and vulnerabilities
+420|RISK|Risk calculation, assessment method & governance|Use incident data to target precautions (e.g., locked cage with motion sensors) and scale back ineffective general measures
+421|RISK|Strategic, macro & business environment|Assess the organisation's physical, non-physical (geo-political, legal, competitive) and logical environments
+422|RISK|Strategic, macro & business environment|Assess risk profile for the programme across scope, risk tolerance and business strategy
+423|RISK|Strategic, macro & business environment|Classify security risks into strategic, financial, operational, compliance/regulatory and reputational buckets for the business
+424|RISK|Strategic, macro & business environment|Identify security-relevant business risks such as IP and cyber theft, talent loss, pandemic and disaster, and disruptive innovation
+425|RISK|Strategic, macro & business environment|Conduct a formal, data-driven analysis of security-relevant macro, economic, technological, regulatory and competitive developments, and track change drivers such as AI, IoT, new laws and workplace-safety attitudes
+426|RISK|Strategic, macro & business environment|Assess geopolitical, terrorism, pandemic, armed-conflict and supply-chain vulnerability risks for global facilities and operations
+427|RISK|Strategic, macro & business environment|Assess macro-economic risks (currency, sovereign debt, budget pressure) on security funding and vendor cost
+428|RISK|Strategic, macro & business environment|Monitor industry and competitor security incidents and precedents to update the security risk baseline
+429|RISK|Strategic, macro & business environment|Conduct a security SWOT using objective data, diverse participants, dissenting voices and candidly documented internal weaknesses
+430|RISK|Strategic, macro & business environment|Assess how competitor or peer security incidents and responses could require a strategic pivot in the security programme
+431|RISK|Strategic, macro & business environment|Identify and appraise external opportunities and threats that security capabilities can exploit or neutralise
+432|RISK|Strategic, macro & business environment|Verify security measures are proportionate to asset value and risk, not over-specified beyond what the business needs
+433|RISK|Strategic, macro & business environment|Assess host-country geopolitical risks such as expropriation, nationalisation, civil unrest and regulatory shift for each foreign site
+434|RISK|Strategic, macro & business environment|Assess physical security implications of dispersed versus concentrated facilities, including regional distribution sites
+435|RISK|Strategic, macro & business environment|Map single-source global manufacturing hubs and assess disruption, theft and conflict exposure to supply routes
+436|RISK|Strategic, macro & business environment|Assess competitor corporate-espionage or retaliatory threats in home and profit-sanctuary markets
+437|RISK|Strategic, macro & business environment|Use standardised tools to assess threats, vulnerabilities, criticality and impacts across sites
+438|RISK|Strategic, macro & business environment|Assess macro-level disruption exposure across economic, environmental, geopolitical, societal and technological risks
+439|RISK|Strategic, macro & business environment|Assess critical infrastructure dependencies and vulnerability to natural and man-made attack across the 16 sectors
+440|RISK|Strategic, macro & business environment|Scan macro-environment (PESTEL: economic, demographic, socio-cultural, political-legal, technological, international) for emerging risks
+441|RISK|Threat sources & adversary capability|Identify and prioritise threats: man-made, natural and inadvertent; include terrorists, organised crime, competitors and activists
+442|RISK|Threat sources & adversary capability|Review inadvertent threats from training gaps, lax enforcement, deadline pressure and insufficient staffing
+443|RISK|Threat sources & adversary capability|Assess adversary capability and intent using history, adversary sequence diagrams, intelligence and open sources
+444|RISK|Threat sources & adversary capability|Perform adversary-perspective threat assessments simulating an aggressive competitor's collection methods
+445|RISK|Threat sources & adversary capability|Identify observable indicators (job postings, supply orders, utility upgrades, hiring) that could reveal strategic plans
+446|RISK|Threat sources & adversary capability|Assess exposure to data mining and automated open-source collection of public and proprietary information
+447|RISK|Threat sources & adversary capability|Assess threats from disgruntled insiders, hackers, organised crime, industrial spies and foreign intelligence
+448|RISK|Threat sources & adversary capability|Assess exposure to foreign recruitment of insiders, espionage operations and deceptive partnerships
+449|RISK|Threat sources & adversary capability|Assess counterfeit-product and organised-crime risks to proprietary products, brand reputation and legal liability
+450|RISK|Threat sources & adversary capability|Monitor for counterfeit goods and unauthorised trademark listings continuously
+451|RISK|Threat sources & adversary capability|Investigate target markets for existing infringements and study prior experience of similar companies there
+452|RISK|Threat sources & adversary capability|Monitor online channels, OSINT and local news to assess whether the facility is a target or near a demonstration route
+453|RISK|Threat sources & adversary capability|Assess strategic and tactical threat trends and the organisation's security risk posture using intelligence analysis
+454|RISK|Threat sources & adversary capability|Obtain or develop a Design Basis Threat profile where the full risk assessment is withheld
+455|RISK|Threat sources & adversary capability|Assess blast threat (IED, VBIED) and whether it is a design-basis threat
+456|RISK|Threat sources & adversary capability|Assess neighbouring properties, including hazardous neighbours and cordon or ingress impacts from adjacent incidents
+457|RISK|Threat sources & adversary capability|Assess activist, extremist and violence threats to research laboratories, and labour-unrest risk at production sites
+458|RISK|Vulnerability & exposure|Assess vulnerabilities by observability and exploitability; for natural threats, assess early-warning capability
+459|RISK|Vulnerability & exposure|Identify and assess single points of failure and lack of redundancy across the site
+460|RISK|Vulnerability & exposure|Assess the facility's purpose and tailor access control, standoff, sensors and guard force to it
+461|RISK|Vulnerability & exposure|Analyse investigation findings to identify the condition, weakness or opportunity that allowed the incident
+462|RISK|Vulnerability & exposure|Document and address conditions, policies or practices that place assets at risk, including reputational and brand risk
+463|RISK|Vulnerability & exposure|Identify existing and projected physical, technical and administrative vulnerabilities in information protection
+464|RISK|Vulnerability & exposure|Identify infrastructure vulnerabilities: unprotected network links, improper configurations and unpatched software
+465|RISK|Vulnerability & exposure|Identify user vulnerabilities: susceptibility to social engineering and phishing
+466|RISK|Vulnerability & exposure|Identify custodian vulnerabilities: excessive permissions, unmonitored admin actions and inadequate admin training
+467|RISK|Vulnerability & exposure|Identify management vulnerabilities: absent executive accountability, obsolete policies, no awareness training and poor vendor management
+468|RISK|Vulnerability & exposure|Identify process vulnerabilities: poor patch and change control, missing perimeter controls, unsafe development and deficient BCP
+469|RISK|Vulnerability & exposure|Identify gaps between security needs and reality: management, technology and cultural gaps
+470|RISK|Vulnerability & exposure|Assess vulnerabilities from the adversary's perspective using verified threats
+471|RISK|Vulnerability & exposure|Identify physical gaps such as lax access control, poor lighting, blind spots and weak visitor management
+472|RISK|Cross-filed from other categories|Select a recognised risk assessment methodology (OCTAVE, ENISA, NIST CSF, COBIT 5, ISO 31000, ANSI/RIMS RA.1) for the design (GOV)
+473|RISK|Cross-filed from other categories|Compare current security posture to required protection level and identify deficiencies and excesses (METR)
+474|RISK|Cross-filed from other categories|Verify overlapping redundant controls (badges, biometrics, firewalls, encryption) with cost-benefit weighing
+475|RISK|Cross-filed from other categories|Assess motive, ability and opportunity factors for theft and fraud risk in each function
+476|RISK|Cross-filed from other categories|Assess situational red flags: high personal debt, financial distress, substance abuse, perceived inequity, compulsive behaviour
+477|RISK|Cross-filed from other categories|Assess opportunity red flags: high-trust positions, exclusive financial knowledge, long unmonitored supplier or contractor ties
+478|RISK|Cross-filed from other categories|Assess organisational situational red flags: profit squeeze, aged inventory, rapid expansion, cash-flow problems, unrealistic quotas, turnover in finance roles
+479|RISK|Cross-filed from other categories|Assess organisational opportunity red flags: weak internal controls, poor accounting records, related-party or undocumented transactions, single-person control of finance decisions

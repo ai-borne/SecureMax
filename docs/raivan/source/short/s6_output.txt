@@ -1,0 +1,422 @@
+1044|Pre-check venue entries and corridors
+1045|Crowd control and egress planning
+1046|Advance work and police liaison
+1047|Venue entry and utility survey
+1048|Designate sterile hold rooms
+1049|Alternate corridors and abort criteria
+1050|Vehicle-to-hold-room path mapping
+1051|Run-of-show security coverage review
+1052|Explosive dog sweeps before arrival
+1053|Close protection for high-risk leaders
+1054|Executive security double-standard review
+1055|Close protection by principal category
+1056|Detail size to risk profile
+1057|Graduated protection tiers for C-suite
+1058|Discreet handling of public approaches
+1059|Cover-and-evacuate response; armour buys time
+1060|Keep principal out of harm
+1061|Secure rooms for sensitive discussions
+1062|Briefings for high-risk attendees
+1063|Driver route advances and checks
+1064|Motorcade vehicle selection and branding
+1065|Rehearse primary and alternate routes
+1066|Protective formation for threat level
+1067|Drivers separate from close protection
+1068|Tactical drivers, not chauffeurs
+1069|Armoured vehicle specification and blending
+1070|Coded SOC check-ins while moving
+1071|Vehicle sterility and garage search
+1072|Executive lifestyle and financial inquiries
+1073|Intelligence analysis for executive movements
+1074|Monitor fixated persons' digital activity
+1075|Protection against fixated, hostile persons
+1076|Integrated brand and digital management
+1077|EP specialists: doxing, TSCM, K9
+1078|Harden executive corridors and areas
+1079|Residential layered defence, panic room
+1080|Traveller advisories, pre-departure briefings
+1081|No affiliation or wealth markers
+1082|Carry only essential trip files
+1083|No sensitive talk in public
+1084|Privacy filters and cable locks
+1085|Wireless limits outside company facilities
+1086|Report travel incidents immediately
+1087|Travel logistics and manifest coordination
+1088|FBO access and tarmac screening
+1089|Discreet reservations, non-descript names
+1090|International advance and trauma centres
+1091|Host-nation liaison and vetted drivers
+1092|Low-profile travel in high-risk zones
+2229|Bid specs beyond lowest rate
+2230|Hourly wage rates in RFPs
+2231|Guard procurement process stages
+2232|Verify marketed credentials of providers
+2233|Schedules enforced, no unmanned posts
+2234|Replacement officers within eight hours
+2235|Nightly nonresident supervisor inspections
+2236|100% post coverage guarantee
+2237|Relief guards familiar with facility
+2238|Human versus automation per post
+2239|Force design and post orders
+2240|Proprietary, contract or hybrid model
+2241|Guard-model turnover and loyalty risks
+2242|Force coverage of core functions
+2243|Officer numbers from risk profile
+2244|FTE calculation for 24/7 posts
+2245|Officer complement and annual hours
+2246|Support staff sizing by complexity
+2247|Staff skills match post requirements
+2248|Guard capacity utilisation, idle hours
+2249|Dedicated guards for meeting areas
+2250|Post hours from activity charts
+2251|Avoid premium overtime, track fatigue
+2252|Three consecutive rest days
+2253|Holiday and sick-leave schedule planning
+2254|Peak shift overlaps, meal logs
+2255|Schedules reconcile with staffing counts
+2256|Schedules submitted five days ahead
+2257|Officer hour and shift limits
+2258|Night-shift sleep between rotations
+2259|Vigilance countermeasures for monitoring
+2260|Monotony and isolation in monitoring
+2261|Attention drift in monitoring posts
+2262|Ergonomics and climate on vigilance
+2263|Officer visual and hearing health
+2264|Objective incident documentation for courts
+2265|Timely reports and timesheets
+2266|Ink-only logs, numbered corrections
+2267|Mandatory log entry fields
+2268|Positive reporting of routine events
+2269|Record actions, not 'nothing unusual'
+2270|Automated incident and visitor logging
+2271|Defect reporting, daily log review
+2272|Main and post event logs
+2273|Lock bypass and entry logging
+2274|Personnel skills and hours database
+2275|Work-site database and post IDs
+2276|Credential checks and guest logs
+2277|Traffic control and gate duties
+2278|Paired screeners, same-sex searches
+2279|Pedestrian containment at vehicle gates
+2280|Detect unauthorised persons lawfully
+2281|Body temperature checks in emergencies
+2282|Detect subtle pre-threat behaviour
+2283|Document hostile surveillance indicators
+2284|Report hazards and suspicious packages
+2285|Valuables and night parking escorts
+2286|Visitor and employee escort services
+2287|Hosts, not guards, escort visitors
+2288|Randomised patrols for hazards
+2289|Automated tour data verification
+2290|Checkpoints completed, not skipped
+2291|Patrol recorder and radio contact
+2292|Unpredictable patrol routes and timing
+2293|Patrols evaluate unusual activity
+2294|Perimeter and lock inspections
+2295|Patrol checklist coverage
+2296|Patrol hazard and housekeeping reporting
+2297|Report firefighting and security faults
+2298|Prevent asset removal and damage
+2299|Unsecured property and door checks
+2300|Report unauthorised key duplication
+2301|Vehicle patrol safety hazards
+2302|Documented parking and dock patrols
+2303|Residential post audits, frequent rotation
+2304|Daily physical protection system checks
+2305|Fire hazard and extinguisher inspections
+2306|Post orders for each post
+2307|Indexed general and special orders
+2308|Post orders physically present
+2309|Officer conduct under general orders
+2310|No unattended posts until relief
+2311|Relief briefing on active matters
+2312|Report uncovered emergencies to supervisor
+2313|Clean post, no personal items
+2314|Telephone protocol and caller identity
+2315|Evacuation and shelter-in-place coordination
+2316|Measure guard response time
+2317|Response SLA drills, duress alarms
+2318|CPTED response roles and protocols
+2319|Executing emergency response plans
+2320|Briefings on high-risk terminations
+2321|Law enforcement liaison, competency monitoring
+2322|Authoritative initial emergency response
+2323|Specialist tactical incident training
+2324|De-escalation, no protester arrests
+2325|Canine explosives team maintenance
+2326|Jurisdictional guard licensing and training
+2327|Pre-employment background checks
+2328|Criminal records and fingerprints
+2329|Pre-employment and random drug testing
+2330|Manager interview and final approval
+2331|Psychological evaluation for armed officers
+2332|Physical standards for patrol
+2333|Medical exam timing and renewal
+2334|Physical demands inventory per post
+2335|Minimum experience for officers, supervisors
+2336|Qualifications in written job descriptions
+2337|Screening for skills, cultural fit
+2338|Trait matching via structured assessments
+2339|Introverts monitoring, extroverts patrolling
+2340|Vetting tiers before access
+2341|Supervisor coverage and QA protocols
+2342|Adapt supervision style per officer
+2343|On-the-job mentoring with feedback
+2344|Start and end shift briefings
+2345|New officers paired with experienced
+2346|Unannounced post visits and drills
+2347|Supervisors stay mobile on shift
+2348|Supervisors relieve posts to observe
+2349|Structured post-visit performance ratings
+2350|Two-way coaching to cut turnover
+2351|Milestones and transparent promotion criteria
+2352|Monitor cynical peer culture
+2353|Treat officers as professionals
+2354|Audit staff performance records
+2355|Incentives tied to measurable outcomes
+2356|Objective, transparent incentive schemes
+2357|Rewards for cost-saving suggestions
+2358|Forced ranking and up-or-out fairness
+2359|Retention and underperformer removal
+2360|Guard turnover and recruitment cost
+2361|Outcome-based control-room performance
+2362|Empower guards to propose solutions
+2363|Officer motivators and hygiene factors
+2364|Annual formal performance appraisals
+2365|80% basic training pass mark
+2366|CPR, AED and first-aid certification
+2367|Supervised OJT under certified trainers
+2368|Scenario and simulation training
+2369|Training cover for absent officers
+2370|Pre-assignment training hours, contractor-funded
+2371|Pre-assignment legal and fire content
+2372|Site-specific training for replacements
+2373|Supervisor SOC and emergency training
+2374|Proficiency in all equipment
+2375|Site orientation before independent duty
+2376|Contacts, call boxes, alarm locations
+2377|Stairs, doors and restricted routes
+2378|Firefighting and utility controls
+2379|Patrol-area shortcuts and utility shut-offs
+2380|De-escalation policy and EMS calls
+2381|Crisis intervention for vulnerable persons
+2382|Refresh threat recognition skills
+2383|Customer service and corporate culture
+2384|Investigation and cognitive interviewing
+2385|Limits of officer authority
+2386|Civil torts and compliance training
+2387|Employee privacy and discipline boundaries
+2388|Biometric, access and video analytics
+2389|Run-hide-fight and hostile surveillance
+2390|Advanced medical first response training
+2391|Five officer roles training
+2392|Role-play for public-private partnerships
+2393|Integrity and judgement for protectors
+2394|Protective staff licensing and liability
+2395|Protective staff fitness and tactics
+2396|Standardised EP curricula and audits
+2397|Study principal's industry and culture
+2398|Benchmark against similar facilities
+2399|Training needs assessment sources
+2400|Learning from after-action reports
+2401|Job task analysis via surveys
+2402|Training versus job design, pay
+2403|Off-the-shelf versus internal training
+2404|Recruit and veteran curricula
+2405|Andragogy-based training design
+2406|Behavioural objectives per module
+2407|Instructors' teaching ability, not certificates
+2408|Active-learning lectures with practicals
+2409|Interactive case studies for judgement
+2410|Job aids as training supplements
+2411|Distance learning, audited quizzes
+2412|Contractor academies and guest lectures
+2413|Lecture, distance and OJT mix
+2414|Mentors teach, do not evaluate
+2415|Field trainer retain, retrain, terminate
+2416|Introduction, body, closure lesson structure
+2417|Cross-shift training via LMS
+2418|Support for professional certifications
+2419|Manager, coordinator, external training roles
+2420|Sponsor CPOI for in-house instructors
+2421|Technical certifications and career paths
+2422|Voluntary off-duty seminars with certificates
+2423|Tuition reimbursement for certifications
+2424|Progressive recognition programme
+2425|Parent-company corporate training access
+2426|Site-specific training videos
+2427|Internships for research and recruitment
+2428|Continuous lifelong training, not events
+2429|Instructional design sourcing options
+2430|Security as internal education hub
+2431|Pre-tests, post-tests and refreshers
+2432|Training reflects real post conditions
+2433|Cross-training for staffing shortages
+2434|Targeted training before discipline
+2435|Supervisor training gap correction
+2436|Insurer-mandated training levels
+2437|Accredited CE for healthcare security
+2438|External specialists for restraint tools
+2439|Legally defensible training records
+2440|Initialled training log sheets
+2441|Run-Hide-Fight and front-desk lockdown
+2442|Uniforms pre-approved by licensing authority
+2443|Uniform and grooming standards
+2444|Complete seasonal uniform issue
+2445|Off-duty uniform wear policy
+2446|Plainclothes where uniforms intimidate
+2447|Equipment matched to duty type
+2448|LED torches, radios, tour devices
+2449|Reliable equipment and communications
+2450|Courteous conduct, no public disputes
+2451|No personal devices on duty
+2452|Report personal criminal convictions
+2453|Documented justification for armed deployment
+2454|Armed posts weighed against bystanders
+2455|Armed officers' screening and requalification
+2456|Standard firearms, certified gunsmith
+2457|Firearms training and accountability records
+2458|Weapons stored unloaded, separated
+2459|No unauthorised weapons on property
+2460|Less-lethal force only in self-defence
+2461|Less-lethal risk-benefit analysis first
+2462|Stun and baton risk assessment
+2463|Baton strike target restrictions
+2464|Chemical irritant carriage restrictions
+2465|Non-lethal tools need certification
+2466|Use-of-force policy backed by training
+2467|Force continuum scaled down
+2468|Medical aftercare after force
+2469|Handcuff training, positional asphyxia
+2470|Deadly-force restriction for officers
+2471|Periodic officer utilisation review
+2472|Define tasks before staffing design
+2473|Vertical versus network organisation
+2474|Automate posts needing no judgement
+2475|Approve general and special orders
+2476|Force policy and insurance coverage
+2477|Vendor insurance certificates, cancellation notice
+2478|Consistent, non-contradictory post orders
+2479|Classify directives by order type
+2480|Post needs from risk profile
+2481|Residential post audits and patrols
+2482|Command-centre lighting and climate
+2483|Operational hazards on patrol
+2484|Notify client of uncovered emergencies
+2485|Free public training programmes
+2486|Business watch with police
+2487|Customer cash and ATM awareness
+2488|Counterfeit recognition for sales staff
+2489|Counterfeits and suspect supply sources
+2490|Active-shooter training completion tracking
+2491|Crisis communication and fire safety
+2492|Responder training against panic
+2493|Staff evacuation and shelter drills
+2494|Visitor emergency briefings and signage
+2495|Realistic active-threat drills
+2496|Run/Hide/Fight options training
+2497|Hands visible, follow police orders
+2498|Barricade doors, hide from view
+2499|Silence phones, lights off
+2500|Cover versus concealment distinction
+2501|Fight as last resort
+2502|Securing a disarmed attacker's weapon
+2503|Conduct on police arrival
+2504|Active-assailant protocols for all staff
+2505|Workplace safety and bullying prevention
+2506|Executive cyber hygiene, social media
+2507|Household staff security drills
+2508|Conversational OPSEC for household staff
+2509|Hygiene protecting staff finances
+2510|Cyber safety for staff families
+2511|Property marking and home clinics
+2512|Family-oriented security engagement programmes
+2513|Continuous fraud awareness initiative
+2514|Anonymised violator case histories
+2515|Recognise and report code violations
+2516|Loss prevention and theft training
+2517|IAP and trade-secret training channels
+2518|Document IAP awareness efforts
+2519|Periodic information-asset risk awareness
+2520|Business case for IAP controls
+2521|Pre-travel briefings, secure storage media
+2522|Expo IAP briefings on elicitation
+2523|Information classification handling training
+2524|ISS policies and procedures training
+2525|Social-engineering training for contractors
+2526|Ongoing policy responsibility training
+2527|Public Wi-Fi risks, auto-connect
+2528|Remote access and mobile awareness
+2529|Console operators refuse phishing calls
+2530|Insider risk and phishing tests
+2531|Ransomware lure and reporting training
+2532|Clean-desk and phishing training
+2533|Home-office cyber hardening, VPN
+2534|Mobile device safety abroad
+2535|IAP in onboarding and refreshers
+2536|Assess behaviour, not training completion
+2537|Mandatory IAP procedure compliance
+2538|Positive IT touchpoints beyond resets
+2539|Career-long training and rotations
+2540|New capabilities for strategy shifts
+2541|Security values in appraisals
+2542|Supervisor performance coaching training
+2543|Pre-promotion supervisor training
+2544|Basic supervision and people management
+2545|WVPI training for managers, supervisors
+2546|Escalate security reports immediately
+2547|Contractor-academy and e-learning channels
+2548|Access and visitor procedure training
+2549|Distinguish legitimate users from threats
+2550|Stop door-propping through training
+2551|Physical awareness and tailgating reporting
+2552|Resist tailgating and piggybacking
+2553|Guest badge and escort purpose
+2554|Tailgating and social engineering awareness
+2555|Workplace violence warning signs
+2556|Recognising red-flag behaviour clusters
+2557|Reporting programme, top-management endorsement
+2558|Public suspicious-activity campaigns
+2559|Anonymous reporting channels training
+2560|Report suspicious persons immediately
+2561|Reporting culture without cash rewards
+2562|Inappropriate approaches and reporting
+2563|Shared training builds reporting trust
+2564|General WVPI warning-sign training
+2565|Tiered WVPI training by role
+2566|Intake staff 24/7 procedures
+2567|Awareness in orientation, meetings
+2568|Eyes-and-ears employee programme
+2569|Five-audience continuing awareness programme
+2570|Awareness topics tailored to threats
+2571|Executives model compliance in awareness
+2572|Culturally adapted awareness content
+2573|Targeted training for control bypassers
+2574|Situational crime prevention training
+2575|Human trafficking risk awareness
+2576|Scenario-based front-line refreshers
+2577|Substance-abuse detection for supervisors
+2578|Objective evaluation, symptom recognition
+2579|HR on ADA and screening
+2580|Recurring impairment indicator training
+2581|Employee drug and alcohol education
+2582|Training completion tracked against target
+2583|E-learning for regulatory logs
+2584|Training outcomes justify budget
+2585|Periodic internal policy sessions
+2586|Healthcare HIPAA training audits
+2587|Personalised misconduct scenario training
+2588|Investigator training budget and time
+2589|Shared framework, no key person
+2590|Justify budgets against liability risk
+2591|Direct and strategic training ROI
+2592|Budget direct and indirect costs
+2593|Cost controls, grants, in-house SMEs
+2594|Sell certified training externally
+2595|Voluntary standards where regulation weak
+2596|External written and check-off tests
+2597|Residential agent property orientation
+2598|Protective personnel training scope
+2599|EP de-escalation and report writing
+2600|Internal reporting channel awareness
+2601|Refusing IT-impersonating caller requests

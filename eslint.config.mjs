@@ -16,6 +16,7 @@ const eslintConfig = defineConfig([
     'src/generated/**',
     'ai-service/**',
     'coverage/**',
+    'docs/**',
   ]),
   // Allow require() in test files for jest.resetModules() pattern
   {

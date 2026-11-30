@@ -1,0 +1,427 @@
+3028|Classify physical evidence by type
+3029|Prepare for sworn deposition
+3030|Prepare staff for truthful testimony
+3031|Testify only to perceived facts
+3032|Examine marked evidence before testifying
+3033|Visit incident site before testimony
+3034|Spot pre-trial and trial inconsistencies
+3035|Inspect evidence at pre-trial conference
+3036|Visit courtroom before first testimony
+3037|No case talk in public
+3038|Dress neatly for court appearance
+3039|Correct misstated attorney summaries
+3040|Seek clarification of trick questions
+3041|Avoid guessing or volunteering answers
+3042|Wait for full question
+3043|Restate technical terms plainly
+3044|Monitor juror reactions during testimony
+3045|Hold answers under repeated questioning
+3046|Explain inconsistencies across statements, evidence
+3047|Answer testimony questions succinctly
+3048|Accept expert engagements without conflicts
+3049|Inspect site before expert opinion
+3050|Note case differences in hypotheticals
+3051|Write reports supporting administrative action
+3052|Follow five report-writing steps
+3053|Submit initial case report early
+3054|Submit 30-day progress reports
+3055|Special reports on out-of-routine actions
+3056|Submit final report on closure
+3057|Add administrative details to reports
+3058|Summarise every major report point
+3059|Write chronological plain-language narrative
+3060|Undercover narratives in first person
+3061|Give conclusions only when requested
+3062|Enclose statements, evidence and logs
+3063|Check internal information sharing timing
+3064|Coordinate release of sensitive information
+3065|Interim reports restate prior content
+3066|Protect informant identity in reports
+3067|Confirm logs meet evidentiary criteria
+3068|Analyse foreseeability in negligent-security cases
+3069|Review post-incident data against standards
+3070|Collect crime data for litigation
+3071|Get counsel before publishing outcomes
+3072|Plan for compelled testimony risk
+3073|Restrict report distribution to need-to-know
+3074|Set report triggers and intervals
+3075|Decide if scene needs processing
+3076|Preserve and secure scene first
+3077|Detain suspects, broadcast updated descriptions
+3078|Control access to serious-crime scene
+3079|Canvass area for witnesses
+3080|Conduct preliminary scene survey
+3081|Protect transient evidence first
+3082|Search scene for hidden evidence
+3083|Grid, strip or spiral search
+3084|Coordinate scene search personnel assignments
+3085|Over-document evidence during searches
+3086|Search while records still exist
+3087|Assign scene roles and responsibilities
+3088|Coordinate scene searches with counsel
+3089|Consult staff on original condition
+3090|Log scene entry and exit
+3091|Detect staged or altered scenes
+3092|Assess whether evidence was moved
+3093|Keep running narrative with conditions
+3094|Photograph scene early, multiple views
+3095|Photograph fragile areas, evidence first
+3096|Double-photograph key evidence with scale
+3097|Photograph entrances, exits, aerial views
+3098|Photograph scene after evidence removal
+3099|Maintain photo log with locations
+3100|Prepare numbered scene sketches
+3101|Sketch room dimensions and distances
+3102|Fix evidence to two landmarks
+3103|Add key, legend, compass, scale
+3104|Conduct final survey and photos
+3105|Check hiding places before release
+3106|Log scene release and recipient
+3107|Decide HR observation before release
+3108|Seal packages before moving evidence
+3109|Mirrors, stirrers for confined spaces
+3110|Collect fingerprints first, gloved
+3111|Obtain known comparison standards
+3112|Use unit's evidence collection kit
+3113|Stock physical investigation aids
+3114|Set media evidence handling procedures
+3115|Set evidence storage access controls
+3116|Plan oversize and climate storage
+3117|Plan long-term evidence storage capacity
+3118|Gather, protect and present evidence
+3119|Preserve originals beside digitised copies
+3120|Preserve CCTV, metadata, bomb-threat checklist
+3121|Collect CCTV, logs for prosecution
+3122|Preserve video for police forensics
+3123|Verify video and access reliability
+3124|Preserve originals without manipulation
+3125|Meet criminal and civil standards
+3126|Follow jurisdiction-specific evidence rules
+3127|Prevent evidence loss through copying
+3128|Initial evidence at seizure, transfer
+3129|Mark, seal, date evidence packages
+3130|Mark evidence with tracking numbers
+3131|Limit evidence handlers, document transfers
+3132|Maintain evidence logs, receipts
+3133|Document chain of custody throughout
+3134|Explain any chain-of-custody gap
+3135|Tamper-evident packaging, double-locked storage
+3136|File original statements, documents
+3137|Maintain surveillance logs per case
+3138|Take notes during all surveillance
+3139|Use physical, behavioural, data surveillance
+3140|Use overt surveillance for deterrence
+3141|Use unmarked vehicles for surveillance
+3142|Undercover only as last exception
+3143|Plan undercover with budgeted resources
+3144|Weigh operative risks, entrapment, privacy
+3145|Undercover for vague misconduct tips
+3146|Undercover for unexplained sector losses
+3147|Undercover for suspected drug activity
+3148|Compare practice with policy undercover
+3149|Undercover after ruling out alternatives
+3150|Choose overt or covert upfront
+3151|Define undercover purpose and objectives
+3152|Select licensed, insured investigation agency
+3153|Written no-conflict assurance from agency
+3154|Form project team, communicate frequently
+3155|Set undercover exposure contingencies
+3156|Limit undercover knowledge to need-to-know
+3157|Keep operation stoppable anytime
+3158|Expect slow early undercover results
+3159|Check secrecy, avoid leaky operations
+3160|Plan cover stories, secure channels
+3161|Anticipate disclosures forcing early exit
+3162|Vet team members for implication
+3163|Plan overt transition to discipline
+3164|Weigh undercover return before deciding
+3165|Handle information unrelated to purpose
+3166|Set undercover objectives, including ROI
+3167|Evaluate agencies on credentials, history
+3168|Examine sample agency reports closely
+3169|Verify investigator skill claims
+3170|Due diligence on agency, operative
+3171|Confirm agency job duration, costs
+3172|Budget undercover by weekly rate
+3173|Corporate attorney meets potential vendors
+3174|Random drug testing of operatives
+3175|Treat internal operative as employee
+3176|Place operative at high-access points
+3177|Learn job and surroundings first
+3178|Consider internal cover job positions
+3179|Confirm skills for cover job
+3180|Use vehicle untraceable to investigator
+3181|Build cover story and backstory
+3182|Back cover with real connections
+3183|Carry no identity-revealing documents
+3184|Screen online sources for exposure
+3185|Build relationships before pressing questions
+3186|Coach operative against entrapment claims
+3187|Require prompt daily operative reports
+3188|Write plain, specific operative reports
+3189|Chronological, third-person operative reports
+3190|Code report paragraphs for sorting
+3191|Summarise reports per work block
+3192|Special reports on significant events
+3193|Daily operative call with manager
+3194|Send operative reports, video securely
+3195|Coordinate buys with law enforcement
+3196|Qualify dealers before any purchase
+3197|Make purchases on company time
+3198|Prevent operative drug use
+3199|Add chemical testing, drug dogs
+3200|Calculate ROI before prosecuting employees
+3201|Plan theft strategy, visible operative
+3202|Check substance abuse in theft
+3203|Pre-approve documented operative theft
+3204|Third-party associate with criminal credentials
+3205|Low-price ruses build criminal credibility
+3206|Prohibit weapons in investigations
+3207|Visible loss-prevention agents as alternative
+3208|Plan buy-bust arrests at transaction
+3209|Plan sting operations, front businesses
+3210|Corroborate theft with choreographed video
+3211|Multiple purchases from each suspect
+3212|Trace stolen property to receivers
+3213|Undercover for elder, childcare abuse
+3214|Undercover to protect trade secrets
+3215|Covert monitoring of food facilities
+3216|Investigate discrimination, supply-chain fraud
+3217|Undercover for cybercrime, online abuse
+3218|Avoid collecting private undercover information
+3219|Gather information for policy enforcement
+3220|Make undercover collection least disruptive
+3221|Remove operative when named offender
+3222|Plausible explanation for operative removal
+3223|Target boasting offenders for follow-up
+3224|Review evidence after operative removal
+3225|Go overt through employee interviews
+3226|Compile individual information from sources
+3227|Interview most involved persons first
+3228|Keep time-stamped operative daily log
+3229|Third-person topic-based operative reports
+3230|Summarise incident results with figures
+3231|Record custody for controlled purchases
+3232|Use serial-numbered buy money
+3233|Plan operations for standalone records
+3234|Post-show attendee debriefing for anomalies
+3235|Covert operations as last resort
+3236|Classify interview as general, confrontational
+3237|Reserve confrontation for certain involvement
+3238|Confront guilt only when clear
+3239|Set interview objectives, eliminate innocent
+3240|Evaluate veracity of each interview
+3241|Use non-suspects to test involvement
+3242|Security office for uncooperative subjects
+3243|Distraction-free room, non-rolling chair
+3244|Seating layout for suspect interviews
+3245|Avoid desks, keep five feet
+3246|Avoid domineering continuous eye contact
+3247|Give interviewee clear exit path
+3248|Observe responses on alibi, victim
+3249|Compare facts with source behaviour
+3250|Judge verbal responses against indicators
+3251|Judge non-verbal responses against baseline
+3252|Judge patterns, not single gestures
+3253|Account for fear, mistrust, maturity
+3254|Account for cultural gesture differences
+3255|Run structured Behaviour Analysis Interview
+3256|Sympathetic moral-justification monologue
+3257|Use blocking statements for denials
+3258|Overcome objections without irritation
+3259|Keep subject on theme, alternatives
+3260|Intensify theme for remorseful subject
+3261|Alternative questions assuming guilt
+3262|Obtain sequence, then corroborable facts
+3263|Reinforce admissions, establish intent
+3264|Convert confession to written statement
+3265|Write statement in subject's vocabulary
+3266|Initial corrections, sign each page
+3267|Record identity, place, proof elements
+3268|Record statement given without coercion
+3269|Number pages, sign final page
+3270|Verify confession with trial evidence
+3271|Apply PEACE interview model
+3272|Non-confrontational method reduces denials
+3273|Stress questions as kinesic check
+3274|Fabricated details test false confessors
+3275|Corroborate confessions with offender-only details
+3276|Suspect interrogation only where lawful
+3277|Decide disciplinary outcome at outset
+3278|Prioritise perishable facts in interviews
+3279|Interview likely-unavailable persons first
+3280|Obtain follow-on interviewee recommendations
+3281|Document witnesses who declined interviews
+3282|Third-party interviews beyond eyewitnesses
+3283|Record witness names and contacts
+3284|Interview victims, witnesses, subjects
+3285|Interviews as primary information source
+3286|Classify interviewees, subject or witness
+3287|Treat anonymous informants cautiously
+3288|Protect informant safety and security
+3289|Use objective, evidence-focused questions
+3290|Spot scripted or pre-prepared accounts
+3291|Corroborate statements with independent evidence
+3292|Interview within legal, fairness standards
+3293|Interview locations fair to outsiders
+3294|Interview location by investigation phase
+3295|Hospital, nursing-home interview privacy
+3296|Interview soon, recollections fresh
+3297|Schedule interviews at convenient hours
+3298|Limit interview length, avoid duress
+3299|Sequence interviews, offender last
+3300|Build questions from proof elements
+3301|Take light, pertinent interview notes
+3302|Limit room to two interviewers
+3303|Second investigator in interview room
+3304|Qualified interpreter for language gaps
+3305|Same-gender witness or open door
+3306|Interview one person, prevent overhearing
+3307|Learn colloquial terms, avoid expletives
+3308|Record interviews with announced consent
+3309|Capture required details in recordings
+3310|Take unseen shorthand interview notes
+3311|Keep written interview log
+3312|Interviewee condition, reliability, admissibility
+3313|Brief interviews for debilitated persons
+3314|Confirm no condition prevents interview
+3315|Check prejudice contaminating answers
+3316|Reassign interview if personal dislike
+3317|Check witness perception, lighting, distance
+3318|Age-appropriate methods, parents, extra time
+3319|Identify all parties at opening
+3320|Clarify interview topic, correct misconceptions
+3321|Build rapport, handle hostility calmly
+3322|Casual talk before direct questions
+3323|Begin broad, let interviewee narrate
+3324|Closed questions first, then narrative
+3325|Use open, non-leading questions
+3326|Simple questions, confirm understanding
+3327|Revise theory as answers arrive
+3328|Respond to emotions with dignity
+3329|Meet interviewee needs for cooperation
+3330|Keep neutral, non-adversarial interview tone
+3331|Master case facts before interviews
+3332|Decide interviewees, topic, conditions
+3333|Review case theory, unrevealed facts
+3334|Review background, motive, ability, opportunity
+3335|Review personnel and payroll files
+3336|Check criminal records only lawfully
+3337|Verify identities, separate witnesses
+3338|Ascertain prior witness discussions
+3339|Learn witness communication style
+3340|Ask about intoxication, medication, shock
+3341|Document witness identity for follow-up
+3342|Remind witnesses details may matter
+3343|Advise witnesses to avoid media
+3344|Witnesses must not discuss incident
+3345|Corroborate witness information against evidence
+3346|Keep witness statements independent
+3347|Review police reports before follow-up
+3348|Interview witness when physically able
+3349|Low-distraction, comfortable interview setting
+3350|Check prior law enforcement contacts
+3351|Show concern, avoid scripted questions
+3352|Expect witness to volunteer information
+3353|Avoid interrupting narratives, note follow-ups
+3354|In-person or video witness interviews
+3355|Minimise distractions, aid recreation
+3356|Tailor follow-up questions to account
+3357|No promises or rewards
+3358|Obtain oral evidence for proceedings
+3359|Close with thanks, confirm recall
+3360|Provide breaks, restroom access
+3361|Interviews that withstand judicial scrutiny
+3362|Vet forensic vendors before incidents
+3363|Make theft prevention proactive, continuous
+3364|Undercover to test compliance
+3365|Interview rooms outside controlled areas
+3366|Cold versus controlled undercover hire
+3367|Share information only with client
+3368|Covert placement against access controls
+3369|Ship, receive evidence under custody
+3370|Check reporting channels, anonymous hotline
+3371|Verify access records against card-sharing
+3372|Procure covert surveillance, recording kit
+3373|Procure turnkey interview recording systems
+3374|Set secure communications procedures
+3375|Off-the-shelf customisable case tools
+3376|Use data-mining, analytics tools
+3377|OSINT for brand, competitor intelligence
+3378|Compare threatening letter images
+3379|Protect investigations from adversary monitoring
+3380|Identify fraud-prone telecom, utility companies
+3381|Monitor social media for threats
+3382|Online records search, independently verified
+3383|Review vendor quality-control procedures
+3384|Track social platform privacy settings
+3385|Investigator education, CFE, CFI certification
+3386|Require two years investigative experience
+3387|Match candidate experience to specialties
+3388|Candidate communication, ethics, maturity
+3389|Test observation and correlation skills
+3390|Employee misconduct within legal limits
+3391|Prove or disprove misconduct allegations
+3392|Avoid coercive interview techniques
+3393|Protect data in misconduct cases
+3394|Covert versus overt workforce impact
+3395|Weigh internal investigation workplace effects
+3396|Independent resources for conflict cases
+3397|Investigate misuse of corporate resources
+3398|Investigate internal theft by diversion
+3399|Investigate lapping of accounts
+3400|Investigate embezzlement and vendor access
+3401|Investigate theft, pilferage, misappropriation
+3402|Investigate cash skimming
+3403|Investigate procurement, insurance, travel fraud
+3404|Investigate diverted, counterfeit product
+3405|Investigate product tampering, hoax claims
+3406|Investigate industrial espionage, sabotage
+3407|Investigate communicated threats
+3408|Investigate harassment, sexual harassment allegations
+3409|Investigate assaults, crimes against persons
+3410|Investigate property damage, vandalism
+3411|Investigate inventory discrepancies, shrinkage
+3412|Investigate executive lifestyle, finances
+3413|Investigate regulatory compliance violations
+3414|Investigate incidents and security response
+3415|Substance-abuse cases, no EAP delay
+3416|Investigate repeated vehicle tyre puncturing
+3417|Drug-test exemptions for injured staff
+3418|Check managers' ignored earlier warnings
+3419|Supervision, environment as misconduct motives
+3420|Remain alert to false allegations
+3421|Investigate claims without presuming falsity
+3422|Probe violence at warning signs
+3423|Investigate actual workplace violence
+3424|Investigate peripheral violence issues
+3425|Investigate substance abuse, dealing
+3426|Investigate impaired performance cases
+3427|Log 24-hour alcohol and medication
+3428|Weigh impaired interviewees' reliability
+3429|Verify candidates' investigation training
+3430|Set caseloads by case type
+3431|Train investigators on scatter graphs
+3432|Check operatives' workforce blending suitability
+3433|Investigate kickbacks and feigned injuries
+3434|Outside training on specialty techniques
+3435|Train investigators in computer forensics
+3436|Train investigators in white-collar crime
+3437|Train investigators in insurance fraud
+3438|Train investigators in interview, interrogation
+3439|Train investigators in legal constraints
+3440|Train investigators in online investigation
+3441|Train staff on investigation protocols
+3442|Train officers on sensitive information
+3443|Train compliance investigators on regulation
+3444|Build training from undercover findings
+3445|Practise equipment in varied conditions
+3446|Budget recurring investigator upgrade training
+3447|Covert equipment training within limits
+3448|Train on evidence, testimony, reports
+3449|Brief witnesses on testimony conduct
+3450|Train expert witnesses on hypotheticals
+3451|VR and interactive case training
+3452|Train operatives on reporting formats
+3453|Keep abreast of security practice
+3454|Incident response with emergency plan

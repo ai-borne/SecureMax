@@ -1,0 +1,691 @@
+2079|Verify pre-planned rescue, extraction and first-aid capabilities exist
+2080|Train occupants in indoor earthquake response: drop, cover and hold, move from windows, avoid elevators
+2081|Train occupants in outdoor and driving earthquake response: open ground, avoid structures and overpasses, stay in vehicle
+2082|After an earthquake, account for all employees, check for injuries and administer first aid
+2083|Enforce no open flames after an earthquake; shut gas only on a confirmed leak
+2084|Maintain a geographically tailored Weather Response Plan developed with HR, Communications, Operations and Facilities
+2085|Issue employee alerts and weather advisories with specific safety instructions when severe weather is forecast
+2086|Account for on-site personnel and verify critical-path shift coverage before severe weather
+2087|Verify work-from-home and administrative staff have VPN remote access before severe weather
+2088|Load-test emergency diesel generators, verify fuel levels and fill backup fuel tanks before storms
+2089|Power down non-essential machinery, servers and equipment using pre-tested shutdown scripts
+2090|Secure or store loose exterior objects and board up or shutter high-wind-exposed windows before storms
+2091|Position sandbags and flood barriers at low-lying areas and exterior entry points
+2092|Relocate high-value inventory and sensitive warehouse materials to higher shelving before storms
+2093|Arrange additional guards to secure damaged gates or doors during power outages
+2094|Obtain official power restoration timelines from the electrical utility after a storm
+2095|Trim trees and foliage that could fall onto power lines or buildings before cyclone and monsoon season
+2096|Place snow and ice removal contractors on active standby
+2097|Have engineering clean, inspect and service boilers and heat-producing equipment before winter
+2098|At hill-station properties, prevent pipe freezing: drain idle pumps, keep heating above 4°C and keep a slow flow at vulnerable taps
+2099|At hill-station properties, position heaters and backup generators in accessible locations during winter
+2100|Continuously clear walkways, parking lots and emergency exits of snow and ice
+2101|Inspect driveways and access roads for washout and collapse risk after floodwaters recede
+2102|Monitor emergency services and evacuate immediately on advisories or rising water
+2103|Dismiss non-essential personnel before local roads flood
+2104|Raise elevators to the second floor or higher and lock them out of service during floods
+2105|Install flood vents, structural barriers and sewer plugs to prevent floodwater backup
+2106|Secure, elevate or relocate hazardous chemicals and fuels before flooding
+2107|Verify municipal water safety with public health authorities before on-site consumption after a flood
+2108|Warn personnel to avoid floodwater and downed or underground power lines after a flood
+2109|Verify main electrical and gas shut-offs are mapped and secured, and ground fuel tanks are anchored against flotation
+2110|Verify individual responsibilities for emergency equipment shutdown are assigned, simple and regularly drilled
+2111|Verify fortified independent shelters exist for crews who must run high-hazard systems during evacuation
+2112|Shut down and unplug non-essential computers, servers and sensitive electronics before grid power is restored
+2113|Restore power to critical equipment item-by-item under a strict engineered procedure that avoids system-wide overloads
+2114|Redirect corporate lines to mobile or off-site answering during floods
+2115|Conduct regular risk assessments of all hazardous materials stored or used on site
+2116|Execute structured HAZMAT response: identify via SDS, contain, assess, notify occupants and community, decontaminate
+2117|Execute large chemical spill protocol: notify, contain, secure area, restrict cleanup to certified staff, arrange medical relief, call contractor, order evacuation
+2118|Execute small chemical spill protocol: notify supervisor, isolate fumes, follow SDS, use PPE, dispose of waste in certified containers
+2119|Document medical response procedures: EMS meeting point, internal notifications and specialist training by risk profile
+2120|Verify medical emergency steps: call EMS, give dispatch details, maintain the call, escort responders, avoid moving the victim, administer first aid or AED
+2121|Prioritise post-incident medical care, transport and continuous health monitoring of injured personnel
+2122|Verify specialised plans exist for industries needing distinct protocols, such as healthcare biological outbreak
+2123|Plan minimum viable operations under up to 40% workforce absenteeism, using flexible staffing and remote-work models
+2124|Accommodate high-risk employees with long-term work-from-home options
+2125|Identify critical processes and establish delegations of authority and succession lists for pandemic
+2126|Appoint a Pandemic Response Manager and map communication matrices to all six WHO alert phases
+2127|Review tier-one supplier continuity plans and pilot-test remote access in alert Phase 3
+2128|Evaluate critical workarounds and shift corporate meetings to virtual conferencing in Phases 4-5
+2129|Issue regular status updates to employees, clients, partners and stakeholders in Phases 4-5
+2130|Adjust pre-scripted pandemic communication templates to health directives and counter rumours immediately
+2131|Activate emergency decontamination and deep-cleaning contractor agreements and restrict visitor access
+2132|Mandate remote work for non-essential staff and launch counselling and mental health support
+2133|Verify pandemic and border-closure plans cover guard-force staffing, workforce shortages and transport bottlenecks
+2134|Verify all-hazard contingency and emergency planning covers both natural and manmade events
+2135|Verify the crisis management programme is companywide and explicitly covers terrorism and crisis-level events
+2136|Verify BCP and crisis management plans are complete, consistent and compatible across all divisions
+2137|Review historical facility incidents (bombing, contamination, labour violence, homicide) for lessons learned and open liabilities
+2138|Verify crisis-management and resilience plans exist to absorb macro shocks such as pandemics, supply-chain crises and regime instability
+2139|Verify physical security and resilience plans exist for each unstable-country operation
+2140|Verify the plan defines the scope of a crisis or emergency in organisation-relevant terms
+2141|Verify the plan establishes a framework to continually test and maintain plans and response capabilities
+2142|Verify crisis evaluation and response procedures are predefined, with communication protocols, training and scenario rehearsals
+2143|Verify regional regulatory and emergency-response requirements applicable to the facility are identified
+2144|Verify emergency management covers mitigation, preparedness, response and recovery
+2145|Verify the emergency response plan supports the mission, accounts for stakeholder interests and assesses immediate impact
+2146|Verify mitigation measures exist to reduce likelihood or impact, such as flood barriers, fire-rated structure and anchored cabinets
+2147|Verify crisis management covers physical and non-physical events such as recalls, regulatory and legal action, and financial stress
+2148|Verify BCP objectives cover human safety, asset protection, process restoration, reputation and customer relations, with life safety ranked above commercial restoration
+2149|Verify BCM objectives and targets are measurable, senior-management approved and translated from BCM policy
+2150|Establish KPIs aligned with BCM objectives to evaluate programme performance
+2151|Verify BCM is defined early in the security programme so continuity scope aligns with physical, cyber and operational boundaries
+2152|Verify BCM plan structure is adapted to organisation culture, resources, industry, complexity and maturity
+2153|Verify BCM programme conformance against ISO 22301:2019 requirements
+2154|Benchmark the BCM programme against BCI Good Practice Guidelines and DRI Professional Practices to find gaps
+2155|Verify the BCM plan rests on a formal risk assessment that prioritises threats and vulnerabilities and integrates with ESRM
+2156|Define BCM context: mission, corporate goals, critical functions, vital assets and risk-decision stakeholders
+2157|Verify the BCP is regularly evaluated, continuously updated and treated as a living process rather than shelved
+2158|Require BCM team input into annual plan reviews
+2159|Verify plans are revised from exercise and incident lessons and reflect real operational requirements of business units
+2160|Run the BCM planning cycle: define mission, BIA, draft EOP and checklists, train, test, audit and revise
+2161|Verify a written, regularly drilled crisis management plan has explicit roles, checklists and communication protocols
+2162|Draft and test recovery procedures before they are needed, and re-review risk assessments continuously
+2163|Verify the organisational resilience programme covers emergency, crisis and business continuity management
+2164|Conduct formal after-action reviews and update the plans and the Crisis Management Playbook
+2165|Conduct a comprehensive post-pandemic review of physical, operational and financial impacts
+2166|Maintain a chronological incident log of security actions, notifications and police liaison, and hold a post-incident review to refine plans
+2167|Verify a method exists to use existing resources and obtain additional resources during an event
+2168|Verify a senior-management-approved emergency resource plan covers emergency-only inventory, operational redundancy and external procurement
+2169|Verify a logistics manager and alternate are assigned for crisis transport coordination
+2170|Verify an updated inventory of corporate-owned and leased vehicles is maintained
+2171|Designate operational assets such as fleet vehicles and laptops for immediate crisis redeployment
+2172|Verify vehicle rental agreements, personal-vehicle use policy, reimbursement templates and heavy equipment leasing are pre-arranged
+2173|Assess each external logistics source for quantity, delivery time, 24/7 support, transit time, emergency rates, contacts and review frequency
+2174|Verify primary and secondary commercial logistics sources and after-hours contact procedures for each vendor
+2175|Verify logistics vendors' transport, maintenance responsibilities and documentation such as emergency POs are defined
+2176|Verify the logistics vendor list is reviewed and verified at a set frequency
+2177|Verify CMT members with pre-authorised emergency spending authority are identified
+2178|Verify emergency funds, lines of credit and alternate financing are secured in advance
+2179|Define emergency purchasing, crisis expense capture and insurance-claim financial guidelines
+2180|Verify the BCP includes dedicated resource requirements and essential emergency supplies
+2181|Maintain a BCM resource directory of hardware, licences, vendors and specialised tools
+2182|Plan alternate transport, relocation routes, vehicles and lodging for critical staff
+2183|Redeploy security staff quickly to priority tasks during a crisis, without waiting for slow budget negotiation
+2184|Stage emergency response kits: radios, flashlights, master keys, override cards, floor plans and bleeding-control or trauma supplies
+2185|Stock the EOC, essential areas and staffed facilities with universal emergency supplies: food, water, medical, communications, tools, cash
+2186|Verify water stock of about 4 litres per person per day, purification tablets and a 3-day food supply
+2187|Verify AED, first-aid kit, trauma dressings and spare medications are stocked
+2188|Verify NOAA radio, two-way radios, satellite phones and signal flares are available
+2189|Verify fire extinguishers, smoke detectors, flashlights and spare fuel are available
+2190|Verify hard-copy contact lists, local maps, cash and backup keys or access cards are held
+2191|Maintain a personal emergency kit at desk or in vehicle (medication, food, light, radio, whistle, out-of-town contacts, proof of residence)
+2192|Put emergency backup vendors (fuel, generator rental, HVAC, UPS) on standby
+2193|Coordinate fuel and vehicle vendors to secure emergency supplies after an earthquake
+2194|Verify BCM and emergency response personnel are trained on the most likely scenarios by site and on facility-specific construction and function
+2195|Verify situation-specific training and equipment exist for the unique hazards affecting the facility
+2196|Verify BCM team members are fully trained on roles, responsibilities and decision authority
+2197|Verify BCM team members participate regularly in testing and plan-validation exercises
+2198|Verify all personnel with assigned duties are trained, clear on their responsibilities, and exercise the plan rather than leaving it on a shelf
+2199|Verify the active-threat training and drills programme is realistic and continuous
+2200|Train all security and facility personnel in first aid, CPR, AED use, and the location and operation of emergency utility shut-offs and medical equipment
+2201|Include the CCT in CMT tabletop and functional exercises to practise message development and media tracking
+2202|Recognise emergency planning exercises as a chance to build liaison and review plans
+2203|Maintain preparedness through training, communication protocols and systems before incidents
+2204|Verify interoperability of physical equipment, networks and emergency protocols with external first responders (GOV)
+2205|Incorporate IAP guidelines into BCP and DR plans to preserve CIA through crisis phases (GOV)
+2206|Verify off-site data backups and warm/hot recovery sites exist within the business continuity plan
+2207|Audit building access control and stockpile PPE, sanitiser, disinfectants and tissues before pandemic shortages
+2208|Implement daily disinfection of high-touch surfaces per CDC guidance during pandemic Phase 6
+2209|Conduct a structural safety sweep, rope off damaged zones, and bar re-entry until a certified engineer completes inspection
+2210|Verify the post-incident structural survey includes a qualified professional for structural, hazmat and electrical hazards before re-entry
+2211|Verify HVAC filtration upgrades and clear backlogged maintenance after pandemic
+2212|Restrict non-critical corporate travel, track employees in travel status, and prepare repatriation and recall protocols
+2213|Strap servers, computers and lab instruments to desks or seismic-rated racks; base-isolate heavy machinery
+2214|Train CMT and response teams on tactical execution, communication tools and decision authority
+2215|Train occupants in indoor earthquake response: drop, cover and hold, move away from windows, do not run outside
+2216|Train occupants in outdoor and driving earthquake response
+2217|Launch employee hygiene awareness campaigns (handwashing, cough etiquette) in pandemic Phase 3
+2218|Monitor workforce psychological and social welfare and coordinate community psychosocial support in pandemic Phase 6
+2219|Provide hands-on, continuous training to all staff assigned recovery responsibilities
+2220|Coordinate joint physical and logical incident response teams (CSIRT)
+2221|Establish a CSIRT following the 19-step CERT process: stakeholders, sponsorship, project plan, requirements, constituency, mission, funding, services, reporting structure, resources, interfaces, roles, workflows, procedures, phased rollout, announcement, metrics, backup, flexibility
+2222|Define incident-handling policies and technical procedures for the CSIRT
+2223|Include a CIRT within incident response procedures to handle and recover from severe incidents
+2224|Verify incident response policy includes management commitment, purpose, scope, incident definitions and severity classes
+2225|Verify incident response policy defines IR team authority to confiscate or disconnect equipment and monitor suspicious activity
+2226|Define incident prioritisation, severity rating and containment priority criteria
+2227|Define incident reporting protocols to internal functions, regulators and law enforcement
+2228|Maintain an incident response capability to detect incidents, minimise loss, mitigate exploited weaknesses and restore services
+2229|Verify bid specifications require minimum wage scales, benefits, training and performance standards, not lowest rate alone
+2230|Specify hourly officer wage rates (not only bill rates) in guard service RFPs
+2231|Run guard procurement: needs analysis and site survey, RFP, bidders' conference with facility walk-through, evaluation on price, quality and experience
+2232|Verify contracted guard providers hold the credentials and quality attributes they market to clients
+2233|Verify contract fixed-post and roving schedules are enforced: no unmanned posts, no unauthorised shift changes
+2234|Verify removed officers are replaced by a fully qualified, approved officer within eight hours of notification
+2235|Verify contractor deploys a nonresident roving supervisor to inspect all posts unannounced at least nightly and files an Officer's Daily Report
+2236|Verify contractor guarantees 100% post coverage through strikes, unrest and emergencies, with client right to hire backup at contractor cost
+2237|Verify contract relief guards are familiar with the facility and periodically rotated to site
+2238|Decide per post whether a human is required or automation (person-traps, card access, remote video) is sufficient
+2239|Design the officer force: staffing levels, hours, rotations, equipment, post orders, patrols, QC and supervision
+2240|Select proprietary, contract or hybrid force model against control, cost, flexibility, asset value and risk exposure
+2241|Assess guard-model risks: turnover, loyalty dilution, dependence on agency standards, coordination boundaries
+2242|Verify the guard force covers access control, patrol, escort, fire inspection, monitoring, emergency response, de-escalation and observe-and-report
+2243|Determine officer numbers from risk profile, layout, occupancy, operating hours, access points, asset value and escort frequency
+2244|Calculate post staffing from weekly hours (168/40 = 4.2 FTE), planning 4.5 per 24/7 post and up to 5.0 with leave and training
+2245|Calculate officer complement: annual straight-time hours, FTE, and a 7.5-8.0 officer pool for leave and refresher training
+2246|Size supervisory, clerical, communications, training and supply support to force size and complexity
+2247|Verify guard staffing and skills match post requirements (static vs SOC dispatch) and surge needs, avoiding mismatches that cause failed response
+2248|Assess guard staffing capacity utilisation against post requirements to find idle or over-deployed hours
+2249|Assign dedicated guards to monitor meeting entryways and protect meeting rooms and hardware around the clock
+2250|Chart 24/7 activity to set cost-effective post operating hours, and verify schedules list exact staffed shift hours per day
+2251|Schedule to avoid overtime at twice the wage rate (Code on Wages / OSH Code); track overtime against fatigue and poor judgement
+2252|Verify rotating shifts give officers at least three consecutive days off
+2253|Plan schedules around paid and festival holidays and seasonal sick-leave spikes; assess overtime cost and fatigue
+2254|Verify planned shift overlaps at peak periods and log meal periods to confirm officer location
+2255|Verify contract post schedule and weekly hours reconcile to staffing counts
+2256|Verify monthly shift schedules are submitted five days before implementation; rotations no more than every six weeks unless approved
+2257|Verify officers do not work concurrent contractor accounts, exceed 12 continuous hours, 48 weekly hours (Sat-Fri) or two shifts per week
+2258|Verify night-shift fatigue controls: at least two full nights' sleep between rotations and limited consecutive workdays
+2259|Apply vigilance countermeasures: scheduled rest or naps, duty rotation, status check-ins, environmental control of control rooms
+2260|Assess vigilance fatigue, monotony and isolation; vary duties and provide relief in monitoring roles
+2261|Assess and address attention drift, high responsibility with low activity, and skill degradation in monitoring posts
+2262|Assess work-area conditions (seating, ergonomics, climate) and their effect on officer vigilance
+2263|Verify officers' visual and auditory health supports observation duties
+2264|Verify officers document incidents accurately and objectively and preserve evidence for legal proceedings
+2265|Verify officers submit correct, timely reports, logs and timesheets
+2266|Verify manual logs are written in ink, chronological and never altered; corrections are new numbered entries
+2267|Verify each log entry carries entry number, day, hour, category, description and reference
+2268|Verify post orders mandate positive reporting for routine events: contractor escorts, key logs, visitor sign-outs
+2269|Train officers to record actions taken to make an area secure, not passive entries such as "nothing unusual"
+2270|Verify automated incident management and visitor logging are used by officers
+2271|Verify officers report maintenance defects and managers review logs daily with prompt corrective action
+2272|Maintain main/control logs and post logs of significant events and alarms
+2273|Log lock bypasses and authorised entries with time, name and reason
+2274|Maintain a personnel database of skills, certifications, weekly hour limits, shift preferences, leave, training days and post exclusions
+2275|Maintain a work-site database: unique post IDs, shift start and stop times, staffing count, site-specific training prerequisites
+2276|Verify access-control duties: credential checks, guest logs, package screening and intercepting unauthorised persons
+2277|Verify traffic control duties: pedestrian and vehicle flow, dock arrivals, parking enforcement and gate arms
+2278|Verify screening points are staffed by trained operators in pairs, with same-sex screeners for intrusive searches
+2279|Verify entry guards are trained for secondary pedestrian containment when vehicle gates open
+2280|Verify officers detect and report unauthorised persons and detain only where legally authorised
+2281|Verify access-control officers check body temperature and clothing and spot erratic behaviour during public-health emergencies
+2282|Verify officers are tasked to detect subtle concerning behaviour that may indicate an emerging threat, not only infractions
+2283|Verify officers observe, document and photograph suspicious behaviour and pre-attack indicators and hostile surveillance per policy
+2284|Verify officers report and document safety hazards and suspicious packages
+2285|Verify specially trained officers escort only high-value cash, property or documents, staff to parking at night, and persons needing assistance
+2286|Verify escort services for visitors, valuables in transport and employees to parking in high-risk hours
+2287|Verify officers are not used to escort visitors routinely; the host employee escorts visitors (CONFLICT with M01 L3705, see NOTES)
+2288|Conduct randomised patrols (foot, vehicle, bicycle, robotic) that detect hazards such as open fire doors, leaks and failed lights
+2289|Use automated tour data to verify high-risk areas are visited at set intervals
+2290|Verify patrol checkpoints are completed and not skipped; electronic intrusion systems are not a substitute for human patrol
+2291|Verify roving officers carry an electronic patrol recorder and radio for continuous SOC contact
+2292|Verify patrols are systematic, backtrack, and vary routes and timing so routines cannot be predicted
+2293|Verify patrols actively observe and evaluate anything unusual and take appropriate action
+2294|Verify patrols inspect perimeters, gates, doors, windows and lock assemblies
+2295|Verify patrol checklist covers unsecured doors, windows, gates or openings; suspicious persons and vehicles; erratic behaviour; hazards; equipment running at wrong times; faulty equipment; policy violations
+2296|Verify patrols report hazards (water leaks, electrical, fire risks, machinery at improper times) and that officers record and correct housekeeping hazards
+2297|Verify patrols report deficiencies in firefighting, first-aid and electronic security equipment
+2298|Verify patrols and officers prevent unauthorised removal, damage or conversion of company and employee assets
+2299|Verify patrols identify unsecured tools or property left at end of shift, employees in restricted areas, loiterers at fences or windows, and defective, bypassed or propped doors
+2300|Verify unauthorised key duplication is reported to management
+2301|Verify vehicle patrol safety: slip-and-fall hazards in darkness and restricted field of vision and hearing in cabins
+2302|Conduct documented foot and vehicle patrols of parking structures, docks and exterior alcoves
+2303|Verify fixed residential posts are subject to strict post audits, roving patrols, activity tracking and frequent rotation
+2304|Verify daily checks of physical protection systems: fire alarms, locks, lighting lux levels, CCTV fields of view
+2305|Verify inspections look for fire hazards, unlocked safes and safety concerns, and that extinguishers are pressurised and unobstructed
+2306|Write post orders for each post: access rules, lighting controls, key logs and emergency contacts
+2307|Verify general, post and special orders exist for all posts and events, are reviewed for consistency, and are single-subject, concise and indexed
+2308|Verify post orders are physically present at each fixed post and carried by roving and vehicle patrols
+2309|Verify general-order conduct: no unnecessary fraternisation, no smoking, vaping or eating on duty, professional bearing, honesty, alertness, prompt obedience to lawful orders
+2310|Verify officers remain at posts until properly relieved and posts are never left unattended
+2311|Verify departing officers fully brief the oncoming relief on active logs, intelligence and temporary instructions
+2312|Verify officers notify the contract supervisor or client representative for any emergency not covered by general or special orders
+2313|Verify post, desk and booth are kept clean and free of personal items, loiterers and off-duty personnel
+2314|Verify telephone protocol: officer states post, rank and name and confirms caller identity
+2315|Verify officers coordinate evacuation, shelter-in-place and emergency vehicle arrival
+2316|Measure guard response time from sensor activation to officer arrival
+2317|Verify guard response SLA using drills and silent duress alarm triggers
+2318|Verify responding officers' roles, post orders, equipment, tactics, training and reporting protocol for CPTED response
+2319|Verify officers direct and execute management's emergency response plans for fire, bomb threats, explosions, suspicious mail, HAZMAT, medical, power failure, active assailant and evacuation
+2320|Brief all security shifts on high-risk terminations and have patrol officers review photo and vehicle details
+2321|Coordinate officers with process, technology and law-enforcement liaison; verify officer competency monitoring and training
+2322|Train officers to take authoritative charge in initial emergency response
+2323|Train specialised security personnel in complex tactical incidents such as active assailants
+2324|Instruct officers on de-escalation, low-profile defensive posture, and no arrest or suppression of protesters
+2325|Maintain canine explosives detection teams with rest and handler training
+2326|Verify guard screening, licensing, initial training and recurring emergency exercises meet PSARA and state rules
+2327|Verify officer pre-employment background checks: employment, military, education and references
+2328|Verify criminal records and fingerprint checks for officers
+2329|Verify officer pre-employment and randomised ongoing drug testing
+2330|Verify each officer passes criminal, licence and drug screens and is interviewed and approved by the security manager before deployment
+2331|Verify armed and high-risk officers undergo psychological evaluation or profiling
+2332|Verify officers meet physical standards for patrol and evacuation: height-weight, corrected vision, colour, hearing, stamina, 23 kg lift
+2333|Verify medical examination within 90 days before deployment and annual re-certification within 30 days of anniversary
+2334|Conduct a standardised physical demands inventory for each post for fair, disability-inclusive screening under the RPwD Act 2016
+2335|Verify minimum experience: officers one year of satisfactory security work; supervisors two years of supervisory work
+2336|Define officer qualifications in written job descriptions (honesty, courage, communication, appearance, coachability) and select against them
+2337|Screen security staff for required skills, initiative, learning aptitude and cultural fit against each position
+2338|Match candidate personality and cognitive traits to post demands using structured assessments
+2339|Match introverts to monitoring posts and extroverts to roving patrol through detailed job analysis
+2340|Verify pre-employment vetting and screening tiers apply to all security staff before access
+2341|Verify supervisor coverage and quality assurance protocols for the force
+2342|Adapt supervision style to each direct report and to frontline guard-force performance
+2343|Verify supervisors provide on-the-job mentoring with immediate feedback when officers are unsure or err
+2344|Verify shift briefings or roll calls occur at start and end of each shift, reviewing new post orders and core themes
+2345|Verify new officers are paired with a supervisor or experienced officer for an extended period
+2346|Conduct unannounced post visits with targeted questions, direct observation and hypothetical drills on post orders
+2347|Verify supervisors remain mobile and do not stay in the command centre or a fixed post for most of the shift
+2348|Verify supervisors provide post relief where permitted to observe real conditions
+2349|Record structured performance ratings at every post visit: grooming, post hygiene, resource readiness, competency
+2350|Verify supervisors coach officers through two-way constructive communication to reduce turnover
+2351|Make achieved career milestones mandatory, with transparent criteria for supervisory promotion
+2352|Monitor informal peer culture to prevent spread of cynical or complacent attitudes
+2353|Treat officers as capable professionals; avoid condescension by instructors and stereotypes
+2354|Audit field security staff performance records against actual performance, including reviews and merit increases
+2355|Verify security staff and manager incentives are tied to measurable outcomes such as shrink reduction, investigations closed, asset recovery and policy revisions
+2356|Verify security incentive schemes are objective, fair, short-payout, results-based and transparent with published metrics
+2357|Verify security staff incentives reward cost-saving suggestions without compromising security standards
+2358|Review security performance filters such as forced ranking or up-or-out rules for fairness and morale impact
+2359|Review retention incentives, promotion and performance management, coaching average performers and removing persistent underperformers
+2360|Track guard turnover and recruitment cost against loss trends, and verify guard force is adequately trained, paid and retained
+2361|Assess performance measurement of remote and control-room staff on outcomes rather than activity
+2362|Empower guards and frontline staff to take initiative and propose solutions within defined authority
+2363|Assess officer needs and motivators (physiological, safety, social, esteem, self-actualisation) and hygiene factors such as pay and supervision
+2364|Conduct formal performance appraisals at least annually, with a mid-year review of task performance and general-order compliance
+2365|Verify basic training passing score (80%) and cover use-of-force, legal and report-writing content; train security staff on the same
+2366|Verify officers hold current CPR/AED, first aid and fire extinguisher certifications; train all security personnel in first aid, CPR and AED
+2367|Verify on-the-job training under a certified field training officer, with supervised task checklists signed and filed
+2368|Verify scenario and simulation training with standardised response checklists
+2369|Maintain training coverage so officers taken off posts do not leave gaps
+2370|Verify pre-assignment training: 8 hours classroom and 16 hours supervised OJT before active duty, at contractor expense
+2371|Verify pre-assignment training covers arrest, search, detention and force law; fire and sprinkler operation; incident reporting; appearance and lines of authority
+2372|Require agency-funded site-specific pre-assignment training hours for replacement officers
+2373|Provide site supervisors 24 hours of specialised SOC and emergency-management instruction
+2374|Verify officers are fully proficient in every item of equipment and procedure they must execute
+2375|Verify structured site orientation is completed before independent duty
+2376|Verify officers know location and operation of executive and safety contacts, post phones, call boxes, fire pull boxes, smoke detectors and exits
+2377|Verify officers know stairs, doors, service corridors and restricted-area routing
+2378|Verify officers know firefighting equipment, electrical breakers, generators, HVAC, water and sprinkler valves, and machinery controls
+2379|Verify officers know patrol-area details: shortcuts, dead ends, utility shut-offs and construction
+2380|Verify written policy and trained verbal de-escalation and crisis intervention for disruptive or distressed persons; officers know when to call EMS
+2381|Train officers in de-escalation and crisis intervention for mentally ill, intoxicated or traumatised persons, with gender and cultural awareness
+2382|Refresh officers' detection and recognition skills by frequently reviewing expected threat scenarios
+2383|Train officers in customer service, public relations and corporate culture
+2384|Train officers in fundamentals of investigation, cognitive interviewing and objective report writing
+2385|Train officers in voluntary-compliance communication, conflict resolution and the limits of their authority to document, collect evidence and testify
+2386|Train guards in civil liability, unlawful detention (BNS), right of private defence, private-person arrest under BNSS s.40, OSH Code and DPDP compliance
+2387|Train officers in employee privacy, progressive discipline and collective-agreement boundaries
+2388|Train officers in biometric and card access, intrusion and alarm monitoring, and intelligent video analytics
+2389|Train officers in run-hide-fight, tactical first aid, evacuation coordination, crowd management, hostile surveillance detection, open-source monitoring, AI and robotics
+2390|Train officers in advanced medical first response (EMT or TCCC) where emergency response times are long
+2391|Train officers in five roles: management representative, intelligence agent, enforcement and compliance agent, legal consultant, physical security specialist
+2392|Deliver reality-based role-play and scenario training for community protection and public-private partnership roles
+2393|Train protective personnel in integrity, judgement, communication and de-escalation
+2394|Train protective personnel in jurisdictional licensing, civil liability, use-of-force policy and code of ethics
+2395|Train protective personnel in fitness, defensive tactics, advance work, threat assessment, tactical driving, medical first response and incident management
+2396|Enforce standardised EP training curricula, licence currency and routine compliance audits
+2397|Study the principal's industry and corporate culture to communicate with business stakeholders
+2398|Benchmark training standards against adjacent or similar local facilities
+2399|Run training needs assessment from legal mandates, standards, insurer guidance, incident data and job task analysis; cover licensing, weapons qualification and audit gaps
+2400|Analyse after-action reports, incident logs and appraisals to identify recurring tactical errors and knowledge gaps
+2401|Conduct job task analysis by surveying line officers, and review operating procedures against it
+2402|Confirm training is the right fix for a documented knowledge or skill gap, not job design, equipment, wage or morale
+2403|Choose off-the-shelf or external training when timeline is immediate; build internal capability when timeline allows
+2404|Tailor training content separately for new recruits and advanced veterans
+2405|Design training on andragogy: task-oriented, self-directed, avoiding low-value mandates
+2406|Write behavioural objectives with task, conditions and measurable criteria for each module
+2407|Verify instructor credentials reflect genuine teaching ability and experience, not paper certificates alone
+2408|Deliver lectures with active-learning reinforcement and practical exercises
+2409|Use interactive case studies for ethics, conflict resolution, crisis management and use-of-force decisions
+2410|Provide job aids only as supplements to structured training
+2411|Use distance learning and centralised academies with audited quizzes for consistent training across dispersed sites
+2412|Use contractor academies and guest-lecture networks through professional alliances to deliver certified instruction
+2413|Deliver officer training by lecture, distance learning, job aids and OJT, using cost-saving options
+2414|Establish mentoring where mentors teach but do not evaluate, and reward mentors
+2415|Establish field-training-officer programmes in which the evaluator recommends retain, retrain or terminate
+2416|Structure each training episode into introduction, body and closure with supervisor validation
+2417|Use pass-along media, LMS, written procedures and routing slips to train officers across shifts
+2418|Encourage and support professional certifications (IFPO CPO and CPOI, CIPS, IAHSS, AHLA)
+2419|Build a three-part training structure: manager, dedicated training coordinator maintaining records, external resources
+2420|Sponsor a staff member for the CPOI credential to build in-house instructional capacity
+2421|Sponsor officers for recognised technical certifications and build structured career paths for a leadership pipeline
+2422|Run voluntary off-duty seminars with certificates
+2423|Fund certifications through tuition reimbursement completed outside working hours, with cost-stretching strategies
+2424|Run a progressive recognition programme (patches, pins, promotion-in-place, one-time bonuses)
+2425|Enrol security officers in parent-company corporate training (customer service, business writing, report writing)
+2426|Produce site-specific training videos through in-house, college or public-agency collaboration
+2427|Use internships and externships for research, curriculum design and recruitment
+2428|Design continuous lifelong training rather than sporadic events
+2429|Evaluate instructional design sourcing: internal director, multidisciplinary team, off-the-shelf or external consultants
+2430|Design security training as an internal education hub, including certified crisis-intervention training for other departments
+2431|Apply cognitive, affective and psychomotor methods with pre-tests, post-tests and refresher schedules based on skill degradation
+2432|Design training to reflect real post conditions to ensure transfer of learning
+2433|Cross-train officers to build flexibility and cover emergency staffing shortages
+2434|Use targeted training as a remedial tool for performance issues before relying on discipline
+2435|Identify supervisor-level training gaps and correct them with targeted instruction tailored to individual learning rates
+2436|Review insurer underwriting guidelines for mandated training levels for high-risk operations
+2437|Meet accreditation-mandated continuous education for healthcare and hospitality security
+2438|Engage external specialists for restraint techniques, pepper spray and verbal de-escalation, where lawful
+2439|Maintain legally defensible training records: signed rosters, lesson plans, signed test papers, tamper-proof database, OJT checklists, refresher records
+2440|Verify training log sheets track site tasks with trainer and trainee initials, and derive pocket patrol checklists
+2441|Train officers in the Run, Hide, Fight active assailant protocol and lockdown controls with front-desk emergency procedures
+2442|Verify uniforms, badges and vehicle markings comply with PSARA (no resemblance to police or armed forces) and clearly identify 'Security'
+2443|Verify uniform and grooming: clean, pressed, in good repair, polished shoes, cap worn squared
+2444|Verify uniforms are issued in complete seasonal sets, sized for duty type and laundry cycle, and fitted to each officer
+2445|Decide whether uniforms may be worn off duty, including commuting, to limit adverse publicity
+2446|Verify plainclothes or blazer-style attire is used where uniform is judged too authoritarian
+2447|Verify officer equipment matches duty type: lobby desk minimal; roving patrol with flashlight, comms, defensive tools, notebook and specialised keys
+2448|Verify officers are issued rechargeable LED flashlights, two-way radios or smartphones, electronic tour devices and ergonomic duty belts
+2449|Verify officer equipment and communications gear are reliable
+2450|Verify courteous public-relations conduct, with no arguments with employees or visitors and disputes reported to a supervisor
+2451|Verify attention to duty: no reading, television, personal music or non-official personal mobile use on duty
+2452|Verify officers report personal criminal convictions to the employer as licensing law requires
+2453|Justify armed deployment: threat assessment, clear danger to life without the weapon, Arms Act licence in place, documented
+2454|Verify armed deployment is weighed against bystander danger and layered with barriers, fencing and hardened posts
+2455|Verify armed guards hold Arms Act licences (or retainer licences), pass psychological evaluation and drug screening, and requalify periodically
+2456|Verify approved firearms and ammunition are standardised and maintained by a licensed arms dealer or armourer
+2457|Verify firearms training, qualification, maintenance and accountability records are complete and retained
+2458|Verify weapons are stored unloaded, separated from ammunition, and locked as required by the Arms Rules 2016
+2459|Verify officers do not carry unauthorised weapons on company or client property
+2460|Verify less-than-lethal devices are used only in self-defence, never offensively, to intimidate or to apprehend
+2461|Conduct a multidisciplinary legal and operational risk-benefit analysis before equipping less-than-lethal devices
+2462|Verify stun guns, CEDs and batons are used only where stand-off and risk are assessed, and secondary fall injury is considered
+2463|Verify batons are restricted to large muscle groups and strikes to joints, spine or head are prohibited
+2464|Verify chemical irritant carriage is restricted where bystander cross-contamination is high
+2465|Verify non-lethal tools (batons, pepper spray) are lawful and issued only with training; electric-shock weapons and handcuff use by private guards need legal review
+2466|Verify a use-of-force policy defines force boundaries, complies with statute, applies a minimum-necessary continuum and is backed by documented training
+2467|Verify use-of-force continuum is applied (presence, verbal, control holds, chemical, intermediate weapons, deadly force), scaling down as threat reduces
+2468|Verify immediate aftercare and medical attention is provided to any subject subjected to force
+2469|Verify handcuffs are carried or used only after formal initial and recurring training and applied safely to avoid positional asphyxia
+2470|Verify officers follow the deadly-force restriction: drawn or discharged only in self-defence or to protect others from imminent grave harm
+2471|Evaluate security officer utilisation periodically within an integrated protection plan alongside hardware and electronic systems
+2472|Identify precise security-force tasks before designing an in-house or contract organisation
+2473|Evaluate vertical versus network organisational models against communication speed, adaptability and accountability
+2474|Analyse the mix of automation and human posts and prioritise automation where human judgement is not required
+2475|Review, customise and formally approve general orders, special orders and special instructions
+2476|Establish written use-of-physical-force policy and ensure insurance covers enterprise and officers
+2477|Obtain current Certificates of Insurance from vendor carrier with written undertaking to notify of cancellation or change
+2478|Maintain one coordinated, consistent set of post orders with no contradictory instructions in circulation
+2479|Classify officer directives into general orders, special orders and special instructions
+2480|Determine precise post and staffing needs from the facility risk profile before setting staffing levels
+2481|Conduct residential post audits with physical roving patrols and activity tracking
+2482|Verify command-centre lighting and climate support alertness during evening hours
+2483|Identify operational hazards on patrol: unsecured valuables, lights, machinery, doors/windows, temperature, pressure, fluid levels
+2484|Verify officers notify the contract supervisor or client representative of any emergency not covered by orders
+2485|Use free public training programmes (NDMA and NIDM courses, Civil Defence, St John Ambulance first aid) for staff
+2486|Develop business watch and neighbourhood-style training with police crime prevention officers
+2487|Train customers and ATM users on discreet cash handling, vestibule checks, companions at night and shoulder surfing
+2488|Train sales, distributor and customer-service staff to recognise counterfeit products
+2489|Train sales, logistics and QA staff to recognise counterfeits and suspect supply sources
+2490|Deliver active shooter, evacuation, IT compliance and workplace violence prevention training to employees; track completion against 100% target
+2491|Train staff to understand crisis communication, fire safety and active threat response protocols
+2492|Train responders and general staff so ignorance or panic does not increase hazard exposure
+2493|Train general employees on plan existence, alarms, evacuation routes and shelter-in-place, reinforced by drills
+2494|Brief or sign visitors with emergency signage, escape maps or a check-in safety briefing
+2495|Deliver realistic active-threat training and drills to the workforce
+2496|Train employees and responders in Run/Hide/Fight options-based response
+2497|Train staff to keep hands empty and visible and to follow law enforcement instructions during an active threat
+2498|Train staff in HIDE response: lock and barricade doors with heavy furniture, move out of sight of doors and windows
+2499|Train staff to silence all mobile devices (not vibrate) and turn off lights during lockdown
+2500|Train staff to distinguish cover from concealment and prioritise hard cover
+2501|Train staff in FIGHT as a last resort: maximum aggression, improvised weapons, swarming, noise
+2502|Train staff to secure a disarmed attacker's weapon and not point it at arriving police
+2503|Train staff on conduct when law enforcement arrives: hands visible, drop items, no sudden movement, expect detention
+2504|Train all staff in active assailant (Run, Hide, Fight) protocols, including physical tactics for evacuation and barricade
+2505|Train employees in workplace safety: violence prevention, bullying and emergency response paths
+2506|Train executives and families in personal cyber hygiene and social-media privacy
+2507|Train all household staff and residents in security protocols and annual evacuation and shelter-in-place drills
+2508|Train personal and household staff in conversational OPSEC
+2509|Explain to employees how cyber and physical hygiene protects their own finances and families
+2510|Verify training on family and personal cyber safety for staff families
+2511|Sponsor family outreach: home security clinics, property marking, family cybersecurity and child ID kits
+2512|Run family-oriented security engagement programmes: home security clinics, cyber for families, child ID kits
+2513|Deliver a continuous fraud awareness initiative to all employees and encourage reporting
+2514|Deliver periodic employee communications using anonymised case histories of caught violators
+2515|Train employees to recognise code violations and know whom to report them to
+2516|Train staff in loss prevention, asset protection, employee theft prevention and workplace violence prevention
+2517|Deliver IAP and trade-secret security training at orientation, inspections, all-hands, intranet, newsletters and IT/HR training
+2518|Document all IAP awareness and training efforts
+2519|Provide periodic security awareness on current information-asset risks and defensive measures through newsletters, desktop reminders and web resources
+2520|Ensure each employee understands the business case for controls and the practical IAP steps
+2521|Complete pre-travel security briefings and consult travel advisories before international or sensitive travel, covering destination environment and secure storage media
+2522|Deliver pre-show IAP briefings to expo attendees on recognising and defusing structured elicitation and NDA requirements
+2523|Train employees on all information classification levels and handling procedures
+2524|Train all employees on the organisation's ISS policies and procedures
+2525|Verify employees and contractors receive regular training on security policies and social-engineering threats
+2526|Deliver ongoing training to all personnel on policy responsibilities
+2527|Educate travellers on public Wi-Fi hotspot risks and verify laptops disable auto-connection to unsecured access points
+2528|Deliver continuous user awareness on remote access, mobile networking and public wireless risks
+2529|Train console operators to recognise and refuse credential-phishing and pretext-based technician calls
+2530|Provide training to counter insider and phishing risks and run phishing tests
+2531|Deliver continuous cyber hygiene training on social engineering, spear-phishing, ransomware lures, with a suspicious-email reporting mechanism
+2532|Train employees in information security: social engineering, phishing and clean-desk practice
+2533|Adapt awareness to remote work: home-office cyber hardening, VPN and remote device hygiene
+2534|Train employees in travel security: mobile device safety, geodigital precautions, foreign laws
+2535|Integrate IAP scenarios into onboarding, annual refreshers and leadership development
+2536|Assess employee security behaviour (knowledge, attitudes, instincts), not only training completion, to close the policy-behaviour gap
+2537|Require all staff to follow IAP procedures, take part in incident management and risk assessments, and apply access controls to information they handle
+2538|Provide cultural integration opportunities beyond negative touchpoints such as password resets and locked accounts
+2539|Deliver career-long security training, skill-stretching assignments and functional or geographic rotation for security staff
+2540|Train security staff in new capabilities required by strategy shifts, and develop holistic business skills for security managers
+2541|Verify security values and conduct expectations are embedded in security onboarding, manager training and performance appraisals
+2542|Train supervisors in structured performance coaching and constructive feedback
+2543|Train supervisors before promotion in management, human relations, labour law, criminal law and emergency response
+2544|Train supervisors in basic supervision and people management
+2545|Train managers and supervisors in WVPI: identify performance slippage, document changes, handle disclosures, make mandatory TMT reports
+2546|Train first-line supervisors to escalate security reports immediately
+2547|Train officers and managers in the contractor-academy and e-learning channels to deliver certified instruction
+2548|Train staff on access procedures, ID badge wearing and visitor procedures
+2549|Train staff to distinguish legitimate users from threats and to respond to alarms
+2550|Train staff on operation of access control so they do not prop doors open
+2551|Train employees in physical security awareness: access control, visitor vetting and reporting tailgating
+2552|Train employees to resist tailgating and piggybacking and to protect passwords
+2553|Train all employees and visitors on the purpose of guest badges and escorts to improve compliance
+2554|Deliver awareness on tailgating and piggybacking, social engineering, cyber hygiene and visitor guidelines
+2555|Train employees on workplace violence warning signs, reporting channels and Run/Hide/Fight protocols
+2556|Train employees, supervisors and intake staff to recognise red-flag clusters: mood change, aggression, performance collapse, conflict, substance abuse, life stressors
+2557|Run an awareness programme for employee reporting channels, with top-management endorsement
+2558|Run public and workforce campaigns that enlist people to report suspicious activity
+2559|Train employees and executives on the advantages and use of anonymous reporting channels
+2560|Train all employees on immediate reporting of suspicious persons and former coworkers
+2561|Foster a reporting culture without monetary incentives and recognise employees who report
+2562|Train staff on the consequences and reporting of inappropriate approaches and suspicious activity
+2563|Build trust through shared corporate training so non-security staff are more likely to report suspicious activity
+2564|Provide general employee WVPI training: warning signs, immediate reporting, emergency response actions
+2565|Deliver tiered WVPI training: general employees, managers and supervisors, specialised TMT training from qualified forensic experts
+2566|Train intake personnel (receptionists, operators, customer service, supervisors) in 24/7 intake procedures
+2567|Deliver security awareness and crime-prevention training to all staff, integrated into new-hire orientation and department meetings
+2568|Develop an employee awareness-of-security ("eyes and ears") programme with enfranchised employees
+2569|Establish security awareness as a systematic, continuing programme, tailored to five audiences: C-suite, middle managers, first-line supervisors, employees and non-employees
+2570|Tailor awareness topics to the threat landscape: physical, information, workplace safety and travel security
+2571|Deliver awareness championed by executives who model compliance
+2572|Adapt security awareness content to local cultural norms and to customer and staff demographics in each country
+2573|Identify and address employees who bypass controls through lack of understanding, by targeted training
+2574|Train employees on situational crime prevention
+2575|Train employees on human trafficking risks and provide awareness
+2576|Train personnel on scenario-based refresher training of front-line policies
+2577|Train supervisors and managers in workplace substance-abuse detection and prevention
+2578|Train supervisors in objective performance evaluation, symptom-cluster recognition and intervention mechanics
+2579|Train HR staff in the RPwD Act, POSH Act, disciplinary protocols and substance-abuse screening
+2580|Provide recurring supervisor training to recognise impairment indicators
+2581|Provide regular employee education on drug and alcohol dangers, the policy and EAP access, including confidential help-seeking channels
+2582|Track employee training completion against 100% target
+2583|Use case-specific e-learning for repeatable regulatory and system-operator training with tracked logs
+2584|Document training outcomes to justify budget (reduced liability, retention)
+2585|Provide periodic internal training sessions to review policies, procedures, protocols and issues
+2586|Verify healthcare staff are trained and audited on patient-data protection under the DPDP Act
+2587|Deliver personalised policy and procedure training using scenario questions on misconduct
+2588|Maintain training budgets and time allocations for investigators
+2589|Build a shared training framework so the programme does not depend on a single individual
+2590|Justify training budgets with direct costs and contrast with long-term liability of inaction
+2591|Calculate direct and strategic ROI of training to justify budget
+2592|Identify and budget all direct and indirect training costs including overtime cover and instructor fees
+2593|Pursue cost controls: off-the-shelf programmes, academic partnerships, grant funding, association discounts, shared resources, in-house SMEs
+2594|Evaluate selling certified training to external parties to fund internal programmes
+2595|Adopt voluntary professional training standards (e.g. Private Security Officer Selection and Training Guideline) where regulation is weak or background-only
+2596|Verify written and check-off tests of training outcomes using external experts or commercial programmes
+2597|Verify property-specific orientation for new residential agents: alarms, log and CCTV custody, duress codes, responder times, access points
+2598|Verify protective personnel are trained in PSO, defensive driving, firearms and medical care
+2599|Verify EP personnel are trained in de-escalation, professional report writing and business alignment
+2600|Maintain an awareness programme for internal reporting channels
+2601|Assess and respond to social-engineering attempts against console operators, including refusing credential requests from callers posing as IT
+2602|Verify each request for investigation is documented, responded to and authorised before any case work starts or work is assigned
+2603|Open a case file on manager approval, recording case number, investigators, initial leads and approval
+2604|Enter new cases in the case management system, notify management and coordinate with the staff involved
+2605|Corroborate the initial information when a case file is opened
+2606|Define case predication and primary and secondary objectives for every case
+2607|Prepare and obtain approval for a detailed investigative plan for complex, non-routine and proactive cases
+2608|Use case-initiation documents (incident report, complaint, discrepancy report, request for investigation) to open cases
+2609|Run each investigation through initiation, investigation, reporting and leverage (root cause, policy update) as a designed lifecycle
+2610|Assign cases by caseload, experience, specialisation and geography, so investigators are not overloaded and expertise matches
+2611|Assign discrepancy and accounting-anomaly inquiries to investigators who understand inventory, supply chain and accounting systems
+2612|Keep an investigator's own conflicts of interest from affecting the assignment
+2613|Verify work done by subcontracted investigators remains documented and controlled
+2614|Manage investigations through strategic, operational and case levels using planning, organising, directing, coordinating and controlling
+2615|Maintain a written investigation policy statement covering initiation, conduct and reporting procedures
+2616|Enforce a zero-tolerance ethics policy for the investigative unit, with a published code and continuous training
+2617|Hold security practitioners to an exemplary personal integrity standard when investigating others
+2618|Provide convenient employee reporting mechanisms for tips, complaints and whistleblowing, including anonymous channels
+2619|Establish or arrange an employee hotline for complaints, allegations and tips
+2620|Operate a consolidated hotline with professional operators and follow-up, internally or through an outside firm
+2621|Evaluate every received communication and investigate those that require follow-up
+2622|Protect reporters from retaliation, including by allowing anonymous reporting
+2623|Verify whistleblower allegations from contractors are logged, triaged and investigated, with a documented outcome
+2624|Administer and investigate ethics hotline reports
+2625|Maintain designated contact channels for reporting suspicious activity or compromises
+2626|Track and manage liaison contacts and the information they provided
+2627|Share actionable intelligence on counterfeiting rings with law enforcement
+2628|Brief case status regularly, internally and externally as appropriate
+2629|Track case leads
+2630|Record and update asset values, estimated loss and recoveries for each case
+2631|Verify periodic written case reporting occurs as prescribed
+2632|Update case resolution and objectives regularly
+2633|Track and manage case resources
+2634|Record post-case disposition and case files
+2635|Record case type, title, file number, incident location, value of assets lost, assigned investigators, opened date and due date
+2636|Record interim and closing report dates and the value of assets recovered
+2637|Document every change to case objectives during an investigation
+2638|Maintain a running case chronology of all investigative activity, including minor steps such as interview scheduling
+2639|Store hard-copy case files in a locked container with a designated custodian and a checkout card for every removal
+2640|Maintain a suspense log of due dates and milestones and ensure delegated tasks are completed on schedule
+2641|Review open cases by due date or investigator in the case system and hold periodic oral status briefings
+2642|Assess investigator diligence and efficiency from the case chronology and interim reports
+2643|Set expected investigator output per day and expected time to complete each investigation type
+2644|Use statistical case averages to drive scheduling, budgeting and case assignment
+2645|Measure the time taken to complete cases as an effectiveness indicator
+2646|Evaluate the operational and administrative aspects of each case, including costs, at least monthly
+2647|Retain all notes, reports, summaries and evidence from an operation at case close, including originals where duplicates are deleted
+2648|Retain investigative results for trend analysis and programme evaluation per retention policy
+2649|Retain investigative files and evidence in original format until all legal action, including appeals, is complete
+2650|Organise records for retention, disposition and destruction at the right time
+2651|Deliver investigation files and evidence to the custodian of record for storage
+2652|Verify investigative reports are archived as highly confidential
+2653|Run background checks and fraud due diligence on foreign franchisees and local partners before appointment
+2654|Conduct due diligence before mergers, acquisitions, divestitures, joint ventures, executive hiring and fiduciary appointments
+2655|Conduct due diligence before financial and real-estate investments and key outsourcing, such as data-centre or cloud providers
+2656|Conduct market-entry due diligence before new products, markets, partnerships, facilities, supply-chain partners or facility closures
+2657|Identify and value intellectual property and intangible assets in market-entry due diligence
+2658|Review IP infringement risk, IP registration requirements, and whether local IP law protects ownership in each market
+2659|Assess the ability of IP laws in each jurisdiction to support continued use and control of IP after a deal
+2660|Conduct an on-site inspection of new facilities or organisations involved in a transaction
+2661|Verify the validity of contracts, agreements, security plans, licences, registrations, insurance and management practices
+2662|Engage a trusted local consultant familiar with the culture, customs, language and law of each region
+2663|Look beyond verification of provided information to uncover new information, raise questions and identify new lines of enquiry
+2664|Check for internal investigations or evidence of fraud involving key officers before a deal
+2665|Treat unobtainable financials, unexplained employment gaps and absent sector reputation as red flags for further research
+2666|Test claimed investment returns by replicating the trades or method claimed
+2667|Continue independent checks when a counterparty discourages investigation
+2668|Engage outside investigators, counsel and accountants to make due diligence unbiased and thorough
+2669|Verify a prospective vendor or distributor is competent, financially and logistically capable and reputable before contracting
+2670|Verify a distributor's business history, years in operation, success and products distributed
+2671|Verify a distributor's distribution method, owned trucks and fleet size
+2672|Verify a distributor's product tracking and product identification system from warehouse to delivery
+2673|Assess counterparty affiliations, competitors and history of positive or problem relationships
+2674|Review counterparty litigation history: parties, reasons, and whether suits show contract breach or systemic problems
+2675|Verify the reputation of the company, its managers, officers and decision makers, and investigate their background, business history and finances
+2676|Verify counterparty financial condition, credit and debt history, inventory-holding capacity and bankruptcy filings
+2677|Verify counterparty sales and marketing capability, channels, sales force and advertising media
+2678|Verify counterparty current sales volume and capacity
+2679|Verify counterparty owned and leased facilities, including their size, condition and location
+2680|Verify counterparty current and historic profitability as a measure of operating efficiency
+2681|Extend due diligence to strategy, IT, data security, regulatory compliance, operations, outsourcing, human capital, global reach and culture where relevant
+2682|Verify target-provided information against primary sources
+2683|Verify internal policies, standards, governance and documentation align with organisational goals, including information and privacy protection
+2684|Conduct due diligence on foreign-affiliated firms and individuals, accounting for cross-border legal and cultural factors
+2685|Investigate international counterparties for labour, environmental, extremist-targeting and trade-zone risks
+2686|Interview due diligence firms on their sources and methods, check references and review a sample report before contracting
+2687|Vet outsourced due diligence providers and agree objectives and tactics with them in writing
+2688|Outsource specialised, time-constrained or sensitive due diligence where internal knowledge is lacking, weighing leak risk
+2689|Give the due diligence provider detailed background and client goals, and keep communication open throughout
+2690|Decide with the client whether to pursue a lead or accept information as sufficient, based on risk appetite
+2691|Write due diligence reports with client and provider identity, purpose, scope, methodology, findings, conclusion, disclaimer and limitations
+2692|Agree confidentiality and dissemination controls for due diligence reports in advance
+2693|Follow sector, regional or legal reporting formats and be prepared to defend findings in writing
+2694|Understand the client's needs and the transaction before investigating, so the right questions are asked
+2695|Examine the specific deal, person or investment to determine which factors matter for the question
+2696|Establish the background of the situation and how well the parties know each other
+2697|Identify the main players and the factors important to each party
+2698|Determine transaction type, size and complexity
+2699|Review articles of incorporation, bylaws, recent structural changes, and the shareholder list with ownership percentages and option plans
+2700|Obtain and review the shareholder list with percentage ownership, option plans and share-appreciation plans
+2701|Map parent, subsidiary and affiliate entities
+2702|Review shareholders' agreements and board of directors' minutes
+2703|Review product offerings, depreciation method, patents and management information system
+2704|Review the most recent five-year business plan and the prior business plan
+2705|Review capital expenditure history, five-year projections and priority list
+2706|Compare competitors by product line: size, market share, advantages and disadvantages; review trade publications
+2707|Review major contracts by product line and their terms
+2708|Review lenders, loan terms, interest rates and payment schedules
+2709|Review unions, settlements, employee relations history and EPF and gratuity funding
+2710|Review environmental studies, five-year remediation and compliance cost projections
+2711|Review property descriptions, acquisitions, spin-offs and expansion plans
+2712|Review the equipment list, age and appraisal values (liquidation and replacement)
+2713|Review five years of audited financial statements, including cash flow and equity changes
+2714|Review year-to-date monthly statements and five-year projections
+2715|Review monthly sales projections adjusted for seasonality
+2716|Review property, liability, employees' compensation and specialised insurance policies
+2717|Review recent corporate transactions and their purchase and sale agreements
+2718|Review current and threatened litigation with estimated damages
+2719|Review the organisational chart, key personnel resumes, management ownership, compensation, employment contracts, performance criteria and profit-sharing
+2720|Review pricing strategy, promotional tactics and top-10 customers by product line
+2721|Review market share by product line and backlog history
+2722|Review accounts receivable turnover, ageing, credit policy and seasonality
+2723|Review inventory turnover, obsolescence policy, supply sources and valuation method
+2724|Review historical tax rate and net operating losses
+2725|Search MCA21 filings, stock-exchange disclosures (BSE/NSE) and SEBI orders for companies, brokers and funds
+2726|Check MCA21 (Registrar of Companies) records for incorporation, status, directors, charges, mergers and annual filings
+2727|Search CERSAI and MCA charge registers to identify secured debt, creditors and charged assets
+2728|Search patent records for the target's patents and filings
+2729|Search corporate reports and news databases (e.g. Dun & Bradstreet, LexisNexis, Dialog) and company annual reports
+2730|Obtain written consent before accessing credit information reports (CIBIL and other CICs under CICRA 2005), and confirm credit data against primary sources
+2731|Submit written examination requests on letterhead with submitter, case references, facts, persons, evidence list, examinations required, return and report addresses, prior exams, controversy and urgency
+2732|State in examination requests the evidence list, examinations required, return and report addresses, prior examinations, local controversy and urgency
+2733|Give the forensic examiner the investigation's specific details and keyword lists so the examination is targeted
+2734|Coordinate the investigator and forensic examiner throughout digital examinations
+2735|Conduct records and database checks as part of investigations
+2736|Commission forensic audit of financial records where fraud or defalcation is suspected
+2737|Commission statement analysis of written or recorded accounts
+2738|Commission forensic psychology support; polygraph or narco analysis only through police and with consent (Selvi, 2010)
+2739|Commission criminal behavioural profiling where appropriate
+2740|Commission handwriting analysis and questioned document examination
+2741|Commission laboratory services for physical evidence, including audio and video enhancement and polymer, paint, glass and fibre comparison
+2742|Consult private laboratories and experts where law-enforcement labs will not examine documentary evidence
+2743|Call the laboratory for shipping instructions before packaging any evidence
+2744|Submit original documents to the laboratory where possible, not only copies
+2745|Preserve documents as found; mark only unobtrusively in pencil; do not fold, tear or handle unnecessarily
+2746|Ship evidence by registered mail or carrier to preserve chain of custody
+2747|Wrap and seal each evidence item separately in a clean, unused inner container with tamper-evident tape
+2748|Label inner containers BIOHAZARD or LATENT where applicable and pack in a clean outer container without loose foam
+2749|Include a copy of the examination request in a separate envelope with each shipment and seal the outer container evidently
+2750|Use a trained technician for hazardous-material labelling, packaging and shipping under IATA Dangerous Goods Regulations and Indian carrier rules
+2751|Hand ammunition and firearms evidence to police; never transport them privately (Arms Act)
+2752|Record shipment method and tracking numbers on the chain-of-custody form
+2753|Submit a shipped item with appropriate labels for latent prints, biohazard, fragile electronic equipment and magnets
+2754|Label recording media FRAGILE and SENSITIVE, and keep it away from magnets during shipment
+2755|Commission metallurgical, metal-comparison and fracture examinations for failed or damaged metal
+2756|Determine cause, load magnitude and direction of metal failure or damage through laboratory examination
+2757|Commission metal comparison examinations to determine common source, manufacturing method and composition
+2758|Commission metallurgical testing for specification fraud and non-compliant materials
+2759|Determine temperature exposure, heat source and short-circuit involvement for burned or melted metal
+2760|Determine the cut method and heat source for severed metal
+2761|Determine whether metal fragments resulted from explosive detonation
+2762|Determine conditions that stopped a watch, clock or timer, and the state of fire-damaged appliance timers
+2763|Determine whether a lamp bulb was glowing when it was broken or impacted
+2764|Use x-ray radiography to examine internal construction non-destructively
+2765|Collect paint control chips from near, not in, damaged areas, with all layers down to the substrate
+2766|Package paint specimens in leakproof vials, never on tape, in plastic, in cotton or in envelopes
+2767|Submit pepper-spray or foam items entire and swab for oleoresin capsicum with a control
+2768|Compare vehicle trim and plastic fragments with property struck in hit-and-run cases, using part numbers
+2769|Reconstruct vehicle lens and other fragments with associated fixtures where edges are intact

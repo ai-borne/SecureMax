@@ -1,0 +1,448 @@
+3704|MGMT|Budget, business case and ROI|Define the business case and ROI for security funding
+3705|MGMT|Budget, business case and ROI|Verify security budgets are supported by ROI analysis
+3706|MGMT|Budget, business case and ROI|Verify security risk is managed dynamically, balancing countermeasure cost against asset value and criticality
+3707|MGMT|Budget, business case and ROI|Base investigation unit budgets on historical data, risk-avoidance estimates and organisational goals
+3708|MGMT|Budget, business case and ROI|Benchmark investigation unit budgets against similar companies where no historical data exists
+3709|MGMT|Budget, business case and ROI|Revisit investigation unit budgets when company growth, new sites or regulation changes occur
+3710|MGMT|Budget, business case and ROI|Include equipment, travel, admin support and contract management costs in investigation budgets
+3711|MGMT|Budget, business case and ROI|Charge outsourced investigation costs back to the requesting business unit and set budget limits, timelines and benchmarks for outside consultants
+3712|MGMT|Budget, business case and ROI|Plan investigation budgets from best projections and share costs with facilities, security, safety, legal and risk departments
+3713|MGMT|Budget, business case and ROI|Plan equipment purchases and budget for new capabilities identified after investigations
+3714|MGMT|Budget, business case and ROI|Evaluate the cost against benefit of investigative force multipliers (online sources, liaison, intelligence, technology)
+3715|MGMT|Budget, business case and ROI|Calculate security programme ROI and frame the programme as a business-continuity enabler
+3716|MGMT|Budget, business case and ROI|Evaluate the business case for guard force versus technology and sequence the investment
+3717|MGMT|Continuous improvement, audit and PDCA|Verify the security programme runs a Plan-Do-Check-Act cycle with documented monitoring, compliance checks and deviation review
+3718|MGMT|Continuous improvement, audit and PDCA|Establish that the PDCA loop is applied to security programme management
+3719|MGMT|Continuous improvement, audit and PDCA|Maintain an asset protection programme of inspections, audits and reporting to leadership
+3720|MGMT|Continuous improvement, audit and PDCA|Apply PDCA to physical protection: plan, implement, check audit outcomes, act on gaps
+3721|MGMT|Continuous improvement, audit and PDCA|Apply PDCA to the security programme: plan, do, check through audits and tests, act by standardising and reviewing; benchmark against recognised standards
+3722|MGMT|Continuous improvement, audit and PDCA|Verify security safeguards and objectives are monitored and audited against plan outcomes
+3723|MGMT|Continuous improvement, audit and PDCA|Verify continuous improvement through lessons learned from incident response, investigations and information-sharing
+3724|MGMT|Continuous improvement, audit and PDCA|Assess process-improvement tools (BPR, TQM, Six Sigma) applied to access, patrol and incident-response workflows
+3725|MGMT|Continuous improvement, audit and PDCA|Document security processes as standardised routines and track whether they are repeated, refined and recombined for new threats
+3726|MGMT|Continuous improvement, audit and PDCA|Adapt benchmarked or peer security practices to the organisation's context rather than copying them, and document the rationale
+3727|MGMT|Continuous improvement, audit and PDCA|Verify a structured process exists for security staff to submit improvement ideas, with defined response times
+3728|MGMT|Continuous improvement, audit and PDCA|Perform root-cause analysis before security remediation, on past incidents, and document corrective lessons
+3729|MGMT|Continuous improvement, audit and PDCA|Apply PDCA to investigative and security management processes, standardising successful solutions and closing remaining gaps each cycle
+3730|MGMT|Continuous improvement, audit and PDCA|Use recognised security standards as sources of threat, risk and vulnerability assessment tools and design requirements
+3731|MGMT|Continuous improvement, audit and PDCA|Analyse completed workplace investigations to decide whether policies, training or procedures need updating
+3732|MGMT|Continuous improvement, audit and PDCA|Evaluate the efficiency of internal and outsourced resource use on each investigation
+3733|MGMT|Continuous improvement, audit and PDCA|Evaluate how well each investigation interfaced with legal, HR and IT departments
+3734|MGMT|Continuous improvement, audit and PDCA|Identify new internal or external liaison contacts and opportunities arising from an investigation
+3735|MGMT|Continuous improvement, audit and PDCA|Use root-cause findings to improve physical, personnel, information and cyber security programmes and ESRM implementation
+3736|MGMT|Continuous improvement, audit and PDCA|Address employee morale and stakeholder questions after a high-profile investigation, and communicate corrective actions
+3737|MGMT|Continuous improvement, audit and PDCA|Correct every fault uncovered in a workplace investigation to avoid repeated mistakes and legal action
+3738|MGMT|Continuous improvement, audit and PDCA|Develop internal or outsourced computer forensic capability as digital evidence demands grow
+3739|MGMT|Continuous improvement, audit and PDCA|Prepare to conduct internal white-collar investigations as public law enforcement expects businesses to self-investigate
+3740|MGMT|Continuous improvement, audit and PDCA|Review investigative techniques for scientific reliability and proportionality
+3741|MGMT|Continuous improvement, audit and PDCA|Build the ISMS as the basis for continual improvement of information asset management, using the process approach (understand, implement, monitor, improve)
+3742|MGMT|Continuous improvement, audit and PDCA|Plan and execute the ISMS PDCA cycle (plan, do, check through audit and measurement, act through corrective action)
+3743|MGMT|Continuous improvement, audit and PDCA|Conduct internal ISMS audits and management reviews and act on the results
+3744|MGMT|Continuous improvement, audit and PDCA|Draft a methodical remediation plan to close identified information security gaps, and assess capacity (budget, time, staffing, culture)
+3745|MGMT|Continuous improvement, audit and PDCA|Verify the organisation sustains ongoing security improvement to counter evolving threats
+3746|MGMT|Culture, ethics and leadership|Diagnose the security department culture (values, ethics, peer norms, reward signals, stakeholder relations) for change-resistance, politicisation, insularity and clashing subcultures
+3747|MGMT|Culture, ethics and leadership|Verify the security department culture supports challenge, dissent and improvement ideas, and that well-intended failed ideas are not punished
+3748|MGMT|Culture, ethics and leadership|Assess whether change-resistant managers should be replaced and whether new hires are screened for culture alignment
+3749|MGMT|Culture, ethics and leadership|Verify the security code of ethics is practised in daily conduct, and that leaders demonstrate authenticity, truth, fairness, integrity and responsibility
+3750|MGMT|Culture, ethics and leadership|Assess security leadership competency model and development plan for frontline versus executive roles
+3751|MGMT|Culture, ethics and leadership|Verify security leaders set proactive goals and influence outcomes rather than only reacting
+3752|MGMT|Culture, ethics and leadership|Assess whether security leadership style suits crisis conditions and crisis decision-making
+3753|MGMT|Culture, ethics and leadership|Assess whether the security management team has critical thinking, operational understanding, people management and follow-through to validate decisions and resource requests
+3754|MGMT|Culture, ethics and leadership|Confirm the security function's technical, interpersonal and conceptual skill mix fits each management level
+3755|MGMT|Culture, ethics and leadership|Verify security managers delegate investigations and provide resources rather than doing frontline work
+3756|MGMT|Culture, ethics and leadership|Verify security leaders regularly visit sites and walk the floor to observe frontline guard operations
+3757|MGMT|Culture, ethics and leadership|Verify executive endorsement of security is visible and executives do not bypass protocols
+3758|MGMT|Culture, ethics and leadership|Verify middle managers model compliance and do not bypass access controls for intellectual property
+3759|MGMT|Culture, ethics and leadership|Verify management actively advocates for and values the guard force to prevent complacency
+3760|MGMT|Culture, ethics and leadership|Establish a unified culture and single chain of command for hybrid forces, avoiding "us versus them"
+3761|MGMT|Culture, ethics and leadership|Verify the corporate culture and expectations are aligned across contract and proprietary officers
+3762|MGMT|Culture, ethics and leadership|Identify dysfunctional cultural elements in security (secondary status, "not my job" attitudes, isolation) and manage change to embed a security mindset
+3763|MGMT|Culture, ethics and leadership|Establish a code of ethics and ethical standards for investigators, with zero-tolerance penalties for breaches
+3764|MGMT|Culture, ethics and leadership|Avoid unethical investigation conduct: selective opening or closing, rushing or stalling, evidence tampering, fabrication, improper interview threats or promises
+3765|MGMT|Culture, ethics and leadership|Verify sworn testimony and statements are truthful and not misled by liaison contacts
+3766|MGMT|Culture, ethics and leadership|Assess the impact of discovered unethical conduct on prior investigations and remediate
+3767|MGMT|Culture, ethics and leadership|Maintain high ethical standards and avoid shortcuts that undermine investigative credibility
+3768|MGMT|Culture, ethics and leadership|Assess ethics of security decisions using the Ethics Check (legal, balanced, self-respect)
+3769|MGMT|Culture, ethics and leadership|Verify anti-fraud policies prohibit expense fraud, supplier bribery and financial misrepresentation
+3770|MGMT|Culture, ethics and leadership|Verify codes of conduct are enforced equally at all levels, including senior leadership
+3771|MGMT|Culture, ethics and leadership|Verify the code of conduct has visible executive and board backing, is tailored to organisational hazards, field-tested and taught through mandatory training
+3772|MGMT|Culture, ethics and leadership|Verify an active ethics programme (governance, training, oversight) operates beyond the written code
+3773|MGMT|Culture, ethics and leadership|Conduct an ethical-hazards risk assessment that identifies perverse incentives (e.g. short-term pay tied to targets)
+3774|MGMT|Culture, ethics and leadership|Assess ethical climate, via employee perception, as an early-warning indicator of future misconduct
+3775|MGMT|Culture, ethics and leadership|Assess corporate culture indicators (values practised, people policies, peer pressure, encouraged behaviours, external relations) for security alignment
+3776|MGMT|Culture, ethics and leadership|Verify stated core values and ethics are used as an everyday decision yardstick and reinforced by leadership
+3777|MGMT|Culture, ethics and leadership|Maintain an inspector-general-style independent reporting channel where culture or structure requires it
+3778|MGMT|Culture, ethics and leadership|Review employee surveys and communication effectiveness to gauge value and culture for ESRM
+3779|MGMT|Culture, ethics and leadership|Make ethics an underlying pillar of investigation unit operations, procedures and relationships
+3780|MGMT|Decision-making quality and assurance|Verify security decision criteria (budget, deadlines, skills, authority limits) are documented before alternatives are selected
+3781|MGMT|Decision-making quality and assurance|Verify security decisions document evidence, assumptions, alternatives considered and consequences of being wrong
+3782|MGMT|Decision-making quality and assurance|Verify security decisions follow a documented eight-step process: problem, criteria, alternatives, weighting, analysis, selection, implementation, evaluation
+3783|MGMT|Decision-making quality and assurance|Apply a structured decision process: problem identification, intelligence gathering, assumption analysis and documented conclusions
+3784|MGMT|Decision-making quality and assurance|Apply critical-thinking review of security decisions for bias, unstated assumptions and long-term consequences
+3785|MGMT|Decision-making quality and assurance|Verify routine access-control breaches are handled by documented rules, policies and SOPs rather than ad hoc judgement
+3786|MGMT|Decision-making quality and assurance|Verify ill-structured decisions (master plan, resource allocation) are supported by documented custom analysis and stakeholder alignment
+3787|MGMT|Decision-making quality and assurance|Assess decision-making style of security leaders for fit to problem type and ambiguity level
+3788|MGMT|Decision-making quality and assurance|Check security decision forums for groupthink, Abilene-paradox and self-censorship symptoms, and verify dissent is recorded
+3789|MGMT|Decision-making quality and assurance|Verify decision forums use a designated devil's advocate, one-to-one individual input and independent external review
+3790|MGMT|Decision-making quality and assurance|Verify security decision-makers remain impartial at the outset and do not pre-set preferred solutions
+3791|MGMT|Decision-making quality and assurance|Assess AI or automated security decision tools for pre-defined logic, limits and human oversight, and confirm they do not replace judgement on unstructured problems
+3792|MGMT|Decision-making quality and assurance|Verify heuristic judgements on critical strategic, financial or ethical decisions are validated by detailed analysis
+3793|MGMT|Decision-making quality and assurance|Verify security recommendations are independent of what senior management wishes to hear
+3794|MGMT|Decision-making quality and assurance|Verify security decisions are taken within set deadlines rather than delayed by over-analysis
+3795|MGMT|Decision-making quality and assurance|Verify critical decisions are not driven by panic after an incident
+3796|MGMT|Decision-making quality and assurance|Verify security decisions on expensive or high-impact controls (e.g. arming officers) weigh insurance, legal exposure and public scrutiny
+3797|MGMT|ESRM governance, risk ownership and escalation|Verify security is run as one risk-based ESRM system covering all asset and risk types (physical, cyber, information, personnel) without siloed programmes
+3798|MGMT|ESRM governance, risk ownership and escalation|Verify ESRM is implemented independently of whether cyber and physical security are converged under one executive
+3799|MGMT|ESRM governance, risk ownership and escalation|Document where ESRM sits within ERM and distinguish the security risk framework from ERM oversight
+3800|MGMT|ESRM governance, risk ownership and escalation|Integrate security measures into the ESRM / ERM framework
+3801|MGMT|ESRM governance, risk ownership and escalation|Verify asset owners hold decision authority over risks to their assets, with security advising, and are the documented risk owners
+3802|MGMT|ESRM governance, risk ownership and escalation|Confirm every tangible and intangible asset has a named, accountable owner, including shared owners
+3803|MGMT|ESRM governance, risk ownership and escalation|Verify top management is separate from and above the security function leader
+3804|MGMT|ESRM governance, risk ownership and escalation|Verify security professional acts as trusted advisor and risk SME guiding asset-owner decisions rather than owning the tasks
+3805|MGMT|ESRM governance, risk ownership and escalation|Verify top management has visibility of critical risks and enterprise-level decisions escalated via asset owners
+3806|MGMT|ESRM governance, risk ownership and escalation|Present the risk owner with a mitigation menu (security, operational, risk transfer, documented acceptance)
+3807|MGMT|ESRM governance, risk ownership and escalation|Verify risk transfer through insurance or indemnity contracts is in place where used
+3808|MGMT|ESRM governance, risk ownership and escalation|Verify a documented security risk management plan records prioritised assets, risks, owner decisions and mitigation steps
+3809|MGMT|ESRM governance, risk ownership and escalation|Verify an ESRM governance body with security risk stakeholders sets policy, allocates resources and checks compliance, aligned to organisational governance
+3810|MGMT|ESRM governance, risk ownership and escalation|Confirm senior management commitment with budget and authority to enforce security policy
+3811|MGMT|ESRM governance, risk ownership and escalation|Verify security risk decisions are validated against business mission and stakeholder operations
+3812|MGMT|ESRM governance, risk ownership and escalation|Verify security measures are orchestrated by risk management rather than reactive or vendor-driven
+3813|MGMT|ESRM governance, risk ownership and escalation|Evaluate mitigation options (security measures, policy and procedure controls, risk transfer or acceptance) for each risk
+3814|MGMT|ESRM governance, risk ownership and escalation|Verify assets are identified and prioritised by criticality to mission, using top-management guidance and asset-owner input
+3815|MGMT|ESRM governance, risk ownership and escalation|Verify risks are prioritised by their potential to undermine mission and strategy, using top-management and stakeholder input
+3816|MGMT|ESRM governance, risk ownership and escalation|Verify risks are mitigated in priority order, with controls recommended by security and approved by asset owners
+3817|MGMT|ESRM governance, risk ownership and escalation|Verify the ESRM foundation is in place: holistic risk management, stakeholder partnership, transparency and governance
+3818|MGMT|ESRM governance, risk ownership and escalation|Identify and document organisational context: mission, vision, products and services, key leadership, operating structure
+3819|MGMT|ESRM governance, risk ownership and escalation|Assess whether core values, risk appetite and tolerance, and change handling fit ESRM
+3820|MGMT|ESRM governance, risk ownership and escalation|Identify physical operating-environment factors affecting security (site type, traffic, non-employee access, ICS, critical processes, stored products)
+3821|MGMT|ESRM governance, risk ownership and escalation|Identify non-physical operating-environment risk factors (geopolitics, competition, growth, decision speed, technology, change)
+3822|MGMT|ESRM governance, risk ownership and escalation|Identify logical operating-environment risk factors (information types, servers, workstations, connectivity, endpoints)
+3823|MGMT|ESRM governance, risk ownership and escalation|Define asset categories (tangible and intangible) and identify critical assets with asset owners
+3824|MGMT|ESRM governance, risk ownership and escalation|Verify the tangible asset inventory covers facilities, equipment, fleet, cash, receivables, inventory and supplies
+3825|MGMT|ESRM governance, risk ownership and escalation|Verify the intangible asset inventory covers IP, knowledge, brand, IT, credit rating, continuity posture, safety culture, supply chain and workforce
+3826|MGMT|ESRM governance, risk ownership and escalation|Verify countermeasures integrate people, processes and technology
+3827|MGMT|ESRM governance, risk ownership and escalation|Verify management is actively involved in identifying and valuing assets for the resilience plan
+3828|MGMT|ESRM governance, risk ownership and escalation|Verify shrinkage tolerance is not accepted without investigation of variance trends
+3829|MGMT|ESRM governance, risk ownership and escalation|Verify security's role is proactively defined and socialised to top management and asset owners
+3830|MGMT|ESRM governance, risk ownership and escalation|Verify security governance documentation exists as policies (shall/must), standards, guidelines (should/may) and procedures
+3831|MGMT|ESRM governance, risk ownership and escalation|Assess whether security documents are kept current and aligned to ESRM principles
+3832|MGMT|ESRM governance, risk ownership and escalation|Verify clear policies, procedures and practices exist to close organisational control gaps
+3833|MGMT|ESRM governance, risk ownership and escalation|Verify management demonstrates visible resolve to handle offenders at all levels
+3834|MGMT|ESRM governance, risk ownership and escalation|Verify isolation of responsibility so no employee acts as their own check and balance
+3835|MGMT|ESRM governance, risk ownership and escalation|Verify asset-protection responsibilities are assigned across all job roles
+3836|MGMT|Information security governance, ISMS and convergence|Verify the IAP strategy supports organisational goals, strategy and timelines
+3837|MGMT|Information security governance, ISMS and convergence|Confirm information protection is risk-optimised (balanced against business enablement) rather than risk-minimised
+3838|MGMT|Information security governance, ISMS and convergence|Verify leadership commits resources and requires each business unit to align business and protection strategies
+3839|MGMT|Information security governance, ISMS and convergence|Assign a dedicated department, group or individual to manage, enforce and audit the IAP policy
+3840|MGMT|Information security governance, ISMS and convergence|Require all business units, temporary staff, vendors, consultants, contractors and partners to adhere to the IAP policy
+3841|MGMT|Information security governance, ISMS and convergence|Verify the IAP policy states information is a key resource, requires sensitivity evaluation, and covers CIA, accountability, recoverability, auditability and non-repudiation
+3842|MGMT|Information security governance, ISMS and convergence|Secure mid-level management support to monitor daily compliance and build a security-aware culture
+3843|MGMT|Information security governance, ISMS and convergence|Designate dedicated security officers responsible for the information security programme
+3844|MGMT|Information security governance, ISMS and convergence|Designate an executive (e.g. CISO) to manage information security risk to confidentiality, integrity and availability
+3845|MGMT|Information security governance, ISMS and convergence|Verify senior leadership designates an information security executive with formal authority and accountability
+3846|MGMT|Information security governance, ISMS and convergence|Verify board and executive oversight of data-security due care and timely breach notification
+3847|MGMT|Information security governance, ISMS and convergence|Designate an IAP Program Manager as the contact for all policy questions
+3848|MGMT|Information security governance, ISMS and convergence|Involve security early in new brand initiatives, construction projects and business initiatives
+3849|MGMT|Information security governance, ISMS and convergence|Verify documented information security policies align with legal, regulatory and business duties
+3850|MGMT|Information security governance, ISMS and convergence|Verify the IAP policy statement sets the tone and is enforceable as the basis for legal action
+3851|MGMT|Information security governance, ISMS and convergence|Verify information security policy content covers definition, objectives, scope, management intent and compliance requirements
+3852|MGMT|Information security governance, ISMS and convergence|Verify policy implementation changes actual employee behaviour, not just the existence of policies
+3853|MGMT|Information security governance, ISMS and convergence|Follow the eight-step policy development process (identify issues, assets and users; draft; review with stakeholders, management and legal counsel; train; enforce; review annually)
+3854|MGMT|Information security governance, ISMS and convergence|Review and finalise draft security policies with stakeholders, senior management and legal counsel before signing
+3855|MGMT|Information security governance, ISMS and convergence|Conduct formal policy reviews at least annually and modify for emerging threats, business shifts and regulatory change
+3856|MGMT|Information security governance, ISMS and convergence|Verify the IAP policy is promulgated on paper and on the intranet, and tailored to organisational risk and legal mandates
+3857|MGMT|Information security governance, ISMS and convergence|Verify the IAP policy applies to employees and the extended enterprise
+3858|MGMT|Information security governance, ISMS and convergence|Verify the IAP policy is communicated to all employees and business partners
+3859|MGMT|Information security governance, ISMS and convergence|Verify the IAP policy is executive-backed, practical and integrated with business continuity
+3860|MGMT|Information security governance, ISMS and convergence|Require disciplinary, administrative, criminal or civil action for policy violations, whether intentional or negligent
+3861|MGMT|Information security governance, ISMS and convergence|Verify the organisation complies with its own IAP policy as a policy-enforcement control
+3862|MGMT|Information security governance, ISMS and convergence|Verify organisational security policy directives are formulated and approved
+3863|MGMT|Information security governance, ISMS and convergence|Verify local work processes and controls support the IAP policy
+3864|MGMT|Information security governance, ISMS and convergence|Develop, promulgate and enforce practical security policies addressing inadvertent (human-error) threats
+3865|MGMT|Information security governance, ISMS and convergence|Establish a comprehensive proactive plan for safeguarding trade secrets and intellectual property
+3866|MGMT|Information security governance, ISMS and convergence|Establish a legal enforcement strategy in advance and be prepared to pursue recourse on violations
+3867|MGMT|Information security governance, ISMS and convergence|Verify IAP delivers business enablement: fiduciary oversight, alignment, resource optimisation and standardised handling of intangible assets
+3868|MGMT|Information security governance, ISMS and convergence|Verify IAP-related outsourcing decisions transfer accountability but retain risk oversight
+3869|MGMT|Information security governance, ISMS and convergence|Verify the information security programme addresses protect, detect, recover and comply control objectives
+3870|MGMT|Information security governance, ISMS and convergence|Balance information security control costs (firewalls, encryption, awareness training, analysts) against business impact
+3871|MGMT|Information security governance, ISMS and convergence|Manage information security risk so confidentiality, integrity and availability are protected cost-effectively
+3872|MGMT|Information security governance, ISMS and convergence|Verify security roles, responsibilities and external partner security are structured
+3873|MGMT|Information security governance, ISMS and convergence|Establish a formal ISMS (policies, objectives, processes, controls) aligned to business objectives, covering the 11 management practices
+3874|MGMT|Information security governance, ISMS and convergence|Verify senior management responsibility is assigned for the ISMS, including a full-time CISO
+3875|MGMT|Information security governance, ISMS and convergence|Establish an ISMS with continual risk identification, assessment, treatment and improvement
+3876|MGMT|Information security governance, ISMS and convergence|Establish a disclosure committee (CFO, controller, division heads, senior security managers) to review IT controls and remediate material weaknesses
+3877|MGMT|Information security governance, ISMS and convergence|Verify ISS practices are integrated with physical security and that the IAP team works with physical security
+3878|MGMT|Information security governance, ISMS and convergence|Collaborate with ISS colleagues to understand logical threat vectors and share physical risk insights
+3879|MGMT|Information security governance, ISMS and convergence|Ensure senior leadership supports integration of physical and logical security paradigms
+3880|MGMT|Information security governance, ISMS and convergence|Ensure security professionals master the logical paradigm so protective systems cannot be turned against them
+3881|MGMT|Information security governance, ISMS and convergence|Verify convergence of physical and IT security is governed through formal, collaborative, strategic integration of resources
+3882|MGMT|Information security governance, ISMS and convergence|Verify a dedicated information-protection governance function is formally tasked with policy management, auditing and enforcement
+3883|MGMT|Information security governance, ISMS and convergence|Deliver regular metric-driven information-protection briefings to all management levels
+3884|MGMT|Information security governance, ISMS and convergence|Coordinate the information protection programme with physical security staff and operational units
+3885|MGMT|Information security governance, ISMS and convergence|Build a coordinated protection strategy integrating physical, personnel, technical, access-control, awareness and policy measures
+3886|MGMT|Investigation unit structure, charter and caseload control|Define the investigation unit's strategic goals, objectives, structure, focus and allocation of financial and personnel resources
+3887|MGMT|Investigation unit structure, charter and caseload control|Define the investigation unit's role and focus in line with executive business objectives, and confirm its organisational fit with executive leadership
+3888|MGMT|Investigation unit structure, charter and caseload control|Conduct a needs assessment and cost-benefit analysis to decide the unit's structure and reporting line
+3889|MGMT|Investigation unit structure, charter and caseload control|Choose the unit's reporting line (security director or CSO, risk or assets protection, legal, internal audit or IT, inspector general, or outsourced oversight)
+3890|MGMT|Investigation unit structure, charter and caseload control|Establish separate internal and external investigation units where useful
+3891|MGMT|Investigation unit structure, charter and caseload control|Evaluate regional investigation units to reduce travel and gain local culture, law and liaison knowledge
+3892|MGMT|Investigation unit structure, charter and caseload control|Organise the unit around its primary focus areas (screening, misconduct, theft, fraud) for hiring, training, equipment and liaison
+3893|MGMT|Investigation unit structure, charter and caseload control|Plan for investigations outside the primary focus area and keep flexibility in staffing and vendors
+3894|MGMT|Investigation unit structure, charter and caseload control|Designate a named individual, with a backup, to manage outside investigative resources
+3895|MGMT|Investigation unit structure, charter and caseload control|Identify the final decision maker and establish a formal reporting mechanism with an alternate contingency channel
+3896|MGMT|Investigation unit structure, charter and caseload control|Select the unit's physical location for access to executive, legal, HR, audit, IT and security
+3897|MGMT|Investigation unit structure, charter and caseload control|Re-prioritise investigative focus as business, regulatory or industry conditions change
+3898|MGMT|Investigation unit structure, charter and caseload control|Plan unit expansion or contraction as the business changes, recognise that capability expands and contracts, and consider outsourcing during retrenchment
+3899|MGMT|Investigation unit structure, charter and caseload control|Maintain the investigation function's independence from departments that micromanage it
+3900|MGMT|Investigation unit structure, charter and caseload control|Decide the organisation-level handling of criminal and unethical behaviour as priorities change
+3901|MGMT|Investigation unit structure, charter and caseload control|Establish a functional charter, policy statement and annual objectives for the unit
+3902|MGMT|Investigation unit structure, charter and caseload control|Write the unit policy covering initiation, conduct, reporting and disposition of investigations and HR background-check requests
+3903|MGMT|Investigation unit structure, charter and caseload control|Revise unit objectives annually with performance metrics and targets
+3904|MGMT|Investigation unit structure, charter and caseload control|Establish the unit's operational level: caseload, case assessment, quality control, policies, reporting formats, liaison, team composition, supplies and evidence management
+3905|MGMT|Investigation unit structure, charter and caseload control|Establish a formal intelligence management programme with policies and systems for gathering, analysis, storage, sharing and access control
+3906|MGMT|Investigation unit structure, charter and caseload control|Size the unit from projected caseload, case type, geography and admin needs, starting small with outsourcing and growing later
+3907|MGMT|Investigation unit structure, charter and caseload control|Assess candidate investigators for specialised fields (computer investigations, contract fraud, financial crime)
+3908|MGMT|Investigation unit structure, charter and caseload control|Build information assets: informant handling, liaison, databases, open-source research, operational data and hotline
+3909|MGMT|Investigation unit structure, charter and caseload control|Pre-arrange regional information sources, contingency vendors and pre-staged equipment for global operations
+3910|MGMT|Investigation unit structure, charter and caseload control|Verify all cases are authorised and that work assigned to each investigator can be identified
+3911|MGMT|Investigation unit structure, charter and caseload control|Ensure investigators' special expertise is applied to the right cases
+3912|MGMT|Investigation unit structure, charter and caseload control|Apply formal controls as the unit grows: authorisation, assignment ledger, status, asset values, liaison and reporting
+3913|MGMT|Investigation unit structure, charter and caseload control|Ensure requests for investigation are documented and responded to
+3914|MGMT|Investigation unit structure, charter and caseload control|Keep the assignment ledger and controls under the controller or manager
+3915|MGMT|Investigation unit structure, charter and caseload control|Document each investigation's authorisation and monitor compliance through regular management reviews
+3916|MGMT|Investigation unit structure, charter and caseload control|Review case status against objectives and keep quality control over investigations
+3917|MGMT|Investigation unit structure, charter and caseload control|Designate responsibility for each case file's custody
+3918|MGMT|Investigation unit structure, charter and caseload control|Ensure investigators are neither overloaded nor left with too little work
+3919|MGMT|Investigation unit structure, charter and caseload control|Communicate regularly with executives so they do not expect every case to be solved quickly or at all
+3920|MGMT|Investigation unit structure, charter and caseload control|Monitor investigators for frustration, burnout or ethical pressure, and motivate them through breaks, leave, training, teaming, recognition and participative management
+3921|MGMT|Procurement, contracts, vendors and consultants|Adopt the Six Rules of Wise Procurement: verify vendor claims, team approach, buy to need, track state of the art, avoid knee-jerk buys, use audits
+3922|MGMT|Procurement, contracts, vendors and consultants|Verify vendor procurement avoids vendor bias and includes ongoing costs (staffing, licences, maintenance)
+3923|MGMT|Procurement, contracts, vendors and consultants|Select the procurement format (sole source, RFP or IFB) with vendor competition and scope control
+3924|MGMT|Procurement, contracts, vendors and consultants|Allow at least 3-4 weeks to prepare an RFP and evaluate alternate vendors
+3925|MGMT|Procurement, contracts, vendors and consultants|Require detailed construction drawings where a lowest-qualified-bid IFB is used
+3926|MGMT|Procurement, contracts, vendors and consultants|Verify vendor-proposed products are independently certified and validated in real-world use
+3927|MGMT|Procurement, contracts, vendors and consultants|Specify performance-based criteria rather than feature checklists
+3928|MGMT|Procurement, contracts, vendors and consultants|Use independent C&A audits of proposed systems
+3929|MGMT|Procurement, contracts, vendors and consultants|Provide a single systems integrator as prime contractor with a single point of contact
+3930|MGMT|Procurement, contracts, vendors and consultants|Maintain maintenance and spares contracts with clear SLAs
+3931|MGMT|Procurement, contracts, vendors and consultants|Decide the support model (time-and-materials or fixed-price) based on failure data
+3932|MGMT|Procurement, contracts, vendors and consultants|Assess dependence on single technology or guard suppliers for lock-in, switching cost and market concentration before renewal
+3933|MGMT|Procurement, contracts, vendors and consultants|Assess the financial health and debt exposure of security vendors (liquidity ratios) before awarding long-term contracts
+3934|MGMT|Procurement, contracts, vendors and consultants|Evaluate cost-benefit of personnel versus electronic security before drafting an RFP
+3935|MGMT|Procurement, contracts, vendors and consultants|Evaluate contractor stability, operational responsiveness and transparent pricing
+3936|MGMT|Procurement, contracts, vendors and consultants|Define the RFP scope from building design, facility layout, business processes and local risk, including cultural fit (armed versus low-profile)
+3937|MGMT|Procurement, contracts, vendors and consultants|Issue a solicitation summary covering purpose, procurement rules and administrative details
+3938|MGMT|Procurement, contracts, vendors and consultants|Structure the RFP under the 13 standard headings, from scope through financial and legal terms
+3939|MGMT|Procurement, contracts, vendors and consultants|Define the scope of work with exact tasks, hours and weekly post schedule
+3940|MGMT|Procurement, contracts, vendors and consultants|Build a bidders' list weighing national and regional agencies against local agencies
+3941|MGMT|Procurement, contracts, vendors and consultants|Run a structured bidders' conference with facility walkthrough and recorded Q&A distributed to all bidders
+3942|MGMT|Procurement, contracts, vendors and consultants|Evaluate bids on submission compliance, proposal quality, vendor capability and supervisory plan
+3943|MGMT|Procurement, contracts, vendors and consultants|Score bids on straight-time billing percentages, supplemental rates and fringe penalties (lowest consolidated total wins), and validate the ranking by estimated annual labour cost
+3944|MGMT|Procurement, contracts, vendors and consultants|Weigh local operational presence and emergency support against the lowest-cost bid, and document the rationale
+3945|MGMT|Procurement, contracts, vendors and consultants|Evaluate fringe benefits (holidays, vacation, sick leave, health, life) with penalty points for each missing benefit
+3946|MGMT|Procurement, contracts, vendors and consultants|Evaluate incentive pricing (recruitment subsidies, turnover bonuses or penalties) against a market-based target
+3947|MGMT|Procurement, contracts, vendors and consultants|Set wage steps in the contract and require wage parity between contract and proprietary officers in hybrid forces
+3948|MGMT|Procurement, contracts, vendors and consultants|Set enforceable penalties for unmanned posts, unqualified officers, negligence damage and short shifts
+3949|MGMT|Procurement, contracts, vendors and consultants|Mandate a dedicated site supervisor where contract hours exceed 400 per week, routing directives through the agency to avoid joint-employer liability
+3950|MGMT|Procurement, contracts, vendors and consultants|Require a single dedicated agency point of contact and regular operational review meetings
+3951|MGMT|Procurement, contracts, vendors and consultants|Negotiate and align contract award terms, orders and operating agreement, and agree the division of operational risk and liability
+3952|MGMT|Procurement, contracts, vendors and consultants|Address minor contractor infractions immediately so substandard performance does not become the norm
+3953|MGMT|Procurement, contracts, vendors and consultants|Verify billing rates are itemised into officer wage, overhead, G&A and profit, and audit invoices regularly
+3954|MGMT|Procurement, contracts, vendors and consultants|Verify the operating agreement's wage steps and billing rates match the approved bid
+3955|MGMT|Procurement, contracts, vendors and consultants|Verify equipment lease fees and short-notice supplemental rates are applied as contracted
+3956|MGMT|Procurement, contracts, vendors and consultants|Verify group life and medical benefit commitments for full-time officers
+3957|MGMT|Procurement, contracts, vendors and consultants|Verify fringe benefits (overtime premium on holidays, vacation accrual, uniforms and equipment) are delivered as contracted
+3958|MGMT|Procurement, contracts, vendors and consultants|Verify contractor wage and salary practices are not changed without client approval
+3959|MGMT|Procurement, contracts, vendors and consultants|Assess liability exposure of unauthorised acts by contractor officers
+3960|MGMT|Procurement, contracts, vendors and consultants|Pre-approve outside investigation vendors against written selection criteria; reject vendors claiming expertise in all disciplines
+3961|MGMT|Procurement, contracts, vendors and consultants|Verify vendor reputation for ethical and honest service
+3962|MGMT|Procurement, contracts, vendors and consultants|Verify vendor technical expertise for the client's specific requirements
+3963|MGMT|Procurement, contracts, vendors and consultants|Verify vendor has served companies in the client's industry and geography
+3964|MGMT|Procurement, contracts, vendors and consultants|Verify vendor capacity for short-notice, long-term and high-demand investigations
+3965|MGMT|Procurement, contracts, vendors and consultants|Verify vendor workforce is talented, experienced and stable
+3966|MGMT|Procurement, contracts, vendors and consultants|Verify vendor billing structure, including peripheral, subcontracted and reimbursable costs
+3967|MGMT|Procurement, contracts, vendors and consultants|Establish partner relationships with integrators, central station, guard vendors and hardware suppliers
+3968|MGMT|Procurement, contracts, vendors and consultants|Verify vendor licensing in every geographic area the investigation may reach
+3969|MGMT|Procurement, contracts, vendors and consultants|Verify vendor investigators are trained and certified in the techniques and equipment used
+3970|MGMT|Procurement, contracts, vendors and consultants|Verify vendor's liaison relationships and subcontractor network add operational value
+3971|MGMT|Procurement, contracts, vendors and consultants|Verify vendor quality-assurance and performance-feedback mechanisms
+3972|MGMT|Procurement, contracts, vendors and consultants|Verify vendor's communication mechanisms for routine and non-routine matters
+3973|MGMT|Procurement, contracts, vendors and consultants|Verify vendor's record for safeguarding client information
+3974|MGMT|Procurement, contracts, vendors and consultants|Verify vendor has in-house surveillance, technical and computer forensic capability for as-needed support
+3975|MGMT|Procurement, contracts, vendors and consultants|Review vendor principals' professional background, key personnel, acquisitions and mergers history, and professional affiliations
+3976|MGMT|Procurement, contracts, vendors and consultants|Verify vendor holds adequate professional liability insurance
+3977|MGMT|Procurement, contracts, vendors and consultants|Identify vendors through peer benchmarking, professional associations and vetted directories
+3978|MGMT|Procurement, contracts, vendors and consultants|Ensure contract terms pass through to subcontractors on evidence handling, information protection, public release, licensing, testimony and liability
+3979|MGMT|Procurement, contracts, vendors and consultants|Verify contract investigators' licensing, training and weapons qualification during source selection
+3980|MGMT|Procurement, contracts, vendors and consultants|Verify vendor contracts include safety measures for contracted personnel handling evidence, and that contracted personnel are protected from injury
+3981|MGMT|Procurement, contracts, vendors and consultants|Verify the vendor's client references and client satisfaction guarantees
+3982|MGMT|Procurement, contracts, vendors and consultants|Assess vendor ordering convenience, turnaround time and price against competitors
+3983|MGMT|Procurement, contracts, vendors and consultants|Select consultants through the five-step protocol (identify, invite applications, verify credentials, interview, negotiate and execute)
+3984|MGMT|Procurement, contracts, vendors and consultants|Justify retaining an external consultant against a defined operational goal and the need for objectivity or specialisation
+3985|MGMT|Procurement, contracts, vendors and consultants|Manage internal resistance to consultants by showing ROI and framing the role as support, not blame
+3986|MGMT|Procurement, contracts, vendors and consultants|Verify consultant independence: no commissions or product sales tied to recommendations
+3987|MGMT|Procurement, contracts, vendors and consultants|Verify consultant KSAs against project domain and licence status where registration is required
+3988|MGMT|Procurement, contracts, vendors and consultants|Verify consultant education, certifications and business licences, and audit references with a structured questionnaire
+3989|MGMT|Procurement, contracts, vendors and consultants|Review redacted work samples, conduct a facility walkthrough and test security-philosophy fit in interviews
+3990|MGMT|Procurement, contracts, vendors and consultants|Verify external experts and advisers are relevant to the specific business context before reliance
+3991|MGMT|Procurement, contracts, vendors and consultants|Choose the consultant billing structure (hourly, daily, fixed, not-to-exceed, retainer) to suit scope certainty
+3992|MGMT|Procurement, contracts, vendors and consultants|Set expense reimbursement rules: actual cost, itemised receipts, travel parity, coach class, international travel and resource sharing
+3993|MGMT|Procurement, contracts, vendors and consultants|Monitor and verify consultant time logs daily against the final billing statement before approving payment
+3994|MGMT|Procurement, contracts, vendors and consultants|Execute the consulting agreement, NDA, conflict-of-interest declaration and IP clauses before work starts
+3995|MGMT|Procurement, contracts, vendors and consultants|Verify professional code of ethics applies to consultants and executive-protection personnel
+3996|MGMT|Procurement, contracts, vendors and consultants|Issue a CEO announcement mandating staff cooperation before the consultant arrives
+3997|MGMT|Procurement, contracts, vendors and consultants|Appoint a project coordinator and alternate (CSO or VP Security) and an internal executive project sponsor
+3998|MGMT|Procurement, contracts, vendors and consultants|Form a cross-functional advisory committee (facilities, HR, IT, legal) to enable data access and physical audits
+3999|MGMT|Procurement, contracts, vendors and consultants|Provide a consultant orientation package: org chart, executive briefings, operating context, regulatory controls, prior audits and cultural red flags
+4000|MGMT|Procurement, contracts, vendors and consultants|Ensure internal technical staff and cross-functional departments supply system diagrams, network architectures, hardware inventories and administrative support
+4001|MGMT|Procurement, contracts, vendors and consultants|Assign administrative support to the consultant for documents, schedules and clerical tasks
+4002|MGMT|Procurement, contracts, vendors and consultants|Set a consultant work plan with tasks, owners, deadlines and milestones
+4003|MGMT|Procurement, contracts, vendors and consultants|Ensure internal staff deliver data and interview scheduling on time to avoid consultant delay and cost inflation
+4004|MGMT|Procurement, contracts, vendors and consultants|Record and distribute progress meeting minutes with decisions, milestones, actions and deadlines
+4005|MGMT|Procurement, contracts, vendors and consultants|Use a mixed multi-disciplinary consultant alliance (management, technical, forensic) for integrated designs
+4006|MGMT|Procurement, contracts, vendors and consultants|Use specialist on-demand consultants for narrow domains when downsizing
+4007|MGMT|Procurement, contracts, vendors and consultants|Evaluate proprietary, contract and hybrid guard-force options on control, cost, flexibility, liability and training quality
+4008|MGMT|Projects, design and site planning|Ensure security planning starts at site selection and uses early risk assessment
+4009|MGMT|Projects, design and site planning|Engage architects, structural engineers, general contractors and facilities from project inception
+4010|MGMT|Projects, design and site planning|Form a cross-functional stakeholder team for renovations or new facilities
+4011|MGMT|Projects, design and site planning|Compare new-construction versus retrofit options for cost, timeline, utility capacity and system compatibility
+4012|MGMT|Projects, design and site planning|Apply CPTED-based design and integration before purchasing hardware or software
+4013|MGMT|Projects, design and site planning|Integrate human factors (decision-making, user interface, awareness, culture) into design during planning
+4014|MGMT|Projects, design and site planning|Verify ownership, occupancy and tenant mix are considered in security planning, including executive protection and sensitive operations
+4015|MGMT|Projects, design and site planning|Conduct multi-tenant coordination on differing agency policies and expectations
+4016|MGMT|Projects, design and site planning|Verify design plans are coordinated against security and life-safety codes
+4017|MGMT|Projects, design and site planning|Coordinate security and life-safety conflicts early with engineers and resolve them with compensating measures
+4018|MGMT|Projects, design and site planning|Complete design phases in sequence: planning and assessment, conceptual, design development, construction documents, bid, installation
+4019|MGMT|Projects, design and site planning|Produce a requirements analysis matrix mapping assets, threats, requirements and strategies
+4020|MGMT|Projects, design and site planning|Produce a conceptual design narrative with a budget estimate (+/-20%)
+4021|MGMT|Projects, design and site planning|Produce a design development package: floor plans, outline specs, schedules and refined budget
+4022|MGMT|Projects, design and site planning|Produce construction documents: device locations, conduit paths, door, camera and termination schedules, riser diagrams and specifications
+4023|MGMT|Projects, design and site planning|Write construction specifications in CSI format (general, products, execution) and file under Division 28
+4024|MGMT|Projects, design and site planning|Design concentric rings of security with delay and detection in each ring
+4025|MGMT|Projects, design and site planning|Design the physical protection system around detect and delay objectives with measurable performance criteria
+4026|MGMT|Projects, design and site planning|Develop planning and performance requirements for each functional area with confidence levels
+4027|MGMT|Projects, design and site planning|Verify security project goals (access control, detection, response, evidence, metrics) and balance scope, schedule, budget and quality
+4028|MGMT|Projects, design and site planning|Assign project manager roles and decision authority for security projects
+4029|MGMT|Projects, design and site planning|Verify project managers defend scope and design integrity against scope creep
+4030|MGMT|Projects, design and site planning|Apply the nine PMI knowledge areas to security projects
+4031|MGMT|Projects, design and site planning|Use scheduling software to manage dependencies, Gantt charts and critical path
+4032|MGMT|Projects, design and site planning|Verify project managers hold professional credentials (e.g. PMP)
+4033|MGMT|Projects, design and site planning|Set up a Change Review Board with security, IT, facilities and contractors
+4034|MGMT|Projects, design and site planning|Develop operating procedures for workflows (visitor escort, badge issuance) and maintenance schedules
+4035|MGMT|Projects, design and site planning|Develop contingency operations and pre-arranged backup staffing for electronic failures
+4036|MGMT|Projects, design and site planning|Ensure security measures have documented and tested operational procedures
+4037|MGMT|Projects, design and site planning|Assess retractable bollard maintenance burden, debris exposure and accidental-activation risk
+4038|MGMT|Projects, design and site planning|Maintain property (lighting, paint, signage, fencing, walkways, broken items) to prevent perceived abandonment
+4039|MGMT|Projects, design and site planning|Address crime hotspots through legitimate activity support such as a police substation or staff occupancy
+4040|MGMT|Projects, design and site planning|Confirm parking user profile, turnover, hours and lines of sight before designing controls
+4041|MGMT|Projects, design and site planning|Assess throughput of access points, systems and processes
+4042|MGMT|Projects, design and site planning|Design and monitor custom preventive measures after crime analysis to remove future opportunities
+4043|MGMT|Projects, design and site planning|Engineer an integrated protection mix: CPTED, procedural upgrades, human assets, physical and electronic hardening
+4044|MGMT|Projects, design and site planning|Verify security measures are proportionate and integrated with operational flow
+4045|MGMT|Projects, design and site planning|Verify contract and programme alignment with corporate culture and risk
+4046|MGMT|Risk register, reporting and compliance mapping|Maintain the security risk register and programme status reporting
+4047|MGMT|Risk register, reporting and compliance mapping|Verify the programme communicates progress to leadership and risk owners in real time
+4048|MGMT|Risk register, reporting and compliance mapping|Verify security decisions and resource budgets are directed to risks validated and prioritised by business leaders
+4049|MGMT|Risk register, reporting and compliance mapping|Verify security spend and budget requests are aligned to priority assets, asset-owner goals and identified risks
+4050|MGMT|Risk register, reporting and compliance mapping|Assess whether security is delivered as risk-based guidance in terms managers and executives understand
+4051|MGMT|Risk register, reporting and compliance mapping|Check the programme is not a check-the-box exercise and proactively identifies hazards early
+4052|MGMT|Risk register, reporting and compliance mapping|Verify stakeholders share a clear, common vision of what the security function does
+4053|MGMT|Risk register, reporting and compliance mapping|Assess whether emerging security vectors and a broad range of risks are monitored early and tracked proactively
+4054|MGMT|Risk register, reporting and compliance mapping|Verify security resources are aligned to organisational strategy and prioritised risks
+4055|MGMT|Risk register, reporting and compliance mapping|Verify security programme aligns with legal, regulatory and contractual obligations
+4056|MGMT|Risk register, reporting and compliance mapping|Verify legal, regulatory and compliance requirements affecting security are identified and mapped
+4057|MGMT|Risk register, reporting and compliance mapping|Review legal, regulatory and compliance requirements as drivers of security risk mitigation
+4058|MGMT|Risk register, reporting and compliance mapping|Review annual reports, strategic and operational plans, budgets, board minutes, org charts and press releases for security risk information
+4059|MGMT|Risk register, reporting and compliance mapping|Review policies and procedures for risk identification and culture indicators affecting ESRM
+4060|MGMT|Risk register, reporting and compliance mapping|Verify long-term strategic plans and goals are reviewed for security-relevant risks and reported to leadership
+4061|MGMT|Risk register, reporting and compliance mapping|Monitor external risk sources (trade associations, threat intelligence, open sources, news, competitors) and confirm social-media threat claims with multiple sources
+4062|MGMT|Risk register, reporting and compliance mapping|Verify security is involved in strategic business areas beyond traditional security tasks
+4063|MGMT|Risk register, reporting and compliance mapping|Verify assessors have trained asset-protection knowledge and use a credible, reproducible process, not software alone
+4064|MGMT|Security strategy, structure and programme planning|Verify security strategy and department objectives align with parent-company direction, governance, operating structure and long-range planning
+4065|MGMT|Security strategy, structure and programme planning|Verify the security department has documented vision, mission and values consistent with corporate statements
+4066|MGMT|Security strategy, structure and programme planning|Verify the security plan is a strategy (purpose, measurable goals, named roles, execution methods, business alignment) rather than a list of tactics
+4067|MGMT|Security strategy, structure and programme planning|Verify the security programme is an integrated functional strategy (hardware, visitor SOPs, patrol optimisation) rather than single tactics
+4068|MGMT|Security strategy, structure and programme planning|Verify security strategy is monitored, evaluated and adapted to macro-environment and threat changes
+4069|MGMT|Security strategy, structure and programme planning|Build security SO, ST, WO and WT strategies from strengths, weaknesses, opportunities and threats
+4070|MGMT|Security strategy, structure and programme planning|Compile a prioritised front-burner list of issues, resource gaps and vulnerabilities, with a prioritised action plan and resource justification for executive approval
+4071|MGMT|Security strategy, structure and programme planning|Verify security objectives do not conflict with other functions and that formal working relationships exist with HR, Legal, Finance, Operations and R&D
+4072|MGMT|Security strategy, structure and programme planning|Evaluate enterprise-wide security effort across decentralised business units, including fragmented budgets and reporting lines
+4073|MGMT|Security strategy, structure and programme planning|Assess whether field managers' solid-line versus dotted-line reporting undermines corporate security policy compliance
+4074|MGMT|Security strategy, structure and programme planning|Document security decision-authority levels, specifying which decisions are central and which are delegated, with control systems
+4075|MGMT|Security strategy, structure and programme planning|Verify security management bandwidth is not overstretched by the number of sites, acquisitions or industries covered
+4076|MGMT|Security strategy, structure and programme planning|Verify global security standards are set centrally with documented local adaptations for cultural and regulatory differences
+4077|MGMT|Security strategy, structure and programme planning|Identify security resources and capabilities that can be shared across business units without weakening controls
+4078|MGMT|Security strategy, structure and programme planning|Verify security policies and procedures are clear, consistently applied across sites, easy to execute and not excessively rigid
+4079|MGMT|Security strategy, structure and programme planning|Verify security function is consulted before executive decisions that change the guard-force model (contract versus proprietary)
+4080|MGMT|Security strategy, structure and programme planning|Verify security leadership maintains a strategy-level view of how security supports competitive goals and new client expansion
+4081|MGMT|Security strategy, structure and programme planning|Verify security key success factors are identified and the programme delivers each one
+4082|MGMT|Security strategy, structure and programme planning|Verify security resources and capabilities (threat-reduction protocols, compliance, investigations) support the company strategy
+4083|MGMT|Security strategy, structure and programme planning|Assess whether security weaknesses (outdated expertise, inferior capabilities, physical or financial gaps) make the function vulnerable
+4084|MGMT|Security strategy, structure and programme planning|Assess the security function against the ten execution tasks (staffing, capabilities, structure, resources, policies, best practice, systems, rewards, culture, leadership)
+4085|MGMT|Security strategy, structure and programme planning|Validate corporate-level and business-level strategic choices against the security posture
+4086|MGMT|Security strategy, structure and programme planning|Verify budget requests are screened and funded only where they advance the strategic plan, using objective data
+4087|MGMT|Security strategy, structure and programme planning|Audit operating policies and procedures so they support new work methods and remove bottlenecks
+4088|MGMT|Security strategy, structure and programme planning|Communicate the strategy logic and its effect on daily work to employees to secure commitment
+4089|MGMT|Security strategy, structure and programme planning|Verify the security programme is approved by senior management and the emergency operations plan is formally authorised
+4090|MGMT|Security strategy, structure and programme planning|Apply PDCA to the security-and-resilience programme: plan, implement, check via audits and exercises, act via after-action reviews
+4091|MGMT|Security strategy, structure and programme planning|Verify the CEO-signed security policy is funded, staffed and authorised for audit
+4092|MGMT|Security strategy, structure and programme planning|Balance security with life safety and business operations
+4093|MGMT|Security strategy, structure and programme planning|Balance security with organisational mission, brand and culture, and assess cultural congruence of measures
+4094|MGMT|Security strategy, structure and programme planning|Select mitigation options that protect assets without operational bottlenecks
+4095|MGMT|Security strategy, structure and programme planning|Ensure access controls do not undermine commercial viability and remain brand-congruent
+4096|MGMT|Security strategy, structure and programme planning|Balance electronic, structural, human and procedural measures; avoid over-reliance on technology
+4097|MGMT|Security strategy, structure and programme planning|Balance access points so no entry path is weaker than the rest
+4098|MGMT|Security strategy, structure and programme planning|Integrate physical security with personnel screening, insider threat, cyber, information assets, TSCM, training, executive protection, product security and police liaison
+4099|MGMT|Security strategy, structure and programme planning|Allocate workplace-violence programme resources across four pillars (physical, electronic and design security; policies and procedures; personnel competency; awareness and training), including drills and tabletop exercises
+4100|MGMT|Security strategy, structure and programme planning|Assess whether security support staffing (clerical, communication, training, supply) is appropriate
+4101|MGMT|Security strategy, structure and programme planning|Audit, write and refine security policies, SOPs and post-order manuals
+4102|MGMT|Security strategy, structure and programme planning|Prepare security departments for regulatory audits
+4103|MGMT|Security strategy, structure and programme planning|Set executive-protection manager duties: use-of-force and firearms policy input, training, event and residence security, TSCM sweeps, advance work, vendor management
+4104|MGMT|Security strategy, structure and programme planning|Assess whether security integrates with organisational culture, resilience, response and crisis management
+4105|MGMT|Stakeholders, communication and liaison|Consult internal stakeholders (HR, Legal, Procurement, Facilities, IT, Marketing) and external stakeholders (suppliers, industry groups, clients, community) to understand priorities
+4106|MGMT|Stakeholders, communication and liaison|Identify and map all organisational stakeholders and their priorities (asset owners, staff, contractors, vendors, customers, community, industry bodies)
+4107|MGMT|Stakeholders, communication and liaison|Engage asset owners through initial relationship-building meetings and follow-up risk-focused meetings
+4108|MGMT|Stakeholders, communication and liaison|Assess whether stakeholder priorities are understood and aligned to support ESRM adoption
+4109|MGMT|Stakeholders, communication and liaison|Assess what stakeholders consider critical and whether security communication reflects it
+4110|MGMT|Stakeholders, communication and liaison|Assess how well the culture supports security and identify business units open to working with security
+4111|MGMT|Stakeholders, communication and liaison|Assess cross-functional involvement (investigations, safety, quality, legal, emergency management) in asset protection
+4112|MGMT|Stakeholders, communication and liaison|Promote security value to business units and build stakeholder support as part of business-case preparation
+4113|MGMT|Stakeholders, communication and liaison|Verify all stakeholders, especially asset owners and top management, are engaged in the risk management process
+4114|MGMT|Stakeholders, communication and liaison|Verify security risk management steps are shared transparently with asset owners and stakeholders
+4115|MGMT|Stakeholders, communication and liaison|Verify current and planned security measures, reasons, decision-makers, mitigation options and final decisions are communicated to stakeholders
+4116|MGMT|Stakeholders, communication and liaison|Verify security risk is presented factually and communications are transparent, neither exaggerated nor minimised
+4117|MGMT|Stakeholders, communication and liaison|Verify security guidance is decision-support rather than fear, uncertainty or doubt, using quantitative analysis and metrics
+4118|MGMT|Stakeholders, communication and liaison|Verify media statements are made only by the designated PIO, and route all media inquiries to the External Affairs Director
+4119|MGMT|Stakeholders, communication and liaison|Coordinate security with peripheral functions (landscaping, construction, dock, life safety, building controls, IT, liaison, outsourced services)
+4120|MGMT|Stakeholders, communication and liaison|Integrate physical security with IT, personnel screening, safety, facilities and regulatory compliance
+4121|MGMT|Stakeholders, communication and liaison|Coordinate with community stakeholders on joint environmental and safety risks affecting neighbours
+4122|MGMT|Stakeholders, communication and liaison|Assess whether security is in a position to coordinate across structural and geographic boundaries to protect staff, suppliers and customers
+4123|MGMT|Stakeholders, communication and liaison|Verify ISS coordination with legal, HR, PR, physical security, ISPs and external groups
+4124|MGMT|Stakeholders, communication and liaison|Establish and deliberately employ formal and informal, internal and external liaison relationships
+4125|MGMT|Stakeholders, communication and liaison|Maintain formal liaison with HR, legal, compliance, audit, IT security, facilities, law enforcement and regulators
+4126|MGMT|Stakeholders, communication and liaison|Maintain informal liaison networks with supervisors, peers, neighbouring facilities, merchants and community groups
+4127|MGMT|Stakeholders, communication and liaison|Establish liaison with law enforcement, government, security colleagues and associations, and let investigators develop contacts
+4128|MGMT|Stakeholders, communication and liaison|Coordinate early with general counsel and HR on rare cases (large-scale fraud, cyberattacks, workplace violence, executive misconduct)
+4129|MGMT|Stakeholders, communication and liaison|Use outside functional experts or consultants to keep investigative protocols for rare cases current
+4130|MGMT|Stakeholders, communication and liaison|Join professional, civic and industry associations and emergency exercises to build liaison
+4131|MGMT|Stakeholders, communication and liaison|Participate in multilateral forums (local and industry security associations, InfraGard) and justify participation to senior management
+4132|MGMT|Stakeholders, communication and liaison|Make courtesy visits to senior officials of police, fire, emergency services, utilities, postal inspection and hospital security
+4133|MGMT|Stakeholders, communication and liaison|Build introductory and follow-up relationships with internal contacts (executive office, GC, procurement, HR, facilities, PR, finance, operations, IT, safety, union leaders)
+4134|MGMT|Stakeholders, communication and liaison|Establish formal, communicated channels for information sharing, case briefings, support requests and resource allocation, including crisis situations
+4135|MGMT|Stakeholders, communication and liaison|Establish international liaison with counterpart agencies before a crisis and exchange correspondence periodically; meet counterparts when visiting facilities abroad
+4136|MGMT|Stakeholders, communication and liaison|Set up local liaison for investigations abroad, research local agencies' reputation, and keep investigative teams low-profile
+4137|MGMT|Stakeholders, communication and liaison|Maintain liaison contact periodically even without specific information to exchange
+4138|MGMT|Stakeholders, communication and liaison|Keep liaison relationships mutually beneficial, never violate liaison trust, and follow legal and agency limits on gifts
+4139|MGMT|Stakeholders, communication and liaison|Manage joint task forces: define reporting chains, manage parochialism and conflicting agendas, and apply the same to multidisciplinary teams
+4140|MGMT|Stakeholders, communication and liaison|Plan joint task force information protection and sharing agreements
+4141|MGMT|Stakeholders, communication and liaison|Work with law enforcement, NGOs and community groups on trafficking support, leads and awareness
+4142|MGMT|Stakeholders, communication and liaison|Work with industry and government information-sharing groups (ISACs, InfraGard, OSAC)
+4143|MGMT|Stakeholders, communication and liaison|Assess public-private partnership and information-sharing arrangements with law enforcement and sector bodies
+4144|MGMT|Cross-filed from other categories|Audit reporting protocols, supervisor training and liaison with police and mental-health services as preparedness
+4145|MGMT|Cross-filed from other categories|Audit programme outcomes against the strategic plan in the Check phase
+4146|MGMT|Cross-filed from other categories|Shift physical security from standalone programmes to ESRM risk-owner framing; avoid "quick fix" purchases without asset valuation
+4147|MGMT|Cross-filed from other categories|Vet regional suppliers for raw-material quality and labour-standards compliance, and audit local facilities against corporate operating blueprints
+4148|MGMT|Cross-filed from other categories|Verify security information systems capture real-time incident, access, patrol and guard-performance data for management
+4149|MGMT|Cross-filed from other categories|Verify reports are captured in digital, searchable systems that show measurable value to clients
+4150|MGMT|Cross-filed from other categories|Select EP operating model: proprietary, outsourced or hybrid
+4151|MGMT|Cross-filed from other categories|Verify supervision and operational processes exist for purchasing, payroll and shipping/receiving

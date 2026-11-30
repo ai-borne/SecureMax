@@ -1,0 +1,427 @@
+3028|INV|Reporting, testimony & legal use of findings|Classify physical evidence as corpus delicti, associative, identifying, tracing, trace or impression evidence
+3029|INV|Reporting, testimony & legal use of findings|Prepare for a sworn deposition on how the investigation was conducted
+3030|INV|Reporting, testimony & legal use of findings|Prepare security staff and investigators to testify truthfully and objectively, in coordination with counsel
+3031|INV|Reporting, testimony & legal use of findings|Give testimony truthfully, within court rules and counsel's strategy, limited to what the witness personally perceived as fact witness
+3032|INV|Reporting, testimony & legal use of findings|Examine marked evidence before testifying, since its appearance or order may have changed
+3033|INV|Reporting, testimony & legal use of findings|Visit the incident site before testimony, ideally under similar time, light and weather conditions
+3034|INV|Reporting, testimony & legal use of findings|Identify inconsistencies between pre-trial statements and trial testimony before testifying
+3035|INV|Reporting, testimony & legal use of findings|Examine physical evidence in person at the pre-trial conference and be prepared to testify on its gathering and chain of custody
+3036|INV|Reporting, testimony & legal use of findings|Visit a courtroom before a first or unfamiliar testimony appearance
+3037|INV|Reporting, testimony & legal use of findings|Avoid discussing cases in public places, with persons other than own counsel, or on social media and news sites
+3038|INV|Reporting, testimony & legal use of findings|Dress neatly and appropriately for the jury and jurisdiction
+3039|INV|Reporting, testimony & legal use of findings|Correct attorney summaries that misstate the witness's answer, and answer only the question asked
+3040|INV|Reporting, testimony & legal use of findings|Seek clarification of trick or compound questions and give qualified answers where needed
+3041|INV|Reporting, testimony & legal use of findings|Do not guess or volunteer information; say when the answer is not known or not recalled
+3042|INV|Reporting, testimony & legal use of findings|Wait for the full question before responding, and avoid nodding or shaking the head
+3043|INV|Reporting, testimony & legal use of findings|Restate technical terms in plain language for the jury
+3044|INV|Reporting, testimony & legal use of findings|Monitor juror reactions and adjust delivery, dividing eye contact between jury and counsel
+3045|INV|Reporting, testimony & legal use of findings|Stick to answers under repeated questioning, and admit meeting counsel or discussing the case where true and not privileged
+3046|INV|Reporting, testimony & legal use of findings|Identify and prepare to explain inconsistencies between own statements, others' statements and other evidence
+3047|INV|Reporting, testimony & legal use of findings|Answer testimony questions directly and succinctly without volunteering information
+3048|INV|Reporting, testimony & legal use of findings|Accept expert engagements only on merit within expertise and with no conflict of interest
+3049|INV|Reporting, testimony & legal use of findings|Collect information, inspect the site and conduct crime analysis before forming an expert opinion
+3050|INV|Reporting, testimony & legal use of findings|Answer expert hypothetical questions by noting where the facts of the case differ
+3051|INV|Reporting, testimony & legal use of findings|Write investigative reports that let the reader understand what was done, why, and the result, and that serve as the basis for administrative action
+3052|INV|Reporting, testimony & legal use of findings|Follow report-writing steps: gather facts, record them immediately, organise them, write the report, then evaluate and edit it
+3053|INV|Reporting, testimony & legal use of findings|Submit an initial report a few days after opening a case, listing progress and remaining leads
+3054|INV|Reporting, testimony & legal use of findings|Submit progress reports at fixed intervals, normally every 30 days in the private sector
+3055|INV|Reporting, testimony & legal use of findings|Prepare special reports documenting out-of-routine actions, such as undercover surveillance, that stand on their own
+3056|INV|Reporting, testimony & legal use of findings|Submit a final report when the case is closed, all leads are exhausted, or as directed by the authorising office
+3057|INV|Reporting, testimony & legal use of findings|Include administrative information in each report: subject, case or file number, case type, open or closed status, reporting investigator and report date
+3058|INV|Reporting, testimony & legal use of findings|Write a summary giving at least one sentence to every major point of the report, without supporting facts
+3059|INV|Reporting, testimony & legal use of findings|Write the narrative as a chronological, plain-language account, with each investigative step in a separate paragraph and technical terms defined
+3060|INV|Reporting, testimony & legal use of findings|Write undercover operative narratives in the first person so the activity is understood
+3061|INV|Reporting, testimony & legal use of findings|Provide investigator conclusions and recommendations only where the organisation requests them, leaving judicial or administrative decisions to the authority
+3062|INV|Reporting, testimony & legal use of findings|Enclose the initial complaint, complainant and witness statements, other written statements, evidence and analysis reports, surveillance logs and photographs, audio or video
+3063|INV|Reporting, testimony & legal use of findings|Check that information was shared with the right internal elements at the right times
+3064|INV|Reporting, testimony & legal use of findings|Coordinate release of sensitive investigative information with the investigations unit manager, releasing it only as counsel directs where work product applies
+3065|INV|Reporting, testimony & legal use of findings|Write interim reports that each restate prior content, plus a final report and periodic summaries
+3066|INV|Reporting, testimony & legal use of findings|Protect informant identity in reports using confidential source designations
+3067|INV|Reporting, testimony & legal use of findings|Verify security logs and incident reports meet evidentiary criteria: regular business record, official duty and direct personal knowledge
+3068|INV|Reporting, testimony & legal use of findings|Analyse crime foreseeability and physical-security failures in premises-liability and negligent-security cases
+3069|INV|Reporting, testimony & legal use of findings|Review post-incident data, witness statements and training records to evaluate compliance with industry standards
+3070|INV|Reporting, testimony & legal use of findings|Collect crime data and documentation to mitigate enterprise litigation liability
+3071|INV|Reporting, testimony & legal use of findings|Obtain legal counsel before publishing incident outcomes to avoid defamation and civil exposure
+3072|INV|Reporting, testimony & legal use of findings|Note that principal confidences are not privileged, and plan for possible compelled testimony when handling confidential information
+3073|INV|Reporting, testimony & legal use of findings|Restrict investigative report distribution to documented need-to-know recipients
+3074|INV|Reporting, testimony & legal use of findings|Produce initial, interim/progress, special and final investigation reports on set intervals and triggers
+3075|INV|Scene processing & evidence collection|Determine whether physical evidence is present and warrants scene processing or collection
+3076|INV|Scene processing & evidence collection|Preserve and document the scene, secure it, calm victims and attend to injured persons first
+3077|INV|Scene processing & evidence collection|Identify and detain perpetrators still at the scene and broadcast updated descriptions of persons and vehicles
+3078|INV|Scene processing & evidence collection|Secure a serious-crime or death scene, avoid disturbing bodies, and control access until police and senior management arrive
+3079|INV|Scene processing & evidence collection|Canvass the area for witnesses among employees, contractors, guests and invitees
+3080|INV|Scene processing & evidence collection|Conduct a preliminary scene survey: walkthrough, preliminary photographs, search perimeter, transient evidence and resource needs
+3081|INV|Scene processing & evidence collection|Identify transient evidence, search for it first and protect it, leaving the least transient evidence for last
+3082|INV|Scene processing & evidence collection|Determine the scene's physical evidence possibilities and search for hidden items
+3083|INV|Scene processing & evidence collection|Use the most-likely search pattern (grid, strip or spiral) and search entrances and exits first
+3084|INV|Scene processing & evidence collection|Plan and coordinate a scene search with knowledgeable personnel, making preliminary personnel assignments
+3085|INV|Scene processing & evidence collection|Over-document physical evidence, balancing cautious searches of visible areas against vigorous searches of concealed areas
+3086|INV|Scene processing & evidence collection|Search while evidence still exists, assessing what is within records-retention periods before committing to a search
+3087|INV|Scene processing & evidence collection|Assign scene roles: person in charge, photographer, sketch preparer, evidence recorder and scene supervisor
+3088|INV|Scene processing & evidence collection|Coordinate with executives and legal counsel on issues arising from scene searches
+3089|INV|Scene processing & evidence collection|Consult staff who know the original condition of the scene
+3090|INV|Scene processing & evidence collection|Secure the scene and log everyone who enters and leaves
+3091|INV|Scene processing & evidence collection|Recognise and check for staged, contrived or altered scenes and evidence
+3092|INV|Scene processing & evidence collection|Assess whether evidence has been moved and whether the scene appears contrived
+3093|INV|Scene processing & evidence collection|Produce a running scene narrative with case ID, date, time, location, weather, lighting, personnel and evidence condition
+3094|INV|Scene processing & evidence collection|Photograph the scene as soon as possible, using prior photos, plans and test shots, in overall, medium and close views at eye level
+3095|INV|Scene processing & evidence collection|Photograph fragile areas first and each evidence item before recovery, with a scale for examination photographs
+3096|INV|Scene processing & evidence collection|Photograph key evidence twice (medium and close with scale), recording photographer name and date, with 360-degree coverage
+3097|INV|Scene processing & evidence collection|Photograph entrances and exits from inside and outside, and consider aerial photography
+3098|INV|Scene processing & evidence collection|Photograph the scene after evidence removal and note any equipment not seized
+3099|INV|Scene processing & evidence collection|Maintain a photographic log of every photograph, with description and location of the evidence
+3100|INV|Scene processing & evidence collection|Prepare scene sketches showing item locations, distances, dimensions and orientation, numbered to match evidence logs
+3101|INV|Scene processing & evidence collection|Record room, furniture, door and window dimensions and distances between objects, persons, bodies and exits on the sketch
+3102|INV|Scene processing & evidence collection|Reference the location of each evidence item to two fixed objects on the sketch
+3103|INV|Scene processing & evidence collection|Include key, legend, compass orientation and scale on every scene sketch
+3104|INV|Scene processing & evidence collection|Conduct a final scene survey, brief personnel, verify documentation and photograph the final condition
+3105|INV|Scene processing & evidence collection|Check hiding places and hard-to-access areas before releasing a scene
+3106|INV|Scene processing & evidence collection|Record time, date, recipient and releasing person when a scene is released; only the person in charge releases it
+3107|INV|Scene processing & evidence collection|Decide whether HR, labour relations or safety specialists should observe the scene before release
+3108|INV|Scene processing & evidence collection|Protect scene evidence by sealing packages at the scene and observing evidence in place
+3109|INV|Scene processing & evidence collection|Use engineering controls such as long-handled mirrors and paint stirrers to locate evidence in confined or hidden spaces
+3110|INV|Scene processing & evidence collection|Collect and preserve fingerprints first from any scene, using gloves to avoid new prints and minimise handling
+3111|INV|Scene processing & evidence collection|Obtain known standards for comparison, such as fibre from a known carpet
+3112|INV|Scene processing & evidence collection|Use the investigations unit's evidence collection kit, audio and video recorders and digital camera
+3113|INV|Scene processing & evidence collection|Stock physical investigative aids: latent fingerprint kit, evidence bags, gloves and marking materials
+3114|INV|Scene processing & evidence collection|Establish procedures in advance for marking, logging and storing audio-visual, electronic and removable-media evidence
+3115|INV|Scene processing & evidence collection|Establish evidence storage access controls, individual lockable containers and a separately zoned intrusion detection system
+3116|INV|Scene processing & evidence collection|Plan special evidence storage for oversize, climate-controlled and outdoor items
+3117|INV|Scene processing & evidence collection|Plan secure storage capacity for evidence held for long periods
+3118|INV|Scene processing & evidence collection|Gather, protect, examine, store and present evidence using proper procedures
+3119|INV|Scene processing & evidence collection|Preserve original photographs, statements and evidence items where digitised copies exist
+3120|INV|Scene processing & evidence collection|Preserve CCTV footage, phone metadata, access card logs and the bomb-threat checklist for investigators
+3121|INV|Scene processing & evidence collection|Collect CCTV recordings, access logs and incident reports as evidence to support prosecution
+3122|INV|Scene processing & evidence collection|Preserve digital video surveillance evidence for police forensic investigation
+3123|INV|Scene processing & evidence collection|Verify video and access records are reliable as legal evidence
+3124|INV|Scene processing & evidence collection|Preserve original audio, video and IT evidence without duplication or manipulation
+3125|INV|Scene processing & evidence collection|Ensure evidence is collected, handled and presented to the standard required for criminal and civil cases
+3126|INV|Scene processing & evidence collection|Follow jurisdiction, agency or crime-lab specific evidence-handling rules
+3127|INV|Scene processing & evidence collection|Verify evidence is not destroyed by investigators' own actions or by duplicate-copy handling
+3128|INV|Scene processing & evidence collection|Mark each evidence item with the investigator's initials at collection, and mark evidence containers first and initial each item at seizure and transfer
+3129|INV|Scene processing & evidence collection|Mark each item on itself, then seal, initial and date each package
+3130|INV|Scene processing & evidence collection|Mark evidence with initials, date and tracking number in the same location each time, and be able to explain any deviation
+3131|INV|Scene processing & evidence collection|Limit evidence handlers to the smallest number and document every transfer for chain of custody
+3132|INV|Scene processing & evidence collection|Maintain evidence logs with receipts and chain-of-custody documents
+3133|INV|Scene processing & evidence collection|Document the chain of custody throughout the process to identify everyone who handled evidence
+3134|INV|Scene processing & evidence collection|Verify and document any chain-of-custody gap and explain it
+3135|INV|Scene processing & evidence collection|Package and label evidence in tamper-evident containers, log every transfer and store it in double-locked restricted storage
+3136|INV|Scene processing & evidence collection|File original written statements and documentary evidence
+3137|INV|Surveillance, undercover & covert operations|Maintain surveillance logs, physical and technical, for each case
+3138|INV|Surveillance, undercover & covert operations|Take notes during all surveillance
+3139|INV|Surveillance, undercover & covert operations|Conduct physical, psychological (behavioural) and data surveillance to identify people or activities of interest
+3140|INV|Surveillance, undercover & covert operations|Use overt surveillance where its main goal is crime prevention or deterrence
+3141|INV|Surveillance, undercover & covert operations|Use low-profile unmarked vehicles for investigative surveillance
+3142|INV|Surveillance, undercover & covert operations|Use undercover investigation only as an exception, when no other option is available and the return justifies the cost
+3143|INV|Surveillance, undercover & covert operations|Plan undercover operations as a structured, fully documented plan with time, patience and resources budgeted
+3144|INV|Surveillance, undercover & covert operations|Assess undercover-specific risks to the operative: entrapment, personal safety, immunity and privacy
+3145|INV|Surveillance, undercover & covert operations|Consider undercover where reliable misconduct information exists but details are insufficient to identify those involved
+3146|INV|Surveillance, undercover & covert operations|Consider undercover where losses in a sector cannot be pinpointed to a method, person or conspiracy
+3147|INV|Surveillance, undercover & covert operations|Consider undercover where alcohol, drug use or dealing is strongly suspected
+3148|INV|Surveillance, undercover & covert operations|Consider undercover where actual work practices must be compared with policy and routine auditing is impossible
+3149|INV|Surveillance, undercover & covert operations|Consider undercover only after all other reasonable options have been ruled out
+3150|INV|Surveillance, undercover & covert operations|Decide whether an investigation should be overt or covert before starting
+3151|INV|Surveillance, undercover & covert operations|Define undercover purpose and objectives in advance
+3152|INV|Surveillance, undercover & covert operations|Select a qualified investigator from a reputable, licensed and insured agency
+3153|INV|Surveillance, undercover & covert operations|Obtain written assurance from the agency and investigator that neither has a conflict of interest
+3154|INV|Surveillance, undercover & covert operations|Form a project management team (company, legal counsel, agency) that communicates frequently
+3155|INV|Surveillance, undercover & covert operations|Set contingencies for exposure or compromise of an undercover operation
+3156|INV|Surveillance, undercover & covert operations|Restrict knowledge of an undercover operation to those with an absolute need to know
+3157|INV|Surveillance, undercover & covert operations|Monitor the operation so management and counsel can end it at any time
+3158|INV|Surveillance, undercover & covert operations|Anticipate that the operation may not yield results early, because the operative must gain trust
+3159|INV|Surveillance, undercover & covert operations|Assess whether a covert operation can stay secret, and do not proceed where leaks are likely
+3160|INV|Surveillance, undercover & covert operations|Establish cover stories, hiring procedures and secure communication channels for the operation
+3161|INV|Surveillance, undercover & covert operations|Anticipate external disclosures that could force early termination
+3162|INV|Surveillance, undercover & covert operations|Vet all team members to ensure they are free of implication
+3163|INV|Surveillance, undercover & covert operations|Plan the overt transition to interviews, discipline or law enforcement referral
+3164|INV|Surveillance, undercover & covert operations|Assess the financial and reputational return of the undercover operation before deciding
+3165|INV|Surveillance, undercover & covert operations|Establish a mechanism for dealing with information unrelated to the investigation's purpose
+3166|INV|Surveillance, undercover & covert operations|Define undercover objectives: nature, scope and perpetrators; policy enforcement; least disruptive collection; best return on investment; training tools
+3167|INV|Surveillance, undercover & covert operations|Evaluate agencies on licensing, training curriculum, operative training files, pre-employment screening and drug testing, experience, references, litigation history, sample reports and police references
+3168|INV|Surveillance, undercover & covert operations|Examine sample agency reports closely before selecting an agency
+3169|INV|Surveillance, undercover & covert operations|Verify an agency's claimed investigator skill levels by requesting written qualifications and interviewing investigators
+3170|INV|Surveillance, undercover & covert operations|Conduct due diligence on the agency and operative, using law enforcement contacts to confirm ethics and track record
+3171|INV|Surveillance, undercover & covert operations|Confirm the duration, all costs and the communication method for an undercover job with the agency
+3172|INV|Surveillance, undercover & covert operations|Budget undercover operations by weekly rate including cover pay and supervision, with transparent billing
+3173|INV|Surveillance, undercover & covert operations|Have the corporate attorney meet potential vendors and participate actively in the investigation
+3174|INV|Surveillance, undercover & covert operations|Randomly drug-test undercover operatives and require no illegal drug use
+3175|INV|Surveillance, undercover & covert operations|Treat an internal undercover operative as any other employee, without special treatment
+3176|INV|Surveillance, undercover & covert operations|Place the operative in a job with maximum access to the suspected loss point, such as the shipping dock
+3177|INV|Surveillance, undercover & covert operations|Require the operative to learn the job and its surroundings as the first priority
+3178|INV|Surveillance, undercover & covert operations|Consider internal positions such as material handling, shipping and receiving, mailroom, customer service or uniformed security
+3179|INV|Surveillance, undercover & covert operations|Confirm the operative has the skills required for the cover job before placement
+3180|INV|Surveillance, undercover & covert operations|Use a vehicle that cannot be traced to the investigator
+3181|INV|Surveillance, undercover & covert operations|Devise a plausible cover story with a back story and personal details known to the target
+3182|INV|Surveillance, undercover & covert operations|Back up the cover story with real connections, vehicles and documents that support planned actions
+3183|INV|Surveillance, undercover & covert operations|Carry no documentation revealing the operative's true identity
+3184|INV|Surveillance, undercover & covert operations|Screen social media and internet sources to confirm the operative's cover identity will not be compromised
+3185|INV|Surveillance, undercover & covert operations|Have the operative build relationships first and avoid pressing for information
+3186|INV|Surveillance, undercover & covert operations|Supervise and coach the operative to keep the case focused and prevent fabrication or entrapment accusations
+3187|INV|Surveillance, undercover & covert operations|Require operative daily written reports as soon as possible after every shift
+3188|INV|Surveillance, undercover & covert operations|Write operative reports in plain, specific language, assuming the reader knows nothing of the case
+3189|INV|Surveillance, undercover & covert operations|Write operative reports as a chronological, third-person structured narrative so they can be edited and verified
+3190|INV|Surveillance, undercover & covert operations|Assign alphanumeric codes to report paragraphs for sorting by topic or date
+3191|INV|Surveillance, undercover & covert operations|Prepare investigative summary reports after each block of consecutive work days
+3192|INV|Surveillance, undercover & covert operations|Prepare special reports on significant events, and have the operative review and sign any report usable as evidence
+3193|INV|Surveillance, undercover & covert operations|Have the operative speak with the project manager every day
+3194|INV|Surveillance, undercover & covert operations|Transmit operative reports and video through secured electronic channels
+3195|INV|Surveillance, undercover & covert operations|Coordinate drug purchases with law enforcement, buying the smallest quantity the dealer will sell and making larger buys near the end
+3196|INV|Surveillance, undercover & covert operations|Qualify each dealer before purchase by confirming pre-existing activity and a clear motive, and never invite another employee to commit crime
+3197|INV|Surveillance, undercover & covert operations|Make purchases on company time to keep the focus on workplace misconduct
+3198|INV|Surveillance, undercover & covert operations|Avoid operative drug use and test the operative periodically by hair and urine
+3199|INV|Surveillance, undercover & covert operations|Use multiple investigative techniques, including chemical testing and drug dogs, alongside the operative
+3200|INV|Surveillance, undercover & covert operations|Calculate the return on investment of pursuing employee prosecution before deciding on it
+3201|INV|Surveillance, undercover & covert operations|Plan theft investigation strategy and make the operative visible and accessible to likely thieves
+3202|INV|Surveillance, undercover & covert operations|Look for substance abuse as an indicator when investigating theft
+3203|INV|Surveillance, undercover & covert operations|Pre-approve and document any theft activity an operative participates in, with an explicit purpose
+3204|INV|Surveillance, undercover & covert operations|Use a third-party associate with criminal credentials to support the operative's cover
+3205|INV|Surveillance, undercover & covert operations|Use low-price or giveaway ruses to build the operative's criminal credibility
+3206|INV|Surveillance, undercover & covert operations|Prohibit weapons in investigations and keep operatives out of unlawful or unsafe acts
+3207|INV|Surveillance, undercover & covert operations|Consider visible loss-prevention agents as an alternative to undercover for reducing shrink
+3208|INV|Surveillance, undercover & covert operations|Plan buy-bust arrests at the point of transaction near the end of an investigation to preserve evidence
+3209|INV|Surveillance, undercover & covert operations|Plan sting operations with front businesses and budget for their cost and duration
+3210|INV|Surveillance, undercover & covert operations|Obtain video corroboration of theft transactions by choreographing positions
+3211|INV|Surveillance, undercover & covert operations|Make multiple purchases from each suspect, starting with a minimal purchase
+3212|INV|Surveillance, undercover & covert operations|Determine why stolen property is taken and how it is disposed of, to identify receivers
+3213|INV|Surveillance, undercover & covert operations|Investigate abuse and mistreatment of the elderly, childcare abuse and negligence, and hospital theft, diversion and sabotage using undercover where appropriate
+3214|INV|Surveillance, undercover & covert operations|Use undercover operatives to monitor and protect trade secrets and people in technology companies
+3215|INV|Surveillance, undercover & covert operations|Conduct covert monitoring of food processing facilities and waste disposal sites for government clients
+3216|INV|Surveillance, undercover & covert operations|Investigate discrimination complaints and supply-chain waste and fraud in the transport, food and drug sectors
+3217|INV|Surveillance, undercover & covert operations|Investigate cybercrime, social media abuse, bullying, child predation and workplace harassment with undercover methods where justified
+3218|INV|Surveillance, undercover & covert operations|Do not use undercover to collect personal or confidential information or intrude on reasonable privacy expectations
+3219|INV|Surveillance, undercover & covert operations|Gather information so management can enforce policy and take corrective action
+3220|INV|Surveillance, undercover & covert operations|Conduct undercover collection in the least disruptive way to operations
+3221|INV|Surveillance, undercover & covert operations|Remove the operative when named as an offender or when others are terminated, keeping them in place as long as useful
+3222|INV|Surveillance, undercover & covert operations|Plan the removal of the operative with a plausible explanation
+3223|INV|Surveillance, undercover & covert operations|Target offenders who boast of escaping detection for follow-on investigation
+3224|INV|Surveillance, undercover & covert operations|Review evidence, video and findings after the operative is removed
+3225|INV|Surveillance, undercover & covert operations|Move from covert to overt through employee interviews after the operation
+3226|INV|Surveillance, undercover & covert operations|Compile information by individual from operative reports, interviews, third-party accounts and physical evidence
+3227|INV|Surveillance, undercover & covert operations|Interview the most involved persons first, then less-involved persons, using their statements to corroborate
+3228|INV|Surveillance, undercover & covert operations|Keep a time-stamped chronological daily log of operative actions, breaks, observations and expenses
+3229|INV|Surveillance, undercover & covert operations|Write third-person narrative operative reports by topic, with time, location, participants, actions and descriptions
+3230|INV|Surveillance, undercover & covert operations|Summarise investigative results by incident with quantified findings such as purchases, employees identified and dates
+3231|INV|Surveillance, undercover & covert operations|Record chain of custody for controlled purchases: sealed evidence bag, locked box, receipts, photographs and custody key
+3232|INV|Surveillance, undercover & covert operations|Use marked, serial-numbered buy money in controlled purchases and record the serial numbers
+3233|INV|Surveillance, undercover & covert operations|Plan operation so the record stands on its own merits
+3234|INV|Surveillance, undercover & covert operations|Consider a post-show debriefing of attendees to capture suspicious contacts or anomalies
+3235|INV|Surveillance, undercover & covert operations|Use covert operations only as a last resort, with documented triggers and no intrusion into privacy or protected activity
+3236|INV|Suspect interviews, behaviour analysis & confessions|Classify each interview as general (non-accusatory) or confrontational before planning it
+3237|INV|Suspect interviews, behaviour analysis & confessions|Reserve confrontational interviews for persons whose involvement is reasonably certain
+3238|INV|Suspect interviews, behaviour analysis & confessions|Confront the suspect with the accusation of guilt only when guilt appears clear, otherwise use less direct wording
+3239|INV|Suspect interviews, behaviour analysis & confessions|Set interview objectives: obtain facts, eliminate the innocent, identify the guilty, and obtain admissions where appropriate
+3240|INV|Suspect interviews, behaviour analysis & confessions|Evaluate the veracity of information obtained in each interview
+3241|INV|Suspect interviews, behaviour analysis & confessions|Use information from non-suspects to confirm or refute a subject's involvement before questioning the subject
+3242|INV|Suspect interviews, behaviour analysis & confessions|Use a security office or interview room for subjects expected to be uncooperative
+3243|INV|Suspect interviews, behaviour analysis & confessions|Use an interview room free of distractions, with a padded non-rolling chair for the interviewee and no reclining chairs
+3244|INV|Suspect interviews, behaviour analysis & confessions|Seat the subject facing the interviewer, witnesses to the side, and no window in the subject's forward view
+3245|INV|Suspect interviews, behaviour analysis & confessions|Avoid interviewing across a desk; keep about five feet between subject and interviewer
+3246|INV|Suspect interviews, behaviour analysis & confessions|Avoid continuous eye contact that could be perceived as domination
+3247|INV|Suspect interviews, behaviour analysis & confessions|Ensure the interviewee has a clear path to the exit
+3248|INV|Suspect interviews, behaviour analysis & confessions|Observe verbal and non-verbal responses on the details, any alibi and the relationship to the victim
+3249|INV|Suspect interviews, behaviour analysis & confessions|Compare factual evidence with the behaviour of the information source when assessing truthfulness
+3250|INV|Suspect interviews, behaviour analysis & confessions|Judge verbal responses (delay, repetition, specific denials, qualifiers, oaths, fragmented speech) against behavioural indicators
+3251|INV|Suspect interviews, behaviour analysis & confessions|Judge non-verbal responses (posture, grooming, supportive gestures, eye contact) against the subject's normal baseline
+3252|INV|Suspect interviews, behaviour analysis & confessions|Do not conclude deception from a single word or gesture; assess overall pattern, timing and consistency
+3253|INV|Suspect interviews, behaviour analysis & confessions|Account for intelligence, maturity, social responsibility, fear, anger and mistrust before reading behaviour as deception
+3254|INV|Suspect interviews, behaviour analysis & confessions|Account for cultural differences in eye contact and gestures before reading them as evasiveness
+3255|INV|Suspect interviews, behaviour analysis & confessions|Conduct a structured Behaviour Analysis Interview with investigative and behaviour-provoking questions on purpose, self, knowledge, suspicion and vouching
+3256|INV|Suspect interviews, behaviour analysis & confessions|Use a moral-justification theme delivered sympathetically as a monologue in confrontational interviews
+3257|INV|Suspect interviews, behaviour analysis & confessions|Interject blocking statements to handle denials
+3258|INV|Suspect interviews, behaviour analysis & confessions|Overcome trait and factual objections without arguing or showing irritation
+3259|INV|Suspect interviews, behaviour analysis & confessions|Keep the subject's attention on the theme, moving closer and channelling it to alternatives
+3260|INV|Suspect interviews, behaviour analysis & confessions|Handle a passive or remorseful subject sympathetically and intensify the theme
+3261|INV|Suspect interviews, behaviour analysis & confessions|Present an alternative question built on an assumption of guilt, not yes-or-no phrasing
+3262|INV|Suspect interviews, behaviour analysis & confessions|Obtain a brief oral sequence of events, then detailed corroboratable facts through brief non-ambiguous questions
+3263|INV|Suspect interviews, behaviour analysis & confessions|Reinforce each admission and return to the subject's choices to establish purpose and intent
+3264|INV|Suspect interviews, behaviour analysis & confessions|Convert an oral confession into a written statement in one of the four approved formats
+3265|INV|Suspect interviews, behaviour analysis & confessions|Write the statement in the subject's own vocabulary, with facts understandable to an unfamiliar reader
+3266|INV|Suspect interviews, behaviour analysis & confessions|Have the subject initial every correction and sign each page in front of the interviewer and witness
+3267|INV|Suspect interviews, behaviour analysis & confessions|Record in the statement the date, time, place, full identity, all pertinent points and elements of proof
+3268|INV|Suspect interviews, behaviour analysis & confessions|Record in the statement that it was freely given without remuneration, threat, coercion or promise
+3269|INV|Suspect interviews, behaviour analysis & confessions|Number every page of the statement and have the maker, interviewer and witness sign the final page
+3270|INV|Suspect interviews, behaviour analysis & confessions|Verify the confession and gather the supporting evidence needed for trial
+3271|INV|Suspect interviews, behaviour analysis & confessions|Apply the PEACE model (preparation, engage, account, closure, evaluate) for fairness-based interviewing
+3272|INV|Suspect interviews, behaviour analysis & confessions|Consider a structured non-confrontational interview method where it reduces denials and conflict
+3273|INV|Suspect interviews, behaviour analysis & confessions|Use hypothetical and stress-based questions in a kinesic interview as a supplementary check
+3274|INV|Suspect interviews, behaviour analysis & confessions|Test suspected false confessors with fabricated details, and avoid suggesting details to the suspect early
+3275|INV|Suspect interviews, behaviour analysis & confessions|Obtain uncued narrative and offender-only details to corroborate a confession
+3276|INV|Suspect interviews, behaviour analysis & confessions|Conduct suspect interrogation only where lawful and within law-enforcement remit
+3277|INV|Suspect interviews, behaviour analysis & confessions|Decide the proposed disciplinary outcome at the outset of a misconduct investigation
+3278|INV|Witness & victim interviews|Conduct initial witness interviews, prioritising directly involved and perishable information
+3279|INV|Witness & victim interviews|Prioritise interviews of persons likely to become unavailable, such as visitors, transferees and temporary informants
+3280|INV|Witness & victim interviews|Obtain follow-on interviewee recommendations and contact details
+3281|INV|Witness & victim interviews|Document witnesses who declined or were unavailable for interview
+3282|INV|Witness & victim interviews|Conduct third-party interviews of persons or agencies with relevant information who did not witness the incident
+3283|INV|Witness & victim interviews|Record names, contact details and initial statements of all witnesses
+3284|INV|Witness & victim interviews|Interview all persons involved: victims, witnesses and subjects
+3285|INV|Witness & victim interviews|Interview victims, witnesses, informants and confidential informants as the primary information source
+3286|INV|Witness & victim interviews|Classify interviewees as subject or witness on accumulated evidence, proximity, motive, access and statements
+3287|INV|Witness & victim interviews|Treat anonymous informants with caution, as they are most likely to give false or biased information
+3288|INV|Witness & victim interviews|Protect the safety and security of informants
+3289|INV|Witness & victim interviews|Use objective, factual questions focused on evidence
+3290|INV|Witness & victim interviews|Check whether an interviewee's account appears scripted or pre-prepared
+3291|INV|Witness & victim interviews|Corroborate statements of witnesses and subjects against independent evidence
+3292|INV|Witness & victim interviews|Conduct interviews within statutes and standards of fairness
+3293|INV|Witness & victim interviews|Plan interview location to be fair to an objective outsider and to protect privacy
+3294|INV|Witness & victim interviews|Select interview location by investigation phase, interviewee involvement, confidentiality and formality
+3295|INV|Witness & victim interviews|Arrange hospital or nursing-home interviews with privacy and confidentiality maintained
+3296|INV|Witness & victim interviews|Schedule interviews as soon as possible after the event while recollections are fresh
+3297|INV|Witness & victim interviews|Schedule interviews at normal business hours and at a time convenient for the interviewee
+3298|INV|Witness & victim interviews|Limit interview length to avoid duress allegations
+3299|INV|Witness & victim interviews|Sequence interviews: unavailable persons first, then most pertinent, then hostile witnesses, offender last
+3300|INV|Witness & victim interviews|Prepare questions from key facts and the elements of proof of the offence
+3301|INV|Witness & victim interviews|Prepare notes without over-reliance on them, recording only pertinent facts
+3302|INV|Witness & victim interviews|Limit persons in the interview room to one or two interviewers and the interviewee
+3303|INV|Witness & victim interviews|Use a second investigator in the room to corroborate statements and protect the interviewer
+3304|INV|Witness & victim interviews|Provide a qualified interpreter where the interviewer and interviewee do not share a language
+3305|INV|Witness & victim interviews|Include a same-gender witness where interviewer and interviewee are of different sexes, or keep the door open
+3306|INV|Witness & victim interviews|Interview one person at a time and ensure conversations cannot be overheard
+3307|INV|Witness & victim interviews|Learn current colloquial terms used by interviewees and avoid expletives
+3308|INV|Witness & victim interviews|Audio or video record interviews with consent, announced openly, after testing the equipment
+3309|INV|Witness & victim interviews|Capture in each recording: consent, date, time, place, identities, persons present, purpose of use, entries and exits with times, start and stop of breaks, and reaffirmed consent before closing
+3310|INV|Witness & victim interviews|Take brief shorthand notes of all responses without opinions and without letting the subject see them
+3311|INV|Witness & victim interviews|Keep a written interview log with the same details as the recording
+3312|INV|Witness & victim interviews|Assess the interviewee's physical and psychological condition and consider reliability and admissibility
+3313|INV|Witness & victim interviews|Interview a physically debilitated person briefly on crucial aspects, and do not subject stressed persons to lengthy interviews
+3314|INV|Witness & victim interviews|Ask the interviewee to confirm no physical or mental condition contraindicates the interview
+3315|INV|Witness & victim interviews|Assess interviewee and interviewer prejudice that may contaminate answers
+3316|INV|Witness & victim interviews|Reassign the interview if the interviewer has a strong personal dislike of the interviewee
+3317|INV|Witness & victim interviews|Establish the interviewee's ability to perceive events or documents: visual acuity, light, distance and mental perception
+3318|INV|Witness & victim interviews|Apply age-appropriate methods: a parent present for child witnesses and extra time for elderly witnesses
+3319|INV|Witness & victim interviews|Identify the interviewee and interviewer at the opening, state other persons present, and identify the interviewer's job, employer and the function of others present
+3320|INV|Witness & victim interviews|Clarify the interview topic and correct any misconception about its purpose
+3321|INV|Witness & victim interviews|Establish rapport and respond to hostility with control and without judgement
+3322|INV|Witness & victim interviews|Use casual conversation to build rapport before direct questioning
+3323|INV|Witness & victim interviews|Begin with broad questions, let the interviewee narrate, and redirect only if they stray
+3324|INV|Witness & victim interviews|Start with closed questions to put the interviewee at ease, then move to open narrative questions
+3325|INV|Witness & victim interviews|Use open-ended questions and avoid leading questions that suggest the answer
+3326|INV|Witness & victim interviews|Keep questions simple, confirm understanding, rephrase if doubtful, and obtain each complete response before the next question
+3327|INV|Witness & victim interviews|Revise the case theory or questioning format as responses arrive
+3328|INV|Witness & victim interviews|Recognise and respond to interviewee emotions with dignity and sensitivity
+3329|INV|Witness & victim interviews|Identify the interviewee's needs and satisfy as many as possible to secure cooperation
+3330|INV|Witness & victim interviews|Use an objective, neutral fact-finding tone and avoid an adversarial role in interviews
+3331|INV|Witness & victim interviews|Learn all available case information thoroughly before any interview
+3332|INV|Witness & victim interviews|Determine who will be interviewed, what the interview is about, and the conditions under which it will be conducted
+3333|INV|Witness & victim interviews|Review the current case theory and the facts not yet revealed to staff before interviewing
+3334|INV|Witness & victim interviews|Review the interviewee's background: age, residence, criminal, work and education history, and motive, ability and opportunity
+3335|INV|Witness & victim interviews|Review organisation personnel, performance, payroll, garnishment and related investigation files before interviews
+3336|INV|Witness & victim interviews|Check criminal justice records only where lawfully and ethically accessible
+3337|INV|Witness & victim interviews|Verify witness identities and separate witnesses so they do not hear each other's accounts
+3338|INV|Witness & victim interviews|Ascertain whether witnesses discussed the incident with each other before separation
+3339|INV|Witness & victim interviews|Learn the witness's communication style and establish rapport
+3340|INV|Witness & victim interviews|Ask about the witness's condition (intoxication, medication, shock) that could affect recall
+3341|INV|Witness & victim interviews|Clarify and document the witness's information and identity for follow-up
+3342|INV|Witness & victim interviews|Remind witnesses that any recalled detail may matter and encourage them to come forward
+3343|INV|Witness & victim interviews|Advise witnesses to avoid media coverage and media offers that could contaminate memory
+3344|INV|Witness & victim interviews|Instruct witnesses not to discuss the incident with other witnesses
+3345|INV|Witness & victim interviews|Corroborate witness information against other evidence and record it accurately
+3346|INV|Witness & victim interviews|Ensure witness statements are independent so they can be compared for consistency
+3347|INV|Witness & victim interviews|Review police reports and scene information before the follow-up witness interview
+3348|INV|Witness & victim interviews|Interview the witness as soon as they are physically and emotionally able
+3349|INV|Witness & victim interviews|Choose a low-distraction, comfortable environment and have recording and note materials ready
+3350|INV|Witness & victim interviews|Determine the witness's prior law enforcement, security or corporate contacts to assess credibility
+3351|INV|Witness & victim interviews|Show concern for the witness, personalise the interview and avoid scripted questions
+3352|INV|Witness & victim interviews|State explicitly that the witness is expected to volunteer information
+3353|INV|Witness & victim interviews|Avoid interrupting a witness's narrative, note questions to follow up afterwards, and allow pauses
+3354|INV|Witness & victim interviews|Conduct witness interviews in person where feasible; otherwise by video rather than audio only
+3355|INV|Witness & victim interviews|Minimise distractions and let the witness mentally recreate the circumstances
+3356|INV|Witness & victim interviews|Tailor follow-up questions to the aspect of the incident the witness is describing
+3357|INV|Witness & victim interviews|Make no promise or reward to a witness to obtain a statement
+3358|INV|Witness & victim interviews|Use professional skills to obtain oral evidence usable in later proceedings
+3359|INV|Witness & victim interviews|Show appreciation at the close, ask whether the interviewee has anything to add, and confirm they may be recalled
+3360|INV|Witness & victim interviews|Provide restroom access and breaks in lengthy interviews, and ask about sickness, thirst and restroom needs before starting
+3361|INV|Witness & victim interviews|Conduct every interview so it can withstand judicial scrutiny
+3362|INV|Cross-filed from other categories|Vet crime laboratories and forensic vendors for credibility, reputation and specialty well before any incident, using accrediting professional bodies
+3363|INV|Cross-filed from other categories|Transition theft/fraud prevention from reactive to proactive, formalised, continuous programme
+3364|INV|Cross-filed from other categories|Use undercover operations where necessary to test compliance
+3365|INV|Cross-filed from other categories|Locate external-visitor interview rooms outside the controlled area so visitors need no visitor sign-in
+3366|INV|Cross-filed from other categories|Choose between a cold hire and a controlled hire for placing an undercover operative
+3367|INV|Cross-filed from other categories|Hand over information to the client representative only, so that confidentiality is protected
+3368|INV|Cross-filed from other categories|Assess whether a covert placement is feasible against the access controls of the target workplace
+3369|INV|Cross-filed from other categories|Ship and receive evidence and high-value material under documented custody controls
+3370|INV|Cross-filed from other categories|Verify multiple reporting channels (management, security, anonymous hotline) are available and functioning (unsure)
+3371|INV|Cross-filed from other categories|Verify whether access-control records can be spoofed or used by another card holder, and verify them against card-sharing before relying on them as evidence
+3372|INV|Cross-filed from other categories|Procure or maintain covert surveillance and recording equipment, with comprehensive training and practice
+3373|INV|Cross-filed from other categories|Procure turnkey digital interview recording systems where justified
+3374|INV|Cross-filed from other categories|Establish procedures for secure communications devices and communications security
+3375|INV|Cross-filed from other categories|Use off-the-shelf customisable case tools rather than bespoke programmes
+3376|INV|Cross-filed from other categories|Use data-mining and analytics tools, built-in, purchased or outsourced, to locate and analyse investigative information
+3377|INV|Cross-filed from other categories|Use data-mining and OSINT projects for brand, reputation and competitive intelligence
+3378|INV|Cross-filed from other categories|Collect and compare images of anonymous or threatening letters in a searchable collection; maintain a documented collection of threatening documents to link cases
+3379|INV|Cross-filed from other categories|Protect the vulnerabilities of an investigation from technical monitoring by adversaries
+3380|INV|Cross-filed from other categories|Identify and assess fraud-prone telecom, insurance, utility and internet-service company activity
+3381|INV|Cross-filed from other categories|Use social media monitoring to identify threats, suspects, connections and corroborating context
+3382|INV|Cross-filed from other categories|Use online databases and records search tools for investigations, verifying results independently
+3383|INV|Cross-filed from other categories|Review the vendor's quality-control procedures for accuracy
+3384|INV|Cross-filed from other categories|Keep current with social media platform features, privacy settings and collection techniques
+3385|INV|Cross-filed from other categories|Assess investigator candidates' education, current training and certifications (CFE, CFI)
+3386|INV|Cross-filed from other categories|Verify at least two years of varied investigative experience for investigator candidates
+3387|INV|Cross-filed from other categories|Verify specialised experience matches the unit's investigation specialties
+3388|INV|Cross-filed from other categories|Assess candidates' communication skills and personal traits (ethics, persistence, balance, maturity, self-motivation, flexibility)
+3389|INV|Cross-filed from other categories|Test candidate observation, interpretation and correlation skills
+3390|INV|Cross-filed from other categories|Investigate employee misconduct in line with policy and legal limits
+3391|INV|Cross-filed from other categories|Use internal and external information sources to prove or disprove misconduct allegations
+3392|INV|Cross-filed from other categories|Avoid coercive interview techniques and unfounded promises of leniency that can produce false confessions
+3393|INV|Cross-filed from other categories|Protect personal and confidential information during misconduct investigations
+3394|INV|Cross-filed from other categories|Assess side effects of covert versus overt surveillance on workforce productivity and relations
+3395|INV|Cross-filed from other categories|Consider workplace side effects of internal investigations in choosing strategy, information dissemination and demeanour
+3396|INV|Cross-filed from other categories|Investigate conflict-of-interest allegations, using independent resources where an investigator's conflict is perceived
+3397|INV|Cross-filed from other categories|Investigate misuse of corporate resources: personal IT use, company vehicles, company information and aircraft
+3398|INV|Cross-filed from other categories|Investigate internal theft by diversion, conversion, disguise and divergence
+3399|INV|Cross-filed from other categories|Investigate lapping of accounts
+3400|INV|Cross-filed from other categories|Investigate embezzlement and defalcation, including review of accounts payable and vendor master file access
+3401|INV|Cross-filed from other categories|Investigate theft, pilferage and misappropriation
+3402|INV|Cross-filed from other categories|Investigate skimming of cash
+3403|INV|Cross-filed from other categories|Investigate fraud across general, procurement, insurance, travel and accounting categories
+3404|INV|Cross-filed from other categories|Investigate diverted and counterfeit product
+3405|INV|Cross-filed from other categories|Investigate product tampering, including hoax tampering claims
+3406|INV|Cross-filed from other categories|Investigate industrial espionage and sabotage
+3407|INV|Cross-filed from other categories|Investigate communicated threats
+3408|INV|Cross-filed from other categories|Investigate harassment and sexual harassment allegations
+3409|INV|Cross-filed from other categories|Investigate assaults and crimes against persons
+3410|INV|Cross-filed from other categories|Investigate property damage and vandalism
+3411|INV|Cross-filed from other categories|Investigate inventory discrepancies and unexplained shrinkage
+3412|INV|Cross-filed from other categories|Investigate lifestyle and financial inquiries into corporate executives and personnel
+3413|INV|Cross-filed from other categories|Investigate regulatory compliance violations
+3414|INV|Cross-filed from other categories|Investigate incidents and accidents, including facts around security response to workplace incidents
+3415|INV|Cross-filed from other categories|Investigate substance-abuse incidents without postponing discipline for EAP participation
+3416|INV|Cross-filed from other categories|Investigate reported deliberate sabotage such as repeated puncturing of company vehicle tyres
+3417|INV|Cross-filed from other categories|Investigate reported drug-testing exemptions for injured staff as potential leads
+3418|INV|Cross-filed from other categories|Assess whether managers ignored earlier warnings or failed to take corrective action
+3419|INV|Cross-filed from other categories|Assess supervisory quality and work environment as potential motives for misconduct
+3420|INV|Cross-filed from other categories|Remain alert to false allegations, intentional or unintentional, and follow all reasonable leads
+3421|INV|Cross-filed from other categories|Investigate reports of false or misleading claims without assuming they are false
+3422|INV|Cross-filed from other categories|Initiate workplace violence investigations as soon as warning signs are reported
+3423|INV|Cross-filed from other categories|Investigate actual or potential workplace violence
+3424|INV|Cross-filed from other categories|Investigate workplace violence peripheral issues such as property damage, computer abuse and harassment
+3425|INV|Cross-filed from other categories|Investigate substance abuse in the workplace and drug dealing by employees
+3426|INV|Cross-filed from other categories|Investigate alcohol or drug impairment of employee performance where supervisors cannot intervene
+3427|INV|Cross-filed from other categories|Ask interviewees about alcohol and medication consumed in the last 24 hours and record quantity and dose
+3428|INV|Cross-filed from other categories|Weigh the reliability of information from an impaired interviewee
+3429|INV|Cross-filed from other categories|Verify investigator candidates have appropriate education, training and certification for the unit's investigation types
+3430|INV|Cross-filed from other categories|Set caseload expectations per investigator according to case type
+3431|INV|Cross-filed from other categories|Train investigators to use scatter graphs to identify control weaknesses
+3432|INV|Cross-filed from other categories|Assess candidate operatives' suitability to blend into the target workforce by sex, age, experience, education, ethnicity and socioeconomic background
+3433|INV|Cross-filed from other categories|Investigate workplace theft, credit buying, kickbacks, fronting and feigned on-the-job injury linked to substance abuse
+3434|INV|Cross-filed from other categories|Give investigators opportunities to attend outside training on specialty topics and advanced investigative techniques
+3435|INV|Cross-filed from other categories|Train investigators in computer investigations and forensics, surveillance technology and evidence handling
+3436|INV|Cross-filed from other categories|Train investigators in white-collar crime, forensic auditing and criminal intelligence analysis
+3437|INV|Cross-filed from other categories|Train investigators in safety investigations, sexual harassment, workplace violence and insurance fraud
+3438|INV|Cross-filed from other categories|Train investigators in interviewing and interrogation, general management and communications
+3439|INV|Cross-filed from other categories|Train investigators in basic investigations, their specialty areas and the legal constraints of their work
+3440|INV|Cross-filed from other categories|Train investigators in online and social media investigation techniques
+3441|INV|Cross-filed from other categories|Train staff on investigative protocols and on protecting investigative information
+3442|INV|Cross-filed from other categories|Train security officers on investigation protocols and sensitive-information handling
+3443|INV|Cross-filed from other categories|Train compliance investigators on regulatory issues, investigative methods and industry business practices
+3444|INV|Cross-filed from other categories|Develop better employee training tools from undercover findings
+3445|INV|Cross-filed from other categories|Train investigators in using equipment before deployment and practise its use under varied conditions
+3446|INV|Cross-filed from other categories|Allocate training time and budget for investigators, including recurring upgrade training on techniques, law and technology
+3447|INV|Cross-filed from other categories|Train investigators on covert surveillance and recording equipment use within legal limits
+3448|INV|Cross-filed from other categories|Train investigators on current evidence-handling, testimony and report-writing practice
+3449|INV|Cross-filed from other categories|Brief witnesses (testimony training): notes handling, answering only the question asked, not guessing, clear plain-language explanations, body language and eye contact
+3450|INV|Cross-filed from other categories|Train expert witnesses to document qualifications and answer hypotheticals
+3451|INV|Cross-filed from other categories|Provide training in virtual reality and interactive case scenarios across locations
+3452|INV|Cross-filed from other categories|Train operatives on communications and reporting formats
+3453|INV|Cross-filed from other categories|Keep informed of current security practice so as not to be surprised by opposing counsel
+3454|INV|Cross-filed from other categories|Coordinate investigation responses to incidents with the crisis or emergency plan and external emergency agencies

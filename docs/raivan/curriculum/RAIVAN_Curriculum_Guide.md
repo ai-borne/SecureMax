@@ -1,0 +1,199 @@
+# RAIVAN Training Curriculum: Guidance Document
+
+**Read this before any curriculum work.** It records what has been decided, so work in a new chat does not drift. Change a locked decision only when Sunil asks, and log the change at the bottom.
+
+Last updated: 30 Nov 2026
+
+---
+
+## 1. Goal
+
+Build an online training curriculum for RAIVAN Global trainees. It is generated from the RAIVAN Audit Task Catalogue and serves three purposes:
+
+1. A training course for RAIVAN's own staff.
+2. A field audit manual. Every lesson ends with the checklist an auditor uses on site.
+3. A product RAIVAN can sell to clients.
+
+**Delivery.** Courses run on Google Classroom and are reached from RAIVAN's web app at raivanglobal.com.
+
+---
+
+## 2. Sources of authority
+
+| Source | Role | Location |
+|---|---|---|
+| **RAIVAN_Audit_Task_Catalogue.xlsx** | **The single authority.** All curriculum data lives here as added columns and sheets, never in a separate document. | `docs/raivan/catalogue/` |
+| RAIVAN_Assurance_Framework.html / artifact | A view of the same catalogue (short labels only) | `docs/raivan/catalogue/`, claude.ai artifact |
+| The 7 source manuals (.md / .pdf) | **Background only.** Used to understand a topic, never copied. | `cpp-pdfs/` |
+| Build scripts and working files | Rebuild the xlsx, JSON and artifact | `docs/raivan/source/` |
+| Lessons | One .md file per lesson | `docs/raivan/curriculum/core/`, then `stage-1/` … `stage-6/` |
+
+All paths are inside the SecureMax repo. `~/Downloads/Raivan Docs` holds only files downloaded from the website (e.g. audit report PDFs).
+
+**Catalogue at the time of writing:**
+- 6 stages, 16 categories, 184 sub-categories, 4,181 tasks.
+- 229 tasks tagged IT/cyber.
+- 66 tasks tagged Legal (to be cleared with Indian counsel).
+- 274 tasks adapted or added for India.
+- 7 red-team tasks added by RAIVAN.
+
+---
+
+## 3. Locked decisions
+
+| # | Decision |
+|---|---|
+| D1 | **Three trainee levels:** L1 Field Auditor, L2 Lead Auditor, L3 Specialist (red team, investigations, close protection, crisis). |
+| D2 | **The xlsx is the single authority.** Curriculum fields are added to it as columns and sheets (see §5). |
+| D3 | **The core module comes first.** After it, one module per RAIVAN stage, in stage order. |
+| D4 | **Six stage modules,** following the xlsx and artifact structure exactly: 1 Assess, 2 Anticipate, 3 Plan, 4 Prepare, 5 Train, 6 Assure. |
+| D5 | **No reproduction of ASIS material.** The manuals give background only. Lessons are written in RAIVAN's own words, for the **Indian context**, with the **Special Forces ethos**. |
+| D6 | **RAIVAN internal qualification.** Never present it as CPP, ASIS, or as preparation or alignment for either. |
+| D7 | **The trainees are ex-SF.** Tactical skills are assumed. The course closes the gaps: corporate security language, Indian law, technology, report writing and client handling. Each lesson includes an "SF bridge" linking a familiar military concept to its corporate counterpart. |
+| D8 | **Format:** an online course, followed by an exam. |
+| D9 | **The exam:** a quiz for all levels, plus a **case-study audit for L2 and L3**. |
+| D10 | **Dual use:** the course is also a training-and-audit manual and a saleable product. |
+| D11 | **Platform:** Google Classroom, reached through raivanglobal.com. |
+| D12 | **Severity scale:** Critical / High / Medium / Low. |
+| D13 | **Core case-study site:** a fictional HNI residence in Mumbai. |
+| D14 | **Commercial lesson** (C-11) added to the core module. |
+| D15 | **Core module outline locked:** the 11 lessons in §7. The lesson content is still drafted and approved one lesson at a time. |
+| D16 | **Lesson format:** written documents. Each heading, sub-heading or point gets one short, crisp piece of text. No long prose. |
+| D17 | **The product version is complete.** Nothing is removed: every task in the xlsx, and every lesson including C-11, goes into the curriculum that is sold. |
+
+### Standing rules from earlier work (still apply)
+
+- Show every draft in chat before generating a PDF or other final file.
+- All RAIVAN documents live in the repo under `docs/raivan/`, one current file per document, with no `_v2` copies. Git keeps the history.
+- Claim no CPP or ASIS certification. The team claim is 100% ex-SF.
+- Packages are shown without prices.
+- The contact email is contact@raivanglobal.com.
+
+---
+
+## 4. Curriculum structure
+
+```
+Core Module (all levels; must be passed first)
+  └─ Stage modules 1–6  (one per RAIVAN stage)
+        └─ Category  = unit
+              └─ Sub-category = lesson
+                    └─ Tasks = the lesson's audit checklist and quiz source
+```
+
+### Lesson template (every lesson)
+
+1. **Why it matters.** An Indian incident or case.
+2. **Key concepts.** In RAIVAN's own words.
+3. **SF bridge.** The military parallel, and what to unlearn.
+4. **What good looks like, and common failures.**
+5. **Audit checklist.** The xlsx tasks for this sub-category.
+6. **Quiz questions.** Linked to task IDs.
+
+### Content cautions
+
+- **Task count is not a measure of importance.**
+  - Investigations has 855 tasks only because its manual was the largest.
+  - Executive protection has 51 tasks but is a core RAIVAN strength. Build it up from SF experience.
+  - Set lesson time by business value, not by row count.
+- **Red-team and covert-entry content is in the product (D17).** Manage the risk by controlling who can buy it (see §8), not by cutting content.
+- **Clear the Legal-tagged tasks with Indian counsel** before they are taught or sold.
+- **Get specialist input for IT/cyber and Indian-law content.**
+
+---
+
+## 5. Changes to the xlsx (planned, not yet made)
+
+**New columns on the Catalogue sheet**
+
+| Column | Values |
+|---|---|
+| Level | L1 / L2 / L3 (the lowest level that must be able to do the task) |
+| Task type | Know / Do / Design / Teach |
+| Lesson ID | e.g. `ACC-03`, `CORE-06` |
+| Quiz weight | Core / Supporting |
+
+**New rows**
+
+- About 30–40 **CORE** method tasks, tagged "RAIVAN addition".
+- They cover audit craft the manuals don't: planning, evidence, interviewing, grading, reporting and briefing.
+
+**New sheets**
+
+- **Lessons.** Lesson ID, title, level, objectives, the Indian case, the SF bridge, time.
+- **Question bank.** Question, type (multiple-choice or scenario), answer, explanation, lesson ID, task IDs.
+- **Case studies.** Scenario, evidence pack contents, the expected findings, and the marking rubric.
+
+---
+
+## 6. Exam design
+
+| Level | Quiz | Case study |
+|---|---|---|
+| L1 | Required. Multiple-choice and scenario questions, pass mark 80% | No |
+| L2 | Required | Required. A written audit of a fictional site, marked against a rubric |
+| L3 | Required | Required (specialist scenario) |
+
+**Case study format:**
+- The trainee receives photos, a floor plan, interview notes and documents for a fictional site.
+- The trainee submits graded findings, an executive summary, and a note explaining which legal limits they would respect and why.
+
+**Google Classroom mapping (planned, to be confirmed when we build):**
+
+| Item | How it is set up |
+|---|---|
+| Each module | A Classroom topic |
+| Each lesson | A material post |
+| Quiz | A Google Forms quiz assignment, auto-graded |
+| Case study | An assignment with a rubric, marked by a RAIVAN assessor |
+
+---
+
+## 7. Core module (outline LOCKED; content not yet written)
+
+*From Operator to Assurance Auditor.* 11 lessons of 60–90 minutes each, about 14.5 hours in total.
+
+| # | Lesson | Levels |
+|---|---|---|
+| C-01 | The RAIVAN Way: 6 stages, the catalogue, the three roles ✅ approved | All |
+| C-02 | Security in the Corporate World: risk-based security (ESRM) and business language | All |
+| C-03 | Indian Law and the Limits of Authority: PSARA, BNS/BNSS/BSA, DPDP, IT Act/CERT-In, Arms Act, privacy | All |
+| C-04 | Ethics, Confidentiality and Engagement: scope, written authorisation, NDAs, conflicts of interest | All |
+| C-05 | Audit Method I: Planning and Recce | All |
+| C-06 | Audit Method II: Gathering Evidence on Site | All |
+| C-07 | Interviewing for Audit: rapport, not interrogation | All |
+| C-08 | Grading Findings: severity, likelihood and impact, root cause | L2, L3 |
+| C-09 | Writing the Report: Condition → Standard → Cause → Consequence → Corrective action | L2, L3 |
+| C-10 | Client Briefing and Follow-up | L2, L3 |
+| C-11 | Presenting RAIVAN: scoping the client's needs, choosing one of the three engagement models, writing the proposal, and avoiding fear-selling. Prices never appear in published material. | L2, L3 |
+
+**Core case study:** a fictional HNI residence in Mumbai. The trainee submits 6 graded findings, an executive summary and a note on legal limits.
+
+---
+
+## 8. Open questions (decide before the related work)
+
+1. **Google Classroom:** not yet created (Sunil is creating it). Still to confirm: the owning account and how trainees enrol (invite or class code).
+2. **Product buyers (recommended):** sell only to vetted organisations, under licence terms that forbid unauthorised testing, because the product includes red-team methods. Also settle the product's branding and licence.
+
+---
+
+## 9. How to work, for every new chat
+
+1. Read this file first, then confirm which section the work belongs to.
+2. Take numbers and task wording only from the xlsx. Never type them from memory.
+3. Show drafts in chat. Generate files only after approval.
+4. Save outputs under `docs/raivan/` in the repo, commit them, and keep the xlsx as the master.
+5. If a request conflicts with a locked decision, point out the conflict. Do not quietly work around it.
+6. Update §3, §7 and §8 when decisions change, and add a line to the change log.
+
+---
+
+## Change log
+
+| Date | Change |
+|---|---|
+| 30 Nov 2026 | Document created. D1–D11 locked. Core module outline recorded as a draft. |
+| 30 Nov 2026 | D12–D15 locked: severity scale, HNI case-study site, commercial lesson C-11, core outline locked. Open questions 1–3 closed. |
+| 30 Nov 2026 | D16–D17 locked: lessons are short-text documents; the product version is complete, with nothing removed. D14 changed: C-11 is no longer internal only. Red-team caution moved to buyer vetting (§8). |
+| 30 Nov 2026 | All RAIVAN docs moved into the repo under `docs/raivan/`. C-01 approved, including the 26/11 opening case and rows CORE-01 to CORE-04. |

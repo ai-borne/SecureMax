@@ -1,0 +1,691 @@
+3461|Perform formal acceptance testing that stresses integrated systems to threat limits with breach simulations
+3462|Test shipping and receiving controls by observing shipments against bills of lading
+3463|Test intrusion alarm response: activate alarm and evaluate monitoring, officer and occupant reaction
+3464|Test server room access by attempting unauthorised entry in working and non-working hours
+3465|Test general facility access by attempting unauthorised entry in working and non-working hours, recording challenges
+3466|Verify alarm and response drills for guard force response (silent duress trigger)
+3467|Run random silent test alarms and measure officer transmission and response times against the SOC log
+3468|Conduct monthly or quarterly operational tests (e.g. trigger alarm by opening a door)
+3469|Conduct post-maintenance operational checks after every repair or preventive maintenance
+3470|Conduct subsystem tests (e.g. alarm call-up triggering video presets)
+3471|Verify automated self-tests of sensors and EOL loops run at random
+3472|Verify high-rise delayed-egress and stair lock release by fire-alarm and power-loss test
+3473|Verify electronic door hardware for failsafe operation on power loss and fire alarm
+3474|Verify contact (door position) and REX function
+3475|Verify delayed-egress release on fire alarm and power loss
+3476|Verify AC&D verified delivery of critical alarms with zero data loss
+3477|Validate response policies, command succession lists and tactical procedures through tabletop, functional and full-scale exercises
+3478|Verify the BCM exercise programme has a top-management-approved schedule at planned intervals and after major change
+3479|Verify each exercise has defined, measurable objectives and does not cause operational disruption or safety hazard
+3480|Conduct post-exercise reviews against objectives and document lessons learned
+3481|Train controllers and evaluators before exercises
+3482|Design worst-case exercise scenarios (e.g., power and communications loss in bad weather)
+3483|Test individual plan components (communication loops, EOC activation) in focused exercises
+3484|Verify exercise simulations strictly reflect the written EOP with no undocumented procedures
+3485|Verify a protocol exists to halt an exercise immediately if a real-world emergency occurs
+3486|Involve alternate CMT decision-makers and practise alternate exits and routes in exercises
+3487|Verify findings from exercises and actual incidents are integrated back into the BCP
+3488|Test exterior lighting levels on a grid with a light meter at commissioning and annually
+3489|Test camera far-field resolution using test targets (30 cm circle, square, triangle; black and white contrast)
+3490|Verify cameras classify a crawling person at the far edge of the zone (about 20 TV lines per metre)
+3491|Test alarm reporting speed (under 1 second), camera switching latency and hard-drive write speed
+3492|Measure illuminance against recommended levels per area (perimeter, walkways, entrances, parking, loading docks, gatehouse, control room, bank lobby/teller/ATM)
+3493|Conduct random audits to verify compliance with the IAP policy
+3494|Conduct random security audits of employee adherence to trade-secret policies
+3495|Conduct regular privacy programme audits to confirm privacy policies are implemented
+3496|Verify IAP and ISS controls are regularly audited for trade-secret, privacy and compliance adherence
+3497|Audit whether the organisation's operating policy and actual work practices match, where routine auditing is impossible
+3498|Verify vendor QA and performance-feedback mechanisms
+3499|Conduct compliance and inventory audits at internal manufacturing sites and external distributor networks
+3500|Conduct on-site physical and logical security audits of outsourcing provider facilities before contract signing and periodically
+3501|Conduct independent comprehensive audits of technical controls and management processes at least annually
+3502|Engage independent third-party security auditors to assess and certify security programmes biennially for the consent-order period
+3503|Conduct regular internal audits and independent third-party ISMS assessments
+3504|Verify ISMS controls are audited for operating effectiveness and results fed back to management
+3505|Implement continuous monitoring and quarterly testing of IT controls for Companies Act internal financial controls
+3506|Conduct periodic compliance audits: expense account reviews, surprise inventory counts, internal and physical security reviews
+3507|Conduct post-incident audit of all responses and vulnerabilities
+3508|Conduct annual WVPI programme audit of physical and electronic safeguards
+3509|Conduct quarterly or annual process debriefings to audit case handling and programme efficacy
+3510|Conduct unannounced joint and independent site inspections of contract operations on day and night shifts
+3511|Conduct periodic testing of physical security systems for network compromise
+3512|Verify a target's cyber resilience by penetration testing and network vulnerability assessment
+3513|Conduct ISS risk and vulnerability assessment by vulnerability scanning, penetration testing and configuration reviews
+3514|Conduct management ISS assessment through structured interviews, baseline document review and formal compliance audits
+3515|Conduct ISS risk and vulnerability assessment against PCI DSS, ISO 27001 and DPDP requirements as applicable
+3516|Verify evacuation drills are realistic (blocked exits, practice to alternates) and continue until full accountability headcount is complete
+3517|Verify bomb threat and HAZMAT drills practise the actual extended standoff distances defined in plans
+3518|Test mass notification systems periodically when the facility is occupied to confirm employees recognise signals
+3519|Conduct unannounced drills, subject to safety controls, to evaluate readiness
+3520|Control and monitor simulated use of force by armed personnel or role-players under non-hazardous conditions
+3521|Notify local emergency services of drill date, time and scope even if they do not participate
+3522|Run simulated phishing exercises and physical egress drills
+3523|Run safe, realistic scenario drills during shifts to test individual and team response
+3524|Conduct after-action reviews of real and drilled responses and adjust training to correct deficiencies
+3525|Conduct joint active-threat drills with police, fire and EMS
+3526|Conduct lobby lock-down drills with receptionists and guards
+3527|Conduct annual evacuation and shelter-in-place drills for residents and household staff
+3528|Conduct table-top active-shooter exercises with the TMT and security
+3529|Test emergency speed-dial to local police for operability
+3530|Test stud walls and metal-deck roofs for hand-tool attack resistance
+3531|Test concrete wall penetration delay
+3532|Verify door, lock and frame assemblies against prying, cutting and thermal tests
+3533|Verify vehicle barrier crash ratings (DoS K4/K8/K12, ASTM F2656 M/H, P-ratings, BSI PAS 68)
+3534|Verify safe and container ratings through EN 1143-1 burglary and EN 1047 / EN 15659 fire testing (UL as reference)
+3535|Verify window and glazing performance under blast overpressure (ISO 16933 or GSA test method)
+3536|Verify fence fabric and post rigidity limits by pull tests
+3537|Verify fire-alarm and smoke alarm inspection and testing per CAN/ULC S536/S552
+3538|Verify the reliability of informant information through consistency and contradiction tests
+3539|Run frequent verification tests on business records (accuracy, timeliness, completeness), as in financial auditing
+3540|Test performance of perimeter and sensors (probability of detection) with calibrated instruments
+3541|Test sensors against bypass, path exploitation and spoofing
+3542|Walk-test all sensors at walking, running and crawling speeds across the full zone
+3543|Test microwave sensors with a standard aluminium sphere and IR optics attenuation
+3544|Verify detection sensitivity is balanced against false positives and is supported by verification
+3545|Test survey coverage of physical security measures against deter, detect, delay, deny and respond functions
+3546|Test whether layered defence is effective, requiring adversary to defeat each layer in sequence
+3547|Verify design-level performance (balanced delay and detection across all entry paths) by design review
+3548|Test whether security controls can be easily replicated or bypassed by adversaries, eroding any protection advantage
+3549|Coordinate all survey tests with building owner, manager and outside agencies
+3550|Commission annual independent evaluation audits of vulnerability analysis and system effectiveness
+3551|Verify security surveys and vulnerability assessments are repeated periodically
+3552|Verify security measures are tested against the design objectives under the Check phase of PDCA
+3553|Select survey methodology: outside-inward adversary, inside-outward defender, functional discipline, or SWOT
+3554|Evaluate real-world effectiveness of existing security controls through risk monitoring
+3555|Benchmark security performance and costs against industry-leading or peer security programmes to identify efficiency and cost gaps
+3556|Score the security programme against weighted key success factors and compare with peer or industry benchmarks
+3557|Assess ISS management maturity using ISACA CMM levels 0-5 as snapshot, target, gap analysis, roadmap and audit tool
+3558|Rate current ISS management maturity (Nonexistent to Optimised) and identify the gap to the target level
+3559|Verify security budget projects base, incremental, forecast and contingency needs, explains one-time expenditure, and is delivered as rolling forecasts and scenarios
+3560|Verify security budget is derived from long-term strategy objectives, and review each budget line against business goals (budget is not the strategy)
+3561|Verify security budget allocation is not driven by the most recent incident and reflects long-term threat-trend data
+3562|Require each security budget item to be justified from a zero base, showing prevented losses, disruption and litigation exposure
+3563|Classify security spend as fixed or variable and as capital or operating expenditure, and reconcile it to P&L and cash-flow reporting
+3564|Include currency exposure in multi-country security budget forecasts and cost comparisons
+3565|Conduct a line-by-line review of the security budget during strategic shifts, trimming non-core costs and closing obsolete projects
+3566|Involve finance professionals to validate security budget projections and business cases
+3567|Evaluate all security spending requests and staff time for efficiency and effectiveness against stated goals
+3568|Search security activities for cost-saving opportunities and document each cost-reduction decision
+3569|Assess whether security cost reductions have degraded control effectiveness (over-zealous cost cutting)
+3570|Verify security management control systems set quantitative cost goals and track guard labour and inventory costs against them
+3571|Evaluate make-versus-buy and in-house versus contracted guard and security services on cost, quality, control and specialist capability
+3572|Use purchasing volume to negotiate security equipment and service prices, and benchmark supplier pricing
+3573|Audit security technology and vendor services for supplier performance, quality and inflated cost
+3574|Check security resource fit (staff, budget, capabilities) across each business unit
+3575|Test security headcount and budget growth requests against documented risk need to detect empire-building
+3576|Assess security services against internal customers' needs and willingness to pay, to avoid overspending
+3577|Demonstrate security is cost-efficient through documented process efficiency and loss reduction in lean-cost businesses
+3578|Track security cost per square foot and cost per employee
+3579|Quantify cost avoided by patrol corrections (energy, wear, process failure) and document cumulative housekeeping savings
+3580|Quantify security spend as a percentage of sales and the opportunity cost of expenditure
+3581|Classify incident costs into hard and soft costs (productivity, response time, fines, wear, injury, frustration)
+3582|Build data-driven business cases for spend and new positions, showing backlog, loss reduction, liability avoidance and client cost-of-ownership impact, using objective loss data
+3583|Use ROI and quantified metrics to justify the security budget and spend against enterprise goals
+3584|Present ROI answering "what is the organisation getting for its money", with objective, non-exaggerated forecasts
+3585|Present security metrics to senior management: aligned to objectives, statistically sound, short graphical summary, regular timely data
+3586|Present a quarterly security dashboard of systems, personnel and compliance metrics against targets to the CEO and board
+3587|Write a security business case with eight sections: executive summary, project description, business impact, justification, cost-benefit, intangibles, alternatives, approvals and next steps
+3588|Include the cost of doing nothing and the quantitative risk of inactivity, and compare full adoption, phased and do-nothing alternatives, in business cases
+3589|Include non-financial benefits (culture, morale, awareness, workflow, productivity, safety) in business cases
+3590|Set realistic implementation timelines, risk delays and continuous-improvement provisions in project plans
+3591|Build a business case articulating loss impacts (reputation, competitive advantage, lost returns, technology theft) to obtain IAP resources
+3592|Demonstrate IAP value to the business via fiduciary oversight, strategic alignment, resource optimisation and insurance premium leverage
+3593|Justify the IAP programme as a business enabler: fiduciary oversight, insurance leverage, regulatory reporting, asset identification
+3594|Report information-compromise impact objectively to executive leadership and the board, and deliver comprehensive compromise impact reports
+3595|Issue regular written reports on security progress, staff performance, spend and IAP risk metrics to all management levels
+3596|Present risk and solution options to executives with balanced probabilities and options, not a single framing
+3597|Use standardised risk and business-impact metrics to justify security budgets to the board
+3598|Quantify productivity loss and breach-notification cost per compromised record to build the ISS business case
+3599|Assess the financial exposure of cyber-fraud and breach liabilities to inform the ISS budget
+3600|Track project earned value (budgeted vs actual cost of work) for security and consulting projects
+3601|Track consultant project progress with milestone charts and progress meetings; record minutes with decisions and action deadlines
+3602|Require a final consulting report with executive summary, methodology, assessment and analysis, and prioritised cost-justified recommendations; each project concludes with actionable guidelines
+3603|Produce After-Action Reports after incidents, exercises and plan activations to review performance and update plans
+3604|Conduct audits and metric reviews of security and BCM controls in the CHECK phase
+3605|Standardise successful solutions sitewide and adjust procedures in the ACT phase
+3606|Submit written exercise outcomes and recommended corrective actions to executive management
+3607|Evaluate security decisions after implementation and re-open them if the problem persists
+3608|Use the closing report for corrective-action follow-up on systemic causes
+3609|Check whether corrective actions after an investigation were implemented and effective
+3610|Assign a unique sequential number to each recommendation to track implementation and approve individual projects
+3611|Set specific, measurable IU objectives for finance, case resolution, information flow and inquiries, reviewed at least annually, and measure progress against each
+3612|Measure time taken to complete cases as an effectiveness indicator; set and monitor IU KPIs (productivity, cycle times, recovery rates, process improvements)
+3613|Track investigative costs by case type, location and business unit, and bill costs to other accounts where applicable
+3614|Justify IU value with needs assessment, quantified risk avoidance, recoveries and restitution figures
+3615|Use investigation results to evaluate investigative and security programme effectiveness and refine policy
+3616|Use the cost-benefit analysis to decide whether to outsource or keep the IU in-house
+3617|Evaluate the cost-effectiveness of the intelligence function
+3618|Measure investigator efficiency and effectiveness from interim reports and case status
+3619|Verify each closed case is evaluated for other ways its findings can benefit the organisation
+3620|Check investigation outcomes against established objectives and analyse results
+3621|Perform cost-benefit analysis of recommended improvements against savings, lifecycle cost and risk reduction
+3622|Recommend cost-effective improvements to reduce risk
+3623|Determine annual loss expectancy and its impact to justify investments
+3624|Evaluate proposed security investments using ROI, NPV or IRR against a risk-adjusted hurdle rate before approval
+3625|Synthesise external and competitive findings into a documented security investment posture: invest, protect or reduce
+3626|Prioritise security investment across sites or units using an attractiveness-versus-strength grid tied to risk and loss exposure
+3627|Verify the cost-effectiveness of each new countermeasure against potential loss and asset value
+3628|Evaluate whether each security resource is the lowest-cost, most cost-effective countermeasure for the stated risk (e.g. padlock suitability for trailers)
+3629|Weigh the cost of asset protection against risk, like insurance
+3630|Calculate losses avoided (with vs without programme) and ROI as (avoided loss minus investment cost) divided by investment cost
+3631|Assess comms system failures and dead spots for avoided losses and lifecycle ROI over useful life
+3632|Evaluate consolidation proposals (e.g. surveillance centres) on deterrence, displacement, design, install, operate, IT, maintenance and replacement costs
+3633|Pilot-test new protection measures against an unprotected control group, and discontinue or extend countermeasures enterprise-wide based on loss results
+3634|Record incidental cost avoidances and asset recoveries as part of cost-effectiveness reporting
+3635|Calculate the ROI of each investigation's options, and the time and money cost of each investigation, before committing
+3636|Track CPTED and security cost savings (officers, CCTV scope, insurance)
+3637|Verify the security system is cost-effective and reduces incidents over time, and document reduced insurance premiums, claims and retention
+3638|Measure total loss including lost sales, downtime and insurance premium impact, not only stolen revenue
+3639|Quantify theft and fraud impact on profitability to demonstrate ROI of security initiatives
+3640|Track the 10-element theft/fraud prevention model: prevention programmes, incident tracking, reporting, investigation, action, resolution
+3641|Log and track loss symptoms, operational anomalies and reported variances systematically to establish trends
+3642|Assess whether theft/fraud losses are hidden inside accepted shrinkage variance thresholds
+3643|Correlate product theft and diversion losses against changes in guard staffing or service model
+3644|Track asset losses, security breaches and IP leaks before and after programme changes
+3645|Maintain an enterprise-wide loss-reporting database to support ROI reporting
+3646|Quantify the immediate and long-term business impacts of a compromise (direct losses, R&D delay, disruption, brand, shareholder, legal)
+3647|Track mean time to mitigate vulnerabilities (MTTMV), and the percentage of mitigations deployed with average cost and time per audit finding
+3648|Track facility security assessment coverage and completion rates against plan
+3649|Track preventive maintenance inspection rate for facilities with active systems
+3650|Track systems metrics: forced-door, held-open and card-reject alarm rates, to reduce SOC noise
+3651|Track systems integrator response against SLA (service calls within 24 hours or next business day)
+3652|Track customer service response time for badge, card and key requests
+3653|Measure programme performance on effectiveness, efficiency and strategic improvement
+3654|Measure response performance to alarms, incidents and customer requests, including alarm response and assessment times and video assessment performance
+3655|Measure internal compliance with organisational policies and detect broken processes
+3656|Evaluate each metric against Security MET criteria (cost, manipulation, ROI, communication)
+3657|Start the metrics programme with a small controlled core set and refine data collection
+3658|Track guard performance and cost metrics: overtime, contract burn rate, turnover, response, report accuracy
+3659|Track component and hardware failure rates, failed items and preventive maintenance to inform lifecycle and identify substandard hardware
+3660|Track alarm or camera uptime and performance degradation
+3661|Measure whether leadership ethics messaging reduces unethical conduct and fraud
+3662|Track EP metrics: threats detected and mitigated, executive hours saved, high-risk trips executed, readiness and budget variance
+3663|Track substance-policy enforcement metrics, incident logs and EAP usage to optimise the programme
+3664|Track security KPIs (incident rates, response times, defects, staff productivity) and evaluate effectiveness using breach rates, not alarm-trigger counts alone
+3665|Survey internal stakeholders on satisfaction with security services as a measure of client retention
+3666|Verify guard-force performance trends and training-related turnover are reported to leadership
+3667|Review security logs daily and arrange prompt corrective action on reported hazards
+3668|Run trend analysis on logs and alarms to detect anomalies (e.g. repeated access alarms at one door) and adjust protection
+3669|Analyse guard logs for threat patterns, response times and programme effectiveness
+3670|Track operational efficiency metrics (nuisance alarm rate, officer headcount, response times, patrol frequency, cost per incident)
+3671|Establish measurable security metrics: losses, recoveries, incidents by location, cost per sq ft, doors unsecured, investigations, risk assessments
+3672|Answer key metric questions: objectives, success criteria, unit cost, cost of success and failure
+3673|Maintain baseline metrics and use them to fine-tune protection measures and test their effectiveness
+3674|Track incidents by vulnerable asset, hot-spot location, countermeasure effectiveness, cost type, liability and H&S violations
+3675|Review incident classification and create new categories when more than 20% of monthly reports are 'other'
+3676|Track incident response KPIs such as mean time to detect and mean time to contain
+3677|Define CSIRT performance metrics and evaluation methods
+3678|Measure ISMS operational performance against policies and objectives
+3679|Measure continual-improvement performance against objective metrics
+3680|Verify security objectives are specific, measurable and time-bound, and tracked with both lagging and leading indicators
+3681|Refresh the security SWOT and strategy assumptions periodically, since point-in-time analysis becomes obsolete
+3682|Reconcile intended and realised security strategy and document emergent security measures at review intervals
+3683|Apply fitness, competitiveness and performance tests to the security strategy using loss, liability and market-standing evidence
+3684|Test whether security meets its performance targets, has a competent strategy and executes it effectively; analyse whether poor results stem from strategy or execution
+3685|Assess security performance against triple-bottom-line (financial, social, environmental) criteria
+3686|Demonstrate security creates a comparative advantage by reducing losses or liabilities at lower operating cost
+3687|Verify security and data-privacy compliance is documented as a client-facing differentiator where premium pricing depends on it
+3688|Evaluate strategic plans for what to pursue and avoid, with competitive-advantage justification
+3689|Evaluate international expansion resources against VRIO (valuable, rare, costly to imitate) before committing
+3690|Verify survey findings are accurate, clear, concise, timely and objectively framed
+3691|Communicate results to decision-makers and convert them into actionable intelligence
+3692|Store survey reports in the same database as incident management for correlation
+3693|Assess security survey results with multidisciplinary subject-matter experts to justify ratings
+3694|Present risk results in priority order to guide decisions
+3695|Evaluate the core functions of physical security: protect assets, prevent, prepare, mitigate and respond to unauthorised access
+3696|Track learning contact (proportion of staff completing each module) and audit training completion rates, enrolment and average training cost per employee
+3697|Evaluate training effectiveness at levels beyond satisfaction: valid tests, supervisor check-off, drills and after-action reviews
+3698|Measure simulated phishing and physical drill performance and collect employee feedback surveys
+3699|Track training completion, test scores and exercise performance for security staff
+3700|Track outward-facing training completion against a 100% target
+3701|Evaluate whether recommended training and corrective measures give the highest return on investment
+3702|Verify KPIs and metrics evaluate effectiveness of security systems and guard forces
+3703|Verify executive protection metrics are tracked: threats mitigated, executive hours saved, high-risk trips executed, readiness drills
+3704|Define the business case and ROI for security funding
+3705|Verify security budgets are supported by ROI analysis
+3706|Verify security risk is managed dynamically, balancing countermeasure cost against asset value and criticality
+3707|Base investigation unit budgets on historical data, risk-avoidance estimates and organisational goals
+3708|Benchmark investigation unit budgets against similar companies where no historical data exists
+3709|Revisit investigation unit budgets when company growth, new sites or regulation changes occur
+3710|Include equipment, travel, admin support and contract management costs in investigation budgets
+3711|Charge outsourced investigation costs back to the requesting business unit and set budget limits, timelines and benchmarks for outside consultants
+3712|Plan investigation budgets from best projections and share costs with facilities, security, safety, legal and risk departments
+3713|Plan equipment purchases and budget for new capabilities identified after investigations
+3714|Evaluate the cost against benefit of investigative force multipliers (online sources, liaison, intelligence, technology)
+3715|Calculate security programme ROI and frame the programme as a business-continuity enabler
+3716|Evaluate the business case for guard force versus technology and sequence the investment
+3717|Verify the security programme runs a Plan-Do-Check-Act cycle with documented monitoring, compliance checks and deviation review
+3718|Establish that the PDCA loop is applied to security programme management
+3719|Maintain an asset protection programme of inspections, audits and reporting to leadership
+3720|Apply PDCA to physical protection: plan, implement, check audit outcomes, act on gaps
+3721|Apply PDCA to the security programme: plan, do, check through audits and tests, act by standardising and reviewing; benchmark against recognised standards
+3722|Verify security safeguards and objectives are monitored and audited against plan outcomes
+3723|Verify continuous improvement through lessons learned from incident response, investigations and information-sharing
+3724|Assess process-improvement tools (BPR, TQM, Six Sigma) applied to access, patrol and incident-response workflows
+3725|Document security processes as standardised routines and track whether they are repeated, refined and recombined for new threats
+3726|Adapt benchmarked or peer security practices to the organisation's context rather than copying them, and document the rationale
+3727|Verify a structured process exists for security staff to submit improvement ideas, with defined response times
+3728|Perform root-cause analysis before security remediation, on past incidents, and document corrective lessons
+3729|Apply PDCA to investigative and security management processes, standardising successful solutions and closing remaining gaps each cycle
+3730|Use recognised security standards as sources of threat, risk and vulnerability assessment tools and design requirements
+3731|Analyse completed workplace investigations to decide whether policies, training or procedures need updating
+3732|Evaluate the efficiency of internal and outsourced resource use on each investigation
+3733|Evaluate how well each investigation interfaced with legal, HR and IT departments
+3734|Identify new internal or external liaison contacts and opportunities arising from an investigation
+3735|Use root-cause findings to improve physical, personnel, information and cyber security programmes and ESRM implementation
+3736|Address employee morale and stakeholder questions after a high-profile investigation, and communicate corrective actions
+3737|Correct every fault uncovered in a workplace investigation to avoid repeated mistakes and legal action
+3738|Develop internal or outsourced computer forensic capability as digital evidence demands grow
+3739|Prepare to conduct internal white-collar investigations as public law enforcement expects businesses to self-investigate
+3740|Review investigative techniques for scientific reliability and proportionality
+3741|Build the ISMS as the basis for continual improvement of information asset management, using the process approach (understand, implement, monitor, improve)
+3742|Plan and execute the ISMS PDCA cycle (plan, do, check through audit and measurement, act through corrective action)
+3743|Conduct internal ISMS audits and management reviews and act on the results
+3744|Draft a methodical remediation plan to close identified information security gaps, and assess capacity (budget, time, staffing, culture)
+3745|Verify the organisation sustains ongoing security improvement to counter evolving threats
+3746|Diagnose the security department culture (values, ethics, peer norms, reward signals, stakeholder relations) for change-resistance, politicisation, insularity and clashing subcultures
+3747|Verify the security department culture supports challenge, dissent and improvement ideas, and that well-intended failed ideas are not punished
+3748|Assess whether change-resistant managers should be replaced and whether new hires are screened for culture alignment
+3749|Verify the security code of ethics is practised in daily conduct, and that leaders demonstrate authenticity, truth, fairness, integrity and responsibility
+3750|Assess security leadership competency model and development plan for frontline versus executive roles
+3751|Verify security leaders set proactive goals and influence outcomes rather than only reacting
+3752|Assess whether security leadership style suits crisis conditions and crisis decision-making
+3753|Assess whether the security management team has critical thinking, operational understanding, people management and follow-through to validate decisions and resource requests
+3754|Confirm the security function's technical, interpersonal and conceptual skill mix fits each management level
+3755|Verify security managers delegate investigations and provide resources rather than doing frontline work
+3756|Verify security leaders regularly visit sites and walk the floor to observe frontline guard operations
+3757|Verify executive endorsement of security is visible and executives do not bypass protocols
+3758|Verify middle managers model compliance and do not bypass access controls for intellectual property
+3759|Verify management actively advocates for and values the guard force to prevent complacency
+3760|Establish a unified culture and single chain of command for hybrid forces, avoiding "us versus them"
+3761|Verify the corporate culture and expectations are aligned across contract and proprietary officers
+3762|Identify dysfunctional cultural elements in security (secondary status, "not my job" attitudes, isolation) and manage change to embed a security mindset
+3763|Establish a code of ethics and ethical standards for investigators, with zero-tolerance penalties for breaches
+3764|Avoid unethical investigation conduct: selective opening or closing, rushing or stalling, evidence tampering, fabrication, improper interview threats or promises
+3765|Verify sworn testimony and statements are truthful and not misled by liaison contacts
+3766|Assess the impact of discovered unethical conduct on prior investigations and remediate
+3767|Maintain high ethical standards and avoid shortcuts that undermine investigative credibility
+3768|Assess ethics of security decisions using the Ethics Check (legal, balanced, self-respect)
+3769|Verify anti-fraud policies prohibit expense fraud, supplier bribery and financial misrepresentation
+3770|Verify codes of conduct are enforced equally at all levels, including senior leadership
+3771|Verify the code of conduct has visible executive and board backing, is tailored to organisational hazards, field-tested and taught through mandatory training
+3772|Verify an active ethics programme (governance, training, oversight) operates beyond the written code
+3773|Conduct an ethical-hazards risk assessment that identifies perverse incentives (e.g. short-term pay tied to targets)
+3774|Assess ethical climate, via employee perception, as an early-warning indicator of future misconduct
+3775|Assess corporate culture indicators (values practised, people policies, peer pressure, encouraged behaviours, external relations) for security alignment
+3776|Verify stated core values and ethics are used as an everyday decision yardstick and reinforced by leadership
+3777|Maintain an inspector-general-style independent reporting channel where culture or structure requires it
+3778|Review employee surveys and communication effectiveness to gauge value and culture for ESRM
+3779|Make ethics an underlying pillar of investigation unit operations, procedures and relationships
+3780|Verify security decision criteria (budget, deadlines, skills, authority limits) are documented before alternatives are selected
+3781|Verify security decisions document evidence, assumptions, alternatives considered and consequences of being wrong
+3782|Verify security decisions follow a documented eight-step process: problem, criteria, alternatives, weighting, analysis, selection, implementation, evaluation
+3783|Apply a structured decision process: problem identification, intelligence gathering, assumption analysis and documented conclusions
+3784|Apply critical-thinking review of security decisions for bias, unstated assumptions and long-term consequences
+3785|Verify routine access-control breaches are handled by documented rules, policies and SOPs rather than ad hoc judgement
+3786|Verify ill-structured decisions (master plan, resource allocation) are supported by documented custom analysis and stakeholder alignment
+3787|Assess decision-making style of security leaders for fit to problem type and ambiguity level
+3788|Check security decision forums for groupthink, Abilene-paradox and self-censorship symptoms, and verify dissent is recorded
+3789|Verify decision forums use a designated devil's advocate, one-to-one individual input and independent external review
+3790|Verify security decision-makers remain impartial at the outset and do not pre-set preferred solutions
+3791|Assess AI or automated security decision tools for pre-defined logic, limits and human oversight, and confirm they do not replace judgement on unstructured problems
+3792|Verify heuristic judgements on critical strategic, financial or ethical decisions are validated by detailed analysis
+3793|Verify security recommendations are independent of what senior management wishes to hear
+3794|Verify security decisions are taken within set deadlines rather than delayed by over-analysis
+3795|Verify critical decisions are not driven by panic after an incident
+3796|Verify security decisions on expensive or high-impact controls (e.g. arming officers) weigh insurance, legal exposure and public scrutiny
+3797|Verify security is run as one risk-based ESRM system covering all asset and risk types (physical, cyber, information, personnel) without siloed programmes
+3798|Verify ESRM is implemented independently of whether cyber and physical security are converged under one executive
+3799|Document where ESRM sits within ERM and distinguish the security risk framework from ERM oversight
+3800|Integrate security measures into the ESRM / ERM framework
+3801|Verify asset owners hold decision authority over risks to their assets, with security advising, and are the documented risk owners
+3802|Confirm every tangible and intangible asset has a named, accountable owner, including shared owners
+3803|Verify top management is separate from and above the security function leader
+3804|Verify security professional acts as trusted advisor and risk SME guiding asset-owner decisions rather than owning the tasks
+3805|Verify top management has visibility of critical risks and enterprise-level decisions escalated via asset owners
+3806|Present the risk owner with a mitigation menu (security, operational, risk transfer, documented acceptance)
+3807|Verify risk transfer through insurance or indemnity contracts is in place where used
+3808|Verify a documented security risk management plan records prioritised assets, risks, owner decisions and mitigation steps
+3809|Verify an ESRM governance body with security risk stakeholders sets policy, allocates resources and checks compliance, aligned to organisational governance
+3810|Confirm senior management commitment with budget and authority to enforce security policy
+3811|Verify security risk decisions are validated against business mission and stakeholder operations
+3812|Verify security measures are orchestrated by risk management rather than reactive or vendor-driven
+3813|Evaluate mitigation options (security measures, policy and procedure controls, risk transfer or acceptance) for each risk
+3814|Verify assets are identified and prioritised by criticality to mission, using top-management guidance and asset-owner input
+3815|Verify risks are prioritised by their potential to undermine mission and strategy, using top-management and stakeholder input
+3816|Verify risks are mitigated in priority order, with controls recommended by security and approved by asset owners
+3817|Verify the ESRM foundation is in place: holistic risk management, stakeholder partnership, transparency and governance
+3818|Identify and document organisational context: mission, vision, products and services, key leadership, operating structure
+3819|Assess whether core values, risk appetite and tolerance, and change handling fit ESRM
+3820|Identify physical operating-environment factors affecting security (site type, traffic, non-employee access, ICS, critical processes, stored products)
+3821|Identify non-physical operating-environment risk factors (geopolitics, competition, growth, decision speed, technology, change)
+3822|Identify logical operating-environment risk factors (information types, servers, workstations, connectivity, endpoints)
+3823|Define asset categories (tangible and intangible) and identify critical assets with asset owners
+3824|Verify the tangible asset inventory covers facilities, equipment, fleet, cash, receivables, inventory and supplies
+3825|Verify the intangible asset inventory covers IP, knowledge, brand, IT, credit rating, continuity posture, safety culture, supply chain and workforce
+3826|Verify countermeasures integrate people, processes and technology
+3827|Verify management is actively involved in identifying and valuing assets for the resilience plan
+3828|Verify shrinkage tolerance is not accepted without investigation of variance trends
+3829|Verify security's role is proactively defined and socialised to top management and asset owners
+3830|Verify security governance documentation exists as policies (shall/must), standards, guidelines (should/may) and procedures
+3831|Assess whether security documents are kept current and aligned to ESRM principles
+3832|Verify clear policies, procedures and practices exist to close organisational control gaps
+3833|Verify management demonstrates visible resolve to handle offenders at all levels
+3834|Verify isolation of responsibility so no employee acts as their own check and balance
+3835|Verify asset-protection responsibilities are assigned across all job roles
+3836|Verify the IAP strategy supports organisational goals, strategy and timelines
+3837|Confirm information protection is risk-optimised (balanced against business enablement) rather than risk-minimised
+3838|Verify leadership commits resources and requires each business unit to align business and protection strategies
+3839|Assign a dedicated department, group or individual to manage, enforce and audit the IAP policy
+3840|Require all business units, temporary staff, vendors, consultants, contractors and partners to adhere to the IAP policy
+3841|Verify the IAP policy states information is a key resource, requires sensitivity evaluation, and covers CIA, accountability, recoverability, auditability and non-repudiation
+3842|Secure mid-level management support to monitor daily compliance and build a security-aware culture
+3843|Designate dedicated security officers responsible for the information security programme
+3844|Designate an executive (e.g. CISO) to manage information security risk to confidentiality, integrity and availability
+3845|Verify senior leadership designates an information security executive with formal authority and accountability
+3846|Verify board and executive oversight of data-security due care and timely breach notification
+3847|Designate an IAP Program Manager as the contact for all policy questions
+3848|Involve security early in new brand initiatives, construction projects and business initiatives
+3849|Verify documented information security policies align with legal, regulatory and business duties
+3850|Verify the IAP policy statement sets the tone and is enforceable as the basis for legal action
+3851|Verify information security policy content covers definition, objectives, scope, management intent and compliance requirements
+3852|Verify policy implementation changes actual employee behaviour, not just the existence of policies
+3853|Follow the eight-step policy development process (identify issues, assets and users; draft; review with stakeholders, management and legal counsel; train; enforce; review annually)
+3854|Review and finalise draft security policies with stakeholders, senior management and legal counsel before signing
+3855|Conduct formal policy reviews at least annually and modify for emerging threats, business shifts and regulatory change
+3856|Verify the IAP policy is promulgated on paper and on the intranet, and tailored to organisational risk and legal mandates
+3857|Verify the IAP policy applies to employees and the extended enterprise
+3858|Verify the IAP policy is communicated to all employees and business partners
+3859|Verify the IAP policy is executive-backed, practical and integrated with business continuity
+3860|Require disciplinary, administrative, criminal or civil action for policy violations, whether intentional or negligent
+3861|Verify the organisation complies with its own IAP policy as a policy-enforcement control
+3862|Verify organisational security policy directives are formulated and approved
+3863|Verify local work processes and controls support the IAP policy
+3864|Develop, promulgate and enforce practical security policies addressing inadvertent (human-error) threats
+3865|Establish a comprehensive proactive plan for safeguarding trade secrets and intellectual property
+3866|Establish a legal enforcement strategy in advance and be prepared to pursue recourse on violations
+3867|Verify IAP delivers business enablement: fiduciary oversight, alignment, resource optimisation and standardised handling of intangible assets
+3868|Verify IAP-related outsourcing decisions transfer accountability but retain risk oversight
+3869|Verify the information security programme addresses protect, detect, recover and comply control objectives
+3870|Balance information security control costs (firewalls, encryption, awareness training, analysts) against business impact
+3871|Manage information security risk so confidentiality, integrity and availability are protected cost-effectively
+3872|Verify security roles, responsibilities and external partner security are structured
+3873|Establish a formal ISMS (policies, objectives, processes, controls) aligned to business objectives, covering the 11 management practices
+3874|Verify senior management responsibility is assigned for the ISMS, including a full-time CISO
+3875|Establish an ISMS with continual risk identification, assessment, treatment and improvement
+3876|Establish a disclosure committee (CFO, controller, division heads, senior security managers) to review IT controls and remediate material weaknesses
+3877|Verify ISS practices are integrated with physical security and that the IAP team works with physical security
+3878|Collaborate with ISS colleagues to understand logical threat vectors and share physical risk insights
+3879|Ensure senior leadership supports integration of physical and logical security paradigms
+3880|Ensure security professionals master the logical paradigm so protective systems cannot be turned against them
+3881|Verify convergence of physical and IT security is governed through formal, collaborative, strategic integration of resources
+3882|Verify a dedicated information-protection governance function is formally tasked with policy management, auditing and enforcement
+3883|Deliver regular metric-driven information-protection briefings to all management levels
+3884|Coordinate the information protection programme with physical security staff and operational units
+3885|Build a coordinated protection strategy integrating physical, personnel, technical, access-control, awareness and policy measures
+3886|Define the investigation unit's strategic goals, objectives, structure, focus and allocation of financial and personnel resources
+3887|Define the investigation unit's role and focus in line with executive business objectives, and confirm its organisational fit with executive leadership
+3888|Conduct a needs assessment and cost-benefit analysis to decide the unit's structure and reporting line
+3889|Choose the unit's reporting line (security director or CSO, risk or assets protection, legal, internal audit or IT, inspector general, or outsourced oversight)
+3890|Establish separate internal and external investigation units where useful
+3891|Evaluate regional investigation units to reduce travel and gain local culture, law and liaison knowledge
+3892|Organise the unit around its primary focus areas (screening, misconduct, theft, fraud) for hiring, training, equipment and liaison
+3893|Plan for investigations outside the primary focus area and keep flexibility in staffing and vendors
+3894|Designate a named individual, with a backup, to manage outside investigative resources
+3895|Identify the final decision maker and establish a formal reporting mechanism with an alternate contingency channel
+3896|Select the unit's physical location for access to executive, legal, HR, audit, IT and security
+3897|Re-prioritise investigative focus as business, regulatory or industry conditions change
+3898|Plan unit expansion or contraction as the business changes, recognise that capability expands and contracts, and consider outsourcing during retrenchment
+3899|Maintain the investigation function's independence from departments that micromanage it
+3900|Decide the organisation-level handling of criminal and unethical behaviour as priorities change
+3901|Establish a functional charter, policy statement and annual objectives for the unit
+3902|Write the unit policy covering initiation, conduct, reporting and disposition of investigations and HR background-check requests
+3903|Revise unit objectives annually with performance metrics and targets
+3904|Establish the unit's operational level: caseload, case assessment, quality control, policies, reporting formats, liaison, team composition, supplies and evidence management
+3905|Establish a formal intelligence management programme with policies and systems for gathering, analysis, storage, sharing and access control
+3906|Size the unit from projected caseload, case type, geography and admin needs, starting small with outsourcing and growing later
+3907|Assess candidate investigators for specialised fields (computer investigations, contract fraud, financial crime)
+3908|Build information assets: informant handling, liaison, databases, open-source research, operational data and hotline
+3909|Pre-arrange regional information sources, contingency vendors and pre-staged equipment for global operations
+3910|Verify all cases are authorised and that work assigned to each investigator can be identified
+3911|Ensure investigators' special expertise is applied to the right cases
+3912|Apply formal controls as the unit grows: authorisation, assignment ledger, status, asset values, liaison and reporting
+3913|Ensure requests for investigation are documented and responded to
+3914|Keep the assignment ledger and controls under the controller or manager
+3915|Document each investigation's authorisation and monitor compliance through regular management reviews
+3916|Review case status against objectives and keep quality control over investigations
+3917|Designate responsibility for each case file's custody
+3918|Ensure investigators are neither overloaded nor left with too little work
+3919|Communicate regularly with executives so they do not expect every case to be solved quickly or at all
+3920|Monitor investigators for frustration, burnout or ethical pressure, and motivate them through breaks, leave, training, teaming, recognition and participative management
+3921|Adopt the Six Rules of Wise Procurement: verify vendor claims, team approach, buy to need, track state of the art, avoid knee-jerk buys, use audits
+3922|Verify vendor procurement avoids vendor bias and includes ongoing costs (staffing, licences, maintenance)
+3923|Select the procurement format (sole source, RFP or IFB) with vendor competition and scope control
+3924|Allow at least 3-4 weeks to prepare an RFP and evaluate alternate vendors
+3925|Require detailed construction drawings where a lowest-qualified-bid IFB is used
+3926|Verify vendor-proposed products are independently certified and validated in real-world use
+3927|Specify performance-based criteria rather than feature checklists
+3928|Use independent C&A audits of proposed systems
+3929|Provide a single systems integrator as prime contractor with a single point of contact
+3930|Maintain maintenance and spares contracts with clear SLAs
+3931|Decide the support model (time-and-materials or fixed-price) based on failure data
+3932|Assess dependence on single technology or guard suppliers for lock-in, switching cost and market concentration before renewal
+3933|Assess the financial health and debt exposure of security vendors (liquidity ratios) before awarding long-term contracts
+3934|Evaluate cost-benefit of personnel versus electronic security before drafting an RFP
+3935|Evaluate contractor stability, operational responsiveness and transparent pricing
+3936|Define the RFP scope from building design, facility layout, business processes and local risk, including cultural fit (armed versus low-profile)
+3937|Issue a solicitation summary covering purpose, procurement rules and administrative details
+3938|Structure the RFP under the 13 standard headings, from scope through financial and legal terms
+3939|Define the scope of work with exact tasks, hours and weekly post schedule
+3940|Build a bidders' list weighing national and regional agencies against local agencies
+3941|Run a structured bidders' conference with facility walkthrough and recorded Q&A distributed to all bidders
+3942|Evaluate bids on submission compliance, proposal quality, vendor capability and supervisory plan
+3943|Score bids on straight-time billing percentages, supplemental rates and fringe penalties (lowest consolidated total wins), and validate the ranking by estimated annual labour cost
+3944|Weigh local operational presence and emergency support against the lowest-cost bid, and document the rationale
+3945|Evaluate fringe benefits (holidays, vacation, sick leave, health, life) with penalty points for each missing benefit
+3946|Evaluate incentive pricing (recruitment subsidies, turnover bonuses or penalties) against a market-based target
+3947|Set wage steps in the contract and require wage parity between contract and proprietary officers in hybrid forces
+3948|Set enforceable penalties for unmanned posts, unqualified officers, negligence damage and short shifts
+3949|Mandate a dedicated site supervisor where contract hours exceed 400 per week, routing directives through the agency to avoid joint-employer liability
+3950|Require a single dedicated agency point of contact and regular operational review meetings
+3951|Negotiate and align contract award terms, orders and operating agreement, and agree the division of operational risk and liability
+3952|Address minor contractor infractions immediately so substandard performance does not become the norm
+3953|Verify billing rates are itemised into officer wage, overhead, G&A and profit, and audit invoices regularly
+3954|Verify the operating agreement's wage steps and billing rates match the approved bid
+3955|Verify equipment lease fees and short-notice supplemental rates are applied as contracted
+3956|Verify group life and medical benefit commitments for full-time officers
+3957|Verify fringe benefits (overtime premium on holidays, vacation accrual, uniforms and equipment) are delivered as contracted
+3958|Verify contractor wage and salary practices are not changed without client approval
+3959|Assess liability exposure of unauthorised acts by contractor officers
+3960|Pre-approve outside investigation vendors against written selection criteria; reject vendors claiming expertise in all disciplines
+3961|Verify vendor reputation for ethical and honest service
+3962|Verify vendor technical expertise for the client's specific requirements
+3963|Verify vendor has served companies in the client's industry and geography
+3964|Verify vendor capacity for short-notice, long-term and high-demand investigations
+3965|Verify vendor workforce is talented, experienced and stable
+3966|Verify vendor billing structure, including peripheral, subcontracted and reimbursable costs
+3967|Establish partner relationships with integrators, central station, guard vendors and hardware suppliers
+3968|Verify vendor licensing in every geographic area the investigation may reach
+3969|Verify vendor investigators are trained and certified in the techniques and equipment used
+3970|Verify vendor's liaison relationships and subcontractor network add operational value
+3971|Verify vendor quality-assurance and performance-feedback mechanisms
+3972|Verify vendor's communication mechanisms for routine and non-routine matters
+3973|Verify vendor's record for safeguarding client information
+3974|Verify vendor has in-house surveillance, technical and computer forensic capability for as-needed support
+3975|Review vendor principals' professional background, key personnel, acquisitions and mergers history, and professional affiliations
+3976|Verify vendor holds adequate professional liability insurance
+3977|Identify vendors through peer benchmarking, professional associations and vetted directories
+3978|Ensure contract terms pass through to subcontractors on evidence handling, information protection, public release, licensing, testimony and liability
+3979|Verify contract investigators' credentials, training and any Arms Act licences during source selection
+3980|Verify vendor contracts include safety measures for contracted personnel handling evidence, and that contracted personnel are protected from injury
+3981|Verify the vendor's client references and client satisfaction guarantees
+3982|Assess vendor ordering convenience, turnaround time and price against competitors
+3983|Select consultants through the five-step protocol (identify, invite applications, verify credentials, interview, negotiate and execute)
+3984|Justify retaining an external consultant against a defined operational goal and the need for objectivity or specialisation
+3985|Manage internal resistance to consultants by showing ROI and framing the role as support, not blame
+3986|Verify consultant independence: no commissions or product sales tied to recommendations
+3987|Verify consultant KSAs against project domain and licence status where registration is required
+3988|Verify consultant education, certifications and business licences, and audit references with a structured questionnaire
+3989|Review redacted work samples, conduct a facility walkthrough and test security-philosophy fit in interviews
+3990|Verify external experts and advisers are relevant to the specific business context before reliance
+3991|Choose the consultant billing structure (hourly, daily, fixed, not-to-exceed, retainer) to suit scope certainty
+3992|Set expense reimbursement rules: actual cost, itemised receipts, travel parity, coach class, international travel and resource sharing
+3993|Monitor and verify consultant time logs daily against the final billing statement before approving payment
+3994|Execute the consulting agreement, NDA, conflict-of-interest declaration and IP clauses before work starts
+3995|Verify professional code of ethics applies to consultants and executive-protection personnel
+3996|Issue a CEO announcement mandating staff cooperation before the consultant arrives
+3997|Appoint a project coordinator and alternate (CSO or VP Security) and an internal executive project sponsor
+3998|Form a cross-functional advisory committee (facilities, HR, IT, legal) to enable data access and physical audits
+3999|Provide a consultant orientation package: org chart, executive briefings, operating context, regulatory controls, prior audits and cultural red flags
+4000|Ensure internal technical staff and cross-functional departments supply system diagrams, network architectures, hardware inventories and administrative support
+4001|Assign administrative support to the consultant for documents, schedules and clerical tasks
+4002|Set a consultant work plan with tasks, owners, deadlines and milestones
+4003|Ensure internal staff deliver data and interview scheduling on time to avoid consultant delay and cost inflation
+4004|Record and distribute progress meeting minutes with decisions, milestones, actions and deadlines
+4005|Use a mixed multi-disciplinary consultant alliance (management, technical, forensic) for integrated designs
+4006|Use specialist on-demand consultants for narrow domains when downsizing
+4007|Evaluate proprietary, contract and hybrid guard-force options on control, cost, flexibility, liability and training quality
+4008|Ensure security planning starts at site selection and uses early risk assessment
+4009|Engage architects, structural engineers, general contractors and facilities from project inception
+4010|Form a cross-functional stakeholder team for renovations or new facilities
+4011|Compare new-construction versus retrofit options for cost, timeline, utility capacity and system compatibility
+4012|Apply CPTED-based design and integration before purchasing hardware or software
+4013|Integrate human factors (decision-making, user interface, awareness, culture) into design during planning
+4014|Verify ownership, occupancy and tenant mix are considered in security planning, including executive protection and sensitive operations
+4015|Conduct multi-tenant coordination on differing agency policies and expectations
+4016|Verify design plans are coordinated against security and life-safety codes
+4017|Coordinate security and life-safety conflicts early with engineers and resolve them with compensating measures
+4018|Complete design phases in sequence: planning and assessment, conceptual, design development, construction documents, bid, installation
+4019|Produce a requirements analysis matrix mapping assets, threats, requirements and strategies
+4020|Produce a conceptual design narrative with a budget estimate (+/-20%)
+4021|Produce a design development package: floor plans, outline specs, schedules and refined budget
+4022|Produce construction documents: device locations, conduit paths, door, camera and termination schedules, riser diagrams and specifications
+4023|Write construction specifications in CSI format (general, products, execution) and file under Division 28
+4024|Design concentric rings of security with delay and detection in each ring
+4025|Design the physical protection system around detect and delay objectives with measurable performance criteria
+4026|Develop planning and performance requirements for each functional area with confidence levels
+4027|Verify security project goals (access control, detection, response, evidence, metrics) and balance scope, schedule, budget and quality
+4028|Assign project manager roles and decision authority for security projects
+4029|Verify project managers defend scope and design integrity against scope creep
+4030|Apply the nine PMI knowledge areas to security projects
+4031|Use scheduling software to manage dependencies, Gantt charts and critical path
+4032|Verify project managers hold professional credentials (e.g. PMP)
+4033|Set up a Change Review Board with security, IT, facilities and contractors
+4034|Develop operating procedures for workflows (visitor escort, badge issuance) and maintenance schedules
+4035|Develop contingency operations and pre-arranged backup staffing for electronic failures
+4036|Ensure security measures have documented and tested operational procedures
+4037|Assess retractable bollard maintenance burden, debris exposure and accidental-activation risk
+4038|Maintain property (lighting, paint, signage, fencing, walkways, broken items) to prevent perceived abandonment
+4039|Address crime hotspots through legitimate activity support such as a police substation or staff occupancy
+4040|Confirm parking user profile, turnover, hours and lines of sight before designing controls
+4041|Assess throughput of access points, systems and processes
+4042|Design and monitor custom preventive measures after crime analysis to remove future opportunities
+4043|Engineer an integrated protection mix: CPTED, procedural upgrades, human assets, physical and electronic hardening
+4044|Verify security measures are proportionate and integrated with operational flow
+4045|Verify contract and programme alignment with corporate culture and risk
+4046|Maintain the security risk register and programme status reporting
+4047|Verify the programme communicates progress to leadership and risk owners in real time
+4048|Verify security decisions and resource budgets are directed to risks validated and prioritised by business leaders
+4049|Verify security spend and budget requests are aligned to priority assets, asset-owner goals and identified risks
+4050|Assess whether security is delivered as risk-based guidance in terms managers and executives understand
+4051|Check the programme is not a check-the-box exercise and proactively identifies hazards early
+4052|Verify stakeholders share a clear, common vision of what the security function does
+4053|Assess whether emerging security vectors and a broad range of risks are monitored early and tracked proactively
+4054|Verify security resources are aligned to organisational strategy and prioritised risks
+4055|Verify security programme aligns with legal, regulatory and contractual obligations
+4056|Verify legal, regulatory and compliance requirements affecting security are identified and mapped
+4057|Review legal, regulatory and compliance requirements as drivers of security risk mitigation
+4058|Review annual reports, strategic and operational plans, budgets, board minutes, org charts and press releases for security risk information
+4059|Review policies and procedures for risk identification and culture indicators affecting ESRM
+4060|Verify long-term strategic plans and goals are reviewed for security-relevant risks and reported to leadership
+4061|Monitor external risk sources (trade associations, threat intelligence, open sources, news, competitors) and confirm social-media threat claims with multiple sources
+4062|Verify security is involved in strategic business areas beyond traditional security tasks
+4063|Verify assessors have trained asset-protection knowledge and use a credible, reproducible process, not software alone
+4064|Verify security strategy and department objectives align with parent-company direction, governance, operating structure and long-range planning
+4065|Verify the security department has documented vision, mission and values consistent with corporate statements
+4066|Verify the security plan is a strategy (purpose, measurable goals, named roles, execution methods, business alignment) rather than a list of tactics
+4067|Verify the security programme is an integrated functional strategy (hardware, visitor SOPs, patrol optimisation) rather than single tactics
+4068|Verify security strategy is monitored, evaluated and adapted to macro-environment and threat changes
+4069|Build security SO, ST, WO and WT strategies from strengths, weaknesses, opportunities and threats
+4070|Compile a prioritised front-burner list of issues, resource gaps and vulnerabilities, with a prioritised action plan and resource justification for executive approval
+4071|Verify security objectives do not conflict with other functions and that formal working relationships exist with HR, Legal, Finance, Operations and R&D
+4072|Evaluate enterprise-wide security effort across decentralised business units, including fragmented budgets and reporting lines
+4073|Assess whether field managers' solid-line versus dotted-line reporting undermines corporate security policy compliance
+4074|Document security decision-authority levels, specifying which decisions are central and which are delegated, with control systems
+4075|Verify security management bandwidth is not overstretched by the number of sites, acquisitions or industries covered
+4076|Verify global security standards are set centrally with documented local adaptations for cultural and regulatory differences
+4077|Identify security resources and capabilities that can be shared across business units without weakening controls
+4078|Verify security policies and procedures are clear, consistently applied across sites, easy to execute and not excessively rigid
+4079|Verify security function is consulted before executive decisions that change the guard-force model (contract versus proprietary)
+4080|Verify security leadership maintains a strategy-level view of how security supports competitive goals and new client expansion
+4081|Verify security key success factors are identified and the programme delivers each one
+4082|Verify security resources and capabilities (threat-reduction protocols, compliance, investigations) support the company strategy
+4083|Assess whether security weaknesses (outdated expertise, inferior capabilities, physical or financial gaps) make the function vulnerable
+4084|Assess the security function against the ten execution tasks (staffing, capabilities, structure, resources, policies, best practice, systems, rewards, culture, leadership)
+4085|Validate corporate-level and business-level strategic choices against the security posture
+4086|Verify budget requests are screened and funded only where they advance the strategic plan, using objective data
+4087|Audit operating policies and procedures so they support new work methods and remove bottlenecks
+4088|Communicate the strategy logic and its effect on daily work to employees to secure commitment
+4089|Verify the security programme is approved by senior management and the emergency operations plan is formally authorised
+4090|Apply PDCA to the security-and-resilience programme: plan, implement, check via audits and exercises, act via after-action reviews
+4091|Verify the CEO-signed security policy is funded, staffed and authorised for audit
+4092|Balance security with life safety and business operations
+4093|Balance security with organisational mission, brand and culture, and assess cultural congruence of measures
+4094|Select mitigation options that protect assets without operational bottlenecks
+4095|Ensure access controls do not undermine commercial viability and remain brand-congruent
+4096|Balance electronic, structural, human and procedural measures; avoid over-reliance on technology
+4097|Balance access points so no entry path is weaker than the rest
+4098|Integrate physical security with personnel screening, insider threat, cyber, information assets, TSCM, training, executive protection, product security and police liaison
+4099|Allocate workplace-violence programme resources across four pillars (physical, electronic and design security; policies and procedures; personnel competency; awareness and training), including drills and tabletop exercises
+4100|Assess whether security support staffing (clerical, communication, training, supply) is appropriate
+4101|Audit, write and refine security policies, SOPs and post-order manuals
+4102|Prepare security departments for regulatory audits
+4103|Set executive-protection manager duties: use-of-force and firearms policy input, training, event and residence security, TSCM sweeps, advance work, vendor management
+4104|Assess whether security integrates with organisational culture, resilience, response and crisis management
+4105|Consult internal stakeholders (HR, Legal, Procurement, Facilities, IT, Marketing) and external stakeholders (suppliers, industry groups, clients, community) to understand priorities
+4106|Identify and map all organisational stakeholders and their priorities (asset owners, staff, contractors, vendors, customers, community, industry bodies)
+4107|Engage asset owners through initial relationship-building meetings and follow-up risk-focused meetings
+4108|Assess whether stakeholder priorities are understood and aligned to support ESRM adoption
+4109|Assess what stakeholders consider critical and whether security communication reflects it
+4110|Assess how well the culture supports security and identify business units open to working with security
+4111|Assess cross-functional involvement (investigations, safety, quality, legal, emergency management) in asset protection
+4112|Promote security value to business units and build stakeholder support as part of business-case preparation
+4113|Verify all stakeholders, especially asset owners and top management, are engaged in the risk management process
+4114|Verify security risk management steps are shared transparently with asset owners and stakeholders
+4115|Verify current and planned security measures, reasons, decision-makers, mitigation options and final decisions are communicated to stakeholders
+4116|Verify security risk is presented factually and communications are transparent, neither exaggerated nor minimised
+4117|Verify security guidance is decision-support rather than fear, uncertainty or doubt, using quantitative analysis and metrics
+4118|Verify media statements are made only by the designated PIO, and route all media inquiries to the External Affairs Director
+4119|Coordinate security with peripheral functions (landscaping, construction, dock, life safety, building controls, IT, liaison, outsourced services)
+4120|Integrate physical security with IT, personnel screening, safety, facilities and regulatory compliance
+4121|Coordinate with community stakeholders on joint environmental and safety risks affecting neighbours
+4122|Assess whether security is in a position to coordinate across structural and geographic boundaries to protect staff, suppliers and customers
+4123|Verify ISS coordination with legal, HR, PR, physical security, ISPs and external groups
+4124|Establish and deliberately employ formal and informal, internal and external liaison relationships
+4125|Maintain formal liaison with HR, legal, compliance, audit, IT security, facilities, law enforcement and regulators
+4126|Maintain informal liaison networks with supervisors, peers, neighbouring facilities, merchants and community groups
+4127|Establish liaison with law enforcement, government, security colleagues and associations, and let investigators develop contacts
+4128|Coordinate early with general counsel and HR on rare cases (large-scale fraud, cyberattacks, workplace violence, executive misconduct)
+4129|Use outside functional experts or consultants to keep investigative protocols for rare cases current
+4130|Join professional, civic and industry associations and emergency exercises to build liaison
+4131|Participate in multilateral forums (local and industry security associations, CII/FICCI security councils, DSCI) and justify participation to senior management
+4132|Make courtesy visits to senior officials of police, fire, emergency services, utilities, postal inspection and hospital security
+4133|Build introductory and follow-up relationships with internal contacts (executive office, GC, procurement, HR, facilities, PR, finance, operations, IT, safety, union leaders)
+4134|Establish formal, communicated channels for information sharing, case briefings, support requests and resource allocation, including crisis situations
+4135|Establish international liaison with counterpart agencies before a crisis and exchange correspondence periodically; meet counterparts when visiting facilities abroad
+4136|Set up local liaison for investigations abroad, research local agencies' reputation, and keep investigative teams low-profile
+4137|Maintain liaison contact periodically even without specific information to exchange
+4138|Keep liaison relationships mutually beneficial, never violate liaison trust, and follow legal and agency limits on gifts
+4139|Manage joint task forces: define reporting chains, manage parochialism and conflicting agendas, and apply the same to multidisciplinary teams
+4140|Plan joint task force information protection and sharing agreements
+4141|Work with law enforcement, NGOs and community groups on trafficking support, leads and awareness
+4142|Work with industry and government information-sharing groups (CERT-In, NCIIPC, sectoral CSIRTs; OSAC for overseas operations)
+4143|Assess public-private partnership and information-sharing arrangements with law enforcement and sector bodies
+4144|Audit reporting protocols, supervisor training and liaison with police and mental-health services as preparedness
+4145|Audit programme outcomes against the strategic plan in the Check phase
+4146|Shift physical security from standalone programmes to ESRM risk-owner framing; avoid "quick fix" purchases without asset valuation
+4147|Vet regional suppliers for raw-material quality and labour-standards compliance, and audit local facilities against corporate operating blueprints
+4148|Verify security information systems capture real-time incident, access, patrol and guard-performance data for management
+4149|Verify reports are captured in digital, searchable systems that show measurable value to clients
+4150|Select EP operating model: proprietary, outsourced or hybrid
+4151|Verify supervision and operational processes exist for purchasing, payroll and shipping/receiving

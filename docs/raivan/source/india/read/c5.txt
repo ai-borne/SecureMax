@@ -1,0 +1,691 @@
+2770|Submit control samples of unadulterated product in product-tampering investigations
+2771|Submit ropes or cords entire, specifying which end was cut, with known and questioned samples labelled
+2772|Collect safe insulation from damaged areas and let the laboratory remove adhering debris
+2773|Recover obliterated serial numbers by removing the material or casting it, after laboratory consultation
+2774|Photograph footwear and tyre impressions in close and long-range scene views
+2775|Take examination-quality impression photographs on a tripod in RAW or TIFF, with scale, fixed aperture and oblique lighting
+2776|Take at least three oblique-lit images of footwear impressions and four of tyre impressions, and make two master copies
+2777|Protect snow impressions with snow-print wax or colour spray applied at an angle, and shield highlighted impressions from sun
+2778|Cast footwear and tyre impressions in dental stone poured beside and allowed to flow in, labelled before hardening
+2779|Allow impression casts to air-dry for 48 hours and package them in paper
+2780|Lift two-dimensional footwear impressions with electrostatic, gelatin or adhesive lifters chosen for surface and residue
+2781|Store lift film in a clean paper folder or photographic box, not in plastic or low-grade cardboard
+2782|Collect soil from the scene, access and escape routes and alibi locations at consistent depths, mapping sample locations
+2783|Submit tape still adhered to its substrate, or lift it adhesive-side down onto clear plastic
+2784|Document and initial any cut tape using a unique cutting pattern
+2785|Submit tools rather than test cuts, mark cut ends, and cast toolmarks if the tool cannot be submitted
+2786|Examine locks and keys for toolmark and lock-and-key comparison
+2787|Collect urine as soon as possible after a suspected drug-facilitated assault and within 96 hours
+2788|Submit toxicology and biological samples only after consulting the laboratory on quantities
+2789|Package each toxicology specimen separately, labelled BIOHAZARD, and refrigerate or freeze it
+2790|Submit the incident report with toxicology samples, describing symptoms, drugs consumed or prescribed and exposure
+2791|Match wood sides, ends and fractures, and identify wood species and particles
+2792|Submit glass from each broken window or source in leakproof containers
+2793|Submit laminated glass from each side, labelled INSIDE and OUTSIDE
+2794|Recover glass particles from hair, skin, wounds and vehicles, vacuuming each section separately with no tape
+2795|Label fractured glass pieces by side and position and submit all pieces
+2796|Secure laminated glass between plywood or cardboard, placing no object in the impact area
+2797|Submit controlled substances in separate sealed bags, fold clothing to preserve trace evidence, and exclude field test kits
+2798|List pharmaceuticals and their use with the submission, and submit them in original containers where possible
+2799|Submit a sample of each suspect substance in leakproof containers
+2800|Transfer questioned stains with a control swab where cutting is not possible
+2801|Collect DNA evidence through law enforcement or qualified personnel to preserve admissibility
+2802|Document, package and preserve DNA evidence to legal and scientific standards
+2803|Collect blood only through qualified medical personnel, using EDTA tubes for DNA and sodium fluoride for drug or alcohol testing
+2804|Label each blood tube with date, time, subject, location, collector, case and evidence number, and keep it refrigerated, not frozen
+2805|Absorb liquid blood onto clean cotton with an unstained control, air-dry, and avoid plastic containers
+2806|Collect blood from snow or water immediately in an airtight container and freeze it
+2807|Air-dry bloodstained garments preserving stain patterns, and cut samples from immovable objects with an unstained control
+2808|Collect saliva, urine and semen samples the same way as blood and blood stains
+2809|Collect cigarette butts with gloves or forceps, do not submit ashes, and package ashtrays separately only when prints are requested
+2810|Collect chewing gum, envelopes and stamps with gloves or forceps into clean paper or envelopes
+2811|Collect buccal swabs from inside the cheeks and air-dry them in paper
+2812|Collect hair with clean forceps, package each group separately and refrigerate
+2813|Collect tissue, bone and teeth with gloves or forceps, and freeze tissue and bone without formalin
+2814|Let laboratory examiners remove building debris from clothing, tools and vehicles where possible
+2815|Collect known samples from penetrated or damaged building areas and ship known and questioned debris separately
+2816|Submit unknown powders and liquids in leakproof containers and collect an unstained control
+2817|Photograph latent prints before any processing, and examine evidence visually and under alternate light first
+2818|Use PPE and standard latent-print procedures (State FSL / CFPB practice) when developing prints at scenes
+2819|Submit lubricant-contaminated items entire where possible, and absorb lubricant samples onto cotton or swabs with a control in leakproof containers
+2820|Wear latex gloves when handling computer equipment in a criminal investigation, and never use fingerprint powder on it
+2821|Verify handwriting exemplars are taken under original conditions: text, paper, space, writing instrument and style
+2822|Obtain handwriting exemplars on separate sheets, initialled and dated, without the writer seeing other writing
+2823|Obtain handwriting exemplars until normal writing is produced, from both hands, in upper and lower case, in sufficient quantity, plus undictated samples
+2824|Classify suspected false signatures as traced, simulated or freehand
+2825|Match questioned typewriting or photocopies to their source machine where contemporaneous exemplars exist
+2826|Collect ten exemplar photocopies by each of four placement methods, recording machine make, model, serial and settings
+2827|Examine photographs and video to establish location, date and time, and whether they are composite, altered or copies
+2828|Compare persons, firearms, vehicles and clothing in images with known items
+2829|Derive dimensions from photographs by photogrammetry where needed
+2830|Determine and document whether an image has been altered before relying on it as evidence
+2831|Match torn edges, identify watermark manufacturers, and examine indentations without rubbing or adding impressions
+2832|Dry and preserve liquid-soaked and frozen documents, and keep burned documents in their container with minimal handling
+2833|Estimate the earliest preparation date of a document from watermarks, indentations, printing or typewriting
+2834|Pack ink evidence separately from documents bearing ink marks
+2835|Examine carbon, checkwriter, embossed seal, rubber stamp and plastic bag impressions for source identification
+2836|Leave firearms evidence untouched for police; if safety demands, confirm unloaded and protect rifling marks and cartridges
+2837|Record firearm details (calibre, make, model, serial) and hand over to police with a chain-of-custody note
+2838|Package bullets, cartridge cases and shotshell casings separately and label them fully
+2839|Scan questioned cartridge cases into the national ballistics network for comparison
+2840|Leave muzzle-distance test-firing to the State Forensic Science Laboratory via police
+2841|Air-dry gunshot-residue clothing and wrap each garment separately in paper
+2842|Label blood-stained clothing BIOHAZARD on inner and outer containers
+2843|Write-protect original audio and video recordings and never use pause on original video
+2844|Submit original recordings in preference to copies, using first-generation copies where originals are unavailable
+2845|Cue video to the relevant time and state its date and time stamp in the examination request
+2846|Process film, including surveillance film, before submission, and submit prints of relevant frames
+2847|Test procurement and real-estate acquisitions for shell-company, related-party or kickback arrangements with vendors and realtors
+2848|Review executive travel, dinners and business-development expenses against documented business purpose for improper use
+2849|Use forensic accounting to reveal financial irregularities and assess internal business controls
+2850|Verify lapping, kiting and conversion schemes are checked in accounts receivable and cash processes
+2851|Verify theft and fraud investigations establish facts through interviews of complainants, witnesses and suspects and collection of physical and digital evidence
+2852|Conduct a preliminary investigation to determine whether a policy or legal violation exists before the formal investigation
+2853|Coordinate with financial forensic specialists when a fraud audit is required
+2854|Verify investigation roles are clearly defined and the outcome is a factual, evidence-based formal report
+2855|Verify immediate, fair and impartial action is taken against confirmed perpetrators
+2856|Verify restitution, insurance claim, loss estimate and investigation-cost recovery are pursued in resolution
+2857|Maintain detailed records of theft methodologies to update awareness training
+2858|Verify each employee theft or fraud case is assessed individually for disposition
+2859|Conduct compliance and inventory audits at internal and partner sites to detect leakage
+2860|Collaborate with customs and IP enforcement bodies to share intelligence and support raids
+2861|Apply physical or invisible property markers (UV-fluorescent, barcodes, QR, etching, RFID, GPS) to vulnerable items for property identification in theft investigations
+2862|Conduct fair, impartial, thorough and documented workplace investigations, separate from the disciplinary decision and under confidentiality and collective-agreement rules
+2863|Conduct a preliminary factual investigation into observed or reported violations before recommending discipline
+2864|Document and report indicators of organised criminal activity (narcotics, gang activity, retail theft rings) and potential workplace violence
+2865|Investigate and document all reported threats, safety concerns and incidents of violence
+2866|Investigate the identity of anonymous threat authors with police while escalating physical safeguards
+2867|Conduct structured investigative interviews with threat subjects to gather assessment data
+2868|Collect witness and co-worker interview data as part of comprehensive threat assessment
+2869|Lead workplace-violence fact-finding with a trained multidisciplinary team, separated from the disciplinary decision body
+2870|Conduct incident audits to identify new vulnerabilities or gaps in mitigation
+2871|Archive incident reports, investigation findings and access logs in an incident management system and analyse them
+2872|Use historical incident and loss data to refine protection goals
+2873|Investigate unexplained alarm and forced-door patterns to find root cause
+2874|Investigate suspicious activity reported by staff and residents
+2875|Assess the credibility of the source and of the information at the start of an incident investigation
+2876|Route incidents to the security supervisor or investigations unit using loss thresholds and incident type
+2877|Set the organisation's own loss thresholds that decide whether an investigation is warranted
+2878|Apply a decision logic matrix to assign responsibility, notifications and referral to law enforcement or legal
+2879|Obtain executive management approval of incident investigation protocols
+2880|Apply incident investigation checklists and manuals tailored to the organisation's legal context and culture
+2881|Document situational and environmental conditions relevant to the incident
+2882|List all security, corporate and other officials involved in the response and investigative steps
+2883|Make and document all notifications made about the incident
+2884|Recommend follow-on action or referral to the investigations unit, outside firm or law enforcement
+2885|Complete incident documentation and database entry so reports can be retrieved later
+2886|Note in each incident report whether follow-up is needed and whether referral is advisable or required
+2887|Document simple incident investigations on the incident report form itself
+2888|Complete the incident report form fields: date, time, report number, incident type, reporter, location and tenant
+2889|Record injury, cause of injury, condition of area, medical services contacted and transport decision
+2890|Record property description, serial number and value of items stolen, missing, damaged or recovered
+2891|Record suspect details and whether a barring notice was issued
+2892|Record witness details and whether a written statement was requested
+2893|Record incident description, actions taken, notifications, reporting officer, supervisor and police sign-off
+2894|Complete the operations-division incident report: recipient, sender, client, date and time, nature of incident, persons involved and actions taken
+2895|Obtain complete caller information in a non-suggestive manner and assess the caller's credibility
+2896|Maintain a secure central database of all security incidents, anomalies and near-misses to identify trends
+2897|Analyse root causes of recurring incidents, such as nuisance alarms caused by equipment, training or contractor communication
+2898|Perform post-incident reviews to identify procedural, control and physical gaps and feed policy, training and safeguards
+2899|Document incidents, root causes, misconduct, suspect identities and proof or disproof of allegations
+2900|Provide the factual basis management needs for decisions on personnel, contracts and legal proceedings
+2901|Verify incident management coordinates the response to breaches and anomalies
+2902|Investigate known or suspected information loss, compromise, theft, manipulation, denial of access, fraud or conflict of interest
+2903|Involve law enforcement authorities in information-loss cases as appropriate
+2904|Engage trusted external investigative or forensic experts, or mobilise internal investigators, where specialised expertise is needed
+2905|Investigate privacy compromises, including identity theft, and notify affected individuals
+2906|Require immediate reporting of inappropriate approaches, unusual inquiries, and suspected or confirmed loss, theft or compromise of sensitive information
+2907|Conduct immediate, thorough investigations of all suspected and confirmed information compromises
+2908|Establish an investigative plan coordinated with legal counsel to protect confidentiality and attorney-client privilege
+2909|Maintain active liaisons with law enforcement, cyber-forensics teams and information-sharing and analysis centres (ISACs)
+2910|Determine rapidly and systematically exactly which files, records or patents were compromised
+2911|Conduct formal root-cause analysis and implement permanent corrective actions after a breach
+2912|Maintain chain of custody for seized physical servers, hard drives and network logs with IT during breach response
+2913|Investigate unauthorised NEFT, RTGS, UPI and card transactions to establish whether bank security procedures were adequate, reporting within RBI timelines
+2914|Verify the breach-notification procedure notifies affected individuals, HHS and the media for large PHI breaches
+2915|Notify individuals when unencrypted personal information is, or is reasonably believed to be, acquired by unauthorised persons
+2916|Verify the sensitivity of stolen or compromised personal records is assessed against business and privacy impact
+2917|Monitor for red flags: credit-bureau (CIBIL) alerts, suspicious documents or identity details, unusual account activity, notices from victims or police
+2918|Require prompt reporting of attempted or suspected targeting of devices or information to security
+2919|Investigate information compromises thoroughly under counsel direction, establishing root cause, data scope and containment
+2920|Engage forensic, incident response and forensic accounting specialists as required
+2921|Maintain liaison with local police, state cyber cells, CERT-In and international agencies on information compromises
+2922|Perform root-cause analysis of information compromises and implement permanent corrective actions
+2923|Build liaison networks, joint task forces and intelligence programmes with law enforcement and peers
+2924|Conduct formal post-travel debriefings to gather reports of suspicious inquiries, especially after foreign conferences
+2925|Document each lead and item of information, including those that appear irrelevant at the time
+2926|Follow every relevant lead to its logical conclusion without fixing on one theory
+2927|Verify investigative findings independently before forming or accepting a working hypothesis
+2928|Set aside prejudgment, test working hypotheses against the evidence, and drop any not supported by facts
+2929|Corroborate key findings through several different source types
+2930|Re-check key leads more than once to confirm consistency
+2931|Determine the relevance and appropriate depth of detail for each item of information
+2932|Determine the cause and effect behind adverse findings before reporting them as weaknesses
+2933|Test eyewitness and source accuracy and reconcile conflicting descriptions
+2934|Measure information that is physically measurable
+2935|Test an informant for consistency where they are the sole source of key data
+2936|Test information for internal contradictions, such as travel distance versus elapsed time
+2937|Assess informant motives for the completeness and accuracy of information provided
+2938|Evaluate all investigative input critically rather than accepting it at face value
+2939|Balance thoroughness against over-collection of information
+2940|Open investigations as soon as possible to preserve memory and evidence
+2941|Complete investigations expediently, without premature closure or rushing at the expense of quality
+2942|Open multiple parallel investigative leads to exploit opportunities as they arise
+2943|Use peer or supervisor brainstorming to review investigative approaches
+2944|Maintain an exploratory investigation's purpose: determine why or how something happened
+2945|Conduct exploratory and due diligence investigation of unusual conditions, reputational misinformation and browser hijacking
+2946|Use root cause analysis to determine exactly why or how something occurred in exploratory inquiries
+2947|Understand IT systems, sensors, POS, industrial control and access-control devices relevant to an inquiry
+2948|Review incident investigations for confirmation, selective-perception and anchoring bias, such as a pre-selected culprit
+2949|Review the adequacy of the internal investigation process to avoid lawsuit, reputational and leadership consequences
+2950|Review investigative material for fabricated evidence or information
+2951|Review evidence handling for tampering, incompetence or improper influence on outcome
+2952|Review interviews of suspect employees for inappropriate threats or promises
+2953|Protect sensitive investigative information from compromise
+2954|Apply the five investigation attributes: objectivity, thoroughness, relevance, accuracy and timeliness
+2955|Account for cultural and language factors in investigations involving foreign subjects, witnesses, partners and suppliers
+2956|Assess culture-dependent suitability of interview, evidence and surveillance techniques in each country
+2957|Understand cultural diversity and country-specific legal issues in international investigations
+2958|Use local investigators or contacts for international investigations
+2959|Investigate brand integrity issues where geographic density of contacts is needed
+2960|Use a criminal intelligence collection cycle: requirements, collection, processing, dissemination and evaluation
+2961|Define specific collection requirements and questions before collecting intelligence
+2962|Collect intelligence from diverse internal and external sources, including OSINT, previous victims, law enforcement, threat databases and surveillance
+2963|Define the geographic scope of an intelligence collection effort at the outset
+2964|Assess source credibility and information reliability during intelligence processing
+2965|Corroborate intelligence inputs against other inputs of similar nature
+2966|Place intelligence in the context of the organisation's mission and intelligence needs
+2967|Recommend dissemination and application of finished intelligence
+2968|Check whether collection requirements have been satisfied
+2969|Determine recipients, format and timing of intelligence products
+2970|Classify intelligence products under the organisation's information protection scheme
+2971|Set intelligence retention periods in line with law and policy
+2972|Use link analysis to chart connections among people, places, communications, travel, vehicles, employment and memberships
+2973|Track changes and trends over time in link analysis
+2974|Perform operational intelligence analysis: link suspects to crimes, identify information gaps and prepare suspect profiles
+2975|Perform strategic intelligence analysis to give early warning of threats
+2976|Perform criminal intelligence analysis to support investigations
+2977|Establish a criminal intelligence analysis capability for frequent, large or complex investigations
+2978|Set general and specific intelligence objectives and assign collection requirements to investigators or locations
+2979|Check the organisation's own files first for information sources
+2980|Use only legal methods and sources for intelligence collection
+2981|Share personal investigator sources with the investigations unit through a controlled channel
+2982|Investigate and analyse intelligence sources: news media, online sources, internal files, court and criminal justice files
+2983|Consult internal intelligence sources: IT audit trails, contracting and procurement, AP/AR, operations, inventory, tax, motor vehicle, insurance, safety and incident records
+2984|Consult HR, personnel evaluations, awards, disciplinary files, payroll, travel, security files and licensing records as intelligence sources
+2985|Access medical, financial and other protected records only through lawful means
+2986|Gather competitive or threat intelligence only through legal and ethical open-source means
+2987|Search surface, deep and dark web sources only where lawful and within approved tools
+2988|Evaluate the reliability of online information and verify misinformation before relying on it
+2989|Use licensed commercial and subscription databases for baseline subject information within legal limits
+2990|Verify information from online databases against further records and documentation
+2991|Check courthouse or clerk records where online records are unavailable
+2992|Plan and budget online research with a plan or checklist to track relevant sources
+2993|Evaluate the bias of each source, especially social media
+2994|Search digitised archival news and print sources for earlier periods
+2995|Search local and regional news outlets for incident narratives, witness statements and reputational issues
+2996|Search multiple social media platforms to build a target's footprint, not stopping after one search
+2997|Include a social media search in nearly every investigation of an individual, company or incident
+2998|Use keyword search engine queries to locate company sites, newsletters and event announcements, and gauge their volume
+2999|Evaluate search results for algorithmic and location bias
+3000|Search property, encumbrance and civil records through sub-registrar encumbrance certificates, state land-records portals and municipal tax records
+3001|Determine the subject's criminal history through district and High Court records on eCourts and NJDG
+3002|Know which agency holds each category of public record and how much of it is available online
+3003|Search regulatory enforcement actions against a person or company
+3004|Search professional councils and registration authorities for licence status and disciplinary actions
+3005|Search MCA21, GST and Udyam registrations for business registration records
+3006|Check subject and counterparty records for liens, judgments, litigation, property and addresses via eCourts, CERSAI and sub-registrar records, and marriage registers where lawful
+3007|Corroborate information from secondary internet sources against the original source
+3008|Use Right to Information Act 2005 requests for government records not otherwise public, allowing for delay and exemptions
+3009|Search eCourts district and High Court records and Supreme Court case status for the subject
+3010|Use reputable background-screening firms for multi-jurisdiction criminal history searches and verify international results
+3011|Search property ownership, value, sales and deed-transfer records, using satellite and street views for properties
+3012|Use primary and secondary research sources in due diligence
+3013|Limit social media investigations to violence, unlawful activity, sexually explicit material and criminal or hostile associations, under counsel guidance
+3014|Analyse social media for reputation, customer relations, milestones, executive lifestyle and conflicts of interest
+3015|Treat watchdog organisation data as skewed to its viewpoint and corroborate it before use
+3016|Conduct investigations logically, methodically and lawfully to document facts for reasonable conclusions
+3017|Use computer forensics and video surveillance where lawful; no private polygraph
+3018|Identify information gaps and select sources or methods to fill them
+3019|Assess civil liability and reputational consequences of incidents for the business
+3020|Support strategic investigations and regulatory compliance matters
+3021|Investigate whether the subject's conduct is within permitted activity under statute before proceeding
+3022|Consider possible civil remedies as well as criminal outcomes
+3023|Document the investigation thoroughly, since undocumented testimony may be disregarded
+3024|Plan the overall operation so the record stands on its own merits
+3025|Use evidence to establish a timeline, analyse the incident and modify security measures
+3026|Assess the materiality of each item of evidence to the incident
+3027|Assess hearsay admissibility, identify statements made against self-interest, and classify evidence as direct or circumstantial
+3028|Classify physical evidence as corpus delicti, associative, identifying, tracing, trace or impression evidence
+3029|Prepare to testify in court (examination-in-chief and cross-examination) on how the investigation was conducted
+3030|Prepare security staff and investigators to testify truthfully and objectively, in coordination with counsel
+3031|Give testimony truthfully, within court rules and counsel's strategy, limited to what the witness personally perceived as fact witness
+3032|Examine marked evidence before testifying, since its appearance or order may have changed
+3033|Visit the incident site before testimony, ideally under similar time, light and weather conditions
+3034|Identify inconsistencies between pre-trial statements and trial testimony before testifying
+3035|Examine physical evidence in person at the pre-trial conference and be prepared to testify on its gathering and chain of custody
+3036|Visit a courtroom before a first or unfamiliar testimony appearance
+3037|Avoid discussing cases in public places, with persons other than own counsel, or on social media and news sites
+3038|Dress neatly and appropriately for the court and jurisdiction
+3039|Correct attorney summaries that misstate the witness's answer, and answer only the question asked
+3040|Seek clarification of trick or compound questions and give qualified answers where needed
+3041|Do not guess or volunteer information; say when the answer is not known or not recalled
+3042|Wait for the full question before responding, and avoid nodding or shaking the head
+3043|Restate technical terms in plain language for the jury
+3044|Monitor juror reactions and adjust delivery, dividing eye contact between jury and counsel
+3045|Stick to answers under repeated questioning, and admit meeting counsel or discussing the case where true and not privileged
+3046|Identify and prepare to explain inconsistencies between own statements, others' statements and other evidence
+3047|Answer testimony questions directly and succinctly without volunteering information
+3048|Accept expert engagements only on merit within expertise and with no conflict of interest
+3049|Collect information, inspect the site and conduct crime analysis before forming an expert opinion
+3050|Answer expert hypothetical questions by noting where the facts of the case differ
+3051|Write investigative reports that let the reader understand what was done, why, and the result, and that serve as the basis for administrative action
+3052|Follow report-writing steps: gather facts, record them immediately, organise them, write the report, then evaluate and edit it
+3053|Submit an initial report a few days after opening a case, listing progress and remaining leads
+3054|Submit progress reports at fixed intervals, normally every 30 days in the private sector
+3055|Prepare special reports documenting out-of-routine actions, such as undercover surveillance, that stand on their own
+3056|Submit a final report when the case is closed, all leads are exhausted, or as directed by the authorising office
+3057|Include administrative information in each report: subject, case or file number, case type, open or closed status, reporting investigator and report date
+3058|Write a summary giving at least one sentence to every major point of the report, without supporting facts
+3059|Write the narrative as a chronological, plain-language account, with each investigative step in a separate paragraph and technical terms defined
+3060|Write undercover operative narratives in the first person so the activity is understood
+3061|Provide investigator conclusions and recommendations only where the organisation requests them, leaving judicial or administrative decisions to the authority
+3062|Enclose the initial complaint, complainant and witness statements, other written statements, evidence and analysis reports, surveillance logs and photographs, audio or video
+3063|Check that information was shared with the right internal elements at the right times
+3064|Coordinate release of sensitive investigative information with the investigations unit manager, releasing it only as counsel directs where work product applies
+3065|Write interim reports that each restate prior content, plus a final report and periodic summaries
+3066|Protect informant identity in reports using confidential source designations
+3067|Verify security logs and incident reports meet evidentiary criteria: regular business record, official duty and direct personal knowledge
+3068|Analyse crime foreseeability and physical-security failures in premises-liability and negligent-security cases
+3069|Review post-incident data, witness statements and training records to evaluate compliance with industry standards
+3070|Collect crime data and documentation to mitigate enterprise litigation liability
+3071|Obtain legal counsel before publishing incident outcomes to avoid defamation and civil exposure
+3072|Note that principal confidences are not privileged, and plan for possible compelled testimony when handling confidential information
+3073|Restrict investigative report distribution to documented need-to-know recipients
+3074|Produce initial, interim/progress, special and final investigation reports on set intervals and triggers
+3075|Determine whether physical evidence is present and warrants scene processing or collection
+3076|Preserve and document the scene, secure it, calm victims and attend to injured persons first
+3077|Identify and detain perpetrators still at the scene and broadcast updated descriptions of persons and vehicles
+3078|Secure a serious-crime or death scene, avoid disturbing bodies, and control access until police and senior management arrive
+3079|Canvass the area for witnesses among employees, contractors, guests and invitees
+3080|Conduct a preliminary scene survey: walkthrough, preliminary photographs, search perimeter, transient evidence and resource needs
+3081|Identify transient evidence, search for it first and protect it, leaving the least transient evidence for last
+3082|Determine the scene's physical evidence possibilities and search for hidden items
+3083|Use the most-likely search pattern (grid, strip or spiral) and search entrances and exits first
+3084|Plan and coordinate a scene search with knowledgeable personnel, making preliminary personnel assignments
+3085|Over-document physical evidence, balancing cautious searches of visible areas against vigorous searches of concealed areas
+3086|Search while evidence still exists, assessing what is within records-retention periods before committing to a search
+3087|Assign scene roles: person in charge, photographer, sketch preparer, evidence recorder and scene supervisor
+3088|Coordinate with executives and legal counsel on issues arising from scene searches
+3089|Consult staff who know the original condition of the scene
+3090|Secure the scene and log everyone who enters and leaves
+3091|Recognise and check for staged, contrived or altered scenes and evidence
+3092|Assess whether evidence has been moved and whether the scene appears contrived
+3093|Produce a running scene narrative with case ID, date, time, location, weather, lighting, personnel and evidence condition
+3094|Photograph the scene as soon as possible, using prior photos, plans and test shots, in overall, medium and close views at eye level
+3095|Photograph fragile areas first and each evidence item before recovery, with a scale for examination photographs
+3096|Photograph key evidence twice (medium and close with scale), recording photographer name and date, with 360-degree coverage
+3097|Photograph entrances and exits from inside and outside, and consider aerial photography
+3098|Photograph the scene after evidence removal and note any equipment not seized
+3099|Maintain a photographic log of every photograph, with description and location of the evidence
+3100|Prepare scene sketches showing item locations, distances, dimensions and orientation, numbered to match evidence logs
+3101|Record room, furniture, door and window dimensions and distances between objects, persons, bodies and exits on the sketch
+3102|Reference the location of each evidence item to two fixed objects on the sketch
+3103|Include key, legend, compass orientation and scale on every scene sketch
+3104|Conduct a final scene survey, brief personnel, verify documentation and photograph the final condition
+3105|Check hiding places and hard-to-access areas before releasing a scene
+3106|Record time, date, recipient and releasing person when a scene is released; only the person in charge releases it
+3107|Decide whether HR, labour relations or safety specialists should observe the scene before release
+3108|Protect scene evidence by sealing packages at the scene and observing evidence in place
+3109|Use engineering controls such as long-handled mirrors and paint stirrers to locate evidence in confined or hidden spaces
+3110|Collect and preserve fingerprints first from any scene, using gloves to avoid new prints and minimise handling
+3111|Obtain known standards for comparison, such as fibre from a known carpet
+3112|Use the investigations unit's evidence collection kit, audio and video recorders and digital camera
+3113|Stock physical investigative aids: latent fingerprint kit, evidence bags, gloves and marking materials
+3114|Establish procedures in advance for marking, logging and storing audio-visual, electronic and removable-media evidence
+3115|Establish evidence storage access controls, individual lockable containers and a separately zoned intrusion detection system
+3116|Plan special evidence storage for oversize, climate-controlled and outdoor items
+3117|Plan secure storage capacity for evidence held for long periods
+3118|Gather, protect, examine, store and present evidence using proper procedures
+3119|Preserve original photographs, statements and evidence items where digitised copies exist
+3120|Preserve CCTV footage, phone metadata, access card logs and the bomb-threat checklist for investigators
+3121|Collect CCTV recordings, access logs and incident reports as evidence to support prosecution
+3122|Preserve digital video surveillance evidence for police forensic investigation
+3123|Verify video and access records are reliable as legal evidence
+3124|Preserve original audio, video and IT evidence without duplication or manipulation
+3125|Ensure evidence is collected, handled and presented to the standard required for criminal and civil cases
+3126|Follow jurisdiction, agency or crime-lab specific evidence-handling rules
+3127|Verify evidence is not destroyed by investigators' own actions or by duplicate-copy handling
+3128|Mark each evidence item with the investigator's initials at collection, and mark evidence containers first and initial each item at seizure and transfer
+3129|Mark each item on itself, then seal, initial and date each package
+3130|Mark evidence with initials, date and tracking number in the same location each time, and be able to explain any deviation
+3131|Limit evidence handlers to the smallest number and document every transfer for chain of custody
+3132|Maintain evidence logs with receipts and chain-of-custody documents
+3133|Document the chain of custody throughout the process to identify everyone who handled evidence
+3134|Verify and document any chain-of-custody gap and explain it
+3135|Package and label evidence in tamper-evident containers, log every transfer and store it in double-locked restricted storage
+3136|File original written statements and documentary evidence
+3137|Maintain surveillance logs, physical and technical, for each case
+3138|Take notes during all surveillance
+3139|Conduct physical, psychological (behavioural) and data surveillance to identify people or activities of interest
+3140|Use overt surveillance where its main goal is crime prevention or deterrence
+3141|Use low-profile unmarked vehicles for investigative surveillance
+3142|Use undercover investigation only as an exception, when no other option is available and the return justifies the cost
+3143|Plan undercover operations as a structured, fully documented plan with time, patience and resources budgeted
+3144|Assess undercover-specific risks to the operative: entrapment, personal safety, immunity and privacy
+3145|Consider undercover where reliable misconduct information exists but details are insufficient to identify those involved
+3146|Consider undercover where losses in a sector cannot be pinpointed to a method, person or conspiracy
+3147|Consider undercover where alcohol, drug use or dealing is strongly suspected
+3148|Consider undercover where actual work practices must be compared with policy and routine auditing is impossible
+3149|Consider undercover only after all other reasonable options have been ruled out
+3150|Decide whether an investigation should be overt or covert before starting
+3151|Define undercover purpose and objectives in advance
+3152|Select a qualified investigator from a reputable, licensed and insured agency
+3153|Obtain written assurance from the agency and investigator that neither has a conflict of interest
+3154|Form a project management team (company, legal counsel, agency) that communicates frequently
+3155|Set contingencies for exposure or compromise of an undercover operation
+3156|Restrict knowledge of an undercover operation to those with an absolute need to know
+3157|Monitor the operation so management and counsel can end it at any time
+3158|Anticipate that the operation may not yield results early, because the operative must gain trust
+3159|Assess whether a covert operation can stay secret, and do not proceed where leaks are likely
+3160|Establish cover stories, hiring procedures and secure communication channels for the operation
+3161|Anticipate external disclosures that could force early termination
+3162|Vet all team members to ensure they are free of implication
+3163|Plan the overt transition to interviews, discipline or law enforcement referral
+3164|Assess the financial and reputational return of the undercover operation before deciding
+3165|Establish a mechanism for dealing with information unrelated to the investigation's purpose
+3166|Define undercover objectives: nature, scope and perpetrators; policy enforcement; least disruptive collection; best return on investment; training tools
+3167|Evaluate agencies on licensing, training curriculum, operative training files, pre-employment screening and drug testing, experience, references, litigation history, sample reports and police references
+3168|Examine sample agency reports closely before selecting an agency
+3169|Verify an agency's claimed investigator skill levels by requesting written qualifications and interviewing investigators
+3170|Conduct due diligence on the agency and operative, using law enforcement contacts to confirm ethics and track record
+3171|Confirm the duration, all costs and the communication method for an undercover job with the agency
+3172|Budget undercover operations by weekly rate including cover pay and supervision, with transparent billing
+3173|Have the corporate attorney meet potential vendors and participate actively in the investigation
+3174|Randomly drug-test undercover operatives and require no illegal drug use
+3175|Treat an internal undercover operative as any other employee, without special treatment
+3176|Place the operative in a job with maximum access to the suspected loss point, such as the shipping dock
+3177|Require the operative to learn the job and its surroundings as the first priority
+3178|Consider internal positions such as material handling, shipping and receiving, mailroom, customer service or uniformed security
+3179|Confirm the operative has the skills required for the cover job before placement
+3180|Use a vehicle that cannot be traced to the investigator
+3181|Devise a plausible cover story with a back story and personal details known to the target
+3182|Back up the cover story with real connections, vehicles and documents that support planned actions
+3183|Carry no documentation revealing the operative's true identity
+3184|Screen social media and internet sources to confirm the operative's cover identity will not be compromised
+3185|Have the operative build relationships first and avoid pressing for information
+3186|Supervise and coach the operative to keep the case focused and prevent fabrication or entrapment accusations
+3187|Require operative daily written reports as soon as possible after every shift
+3188|Write operative reports in plain, specific language, assuming the reader knows nothing of the case
+3189|Write operative reports as a chronological, third-person structured narrative so they can be edited and verified
+3190|Assign alphanumeric codes to report paragraphs for sorting by topic or date
+3191|Prepare investigative summary reports after each block of consecutive work days
+3192|Prepare special reports on significant events, and have the operative review and sign any report usable as evidence
+3193|Have the operative speak with the project manager every day
+3194|Transmit operative reports and video through secured electronic channels
+3195|Coordinate drug purchases with law enforcement, buying the smallest quantity the dealer will sell and making larger buys near the end
+3196|Qualify each dealer before purchase by confirming pre-existing activity and a clear motive, and never invite another employee to commit crime
+3197|Make purchases on company time to keep the focus on workplace misconduct
+3198|Avoid operative drug use and test the operative periodically by hair and urine
+3199|Use multiple investigative techniques, including chemical testing and drug dogs, alongside the operative
+3200|Calculate the return on investment of pursuing employee prosecution before deciding on it
+3201|Plan theft investigation strategy and make the operative visible and accessible to likely thieves
+3202|Look for substance abuse as an indicator when investigating theft
+3203|Pre-approve and document any theft activity an operative participates in, with an explicit purpose
+3204|Use a third-party associate with criminal credentials to support the operative's cover
+3205|Use low-price or giveaway ruses to build the operative's criminal credibility
+3206|Prohibit weapons in investigations and keep operatives out of unlawful or unsafe acts
+3207|Consider visible loss-prevention agents as an alternative to undercover for reducing shrink
+3208|Plan buy-bust arrests at the point of transaction near the end of an investigation to preserve evidence
+3209|Plan sting operations with front businesses and budget for their cost and duration
+3210|Obtain video corroboration of theft transactions by choreographing positions
+3211|Make multiple purchases from each suspect, starting with a minimal purchase
+3212|Determine why stolen property is taken and how it is disposed of, to identify receivers
+3213|Investigate abuse and mistreatment of the elderly, childcare abuse and negligence, and hospital theft, diversion and sabotage using undercover where appropriate
+3214|Use undercover operatives to monitor and protect trade secrets and people in technology companies
+3215|Conduct covert monitoring of food processing facilities and waste disposal sites for government clients
+3216|Investigate discrimination complaints and supply-chain waste and fraud in the transport, food and drug sectors
+3217|Investigate cybercrime, social media abuse, bullying, child predation and workplace harassment with undercover methods where justified
+3218|Do not use undercover to collect personal or confidential information or intrude on reasonable privacy expectations
+3219|Gather information so management can enforce policy and take corrective action
+3220|Conduct undercover collection in the least disruptive way to operations
+3221|Remove the operative when named as an offender or when others are terminated, keeping them in place as long as useful
+3222|Plan the removal of the operative with a plausible explanation
+3223|Target offenders who boast of escaping detection for follow-on investigation
+3224|Review evidence, video and findings after the operative is removed
+3225|Move from covert to overt through employee interviews after the operation
+3226|Compile information by individual from operative reports, interviews, third-party accounts and physical evidence
+3227|Interview the most involved persons first, then less-involved persons, using their statements to corroborate
+3228|Keep a time-stamped chronological daily log of operative actions, breaks, observations and expenses
+3229|Write third-person narrative operative reports by topic, with time, location, participants, actions and descriptions
+3230|Summarise investigative results by incident with quantified findings such as purchases, employees identified and dates
+3231|Record chain of custody for controlled purchases: sealed evidence bag, locked box, receipts, photographs and custody key
+3232|Use marked, serial-numbered buy money in controlled purchases and record the serial numbers
+3233|Plan operation so the record stands on its own merits
+3234|Consider a post-show debriefing of attendees to capture suspicious contacts or anomalies
+3235|Use covert operations only as a last resort, with documented triggers and no intrusion into privacy or protected activity
+3236|Classify each interview as general (non-accusatory) or confrontational before planning it
+3237|Reserve confrontational interviews for persons whose involvement is reasonably certain
+3238|Confront the suspect with the accusation of guilt only when guilt appears clear, otherwise use less direct wording
+3239|Set interview objectives: obtain facts, eliminate the innocent, identify the guilty, and obtain admissions where appropriate
+3240|Evaluate the veracity of information obtained in each interview
+3241|Use information from non-suspects to confirm or refute a subject's involvement before questioning the subject
+3242|Use a security office or interview room for subjects expected to be uncooperative
+3243|Use an interview room free of distractions, with a padded non-rolling chair for the interviewee and no reclining chairs
+3244|Seat the subject facing the interviewer, witnesses to the side, and no window in the subject's forward view
+3245|Avoid interviewing across a desk; keep about 1.5 m between subject and interviewer
+3246|Avoid continuous eye contact that could be perceived as domination
+3247|Ensure the interviewee has a clear path to the exit
+3248|Observe verbal and non-verbal responses on the details, any alibi and the relationship to the victim
+3249|Compare factual evidence with the behaviour of the information source when assessing truthfulness
+3250|Judge verbal responses (delay, repetition, specific denials, qualifiers, oaths, fragmented speech) against behavioural indicators
+3251|Judge non-verbal responses (posture, grooming, supportive gestures, eye contact) against the subject's normal baseline
+3252|Do not conclude deception from a single word or gesture; assess overall pattern, timing and consistency
+3253|Account for intelligence, maturity, social responsibility, fear, anger and mistrust before reading behaviour as deception
+3254|Account for cultural differences in eye contact and gestures before reading them as evasiveness
+3255|Conduct a structured Behaviour Analysis Interview with investigative and behaviour-provoking questions on purpose, self, knowledge, suspicion and vouching
+3256|Use a moral-justification theme delivered sympathetically as a monologue in confrontational interviews
+3257|Interject blocking statements to handle denials
+3258|Overcome trait and factual objections without arguing or showing irritation
+3259|Keep the subject's attention on the theme, moving closer and channelling it to alternatives
+3260|Handle a passive or remorseful subject sympathetically and intensify the theme
+3261|Present an alternative question built on an assumption of guilt, not yes-or-no phrasing
+3262|Obtain a brief oral sequence of events, then detailed corroboratable facts through brief non-ambiguous questions
+3263|Reinforce each admission and return to the subject's choices to establish purpose and intent
+3264|Convert an oral confession into a written statement in one of the four approved formats
+3265|Write the statement in the subject's own vocabulary, with facts understandable to an unfamiliar reader
+3266|Have the subject initial every correction and sign each page in front of the interviewer and witness
+3267|Record in the statement the date, time, place, full identity, all pertinent points and elements of proof
+3268|Record in the statement that it was freely given without remuneration, threat, coercion or promise
+3269|Number every page of the statement and have the maker, interviewer and witness sign the final page
+3270|Verify the confession and gather the supporting evidence needed for trial
+3271|Apply the PEACE model (preparation, engage, account, closure, evaluate) for fairness-based interviewing
+3272|Consider a structured non-confrontational interview method where it reduces denials and conflict
+3273|Use hypothetical and stress-based questions in a kinesic interview as a supplementary check
+3274|Test suspected false confessors with fabricated details, and avoid suggesting details to the suspect early
+3275|Obtain uncued narrative and offender-only details to corroborate a confession
+3276|Conduct suspect interrogation only where lawful and within law-enforcement remit
+3277|Decide the proposed disciplinary outcome at the outset of a misconduct investigation
+3278|Conduct initial witness interviews, prioritising directly involved and perishable information
+3279|Prioritise interviews of persons likely to become unavailable, such as visitors, transferees and temporary informants
+3280|Obtain follow-on interviewee recommendations and contact details
+3281|Document witnesses who declined or were unavailable for interview
+3282|Conduct third-party interviews of persons or agencies with relevant information who did not witness the incident
+3283|Record names, contact details and initial statements of all witnesses
+3284|Interview all persons involved: victims, witnesses and subjects
+3285|Interview victims, witnesses, informants and confidential informants as the primary information source
+3286|Classify interviewees as subject or witness on accumulated evidence, proximity, motive, access and statements
+3287|Treat anonymous informants with caution, as they are most likely to give false or biased information
+3288|Protect the safety and security of informants
+3289|Use objective, factual questions focused on evidence
+3290|Check whether an interviewee's account appears scripted or pre-prepared
+3291|Corroborate statements of witnesses and subjects against independent evidence
+3292|Conduct interviews within statutes and standards of fairness
+3293|Plan interview location to be fair to an objective outsider and to protect privacy
+3294|Select interview location by investigation phase, interviewee involvement, confidentiality and formality
+3295|Arrange hospital or nursing-home interviews with privacy and confidentiality maintained
+3296|Schedule interviews as soon as possible after the event while recollections are fresh
+3297|Schedule interviews at normal business hours and at a time convenient for the interviewee
+3298|Limit interview length to avoid duress allegations
+3299|Sequence interviews: unavailable persons first, then most pertinent, then hostile witnesses, offender last
+3300|Prepare questions from key facts and the elements of proof of the offence
+3301|Prepare notes without over-reliance on them, recording only pertinent facts
+3302|Limit persons in the interview room to one or two interviewers and the interviewee
+3303|Use a second investigator in the room to corroborate statements and protect the interviewer
+3304|Provide a qualified interpreter where the interviewer and interviewee do not share a language
+3305|Include a same-gender witness where interviewer and interviewee are of different sexes, or keep the door open
+3306|Interview one person at a time and ensure conversations cannot be overheard
+3307|Learn current colloquial terms used by interviewees and avoid expletives
+3308|Audio or video record interviews with consent, announced openly, after testing the equipment
+3309|Capture in each recording: consent, date, time, place, identities, persons present, purpose of use, entries and exits with times, start and stop of breaks, and reaffirmed consent before closing
+3310|Take brief shorthand notes of all responses without opinions and without letting the subject see them
+3311|Keep a written interview log with the same details as the recording
+3312|Assess the interviewee's physical and psychological condition and consider reliability and admissibility
+3313|Interview a physically debilitated person briefly on crucial aspects, and do not subject stressed persons to lengthy interviews
+3314|Ask the interviewee to confirm no physical or mental condition contraindicates the interview
+3315|Assess interviewee and interviewer prejudice that may contaminate answers
+3316|Reassign the interview if the interviewer has a strong personal dislike of the interviewee
+3317|Establish the interviewee's ability to perceive events or documents: visual acuity, light, distance and mental perception
+3318|Apply age-appropriate methods: a parent present for child witnesses and extra time for elderly witnesses
+3319|Identify the interviewee and interviewer at the opening, state other persons present, and identify the interviewer's job, employer and the function of others present
+3320|Clarify the interview topic and correct any misconception about its purpose
+3321|Establish rapport and respond to hostility with control and without judgement
+3322|Use casual conversation to build rapport before direct questioning
+3323|Begin with broad questions, let the interviewee narrate, and redirect only if they stray
+3324|Start with closed questions to put the interviewee at ease, then move to open narrative questions
+3325|Use open-ended questions and avoid leading questions that suggest the answer
+3326|Keep questions simple, confirm understanding, rephrase if doubtful, and obtain each complete response before the next question
+3327|Revise the case theory or questioning format as responses arrive
+3328|Recognise and respond to interviewee emotions with dignity and sensitivity
+3329|Identify the interviewee's needs and satisfy as many as possible to secure cooperation
+3330|Use an objective, neutral fact-finding tone and avoid an adversarial role in interviews
+3331|Learn all available case information thoroughly before any interview
+3332|Determine who will be interviewed, what the interview is about, and the conditions under which it will be conducted
+3333|Review the current case theory and the facts not yet revealed to staff before interviewing
+3334|Review the interviewee's background: age, residence, criminal, work and education history, and motive, ability and opportunity
+3335|Review organisation personnel, performance, payroll, salary-attachment and related investigation files before interviews
+3336|Check criminal justice records only where lawfully and ethically accessible
+3337|Verify witness identities and separate witnesses so they do not hear each other's accounts
+3338|Ascertain whether witnesses discussed the incident with each other before separation
+3339|Learn the witness's communication style and establish rapport
+3340|Ask about the witness's condition (intoxication, medication, shock) that could affect recall
+3341|Clarify and document the witness's information and identity for follow-up
+3342|Remind witnesses that any recalled detail may matter and encourage them to come forward
+3343|Advise witnesses to avoid media coverage and media offers that could contaminate memory
+3344|Instruct witnesses not to discuss the incident with other witnesses
+3345|Corroborate witness information against other evidence and record it accurately
+3346|Ensure witness statements are independent so they can be compared for consistency
+3347|Review police reports and scene information before the follow-up witness interview
+3348|Interview the witness as soon as they are physically and emotionally able
+3349|Choose a low-distraction, comfortable environment and have recording and note materials ready
+3350|Determine the witness's prior law enforcement, security or corporate contacts to assess credibility
+3351|Show concern for the witness, personalise the interview and avoid scripted questions
+3352|State explicitly that the witness is expected to volunteer information
+3353|Avoid interrupting a witness's narrative, note questions to follow up afterwards, and allow pauses
+3354|Conduct witness interviews in person where feasible; otherwise by video rather than audio only
+3355|Minimise distractions and let the witness mentally recreate the circumstances
+3356|Tailor follow-up questions to the aspect of the incident the witness is describing
+3357|Make no promise or reward to a witness to obtain a statement
+3358|Use professional skills to obtain oral evidence usable in later proceedings
+3359|Show appreciation at the close, ask whether the interviewee has anything to add, and confirm they may be recalled
+3360|Provide restroom access and breaks in lengthy interviews, and ask about sickness, thirst and restroom needs before starting
+3361|Conduct every interview so it can withstand judicial scrutiny
+3362|Vet crime laboratories and forensic vendors for credibility, reputation and specialty well before any incident, using accrediting professional bodies
+3363|Transition theft/fraud prevention from reactive to proactive, formalised, continuous programme
+3364|Use undercover operations where necessary to test compliance
+3365|Locate external-visitor interview rooms outside the controlled area so visitors need no visitor sign-in
+3366|Choose between a cold hire and a controlled hire for placing an undercover operative
+3367|Hand over information to the client representative only, so that confidentiality is protected
+3368|Assess whether a covert placement is feasible against the access controls of the target workplace
+3369|Ship and receive evidence and high-value material under documented custody controls
+3370|Verify multiple reporting channels (management, security, anonymous hotline) are available and functioning (unsure)
+3371|Verify whether access-control records can be spoofed or used by another card holder, and verify them against card-sharing before relying on them as evidence
+3372|Procure or maintain covert surveillance and recording equipment, with comprehensive training and practice
+3373|Procure turnkey digital interview recording systems where justified
+3374|Establish procedures for secure communications devices and communications security
+3375|Use off-the-shelf customisable case tools rather than bespoke programmes
+3376|Use data-mining and analytics tools, built-in, purchased or outsourced, to locate and analyse investigative information
+3377|Use data-mining and OSINT projects for brand, reputation and competitive intelligence
+3378|Collect and compare images of anonymous or threatening letters in a searchable collection; maintain a documented collection of threatening documents to link cases
+3379|Protect the vulnerabilities of an investigation from technical monitoring by adversaries
+3380|Identify and assess fraud-prone telecom, insurance, utility and internet-service company activity
+3381|Use social media monitoring to identify threats, suspects, connections and corroborating context
+3382|Use online databases and records search tools for investigations, verifying results independently
+3383|Review the vendor's quality-control procedures for accuracy
+3384|Keep current with social media platform features, privacy settings and collection techniques
+3385|Assess investigator candidates' education, current training and certifications (CFE, CFI)
+3386|Verify at least two years of varied investigative experience for investigator candidates
+3387|Verify specialised experience matches the unit's investigation specialties
+3388|Assess candidates' communication skills and personal traits (ethics, persistence, balance, maturity, self-motivation, flexibility)
+3389|Test candidate observation, interpretation and correlation skills
+3390|Investigate employee misconduct in line with policy and legal limits
+3391|Use internal and external information sources to prove or disprove misconduct allegations
+3392|Avoid coercive interview techniques and unfounded promises of leniency that can produce false confessions
+3393|Protect personal and confidential information during misconduct investigations
+3394|Assess side effects of covert versus overt surveillance on workforce productivity and relations
+3395|Consider workplace side effects of internal investigations in choosing strategy, information dissemination and demeanour
+3396|Investigate conflict-of-interest allegations, using independent resources where an investigator's conflict is perceived
+3397|Investigate misuse of corporate resources: personal IT use, company vehicles, company information and aircraft
+3398|Investigate internal theft by diversion, conversion, disguise and divergence
+3399|Investigate lapping of accounts
+3400|Investigate embezzlement and defalcation, including review of accounts payable and vendor master file access
+3401|Investigate theft, pilferage and misappropriation
+3402|Investigate skimming of cash
+3403|Investigate fraud across general, procurement, insurance, travel and accounting categories
+3404|Investigate diverted and counterfeit product
+3405|Investigate product tampering, including hoax tampering claims
+3406|Investigate industrial espionage and sabotage
+3407|Investigate communicated threats
+3408|Investigate harassment and sexual harassment allegations
+3409|Investigate assaults and crimes against persons
+3410|Investigate property damage and vandalism
+3411|Investigate inventory discrepancies and unexplained shrinkage
+3412|Investigate lifestyle and financial inquiries into corporate executives and personnel
+3413|Investigate regulatory compliance violations
+3414|Investigate incidents and accidents, including facts around security response to workplace incidents
+3415|Investigate substance-abuse incidents without postponing discipline for EAP participation
+3416|Investigate reported deliberate sabotage such as repeated puncturing of company vehicle tyres
+3417|Investigate reported drug-testing exemptions for injured staff as potential leads
+3418|Assess whether managers ignored earlier warnings or failed to take corrective action
+3419|Assess supervisory quality and work environment as potential motives for misconduct
+3420|Remain alert to false allegations, intentional or unintentional, and follow all reasonable leads
+3421|Investigate reports of false or misleading claims without assuming they are false
+3422|Initiate workplace violence investigations as soon as warning signs are reported
+3423|Investigate actual or potential workplace violence
+3424|Investigate workplace violence peripheral issues such as property damage, computer abuse and harassment
+3425|Investigate substance abuse in the workplace and drug dealing by employees
+3426|Investigate alcohol or drug impairment of employee performance where supervisors cannot intervene
+3427|Ask interviewees about alcohol and medication consumed in the last 24 hours and record quantity and dose
+3428|Weigh the reliability of information from an impaired interviewee
+3429|Verify investigator candidates have appropriate education, training and certification for the unit's investigation types
+3430|Set caseload expectations per investigator according to case type
+3431|Train investigators to use scatter graphs to identify control weaknesses
+3432|Assess candidate operatives' suitability to blend into the target workforce by sex, age, experience, education, ethnicity and socioeconomic background
+3433|Investigate workplace theft, credit buying, kickbacks, fronting and feigned on-the-job injury linked to substance abuse
+3434|Give investigators opportunities to attend outside training on specialty topics and advanced investigative techniques
+3435|Train investigators in computer investigations and forensics, surveillance technology and evidence handling
+3436|Train investigators in white-collar crime, forensic auditing and criminal intelligence analysis
+3437|Train investigators in safety investigations, sexual harassment, workplace violence and insurance fraud
+3438|Train investigators in interviewing and interrogation, general management and communications
+3439|Train investigators in basic investigations, their specialty areas and the legal constraints of their work
+3440|Train investigators in online and social media investigation techniques
+3441|Train staff on investigative protocols and on protecting investigative information
+3442|Train security officers on investigation protocols and sensitive-information handling
+3443|Train compliance investigators on regulatory issues, investigative methods and industry business practices
+3444|Develop better employee training tools from undercover findings
+3445|Train investigators in using equipment before deployment and practise its use under varied conditions
+3446|Allocate training time and budget for investigators, including recurring upgrade training on techniques, law and technology
+3447|Train investigators on covert surveillance and recording equipment use within legal limits
+3448|Train investigators on current evidence-handling, testimony and report-writing practice
+3449|Brief witnesses (testimony training): notes handling, answering only the question asked, not guessing, clear plain-language explanations, body language and eye contact
+3450|Train expert witnesses to document qualifications and answer hypotheticals
+3451|Provide training in virtual reality and interactive case scenarios across locations
+3452|Train operatives on communications and reporting formats
+3453|Keep informed of current security practice so as not to be surprised by opposing counsel
+3454|Coordinate investigation responses to incidents with the crisis or emergency plan and external emergency agencies
+3455|Verify factory acceptance testing (FAT) with mock-up of full system, sensors, cameras, monitors and NVR
+3456|Obtain contractor written certification of calibration before site acceptance testing
+3457|Execute 100% point-by-point site acceptance test (SAT)
+3458|Verify camera sun-aim below horizon, headlight blooming and enclosure tamper alarms in SAT
+3459|Run 24/7 reliability testing in two consecutive 15-day phases with restart on failure
+3460|Enforce a 30-day monitoring trial under live operations before final acceptance
