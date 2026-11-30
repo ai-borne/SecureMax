@@ -68,6 +68,8 @@ All paths are inside the SecureMax repo. `~/Downloads/Raivan Docs` holds only fi
 | D23 | **What "nothing is sampled" means.** Every task in scope is audited, and none is skipped or assumed. Inside a task, large record sets are checked on a recorded selection (e.g. the last 30 days plus three random weeks), and that selection is written into the evidence. |
 | D24 | **CORE rows are kept on their own xlsx sheet, "Core method".** They describe how RAIVAN runs an audit, not client audit tasks, so they never change the 6 / 16 / 184 / 4,181 figures. The rows are defined in `source/core_method.py`, and a row is added only once its lesson is approved. |
 | D25 | **Attribution by role.** Reports attribute interview statements by role, not by name (e.g. "a night-shift guard stated…"). A name is given only if the client needs it for corrective action and the person was told this at the start of the interview. |
+| D26 | **Grading method.** Severity = likelihood (Almost certain / Likely / Possible / Rare) × impact (Severe / Major / Moderate / Minor) on the RAIVAN 4×4 matrix in C-08. Two overrides: an immediate threat to life is Critical; gaps that form a path are graded as one finding. Fix times: Critical, interim fix within 24 hours; High, 30 days; Medium, 90 days; Low, next review or written risk acceptance. |
+| D27 | **Follow-up review by default.** A one-time Assessment & Strategic Plan engagement includes a follow-up review in its SOW by default, to verify that corrective actions are closed. |
 
 ### Standing rules from earlier work (still apply)
 
@@ -123,7 +125,7 @@ Core Module (all levels; must be passed first)
 
 **New rows**
 
-- About 30–40 **CORE** method tasks, tagged "RAIVAN addition". ✅ **The "Core method" sheet now exists (D24). It holds CORE-01 to CORE-21.**
+- About 30–40 **CORE** method tasks, tagged "RAIVAN addition". ✅ **The "Core method" sheet now exists (D24). It holds CORE-01 to CORE-37.**
 - They cover audit craft the manuals don't: planning, evidence, interviewing, grading, reporting and briefing.
 
 **New sheets**
@@ -157,7 +159,7 @@ Core Module (all levels; must be passed first)
 
 ---
 
-## 7. Core module (outline LOCKED; content not yet written)
+## 7. Core module (outline LOCKED; all 11 lessons approved)
 
 *From Operator to Assurance Auditor.* 11 lessons of 60–90 minutes each, about 14.5 hours in total.
 
@@ -170,10 +172,10 @@ Core Module (all levels; must be passed first)
 | C-05 | Audit Method I: Planning and Recce ✅ approved | All |
 | C-06 | Audit Method II: Gathering Evidence on Site ✅ approved | All |
 | C-07 | Interviewing for Audit: rapport, not interrogation ✅ approved | All |
-| C-08 | Grading Findings: severity, likelihood and impact, root cause | L2, L3 |
-| C-09 | Writing the Report: Condition → Standard → Cause → Consequence → Corrective action | L2, L3 |
-| C-10 | Client Briefing and Follow-up | L2, L3 |
-| C-11 | Presenting RAIVAN: scoping the client's needs, choosing one of the three engagement models, writing the proposal, and avoiding fear-selling. Prices never appear in published material. | L2, L3 |
+| C-08 | Grading Findings: severity, likelihood and impact, root cause ✅ approved | L2, L3 |
+| C-09 | Writing the Report: Condition → Standard → Cause → Consequence → Corrective action ✅ approved | L2, L3 |
+| C-10 | Client Briefing and Follow-up ✅ approved | L2, L3 |
+| C-11 | Presenting RAIVAN: scoping the client's needs, choosing one of the three engagement models, writing the proposal, and avoiding fear-selling. Prices never appear in published material. ✅ approved | L2, L3 |
 
 **Core case study:** a fictional HNI residence in Mumbai. The trainee submits 6 graded findings, an executive summary and a note on legal limits.
 
@@ -213,3 +215,4 @@ Core Module (all levels; must be passed first)
 | 30 Nov 2026 | C-06 approved (Noida case, sampling wording). D23–D24 locked. "Core method" sheet added to the xlsx with CORE-01 to CORE-17. The other sheets were checked and are unchanged. |
 | 30 Nov 2026 | C-07 drafted and saved as DRAFT, pending 3 answers. `source/xq.py` added: a catalogue search helper using only the standard library. Session handed over to a new chat. |
 | 30 Nov 2026 | C-07 approved (ISRO case kept). D25 locked: attribution by role. CORE-18 to CORE-21 approved and added to the "Core method" sheet; the CORE rows approved so far are CORE-01 to CORE-21. |
+| 30 Nov 2026 | C-08 to C-11 approved in one batch (cases: Bandra 2025, actor not named; Uphaar 1997; Kamala Mills 2017; panic buying after 26/11). D26 locked: grading matrix, overrides and fix times. D27 locked: follow-up review by default. CORE-22 to CORE-37 approved; the CORE rows approved so far are CORE-01 to CORE-37. Lesson checklists quote xlsx task wording exactly. Core module complete; next: case-study pack and quiz bank proposals. |
