@@ -63,6 +63,8 @@ All paths are inside the SecureMax repo. `~/Downloads/Raivan Docs` holds only fi
 | D18 | **Legal review at the end.** The whole curriculum goes to Indian counsel or a legal expert once drafting is finished. Lessons cite statute sections in good faith until then. |
 | D19 | **Weapons policy.** An auditor with a valid personal arms licence may carry the weapon on audits, within the licence's terms and area (Arms Act 1959). Any use must stay within private defence (BNS ss.34–44). Two limits apply: **(a) no weapons during covert entry, pretext or red-team tests**; **(b) carry only with the client's knowledge, and within the site's own rules.** |
 | D20 | **RAIVAN PSARA licence.** To be obtained within about a year (target: Nov 2027). Lessons describe it as "being obtained". |
+| D21 | **No vendor commission.** RAIVAN takes no commission, referral fee or gift from any vendor it recommends. |
+| D22 | **Fact-check before release.** Every real-world case cited in a lesson (incidents and court judgments) is checked against reliable sources in one pass before release, alongside the legal review (D18). |
 
 ### Standing rules from earlier work (still apply)
 
@@ -161,8 +163,8 @@ Core Module (all levels; must be passed first)
 | C-01 | The RAIVAN Way: 6 stages, the catalogue, the three roles ✅ approved | All |
 | C-02 | Security in the Corporate World: risk-based security (ESRM) and business language ✅ approved | All |
 | C-03 | Indian Law and the Limits of Authority: PSARA, BNS/BNSS/BSA, DPDP, IT Act/CERT-In, Arms Act, privacy ✅ approved | All |
-| C-04 | Ethics, Confidentiality and Engagement: scope, written authorisation, NDAs, conflicts of interest | All |
-| C-05 | Audit Method I: Planning and Recce | All |
+| C-04 | Ethics, Confidentiality and Engagement: scope, written authorisation, NDAs, conflicts of interest ✅ approved | All |
+| C-05 | Audit Method I: Planning and Recce ✅ approved | All |
 | C-06 | Audit Method II: Gathering Evidence on Site | All |
 | C-07 | Interviewing for Audit: rapport, not interrogation | All |
 | C-08 | Grading Findings: severity, likelihood and impact, root cause | L2, L3 |
@@ -203,3 +205,5 @@ Core Module (all levels; must be passed first)
 | 30 Nov 2026 | C-02 approved (Manesar case, ₹ examples kept). |
 | 30 Nov 2026 | C-03 approved. D18 to D20 locked: legal review at the end, weapons policy, PSARA licence target. |
 | 30 Nov 2026 | D19 extended: no weapons in covert or red-team tests; carry only with the client's knowledge and within site rules. |
+| 30 Nov 2026 | C-04 approved. D21 locked: no vendor commission. CORE-05 to CORE-07 approved; the CORE rows approved so far are CORE-01 to CORE-07. |
+| 30 Nov 2026 | C-05 approved, including the Hosur case and a one-week document request. D22 locked: fact-check pass. CORE-08 to CORE-12 approved; the CORE rows approved so far are CORE-01 to CORE-12. |
