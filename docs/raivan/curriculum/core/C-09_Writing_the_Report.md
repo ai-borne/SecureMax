@@ -1,7 +1,7 @@
 # C-09 · Writing the Report
 
 **Core Module · L2, L3 · 90 min**
-Status: ✅ Approved 30 Nov 2026. *The case facts go through the fact-check pass (D22) before release.*
+Status: ✅ Approved 30 Nov 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).*
 
 ---
 
@@ -9,8 +9,8 @@ Status: ✅ Approved 30 Nov 2026. *The case facts go through the fact-check pass
 
 **Uphaar Cinema fire, Delhi, June 1997.**
 - 59 people died in a fire during a film show.
-- Inspections over the years had recorded fire-safety deficiencies, including extra seats that blocked the exits. The licence kept being renewed.
-- In 2015 the Supreme Court imposed heavy fines on the owners.
+- Inspections over the years had recorded fire-safety violations. Extra seats had closed a balcony exit and gangway, and nobody acted on it. The licence kept being renewed.
+- In 2015 the Supreme Court fined the two owners ₹30 crore each.
 
 **The lesson.** The deficiencies were on paper, but nothing on paper made anyone act.
 

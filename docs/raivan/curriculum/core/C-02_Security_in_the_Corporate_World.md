@@ -1,7 +1,7 @@
 # C-02 · Security in the Corporate World
 
 **Core Module · All levels · 75 min**
-Status: ✅ Approved 30 Nov 2026
+Status: ✅ Approved 30 Nov 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).*
 
 ---
 
@@ -9,7 +9,7 @@ Status: ✅ Approved 30 Nov 2026
 
 **Manesar, July 2012.**
 - A labour dispute at Maruti Suzuki's Manesar plant turned violent.
-- A general manager (HR) was killed and dozens of managers were injured.
+- A general manager (HR) was killed and about 100 managers and staff were injured.
 - The plant was locked out for about a month.
 
 **The lesson.** No perimeter failed. What failed was a people risk the business never treated as a security risk. The cost came as lost production, legal action and damage to the company's name, not as a breach report.

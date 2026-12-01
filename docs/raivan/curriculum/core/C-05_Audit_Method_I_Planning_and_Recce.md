@@ -1,7 +1,7 @@
 # C-05 · Audit Method I: Planning and Recce
 
 **Core Module · All levels · 75 min**
-Status: ✅ Approved 30 Nov 2026. *The case facts go through the fact-check pass (D22) before release.*
+Status: ✅ Approved 30 Nov 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).*
 
 ---
 
@@ -13,7 +13,7 @@ Status: ✅ Approved 30 Nov 2026. *The case facts go through the fact-check pass
 
 **The lesson.**
 - Both sides planned.
-- The gang studied the branch's opening routine.
+- The gang had scouted branches for about three months.
 - The company had planned for the day a robbery succeeded.
 - The better plan won.
 

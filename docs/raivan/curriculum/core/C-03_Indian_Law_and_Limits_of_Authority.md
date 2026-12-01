@@ -1,7 +1,7 @@
 # C-03 · Indian Law and the Limits of Authority
 
 **Core Module · All levels · 90 min**
-Status: ✅ Approved 30 Nov 2026. *Legal content: included in the full-curriculum legal review (D18).*
+Status: ✅ Approved 30 Nov 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35). Legal content: core legal review (D18, D35).*
 
 ---
 
@@ -13,7 +13,7 @@ Status: ✅ Approved 30 Nov 2026. *Legal content: included in the full-curriculu
 - You hold a citizen's rights plus whatever the client lawfully authorises. Nothing more.
 
 **Arjun Panditrao Khotkar v. Kailash Gorantyal (Supreme Court, 2020).**
-- Electronic evidence is not admissible without the required certificate. That certificate is now given under BSA s.63.
+- Electronic evidence is not admissible without the required certificate, unless the original device itself is produced. That certificate is now given under BSA s.63.
 - **The lesson:** CCTV footage you collect can be thrown out of court if it is handled wrongly.
 
 **K.S. Puttaswamy v. Union of India (Supreme Court, 2017).**
@@ -65,7 +65,7 @@ Status: ✅ Approved 30 Nov 2026. *Legal content: included in the full-curriculu
 - **Collect only what the audit needs.** Mask faces and Aadhaar numbers in your photos.
 - **Aadhaar** may be used only voluntarily, masked and offline. Never make it mandatory.
 - **Background checks** need written consent. Credit reports (CIBIL) need specific consent.
-- **Polygraph and narco tests:** never. Under *Selvi* (2010) they require consent and the police.
+- **Polygraph and narco tests:** never. Under *Selvi* (2010) no one can be forced to take them. Even a voluntary test needs consent and safeguards, and its result is not proof by itself. Private auditors have no part in it.
 - **When the engagement ends,** return or delete the client's data as the contract says.
 
 ### Evidence that stands up in court

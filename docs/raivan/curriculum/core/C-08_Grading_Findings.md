@@ -1,7 +1,7 @@
 # C-08 · Grading Findings
 
 **Core Module · L2, L3 · 75 min**
-Status: ✅ Approved 30 Nov 2026. *The case facts go through the fact-check pass (D22) before release.*
+Status: ✅ Approved 30 Nov 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).*
 
 ---
 
@@ -9,7 +9,7 @@ Status: ✅ Approved 30 Nov 2026. *The case facts go through the fact-check pass
 
 **The Bandra residence attack, January 2025.**
 - At night, an intruder got into a Bandra high-rise, reached a film actor's flat and stabbed him several times.
-- Reports said the building guards were asleep. The intruder came up the stairs and in through a duct and bathroom-window route that nobody watched.
+- Police-sourced reports said the building guards were asleep. The intruder came up the stairs and in through a duct and bathroom-window route that nobody watched.
 
 **The lesson.** No single gap there looked serious. A sleeping guard, an unwatched staircase and an unsecured window are each "Medium" on a checklist. Together they made an open path to the principal.
 

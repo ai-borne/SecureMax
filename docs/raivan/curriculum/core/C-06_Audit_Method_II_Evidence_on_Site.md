@@ -1,7 +1,7 @@
 # C-06 · Audit Method II: Gathering Evidence on Site
 
 **Core Module · All levels · 90 min**
-Status: ✅ Approved 30 Nov 2026. *The case facts go through the fact-check pass (D22) before release.*
+Status: ✅ Approved 30 Nov 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).*
 
 ---
 

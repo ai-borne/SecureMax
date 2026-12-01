@@ -1,7 +1,7 @@
 # C-01 · The RAIVAN Way
 
 **Core Module · All levels · 60 min**
-Status: ✅ Approved 30 Nov 2026
+Status: ✅ Approved 30 Nov 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).*
 
 ---
 

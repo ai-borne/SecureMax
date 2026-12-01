@@ -1,7 +1,7 @@
 # C-04 · Ethics, Confidentiality and Engagement
 
 **Core Module · All levels · 75 min**
-Status: ✅ Approved 30 Nov 2026
+Status: ✅ Approved 30 Nov 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).*
 
 ---
 
@@ -10,7 +10,7 @@ Status: ✅ Approved 30 Nov 2026
 **Satyam, 2009.**
 - The chairman confessed that the accounts had been falsified by thousands of crores.
 - The statutory auditor had signed off cash balances that did not exist.
-- In 2015 a CBI court convicted the audit partners alongside the promoters.
+- In 2015 a CBI court convicted the promoters and two former audit partners of the statutory auditor. The convictions are under appeal.
 
 **The lesson.** An auditor who signs what they did not verify shares the guilt. Our signature is our product.
 

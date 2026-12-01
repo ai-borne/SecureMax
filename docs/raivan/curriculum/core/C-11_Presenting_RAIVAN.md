@@ -1,15 +1,15 @@
 # C-11 · Presenting RAIVAN
 
 **Core Module · L2, L3 · 75 min**
-Status: ✅ Approved 30 Nov 2026. *The case facts go through the fact-check pass (D22) before release.*
+Status: ✅ Approved 30 Nov 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).*
 
 ---
 
 ## 1. Why it matters
 
 **Panic buying after 26/11, 2008.**
-- In the weeks after the Mumbai attacks, hotels, malls and offices rushed to buy metal detectors, scanners and extra guards.
-- Much of it became show: alarms ignored, bags waved through.
+- In the weeks after the Mumbai attacks, hotels, malls and offices bought metal detectors, scanners and extra guards in a hurry.
+- A year later, press reports described many of the checks as "merely symbolic". At the main railway terminus, metal detectors stood unmanned and bags went unchecked.
 
 **The lesson.** Fear sells equipment, not security. A client who buys in fear buys the wrong thing, and later stops trusting the adviser who sold it.
 
