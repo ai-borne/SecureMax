@@ -79,7 +79,12 @@ All paths are inside the SecureMax repo. `~/Downloads/Raivan Docs` holds only fi
 | D33 | **Question bank.** Every question is single-answer with 4 options, marked automatically in Google Forms. The core bank is 150 questions: 14 each for C-01 to C-07, 13 each for C-08 to C-11. Each category lesson adds about 20. Saved per approved batch in `source/question_bank.py`; the "Question bank" sheet is assessor-only (D29). The lessons' own quizzes stay as practice. |
 | D34 | **Levels and exams.** Every level takes all 16 category lessons; the Level column sets what each level is examined on. Core exam first: L1 40 questions from C-01 to C-07; L2 and L3 60 from all 11. Then one quiz per stage after its module, pass mark 80%. The four L3 specialist case studies (red team, investigations, close protection, crisis) are built after all stage modules. |
 | D35 | **Core released early.** The Core Module's fact-check (D22) and legal review (D18) run now, for the core only. Stage modules get theirs when they are finished. |
-| D36 | **Column rules for all categories.** **Level** (the lowest level that must be able to do the task; first match wins): **L3** if the task sits in a specialist field (investigations, red team or covert entry, close protection, crisis) and needs that specialist to judge it; **L2** if it needs judgement or advice (any Design or Teach task; assessing adequacy, risk or liability; reading legal or contract terms; governance, strategy or more than one jurisdiction; any Legal-flagged task); **L1** otherwise (a fixed check of a document, record, licence or item, or a basic rule every auditor applies). **Exception:** a Legal-flagged task already taught to all levels in the Core Module is L1. **Task type** by the main verb: **Do** (verify, confirm, review, assess, inspect, obtain); **Know** (identify, determine, consult counsel, comply with, avoid, do not); **Design** (establish, define, draft, select, register, bind, require, appoint); **Teach** (make others aware or competent; a "Verify…" task about training stays Do). **Quiz weight:** Core = a key task shown in the lesson; Supporting = the rest. Values live in `source/columns/<CODE>.csv`. |
+| D36 | **Column rules for all categories.** **Level** (the lowest level that must be able to do the task; first match wins): **L3** if the task sits in a specialist field (investigations, red team or covert entry, close protection, crisis, TSCM (D37)) and needs that specialist to judge it; **L2** if it needs judgement or advice (any Design or Teach task; assessing adequacy, risk or liability; reading legal or contract terms; governance, strategy or more than one jurisdiction; any Legal-flagged task); **L1** otherwise (a fixed check of a document, record, licence or item, or a basic rule every auditor applies). **Exception:** a Legal-flagged task already taught to all levels in the Core Module is L1. **Task type** by the main verb: **Do** (verify, confirm, review, assess, inspect, obtain); **Know** (identify, determine, consult counsel, comply with, avoid, do not); **Design** (establish, define, draft, select, register, bind, require, appoint); **Teach** (make others aware or competent; a "Verify…" task about training stays Do). **Quiz weight:** Core = a key task shown in the lesson; Supporting = the rest. Values live in `source/columns/<CODE>.csv`. |
+| D37 | **TSCM is a specialist field (L3).** RAIVAN audits the client's sweep arrangements; actual sweeps are done by a specialist or referred out. Amends D36. |
+| D38 | **Family OSINT scan is standard.** Every HNI engagement includes a hostile OSINT scan of the family's footprint, run with the family's written consent and lawful public sources only. The results go in a sealed annex to named recipients only. |
+| D39 | **Household staff re-verification.** RAIVAN practice: police re-verification of household staff every year, and on any change of address or role. Taught as RAIVAN's recommendation, not as law. |
+| D40 | **Cyber depth.** L1 and L2 check only that a cyber control exists and is evidenced. A named cyber specialist (e.g. a CERT-In empanelled partner) reviews all IT/cyber tasks before release. |
+| D41 | **Catalogue review list.** Wording, Legal-flag, placement and new-task changes found while writing lessons go on `curriculum/Catalogue_Review_List.md`. They are settled in one pass with counsel and the cyber specialist once all 16 category lessons are drafted, then applied in one controlled xlsx update. Lessons quote the xlsx as it stands until then. Cases name no victims or private individuals (as in C-07, C-08, EXEC). |
 
 ### Standing rules from earlier work (still apply)
 
@@ -143,7 +148,7 @@ Core Module (all levels; must be passed first)
 **New sheets**
 
 - **Lessons.** Lesson ID, title, level, objectives, the Indian case, the SF bridge, time.
-- **Question bank.** Question, type (multiple-choice or scenario), answer, explanation, lesson ID, task IDs. ✅ **Sheet exists (D33), assessor-only (D29). Holds the full core bank (150) and GOV (20). Review file, generated by the build: `curriculum/quiz/Question_Bank.md`.**
+- **Question bank.** Question, type (multiple-choice or scenario), answer, explanation, lesson ID, task IDs. ✅ **Sheet exists (D33), assessor-only (D29). Holds the full core bank (150) and 20 per approved category lesson (GOV, RISK, PERS, INFO, EXEC): 250 in all. Review file, generated by the build: `curriculum/quiz/Question_Bank.md`.**
 - **Case studies.** Scenario, evidence pack contents, the expected findings, and the marking rubric. ✅ **Sheet exists, holding CS-01 (D28). Assessor-only: left out of the trainee copy (D29). Rows are defined in `source/case_studies.py`.**
 
 ---
@@ -197,10 +202,10 @@ Core Module (all levels; must be passed first)
 | Stage | Lesson | Status |
 |---|---|---|
 | 1 Assess | GOV Engagement, legal & compliance | ✅ approved 1 Dec 2026 (`stage-1/GOV_Engagement_Legal_and_Compliance.md`) |
-| 1 Assess | RISK Threat & risk assessment | |
-| 2 Anticipate | PERS Personnel security & insider threat | |
-| 2 Anticipate | INFO Information protection & OPSEC | |
-| 2 Anticipate | EXEC Executive / principal protection | |
+| 1 Assess | RISK Threat & risk assessment | ✅ approved 1 Dec 2026 (`stage-1/RISK_Threat_and_Risk_Assessment.md`) |
+| 2 Anticipate | PERS Personnel security & insider threat | ✅ approved 1 Dec 2026 (`stage-2/PERS_Personnel_Security_and_Insider_Threat.md`) |
+| 2 Anticipate | INFO Information protection & OPSEC | ✅ approved 1 Dec 2026 (`stage-2/INFO_Information_Protection_and_OPSEC.md`) |
+| 2 Anticipate | EXEC Executive / principal protection | ✅ approved 1 Dec 2026 (`stage-2/EXEC_Executive_and_Principal_Protection.md`) |
 | 3 Plan | SITE · BLDG · ACC · TECH | |
 | 4 Prepare | CRIS Emergency, crisis & continuity | |
 | 5 Train | GRD · TRN | |
@@ -211,6 +216,9 @@ Core Module (all levels; must be passed first)
 ## 8. Open questions (decide before the related work)
 
 0. **Core legal review (D18, D35):** Sunil to send the Core Module to counsel, especially C-03 (incl. the Selvi and Khotkar lines corrected in the fact-check) and the Legal-tagged core content. Also for counsel: GOV task 238 names the Employees' Compensation Act 1923, which the Code on Social Security 2020 may have replaced.
+
+0b. **Stage 1 and 2 checks (D22, D18, D35):** both stages are now drafted. Fact-check the cases (Morbi 2022, Vizag 2020, Wadala 2012, Shastri Bhawan 2015, Mansa 2022) and send both stages to counsel with the catalogue review list.
+0c. **Cyber specialist (D40):** name the reviewer (e.g. a CERT-In empanelled partner) for the IT/cyber tasks.
 
 1. **Google Classroom:** not yet created (Sunil is creating it). Still to confirm: the owning account and how trainees enrol (invite or class code).
 2. **Product buyers (recommended):** sell only to vetted organisations, under licence terms that forbid unauthorised testing, because the product includes red-team methods. Also settle the product's branding and licence.
@@ -248,3 +256,4 @@ Core Module (all levels; must be passed first)
 | 30 Nov 2026 | Core case study CS-01 (Sagar Kinara, Juhu) approved and saved as a Trainee Pack and an Assessor Pack. D28 locked: case-study exam rules (4 h open book, pass 70, Critical-miss cap at 60). D29 locked: trainee copy of the catalogue without assessor-only sheets. "Case studies" sheet added to the master xlsx. Next: the core quiz bank (about 150 questions; L1 exam 40 from C-01 to C-07, L2/L3 exam 60 from all 11). |
 | 1 Dec 2026 | Course-setting session. D30–D35 locked: stage modules as 16 category lessons; key tasks in lessons, full list in the xlsx; one category per round in stage order, with its xlsx column values; question-bank format and counts; levels and exams; the Core released early (fact-check and legal review now). Core question bank batch C-01 to C-03 (42 questions) saved; "Question bank" sheet added (assessor-only). |
 | 1 Dec 2026 | Core fact-check done (D22, D35): 8 corrections applied (C-02 Manesar injuries; C-03 Khotkar and Selvi; C-04 Satyam under appeal; C-05 Hosur; C-08 Bandra; C-09 Uphaar; C-11 post-26/11), and Q-C03-12 fixed to match. Core question bank complete (150). GOV approved (Morbi case, 150 min, 172 key tasks): the first stage lesson. D36 locked: column rules, with the core-taught exception (GOV tasks 137, 171, 183, 216, 222 set to L1). Columns L–O added to the Catalogue sheet. Question-bank review file moved to `curriculum/quiz/Question_Bank.md`. |
+| 1 Dec 2026 | RISK, PERS, INFO and EXEC approved (drafted in parallel by agents, checked against the xlsx): Stages 1 and 2 complete. D37–D41 locked: TSCM is L3; family OSINT scan standard, sealed annex; yearly household-staff re-verification; cyber depth and specialist review; the catalogue review list (`curriculum/Catalogue_Review_List.md`). Columns L–O filled for 5 categories; question bank at 250. |

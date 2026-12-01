@@ -774,6 +774,108 @@ Where do commercial terms go in a RAIVAN proposal?
 a) On the front page of the proposal, so the client sees the cost first · b) In the executive summary of the proposal, beside the engagement model · c) On a slide near the end of the deck, for the board · d) In a separate confidential schedule. No prices appear in published RAIVAN material  
 ✅ **d**. The proposal keeps commercial terms in a separate confidential schedule.
 
+## EXEC
+
+**Q-EXEC-01** · Scenario · All · 4169, 1060  
+The state cuts a client's police cover from four PSOs to two, and the list is published. What do you check first?  
+a) Whether the plan was adjusted the same day and the change kept confidential · b) Whether the two remaining PSOs are armed · c) Whether the principal's car has tinted glass · d) Whether the cut can be appealed in court  
+✅ **a**. A change in cover is a change in risk; the plan must adjust at once, and the news must not help the adversary.
+
+**Q-EXEC-02** · MC · All · 1060  
+What is the core protective mandate of a close-protection detail?  
+a) Engage any attacker before he reaches the principal · b) Keep the principal out of harm through advance planning, and evacuate when threatened · c) Make the detail as visible as possible to deter attack · d) Arrest anyone who approaches the principal  
+✅ **b**. Avoid first, escape second. The detail is not there to fight.
+
+**Q-EXEC-03** · Scenario · All · 1059, 1060  
+The detail's written drill under attack is "return fire and hold position around the car". What do you record?  
+a) Compliant, if every officer is licensed · b) Compliant, if the car is armoured · c) A finding: the drill should be cover and evacuate; armour and alarms only buy time to leave · d) An observation only, as drills are the detail leader's choice  
+✅ **c**. The conditioned response is cover and evacuate; any force must also stay within private defence.
+
+**Q-EXEC-04** · Scenario · All · 1063, 1065  
+The principal's son goes to school at 0715 every weekday, by the same road, in the same car. What do you record?  
+a) Compliant: the fastest route is the safest · b) An observation only, unless a threat is known · c) Compliant, if the driver is police-verified · d) A finding: the movement is predictable; drivers must run primary and alternate routes  
+✅ **d**. A fixed time and route is the pattern a watcher looks for.
+
+**Q-EXEC-05** · MC · All · 1067  
+During an evening event, where should the security driver be?  
+a) With the vehicle, ready to depart · b) Beside the principal inside the hall · c) At the venue entrance checking guests · d) In the hold room with the principal's bags  
+✅ **a**. The security driver does not double as close protection; the car must be ready to leave.
+
+**Q-EXEC-06** · MC · All · 4170  
+The principal's armoured car was modified by a private armourer. What document do you ask for?  
+a) The dealer's sale invoice only · b) The armourer's marketing brochure · c) The RTO approval and endorsement of the armouring · d) The driver's licence  
+✅ **c**. Any armouring or modification must be approved and endorsed by the RTO.
+
+**Q-EXEC-07** · Scenario · All · 1071  
+The principal's car was left at a service centre overnight. It goes back into use the next morning with no check. What is the finding?  
+a) None, if the service centre is authorised · b) None, if the car has a GPS tracker · c) None, if the driver collected it himself · d) The vehicle needs a systematic search after any unattended period before use  
+✅ **d**. Vehicle sterility: locked, alarmed garage, and a search after any unattended period.
+
+**Q-EXEC-08** · MC · All · 1070  
+A missed coded check-in from the principal's car reaches the SOC. What should happen?  
+a) It is escalated at once under a set procedure · b) It is logged and reviewed the next morning · c) The SOC waits for the next scheduled check-in · d) The SOC calls the principal directly to ask  
+✅ **a**. Check-ins only work if a missed one is escalated.
+
+**Q-EXEC-09** · Scenario · All · 1054, 1056  
+A low-risk director travels with a four-car convoy, while the client cuts guard posts at its plants to save money. What do you record?  
+a) Compliant: directors deserve the best cover · b) A detail out of proportion to the risk, and a double standard that undermines security cost discipline · c) An observation only, as the board approved the convoy · d) Compliant, if the convoy is paid from a separate budget  
+✅ **b**. Detail size follows the actual risk; lavish executive cover beside staff cuts damages the programme.
+
+**Q-EXEC-10** · MC · All · 4169  
+What is a state-police PSO in a private principal's protection?  
+a) A full protection programme on its own · b) A member of the client's detail who takes the client's orders · c) A replacement for the security driver · d) One police officer who answers to the police, granted on a threat assessment  
+✅ **d**. A PSO helps, but the client still needs its own plan around him.
+
+**Q-EXEC-11** · Scenario · All · 1046, 1047, 1048, 1049  
+The advance file for a conference venue says only: "Hotel security confirmed all OK by phone." What is missing?  
+a) Nothing, if the hotel is five-star · b) Only the hotel manager's signature · c) Corridors with alternates and abort criteria, a hold room, exits and utilities, and the hospital drive time · d) Only a guest list  
+✅ **c**. Advance work is a physical survey, not a phone call.
+
+**Q-EXEC-12** · MC · All · 1047  
+Which item belongs in every venue survey?  
+a) The chef's menu for the event · b) The nearest hospital and the timed response from the venue · c) The colour scheme of the hall · d) The names of all hotel staff  
+✅ **b**. Exits, fire escapes, generators, utility cut-offs and hospital response times are surveyed at every venue.
+
+**Q-EXEC-13** · Scenario · All · 1051  
+The principal's weekly travel plan goes to a 14-member staff WhatsApp group, three of whom have left. What do you record?  
+a) Compliant: the drivers need to know · b) An observation only, as WhatsApp is encrypted · c) Compliant, if the group admin is the family-office manager · d) A finding: the itinerary reaches people without need-to-know, including ex-staff  
+✅ **d**. Itineraries are reviewed for coverage and contacts, and go only to those who need them (CS-01).
+
+**Q-EXEC-14** · MC · All · 1074, 1075  
+A client wants to watch for an obsessed follower of its chairman. What should its protective intelligence monitor?  
+a) Social media, fan mail and digital communications for fixated persons · b) Only calls to the chairman's office line · c) Only police FIRs filed in the city · d) Only national news coverage of the company  
+✅ **a**. Fixated persons usually show themselves in writing before they act.
+
+**Q-EXEC-15** · MC · All · 1061, 1083  
+A board member will discuss an acquisition. Which arrangement passes the meeting-room check?  
+a) A glass-walled room next to the public lobby · b) A hotel café table in a quiet corner · c) A room with controlled access, swept before the meeting · d) The back seat of a ride-hail cab  
+✅ **c**. Sensitive discussions need a secure meeting room.
+
+**Q-EXEC-16** · Scenario · All · 1081, 1092  
+The CEO travels with company-logo luggage tags and a branded jacket. What do you record?  
+a) Compliant: it shows pride in the company · b) A finding: travellers should carry nothing that advertises corporate affiliation or wealth · c) An observation only, on domestic flights · d) Compliant, if the bags are locked  
+✅ **b**. Low profile starts with what the traveller wears and carries.
+
+**Q-EXEC-17** · MC · All · 1088  
+The promoter flies from a general-aviation terminal. What do you verify before the flight?  
+a) Only that the pilot is licensed · b) Terminal access control, apron security and passenger screening under BCAS rules · c) Only the catering order · d) Only the aircraft's paint scheme  
+✅ **b**. Private aviation still needs access control and screening.
+
+**Q-EXEC-18** · Scenario · All · 1089  
+The family-office manager books hotels under a non-descript name for the principal. What must still be true at check-in?  
+a) True identity is given at check-in, as hotels must record guest ID · b) The alias is used on every hotel document · c) The principal skips the hotel register · d) The PSO signs the register instead  
+✅ **a**. Discreet booking hides the principal from the outside, not from the law.
+
+**Q-EXEC-19** · MC · All · 1079  
+Which describes residential defence in depth?  
+a) A high wall and nothing else · b) Many cameras around a single locked door · c) A CPTED perimeter, an electronic middle layer and a hardened inner core with a safe room · d) A guard at the gate and a dog  
+✅ **c**. Layers buy time; the safe room is the last layer.
+
+**Q-EXEC-20** · Scenario · All · 1058, 1074  
+The armed CP officer at an HNI's home asks if he may detain a man who keeps photographing the gate. What do you say?  
+a) Yes, until the principal decides what to do · b) No action: photographing a gate is never suspicious · c) Yes, and he may search the man's phone · d) Record, report and call the police; he may arrest only under BNSS s.40, and force stays within private defence  
+✅ **d**. A private CP officer has no police powers; report hostile surveillance (C-03, D19).
+
 ## GOV
 
 **Q-GOV-01** · Scenario · All · 4152, 214  
@@ -875,3 +977,309 @@ a) The agency's national detective licence number · b) Company registration, GS
 The guards' post orders say: "Detain any suspicious person until the manager arrives." What is the finding?  
 a) Guards may arrest only under BNSS s.40 and hand the person to police; the order implies powers they do not have · b) None: detaining suspects is normal guard work · c) None, if the manager arrives within an hour · d) An observation only, unless someone has been detained  
 ✅ **a**. Guards hold a private person's powers only; detention outside s.40 is wrongful restraint.
+
+## INFO
+
+**Q-INFO-01** · Scenario · All · 4168, 926  
+The principal's daughter posts live stories, tagged with the place, from the family's Goa villa every day of the holiday. What do you record?  
+a) A finding: family locations and schedules are shared in real time; agree social-media rules and brief the family · b) Compliant: the account is private · c) Out of scope: the family's social media is a personal matter · d) An observation only, unless a threat has been received  
+✅ **a**. Live locations tell an adversary where the family is and who is away from home. The family is briefed and agrees the rules.
+
+**Q-INFO-02** · MC · All · 905, 904  
+In the OPSEC cycle, what comes first?  
+a) Apply countermeasures to the most visible activity · b) Identify the critical information an adversary would want · c) Order a TSCM sweep · d) Classify every document in the building  
+✅ **b**. Critical information first; then threats, vulnerabilities, risk and countermeasures.
+
+**Q-INFO-03** · Scenario · All · 804, 816  
+The family office shreds old files on a strip-cut shredder, then sends the bags out with the scrap dealer. What do you record?  
+a) Compliant: the files were shredded · b) An observation only, unless the files were Highly Restricted · c) A finding: strip-cut can be rebuilt; use high-security cross-cut or pulverising, and keep shredded waste out of open scrap · d) Compliant, if the same scrap dealer comes every month  
+✅ **c**. Strip-cut strips can be reassembled, and shredded records must not leave in open trash or scrap.
+
+**Q-INFO-04** · MC · All · 790, 789  
+How must Highly Restricted information be marked?  
+a) On the cover page only · b) On the first page or entry screen · c) Only in the file name · d) On every page and screen that displays or gives access to it  
+✅ **d**. Restricted is marked on the first page or entry screen; Highly Restricted on every page and screen.
+
+**Q-INFO-05** · Scenario · All · 806, 879  
+The old CCTV recorder was "formatted" and sold for scrap. What do you record?  
+a) Compliant: formatting erases the footage · b) A finding: disks must be sanitised or physically destroyed before disposal; formatting is not enough · c) Compliant, if the recorder was more than five years old · d) An observation only, as CCTV footage is not Highly Restricted  
+✅ **b**. Formatted disks can be recovered. Media are sanitised or physically destroyed before disposal.
+
+**Q-INFO-06** · MC · All · 886  
+The client's CCTV layout drawings and security network diagram lie in the facility manager's open cupboard. How should they be treated?  
+a) As sensitive information: secured, or destroyed when no longer needed · b) As public documents, since the cameras are visible anyway · c) As the installer's property, to be kept by the installer · d) As Internal Use, open to any employee  
+✅ **a**. Schematics and camera layouts show an adversary the blind spots. They are protected like any sensitive file.
+
+**Q-INFO-07** · Scenario · All · 935, 934  
+After the client's strategy off-site, the flip-charts naming an acquisition target stay up in the hotel room overnight. What do you record?  
+a) Nothing: the hotel is responsible for the room · b) Nothing, if the room was locked · c) An observation only, as the meeting is over · d) A finding: meeting rooms are sanitised after sessions, and notes, flip-charts and whiteboards are collected and destroyed  
+✅ **d**. Cleaners, the next guests and hotel staff all see what is left behind.
+
+**Q-INFO-08** · Scenario · All · 777, 773, 4168  
+The principal's PA posts the week's movement plan in the 40-member household staff WhatsApp group "so everyone is ready". What do you record?  
+a) Compliant: household staff are trusted · b) Compliant, if only admins can post in the group · c) A finding: movement plans go only to the people whose role needs them · d) An observation only, as WhatsApp is encrypted  
+✅ **c**. Encryption protects the channel, not the audience. Need-to-know is set by role.
+
+**Q-INFO-09** · MC · All · 1011, 1010  
+When should a TSCM sweep be done for a board meeting on a confidential acquisition?  
+a) Once a year, on a fixed date · b) Only after a leak is suspected · c) Immediately before the meeting, by a qualified provider · d) Never: sweeps are illegal for private companies  
+✅ **c**. Sweep sensitive areas immediately before high-level talks. Sweeping is lawful; jammers are not.
+
+**Q-INFO-10** · Scenario · All · 872, 892  
+The family's cook gets a call from "the telecom company" asking for an OTP to "upgrade her SIM to 5G", and gives it. What do you assess?  
+a) Nothing: it is her personal phone · b) SIM-swap, account-hijack and smishing defences for household staff phones and accounts, and the staff briefing · c) Only the family's own phones · d) The telecom company's licence  
+✅ **b**. Household staff phones are a way into the family's accounts and movements.
+
+**Q-INFO-11** · Scenario · All · 897  
+The finance controller receives a WhatsApp voice note, in the MD's voice, asking for an urgent transfer to a new supplier. What do you check?  
+a) Nothing, if the voice is clearly the MD's · b) Only the bank's fraud alerts · c) Whether WhatsApp is approved for business use · d) The payment process: a call-back on a known number and a second approver, and the exposure to deepfake and email-compromise fraud  
+✅ **d**. A voice can be faked. The control is in the payment process, not in recognising the voice.
+
+**Q-INFO-12** · MC · All · 940, CORE-08  
+What is the right way to run a hostile OSINT scan of a client family?  
+a) In scope and in writing, from lawful public sources only, with the results treated as Highly Restricted · b) Through a paid data broker, to save time · c) By posing as a school official to test the staff · d) Through a contact at the telecom company who can pull call records  
+✅ **a**. Public sources only: no pretexting, no hacking, no paid data brokers (C-05). The result is itself a target folder.
+
+**Q-INFO-13** · Scenario · All · 863, 891, 1042  
+An engineer flying to a trade fair abroad checks the presentation laptop, holding R&D files, into the hold. What do you record?  
+a) A finding: sensitive information is never checked in; travel with a clean device carrying minimum data · b) Compliant, if the laptop has a password · c) Compliant: the airline is responsible for hold baggage · d) An observation only, if the bag is locked  
+✅ **a**. Carry-on only, minimum data, and a clean device for travel abroad.
+
+**Q-INFO-14** · Scenario · All · 911  
+The investigation team's link chart, with suspects' photos, is on a wall visible through a glass partition from the visitors' corridor. What do you record?  
+a) Compliant: the room is inside the office · b) Compliant, if visitors are escorted · c) A finding: investigation material is kept out of view of anyone outside the team · d) An observation only, as the names are abbreviated  
+✅ **c**. Storyboards and link charts are investigation data; a leak can harm the subject, the informants and the case.
+
+**Q-INFO-15** · MC · All · 916, 922  
+Which case-file name is acceptable?  
+a) Theft by R. Sharma, stores · b) Operation Night Watch: warehouse pilferage · c) CEO complaint against finance head · d) File 2026-014  
+✅ **d**. Case-file names must not reveal the subject, the operation or the investigation.
+
+**Q-INFO-16** · Scenario · All · 941, 928  
+Weeks before any announcement, the client posts a job ad: "40 process engineers for our new battery plant near Pune, start Q3". What do you record?  
+a) None: recruitment is HR's matter · b) A finding: job posts are observable indicators that can reveal plans; they need pre-publication review · c) None, because job ads are public by nature · d) An observation only, as the plant will be public soon  
+✅ **b**. Job posts, supply orders and building work can tell a competitor the plan and the timeline.
+
+**Q-INFO-17** · MC · All · 963, 961  
+Why does an R&D project's information need its strongest protection before launch?  
+a) Because patents expire at launch · b) Because the DPDP Act applies only before launch · c) Because its value, and the harm of a leak, depend on the project phase and peak before launch · d) Because after launch it is automatically Highly Restricted  
+✅ **c**. R&D information is a time-phased asset: judge the loss against the project phase.
+
+**Q-INFO-18** · Scenario · All · 1022, 932  
+The AV vendor for the client's AGM has not signed an NDA and plans to load the board's slides onto its own laptop. What do you record?  
+a) Compliant: AV vendors handle slides routinely · b) Compliant, if the vendor is well known · c) An observation only, as the AGM is a public event · d) A finding: venue, AV and catering staff sign NDAs, and decks are removed from non-company computers after use  
+✅ **d**. Every outsider at a meeting signs first, and the deck does not stay on their machine.
+
+**Q-INFO-19** · MC · All · 4167  
+At a listed client, which record shows SEBI insider-trading controls are in place?  
+a) A structured digital database of UPSI recipients, and records of trading-window closures · b) The register of shareholders · c) The directors' personal bank statements · d) The annual report  
+✅ **a**. SEBI rules require a structured digital database of who received unpublished price-sensitive information.
+
+**Q-INFO-20** · MC · All · 808, 807  
+Where should drafts, notes and bid calculations go when no longer needed?  
+a) Open wastebaskets, emptied daily by housekeeping · b) Secure consolidation bins or a shredder beside the printer · c) Torn in half, then binned · d) Taken home to be burnt  
+✅ **b**. Daily incidental waste goes into secure bins or shredders, never open wastebaskets.
+
+## PERS
+
+**Q-PERS-01** · Scenario · All · 4159, 612  
+A Juhu bungalow's new cook came through a placement agency that says it "verified" him. There is no police verification form on file, and nothing is registered with the local police station. What do you record?  
+a) Compliant: the agency's verification is enough · b) A finding: police verification must be completed and registered with the local police · c) An observation only, because the cook holds no keys · d) Compliant, if a masked Aadhaar copy is on file  
+✅ **b**. An agency's word is not evidence; household staff are police-verified and registered locally.
+
+**Q-PERS-02** · MC · All · 601, 602  
+Which is the best evidence that a client's screening is set by role?  
+a) Every hire gets the same basic identity check · b) Only senior managers are screened in depth · c) HR decides the checks case by case · d) A written scope per job class, applied equally to permanent, temporary and contract staff, with a look-back period  
+✅ **d**. Screening scope is set per job class and depth follows access and sensitivity.
+
+**Q-PERS-03** · Scenario · All · 526, 529  
+A candidate's CV shows a two-year gap marked "family business". What do you check?  
+a) That the gap is explained and confirmed: any gap over a month is checked · b) Nothing, if the references are good · c) Nothing: the candidate should be rejected · d) Only whether the role is senior  
+✅ **a**. Gaps longer than a month, and conflicting dates, are red flags to be checked.
+
+**Q-PERS-04** · MC · All · 521, 4161  
+A candidate offers a photocopied degree from a university you do not recognise. What do you do?  
+a) Accept it if a notary has attested it · b) Accept it if the CV matches it · c) Verify it through DigiLocker or the National Academic Depository, or with the institution directly · d) Reject the candidate at once  
+✅ **c**. Unfamiliar institutions are contacted directly; DigiLocker and the NAD confirm degrees.
+
+**Q-PERS-05** · MC · All · 4162, 587  
+How can a candidate's past employment dates in India be confirmed most reliably?  
+a) From salary slips supplied by the candidate · b) By calling the number printed on the experience letter · c) From EPFO UAN service records, with consent, alongside the former employer · d) From the candidate's online profile  
+✅ **c**. EPFO records show actual service dates; the number on a letter may not be the employer.
+
+**Q-PERS-06** · Scenario · All · 510, 496, 513  
+A guard applicant discloses a conviction for a brawl ten years ago. Client policy says "any conviction means rejection". What do you advise?  
+a) Assess each conviction individually: relevance to the job, time passed, rehabilitation and the facts · b) Reject him: policy is policy · c) Hire him: the conviction is old · d) Ignore it: convictions lapse automatically after seven years  
+✅ **a**. A conviction is not automatic grounds for rejection; it is assessed individually.
+
+**Q-PERS-07** · MC · All · 536, 541  
+The client wants to polygraph cashier candidates "with their consent". What do you advise?  
+a) Acceptable, because the candidates consent · b) Acceptable, if an outside agency runs the test · c) Acceptable for senior roles only · d) Do not use polygraph or narco tests; use structured interviews and consented integrity questionnaires  
+✅ **d**. No polygraph or narco tests in screening (C-03).
+
+**Q-PERS-08** · MC · All · 539, 540  
+What may a pre-employment medical test cover?  
+a) Any condition the employer wishes to know about · b) Job-related requirements only · c) HIV and hepatitis status for every hire · d) Nothing: medical tests are never allowed  
+✅ **b**. Medical screening is limited to job-related requirements, with reasonable accommodation (RPwD Act).
+
+**Q-PERS-09** · Scenario · All · 544  
+At an HNI home, the house manager opens the jewellery vault alone, at any hour, and no log is kept. He has served the family for 20 years. What do you record?  
+a) A finding: a two-person rule and a vault log are needed · b) Compliant: he is a trusted long-serving employee · c) An observation only, since nothing has gone missing · d) Compliant, if a camera covers the vault  
+✅ **a**. Insider controls remove opportunity: dual-person rules and segregated duties, whoever the person is.
+
+**Q-PERS-10** · Scenario · All · 546, 547, 550  
+A driver has been borrowing money from other staff, is angry at being passed over for a bonus, and has asked unusual questions about the family's travel plans. What do you do?  
+a) Recommend his immediate dismissal · b) Nothing: these are private matters · c) Record them as insider-risk indicators and recommend a review by the client's threat team and HR, with proportionate measures · d) Recommend tapping his phone  
+✅ **c**. Indicators are judged as a pattern by a team, and any response must be lawful and proportionate.
+
+**Q-PERS-11** · MC · All · 553, 550, 184  
+The client's guards search staff lockers. What makes this defensible?  
+a) A notice put up on the day of the search · b) The right reserved in writing in appointment terms or Standing Orders, searches that are proportionate and witnessed, and counsel's review · c) The guard's own judgement of who is suspicious · d) CCTV recording of every search  
+✅ **b**. Search rights are reserved in writing and applied proportionately, with counsel (Puttaswamy).
+
+**Q-PERS-12** · Scenario · All · 564, 570, 567  
+A supervisor finds a guard asleep on post and sacks him on the spot. Nothing is written down. What is the finding?  
+a) None: sleeping on post is zero tolerance · b) None, if the guard admits it · c) An observation only, as the guard has left · d) Removing him from post at once was right, but the discipline must be documented and follow the written policy and Standing Orders  
+✅ **d**. Zero tolerance means immediate removal from post; the outcome still needs a record and fair process.
+
+**Q-PERS-13** · Scenario · All · 686, 738, 601  
+The client screens its own staff carefully. Agency housekeepers with master keys are "screened by the agency", but you see no records. What do you record?  
+a) Compliant: screening is the agency's duty · b) An observation only, as the agency is reputable · c) Compliant, if the contract mentions screening · d) A finding: staff with the same access need the same screening, and the client must audit the contractor's records  
+✅ **d**. Close screening gaps for contract and vendor staff with equivalent access.
+
+**Q-PERS-14** · MC · All · 583, 593, 581  
+A candidate gives his uncle, who has "known him 10 years", as a reference. Is that acceptable?  
+a) No: references must be non-related, have known him a year or more, and be verified independently · b) Yes: a long acquaintance is what matters · c) Yes, if it is on letterhead · d) Yes, if there are two such references  
+✅ **a**. References are non-related and checked independently, not taken at face value.
+
+**Q-PERS-15** · MC · All · 647, 651, 658  
+Which drug-test result may be reported as a confirmed positive?  
+a) A positive on an on-site test kit · b) A supervisor's observation of impairment · c) A screen confirmed by GC/MS or LC/MS/MS at an NABL lab, reviewed by a qualified doctor with the employee · d) A positive on a second on-site kit  
+✅ **c**. Two-tier testing, an accredited lab and a doctor's review stand before any result is confirmed.
+
+**Q-PERS-16** · Scenario · All · 572, 632, 645  
+The family's chauffeur smells of alcohol at 7 a.m., before the school run. What happens first?  
+a) He drives, but slowly and on a short route · b) He is taken off driving at once; the facts are documented and the policy is followed · c) He is dismissed on the spot · d) The guard breathalyses him with a home kit and sacks him if it is positive  
+✅ **b**. Remove the unsafe person first, document, then follow the policy and HR process.
+
+**Q-PERS-17** · MC · All · 612  
+How should household staff screening work after hiring?  
+a) Recurring checks, plus a central access registry of who holds which key, code and remote · b) One check at hiring is enough · c) Checks only after an incident · d) Checks only for staff in their first year  
+✅ **a**. Household staff are re-screened, and access is tracked in a central registry.
+
+**Q-PERS-18** · Scenario · All · 689, 690, 682  
+The client sacks its driver at 6 p.m. in the drawing room. He leaves with the gate remote and car keys, and the alarm code is unchanged. What is the finding?  
+a) None: the driver has left · b) An observation only · c) A finding only if he comes back · d) A finding: high-risk separations are planned, with access, keys and remotes recovered or changed before the meeting  
+✅ **d**. Deactivate access before the meeting; hold it somewhere private and neutral.
+
+**Q-PERS-19** · Scenario · All · 4164, 741, 742, 518  
+An employee tells HR she has a protection order against her ex-husband, who has been seen at the gate. What do you check?  
+a) That HR has a copy on file · b) Nothing: it is a private matter · c) That security knows the order, has his photo and vehicle details and enforces it at entry, while her disclosure stays confidential · d) That she has been moved to night shifts  
+✅ **c**. Protection orders are known and enforced at entry points, on a need-to-know basis.
+
+**Q-PERS-20** · MC · All · 703, 694  
+Housekeeping finds a written threat on a washroom wall and tells the guard. Where must the report go?  
+a) Into the guard's diary · b) Straight to the threat management team's intake coordinator · c) To the police only · d) Nowhere: housekeeping should clean it off  
+✅ **b**. Every threat report, from any source, goes immediately to the TMT intake.
+
+## RISK
+
+**Q-RISK-01** · Scenario · All · 395, 404, 406  
+A plant's risk assessment is dated March 2022 and reviewed on its anniversary each year. This year the plant shut for eight weeks and restarted last month. What do you record?  
+a) Compliant: the annual review cycle is being kept · b) Compliant, if the anniversary review falls within the next three months · c) An observation only, because nothing has gone wrong since the restart · d) A finding: the assessment must be re-run when operations change, not only on its anniversary  
+✅ **d**. A shutdown and restart change the risk. The assumptions behind the baseline must be tested again (the Vizag lesson).
+
+**Q-RISK-02** · Scenario · All · 396, 414  
+The client bought ₹60 lakh of CCTV in January. The risk assessment that justifies it is dated February. What is the finding?  
+a) The risk assessment must come before any security measure is chosen · b) None, because a risk assessment now exists on file · c) None, if the cameras cover the risks the assessment lists · d) An observation only, as the cameras are useful anyway  
+✅ **a**. An assessment written after the purchase justifies a decision; it did not inform it.
+
+**Q-RISK-03** · Scenario · All · 283, 284, 351  
+Every impact on the client's risk register reads "High", with no figures. What do you ask for?  
+a) The security head's signature on each row · b) A second opinion from the guard agency · c) The workings in ₹ and days: direct, operational, indirect and intangible costs, net of insurance · d) A software tool to recalculate the scores  
+✅ **c**. Impact must be valued, not labelled. "High" with no basis cannot be tested.
+
+**Q-RISK-04** · Scenario · All · 299, 308, 291  
+A family's TVRA covers the Worli office and the Alibag farmhouse. Last year the family moved into a new Juhu bungalow. What do you record?  
+a) Compliant: the TVRA covers the main business site · b) A finding: the TVRA is stale and must cover the new residence, routes and venues · c) Compliant, if the bungalow has its own guards and CCTV · d) An observation only, because the family has had no incident  
+✅ **b**. A principal-specific TVRA follows the principal: homes, routes, venues and family. Flag it to the L3 specialist.
+
+**Q-RISK-05** · MC · All · 441, 442  
+A risk register lists only "theft" and "terrorism". Which threat family is most clearly missing?  
+a) Organised crime · b) Foreign intelligence · c) Activists and protest groups · d) Inadvertent threats: training gaps, lax enforcement, deadline pressure and understaffing  
+✅ **d**. Threats are man-made, natural and inadvertent. Inadvertent causes drive much of the loss and are often left out.
+
+**Q-RISK-06** · MC · All · 391, 407, 418  
+Which is the best evidence that the threat, vulnerability and impact levels in a client's assessment are sound?  
+a) They were set by a multidisciplinary team and each has a written reason · b) They were set by the security head, who has 20 years of experience · c) They match the levels in last year's assessment · d) They were produced by a commercial risk software tool  
+✅ **a**. Levels set by one person, copied forward or left to software cannot be defended. A cross-functional team writes down why.
+
+**Q-RISK-07** · Scenario · All · 340, 323, 331  
+The client says its CCTV is "on a closed network, so cyber does not apply". What do you do?  
+a) Accept it and note "closed network" in the report · b) Ask IT to sign a statement that the network is closed · c) Test the claim: links to the corporate network, remote access, unsupported software, who can delete footage · d) Mark all cameras as High risk until proven otherwise  
+✅ **c**. A closed network is a claim to verify, not a control. Networked kit and logical intrusions affect each other.
+
+**Q-RISK-08** · Scenario · All · 334, 329  
+A colleague wants to tap the Wiegand wiring at a reader to prove that card data travels in clear. What comes first?  
+a) Nothing: the client has signed the engagement letter · b) Counsel's clearance and specific written authority, because the task carries the Legal flag · c) A note in the report that the test was done · d) The guard supervisor's verbal permission  
+✅ **b**. Legal-flagged tasks are cleared with counsel before acting (C-01, C-04). The exposure can often be shown from design and configuration instead.
+
+**Q-RISK-09** · MC · All · 331, 327, 324  
+Why is a compromised NVR a serious risk, beyond the loss of live view?  
+a) It raises the electricity bill · b) It slows down the access-control system · c) It voids the camera warranty · d) Video evidence can be deleted or altered, so an incident cannot be proved  
+✅ **d**. Deleted or altered footage and logs defeat investigation and prosecution.
+
+**Q-RISK-10** · Scenario · All · 376, 371, 372  
+A Chennai client keeps its servers in the basement. Its back-up drives sit in the same room. The area flooded in 2015. What is the finding?  
+a) Records and servers are exposed to the same flood as their back-ups; off-site back-up and a recovery site are needed · b) None, if the servers are on raised racks · c) None, because the 2015 flood was exceptional · d) An observation only, as floods are an act of God  
+✅ **a**. Natural-hazard risk to records is assessed from the long record, and back-ups must not share the hazard.
+
+**Q-RISK-11** · MC · All · 375, 458  
+What is the best evidence of a client's early-warning capability for cyclones and floods?  
+a) A framed copy of the state disaster plan in reception · b) A named person who receives IMD and local alerts and knows what action each one triggers · c) A generator with a full diesel tank · d) An insurance policy that covers flood damage  
+✅ **b**. Early warning means someone receives the alert and acts on it. Generators and insurance are other controls.
+
+**Q-RISK-12** · MC · All · 377, 406  
+What does the Vizag gas leak of May 2020 teach about risk assessment?  
+a) Guards must be posted at every chemical tank · b) Chemical plants should not be near towns · c) The risk assessment must change when the situation changes, such as a long shutdown or a modified tank · d) Only the regulator can assess chemical hazards  
+✅ **c**. The hazard was old; the situation was new. A hazardous-materials assessment is re-run on every change.
+
+**Q-RISK-13** · MC · All · 479, 475  
+In a finance team, one person both edits the vendor master and releases payments. Which red flag is this?  
+a) A personal situational red flag · b) An organisational situational red flag · c) A personal opportunity red flag · d) An organisational opportunity red flag  
+✅ **d**. Single-person control of finance decisions is a weakness in internal control: an organisational opportunity.
+
+**Q-RISK-14** · Scenario · All · 304, 305, 306  
+A supervisor reports that a dismissed driver said he will "come back on payday and settle this". Payday is tomorrow. What should the client's process do first?  
+a) Assess the immediate risk of harm and activate the emergency plan if it is imminent · b) Open a formal investigation and interview the driver's family · c) Wait for a second threat before acting · d) Ask the guard agency to search the driver's home  
+✅ **a**. An initial assessment of immediate risk comes first; the threshold and full assessments follow.
+
+**Q-RISK-15** · Scenario · All · 454, 455  
+A data-centre client will not show you its full risk assessment. What do you work from?  
+a) Nothing: stop the audit until it is shared · b) A Design Basis Threat profile, obtained from the client or developed with it · c) The risk assessment of a similar site you audited last year · d) A generic threat list from the internet  
+✅ **b**. Where the full assessment is withheld, a DBT states what the site must be built to stop.
+
+**Q-RISK-16** · Scenario · All · 389, 390, 387  
+Finance renews the client's insurance each year. Nobody has compared the policies with the risk register. What do you record?  
+a) Compliant: insurance is held, so the risks are transferred · b) Compliant, if the premiums are paid on time · c) A finding: risk transfer must be documented and the insurance mapped to the risks it is meant to cover · d) Out of scope: insurance is a Finance matter  
+✅ **c**. Transfer counts only where the cover matches the named risks. Gaps hide in what was never mapped.
+
+**Q-RISK-17** · MC · All · 473, 432, 417  
+When you compare a client's security posture with the protection it needs, what do you report?  
+a) Deficiencies only, because excess security costs the client nothing · b) Only the deficiencies the client asked about · c) Only deficiencies graded High or Critical · d) Both deficiencies and excesses  
+✅ **d**. Over-specified security wastes money and credibility. Excesses are reported too.
+
+**Q-RISK-18** · Scenario · All · 405, 453  
+The principal's threat assessment was written in January. In March, police broke up a kidnap gang targeting business families in the same suburb. The assessment is unchanged. What is the finding?  
+a) None: the assessment is less than a year old · b) The threat assessment must be updated with new intelligence, not left anchored to the first report · c) None, if the principal already has a driver · d) An observation only, because the gang was arrested  
+✅ **b**. Threat assessments are refreshed with live intelligence. An arrest does not end the threat model.
+
+**Q-RISK-19** · Scenario · All · 292, 420  
+The client's incident log shows 9 of 12 thefts last year at Gate 3, at the Sunday shift change. What should the risk treatment do?  
+a) Add guards at every gate, every day · b) Target precautions at Gate 3 at the Sunday shift change, and scale back measures that do nothing · c) Install CCTV across the whole site · d) Take no action until a 13th theft confirms the pattern  
+✅ **a**. Time-and-place crime analysis lets the client target precautions and drop ineffective general measures.
+
+**Q-RISK-20** · MC · All · 445, 446  
+A client advertises for 40 cleanroom technicians and orders specialist chillers before announcing a new plant. What risk does this create?  
+a) A labour-law risk · b) A fire risk · c) Observable indicators that let a competitor work out its strategic plans · d) A natural-hazard risk  
+✅ **c**. Job postings, supply orders and utility upgrades give plans away. The client should assess what it signals.
