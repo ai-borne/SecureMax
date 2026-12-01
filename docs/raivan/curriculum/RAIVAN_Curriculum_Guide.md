@@ -2,7 +2,7 @@
 
 **Read this before any curriculum work.** It records what has been decided, so work in a new chat does not drift. Change a locked decision only when Sunil asks, and log the change at the bottom.
 
-Last updated: 30 Nov 2026
+Last updated: 1 Dec 2026
 
 ---
 
@@ -61,11 +61,11 @@ All paths are inside the SecureMax repo. `~/Downloads/Raivan Docs` holds only fi
 | D15 | **Core module outline locked:** the 11 lessons in §7. The lesson content is still drafted and approved one lesson at a time. |
 | D16 | **Lesson format:** written documents. Each heading, sub-heading or point gets one short, crisp piece of text. No long prose. |
 | D17 | **The product version is complete.** Nothing is removed: every task in the xlsx, and every lesson including C-11, goes into the curriculum that is sold. |
-| D18 | **Legal review at the end.** The whole curriculum goes to Indian counsel or a legal expert once drafting is finished. Lessons cite statute sections in good faith until then. |
+| D18 | **Legal review at the end.** The whole curriculum goes to Indian counsel or a legal expert once drafting is finished. Lessons cite statute sections in good faith until then. *Amended by D35: the Core Module goes now; each stage module goes when finished.* |
 | D19 | **Weapons policy.** An auditor with a valid personal arms licence may carry the weapon on audits, within the licence's terms and area (Arms Act 1959). Any use must stay within private defence (BNS ss.34–44). Two limits apply: **(a) no weapons during covert entry, pretext or red-team tests**; **(b) carry only with the client's knowledge, and within the site's own rules.** |
 | D20 | **RAIVAN PSARA licence.** To be obtained within about a year (target: Nov 2027). Lessons describe it as "being obtained". |
 | D21 | **No vendor commission.** RAIVAN takes no commission, referral fee or gift from any vendor it recommends. |
-| D22 | **Fact-check before release.** Every real-world case cited in a lesson (incidents and court judgments) is checked against reliable sources in one pass before release, alongside the legal review (D18). |
+| D22 | **Fact-check before release.** Every real-world case cited in a lesson (incidents and court judgments) is checked against reliable sources in one pass before release, alongside the legal review (D18). *Amended by D35: the Core Module is checked now; each stage module when finished.* |
 | D23 | **What "nothing is sampled" means.** Every task in scope is audited, and none is skipped or assumed. Inside a task, large record sets are checked on a recorded selection (e.g. the last 30 days plus three random weeks), and that selection is written into the evidence. |
 | D24 | **CORE rows are kept on their own xlsx sheet, "Core method".** They describe how RAIVAN runs an audit, not client audit tasks, so they never change the 6 / 16 / 184 / 4,181 figures. The rows are defined in `source/core_method.py`, and a row is added only once its lesson is approved. |
 | D25 | **Attribution by role.** Reports attribute interview statements by role, not by name (e.g. "a night-shift guard stated…"). A name is given only if the client needs it for corrective action and the person was told this at the start of the interview. |
@@ -73,6 +73,12 @@ All paths are inside the SecureMax repo. `~/Downloads/Raivan Docs` holds only fi
 | D27 | **Follow-up review by default.** A one-time Assessment & Strategic Plan engagement includes a follow-up review in its SOW by default, to verify that corrective actions are closed. |
 | D28 | **Case-study exam rules.** 4 hours, open book (lessons and the trainee copy of the catalogue). 100 marks, pass mark 70. Missing either Critical finding in the core case study caps the mark at 60. Each case study has a Trainee Pack and a separate Assessor Pack. |
 | D29 | **Trainee copy of the catalogue.** The build writes `RAIVAN_Audit_Task_Catalogue_Trainee.xlsx` without the assessor-only sheets ("Case studies", and the "Question bank" when it exists). Trainees only ever get the trainee copy; the master xlsx stays internal. |
+| D30 | **Stage-module lessons: one per category (16).** Each uses the 6-part template: one Indian case, one SF bridge and one good/failure table for the category, with one short "Key concepts" block per sub-category. Each draft proposes its own time (90–180 min), set by business value. Supersedes "Sub-category = lesson" in §4. |
+| D31 | **Stage-lesson checklists.** A lesson shows 15–25 key tasks per sub-category. The full list is the trainee xlsx filtered by Lesson ID. Every task stays in the product (D17). Key tasks get Quiz weight "Core". |
+| D32 | **Stage drafting.** One category lesson per round, in stage order 1→6 (D3). The same round proposes the Level, Task type, Lesson ID and Quiz weight values for that category's tasks, approved together with the lesson. |
+| D33 | **Question bank.** Every question is single-answer with 4 options, marked automatically in Google Forms. The core bank is 150 questions: 14 each for C-01 to C-07, 13 each for C-08 to C-11. Each category lesson adds about 20. Saved per approved batch in `source/question_bank.py`; the "Question bank" sheet is assessor-only (D29). The lessons' own quizzes stay as practice. |
+| D34 | **Levels and exams.** Every level takes all 16 category lessons; the Level column sets what each level is examined on. Core exam first: L1 40 questions from C-01 to C-07; L2 and L3 60 from all 11. Then one quiz per stage after its module, pass mark 80%. The four L3 specialist case studies (red team, investigations, close protection, crisis) are built after all stage modules. |
+| D35 | **Core released early.** The Core Module's fact-check (D22) and legal review (D18) run now, for the core only. Stage modules get theirs when they are finished. |
 
 ### Standing rules from earlier work (still apply)
 
@@ -89,9 +95,9 @@ All paths are inside the SecureMax repo. `~/Downloads/Raivan Docs` holds only fi
 ```
 Core Module (all levels; must be passed first)
   └─ Stage modules 1–6  (one per RAIVAN stage)
-        └─ Category  = unit
-              └─ Sub-category = lesson
-                    └─ Tasks = the lesson's audit checklist and quiz source
+        └─ Category  = lesson (D30)
+              └─ Sub-category = a "Key concepts" block in the lesson
+                    └─ Tasks = key tasks in the lesson; full list in the xlsx (D31)
 ```
 
 ### Lesson template (every lesson)
@@ -123,7 +129,7 @@ Core Module (all levels; must be passed first)
 |---|---|
 | Level | L1 / L2 / L3 (the lowest level that must be able to do the task) |
 | Task type | Know / Do / Design / Teach |
-| Lesson ID | e.g. `ACC-03`, `CORE-06` |
+| Lesson ID | The category code, e.g. `ACC` (D30, D32) |
 | Quiz weight | Core / Supporting |
 
 **New rows**
@@ -134,7 +140,7 @@ Core Module (all levels; must be passed first)
 **New sheets**
 
 - **Lessons.** Lesson ID, title, level, objectives, the Indian case, the SF bridge, time.
-- **Question bank.** Question, type (multiple-choice or scenario), answer, explanation, lesson ID, task IDs.
+- **Question bank.** Question, type (multiple-choice or scenario), answer, explanation, lesson ID, task IDs. ✅ **Sheet exists (D33), assessor-only (D29). Holds C-01 to C-03 (42 questions). Review file: `core/quiz/Core_Question_Bank.md`.**
 - **Case studies.** Scenario, evidence pack contents, the expected findings, and the marking rubric. ✅ **Sheet exists, holding CS-01 (D28). Assessor-only: left out of the trainee copy (D29). Rows are defined in `source/case_studies.py`.**
 
 ---
@@ -143,7 +149,7 @@ Core Module (all levels; must be passed first)
 
 | Level | Quiz | Case study |
 |---|---|---|
-| L1 | Required. Multiple-choice and scenario questions, pass mark 80% | No |
+| L1 | Required. Single-answer questions, 4 options (D33), pass mark 80%. Core exam 40 questions (D34) | No |
 | L2 | Required | Required. A written audit of a fictional site, marked against a rubric. 4 hours, open book, pass mark 70 (D28) |
 | L3 | Required | Required (specialist scenario) |
 
@@ -220,3 +226,4 @@ Core Module (all levels; must be passed first)
 | 30 Nov 2026 | C-07 approved (ISRO case kept). D25 locked: attribution by role. CORE-18 to CORE-21 approved and added to the "Core method" sheet; the CORE rows approved so far are CORE-01 to CORE-21. |
 | 30 Nov 2026 | C-08 to C-11 approved in one batch (cases: Bandra 2025, actor not named; Uphaar 1997; Kamala Mills 2017; panic buying after 26/11). D26 locked: grading matrix, overrides and fix times. D27 locked: follow-up review by default. CORE-22 to CORE-37 approved; the CORE rows approved so far are CORE-01 to CORE-37. Lesson checklists quote xlsx task wording exactly. Core module complete; next: case-study pack and quiz bank proposals. |
 | 30 Nov 2026 | Core case study CS-01 (Sagar Kinara, Juhu) approved and saved as a Trainee Pack and an Assessor Pack. D28 locked: case-study exam rules (4 h open book, pass 70, Critical-miss cap at 60). D29 locked: trainee copy of the catalogue without assessor-only sheets. "Case studies" sheet added to the master xlsx. Next: the core quiz bank (about 150 questions; L1 exam 40 from C-01 to C-07, L2/L3 exam 60 from all 11). |
+| 1 Dec 2026 | Course-setting session. D30–D35 locked: stage modules as 16 category lessons; key tasks in lessons, full list in the xlsx; one category per round in stage order, with its xlsx column values; question-bank format and counts; levels and exams; the Core released early (fact-check and legal review now). Core question bank batch C-01 to C-03 (42 questions) saved; "Question bank" sheet added (assessor-only). |
