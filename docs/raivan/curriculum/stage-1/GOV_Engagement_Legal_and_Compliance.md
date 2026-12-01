@@ -2,7 +2,7 @@
 
 **Stage 1 Assess · All levels · 150 min**
 *Why 150: every engagement opens here, and the gaps found here (an unlicensed guard agency, a lapsed fire NOC, an unreported data breach) put the client in court, not just at risk. Not 180, because C-03 and C-04 already teach the basics.*
-Status: ✅ Approved 1 Dec 2026. *Case facts: fact-check when Stage 1 is finished (D22, D35). Legal content: stage legal review (D18). 12 GOV tasks carry the Legal flag.*
+Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35). Legal content: stage legal review (D18). 12 GOV tasks carry the Legal flag.*
 
 ---
 
@@ -10,9 +10,9 @@ Status: ✅ Approved 1 Dec 2026. *Case facts: fact-check when Stage 1 is finishe
 
 **Morbi, Gujarat, 30 October 2022.**
 - A colonial-era suspension bridge over the Machchhu river collapsed four days after it reopened. 135 people died.
-- The municipality had handed its maintenance to a private group without an open tender. The firm's business was clocks and appliances, not bridges.
+- The municipality gave a 15-year maintenance contract to a private group on a page-and-a-half agreement. The High Court asked why no tender was called. The firm's business was clocks and appliances, not bridges.
 - The repair work was passed on to a subcontractor.
-- The bridge reopened without a fitness certificate. Tickets were sold with no limit on numbers.
+- The bridge reopened without a fitness certificate. Thousands of tickets were sold that day. The bridge could safely hold about 125, and no one enforced a limit.
 - Officials of the contractor and the subcontractor were arrested. The Gujarat High Court took up the case on its own.
 
 **The lesson.** No guard, lock or camera failed. Every failure was a governance failure:

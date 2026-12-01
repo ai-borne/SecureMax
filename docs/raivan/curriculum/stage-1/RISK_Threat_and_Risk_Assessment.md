@@ -2,7 +2,7 @@
 
 **Stage 1 Assess · All levels · 150 min**
 *Why 150: every grade, recommendation and rupee RAIVAN advises rests on the client's risk picture, and the Assessment & Strategic Plan engagement sells exactly this judgement. Not 180, because C-02 already teaches the risk formula and ESRM, and C-08 the grading matrix.*
-Status: ✅ Approved 1 Dec 2026. *Case facts: fact-check when Stage 1 is finished (D22, D35). Legal content: stage legal review (D18). 3 RISK tasks carry the Legal flag.*
+Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35). Legal content: stage legal review (D18). 3 RISK tasks carry the Legal flag.*
 
 ---
 
@@ -12,10 +12,10 @@ Status: ✅ Approved 1 Dec 2026. *Case facts: fact-check when Stage 1 is finishe
 - Before dawn, styrene vapour leaked from a storage tank at the LG Polymers plant at R.R. Venkatapuram. At least 12 people died and hundreds were taken to hospital. Nearby villages were evacuated.
 - The plant had stood idle for about six weeks under the COVID-19 lockdown and was preparing to restart.
 - Styrene must be kept cool and inhibited, or it heats itself and turns to vapour. In the idle tank, the temperature rose unchecked.
-- Reports said the state's high-power committee found poor process-safety management, a tank changed without a proper hazard review, and no effective alarm to warn the homes next to the wall.
+- Reports said the state's high-power committee found poor process-safety management, the tank's cooling pipes changed in December 2019 with no hazard study produced, and no effective alarm to warn the homes next to the wall.
 - The NGT ordered an interim deposit of ₹50 crore. The CEO and directors were arrested.
 
-**The lesson.** The hazard was not new. The plant had stored styrene for years. What changed was the situation: a long shutdown, a modified tank, a restart. **The risk assessment did not change with it.**
+**The lesson.** The hazard was not new. The plant had stored styrene for years. What changed was the situation: a long shutdown, changed cooling pipes, a restart. **The risk assessment did not change with it.**
 
 **For the auditor.** A client's risk assessment is not proof of safety. Ask three questions: **When was it last re-run? What has changed since? Who outside the fence does it consider?**
 

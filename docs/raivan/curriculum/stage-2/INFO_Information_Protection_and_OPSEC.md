@@ -2,18 +2,18 @@
 
 **Stage 2 Anticipate · All levels · 150 min**
 *Why 150: for an HNI family this is the biggest exposure. Schedules, homes and children are shown online, and staff phones carry the week's movements. For an enterprise it guards trade secrets and deal papers. Not 180, because C-03, C-04 and GOV already teach the law, NDAs and privacy, and the deep cyber tasks need a specialist.*
-Status: ✅ Approved 1 Dec 2026. *Case facts: fact-check when Stage 2 is finished (D22, D35). Legal content: stage legal review (D18). 2 INFO tasks carry the Legal flag; 28 are tagged IT/cyber (specialist review, guide §4).*
+Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35). Legal content: stage legal review (D18). 2 INFO tasks carry the Legal flag; 28 are tagged IT/cyber (specialist review, guide §4).*
 
 ---
 
 ## 1. Why it matters
 
 **Shastri Bhawan, New Delhi, February 2015.**
-- Delhi Police caught junior staff of the Petroleum Ministry leaving the building at night with official papers.
+- Delhi Police caught men leaving Shastri Bhawan at night with photocopied official papers. Two of them were former junior staff of the Petroleum Ministry; two serving junior staff were arrested soon after.
 - They had reportedly entered offices after hours with duplicate keys and photocopied files.
-- The copies went to middlemen calling themselves "energy consultants", who passed them to staff at several large energy companies. Officials of those companies were arrested too.
+- The copies were bought by executives of several large energy companies and by energy consultants, who paid the two former staff. Officials of those companies were arrested too.
 - The papers reportedly included material from the Union Budget preparations.
-- Police invoked the Official Secrets Act alongside theft and conspiracy charges. The inquiry later widened to other ministries.
+- Police charged them with trespass, theft, forgery and conspiracy. Police said the Official Secrets Act could apply, but the charge sheet did not use it. The inquiry later widened to other ministries.
 
 **The lesson.** No safe was cracked and no system was hacked. Every failure was an information-protection failure:
 - keys and after-hours access not controlled

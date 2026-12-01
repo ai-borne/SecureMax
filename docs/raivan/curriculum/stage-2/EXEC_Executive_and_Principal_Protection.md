@@ -2,7 +2,7 @@
 
 **Stage 2 Anticipate · All levels · 180 min**
 *Why 180: HNIs and their families are RAIVAN's core market, and a gap here ends in kidnap or death, not a fine. It is also where ex-SF trainees are most likely to run the detail instead of auditing it. The xlsx has only 51 tasks, so the concepts below carry more of the teaching (Guide §4).*
-Status: ✅ Approved 1 Dec 2026. *Case facts: fact-check when Stage 2 is finished (D22, D35). Legal content: stage legal review (D18). Legal flag for tasks 1072 and 1089 pending the catalogue review list.*
+Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35). Legal content: stage legal review (D18). Legal flag for tasks 1072 and 1089 pending the catalogue review list.*
 
 ---
 
@@ -11,8 +11,8 @@ Status: ✅ Approved 1 Dec 2026. *Case facts: fact-check when Stage 2 is finishe
 **Mansa, Punjab, 29 May 2022.**
 - A Punjabi singer and politician had a known threat from organised gangs.
 - On 28 May the state cut the police cover of 424 people, his included: four commandos down to two. The list was soon public.
-- The next day he drove out in his own open SUV with two companions. He left the two remaining commandos and his bullet-proof vehicle at home.
-- Gunmen in two vehicles blocked his car near Jawaharke village and opened fire. He died on the spot.
+- The next day he drove out in his own SUV with two companions. He left the two remaining commandos and his bullet-proof vehicle at home.
+- Gunmen in two vehicles blocked his car near Jawaharke village and opened fire. He was declared dead at the hospital.
 - A gangster based abroad claimed the killing. Police said the gang had watched the house and was told when he left without his guards.
 - After the High Court took up the matter, the state restored security to those on the list.
 
@@ -152,7 +152,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts: fact-check when Stage 2 is finishe
 | Each venue has an advance file: corridors, alternates, abort criteria, hold room, hospital drive time | "The hotel said it's fine" |
 | The school run changes route and time each week; the log shows it | The same road at 0715 every weekday, posted on the son's Instagram |
 | The itinerary goes to a named need-to-know list | The weekly travel plan on a staff WhatsApp group with ex-staff in it |
-| The armoured car is used whenever the threat level says so | The armoured car stays in the garage; the principal drives the open SUV |
+| The armoured car is used whenever the threat level says so | The armoured car stays in the garage; the principal drives his own SUV |
 | The plan has a same-day fallback when the PSO is withdrawn | The PSO is withdrawn, the news is public, nothing else changes |
 | The security driver stays with the car, engine ready | The driver is inside the venue carrying the principal's bags |
 | A missed SOC check-in is escalated in minutes | Nobody notices the car is off route |

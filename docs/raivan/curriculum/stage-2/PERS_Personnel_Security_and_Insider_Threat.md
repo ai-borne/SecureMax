@@ -2,7 +2,7 @@
 
 **Stage 2 Anticipate · All levels · 150 min**
 *Why 150: in an Indian HNI home or plant, the person who harms the client usually already holds a key: the driver, the cook, the guard, the contract housekeeper. Screening, insider signs and safe separations are what clients pay RAIVAN to get right. Not 180, because C-03, C-07 and GOV 5.6 already teach consent, interviewing and screening law.*
-Status: ✅ Approved 1 Dec 2026. *Case facts: fact-check when Stage 2 is finished (D22, D35). Legal content: stage legal review (D18). 4 PERS tasks carry the Legal flag.*
+Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35). Legal content: stage legal review (D18). 4 PERS tasks carry the Legal flag.*
 
 ---
 
@@ -10,14 +10,13 @@ Status: ✅ Approved 1 Dec 2026. *Case facts: fact-check when Stage 2 is finishe
 
 **Wadala, Mumbai, 9 August 2012.**
 - A 25-year-old lawyer was stabbed to death at night in her rented flat in a high-rise.
-- The killer was the building's own security guard, posted by a private agency.
+- The killer was the building's own security guard, employed through a private security agency.
 - Police said he cut the power to her flat and let himself in with a key he had taken.
-- Reports said his police verification had never been done.
+- Police said they would examine how the agency had screened him.
 - He was convicted of murder and given life in 2014. He later jumped parole and had to be traced and re-arrested.
 
 **The lesson.** No wall, lock or camera failed. The threat was the man paid to stand guard:
-- no police verification before posting
-- no check by the society on the agency's screening
+- no check by the society on how the agency had screened the guard
 - residents' keys within a guard's reach, with no register
 - no one watching the watchman at night
 
