@@ -1080,6 +1080,31 @@ During your audit the fire alarm sounds and smoke is reported on the floor below
 a) Evacuate with the occupants under the client's wardens, observe how the plan works, and report what you saw · b) Take command of the evacuation, as you have the most experience · c) Stay at your desk to finish the document review · d) Go to the floor below to find the source of the smoke  
 ✅ **a**. You audit; the client's named positions decide. Protect life, follow the plan and report what you saw.
 
+**Q-CRIS-21** · Scenario · All · 2065, 2078  
+On a site walk you find the alternate fire exit on the third floor blocked by stacked chairs. The primary exit is clear. What do you record?  
+a) A finding: primary and alternate exits must both be marked, unobstructed and inspected · b) Compliant, because the primary exit is clear · c) An observation only, as the chairs can be moved in an emergency · d) Nothing, if the floor has fewer than 50 staff  
+✅ **a**. Both exits must be usable. A blocked exit is a life-safety issue and is reported at once (C-06, D26).
+
+**Q-CRIS-22** · MC · All · 2186  
+The emergency store holds 2 litres of water per person for one day and no food. What does the catalogue expect?  
+a) 1 litre per person for one day · b) About 4 litres per person per day, purification tablets and a 3-day food supply · c) Water only; food is not needed · d) Whatever the facility manager thinks is enough  
+✅ **b**. The benchmark is about 4 litres per person per day and a 3-day food supply.
+
+**Q-CRIS-23** · Scenario · All · 2190  
+The crisis team's contact list, site maps and spare access cards exist only on the office server. Power and network are down. What is the gap?  
+a) None, if the server has a backup · b) None, because staff carry mobile phones · c) Hard-copy contact lists, local maps, cash and backup keys or access cards must be held for when systems fail · d) Only the cash is missing  
+✅ **c**. A crisis kit must work when the systems do not.
+
+**Q-CRIS-24** · MC · All · 2013  
+The crisis plan says only the MD may activate the crisis team. The MD is often abroad. What do you check?  
+a) Nothing; one authority is clearer · b) That the MD's phone is always on · c) That the security head activates it informally when needed · d) That activation authority is held by named positions with designated alternates  
+✅ **d**. Activation must not depend on one person being reachable.
+
+**Q-CRIS-25** · Scenario · All · 2209, 1953  
+After an earthquake, the facility manager wants staff back at their desks within the hour. Cracks are visible in a stairwell. What must happen first?  
+a) Staff return, but avoid the stairwell · b) A structural safety sweep, damaged zones roped off, and no re-entry until a certified engineer has inspected · c) The facility manager inspects and signs off · d) Staff return if the lifts are working  
+✅ **b**. Re-entry waits for a certified structural inspection.
+
 ## EXEC
 
 **Q-EXEC-01** · Scenario · All · 4169, 1060  

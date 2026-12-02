@@ -91,6 +91,7 @@ All paths are inside the SecureMax repo. `~/Downloads/Raivan Docs` holds only fi
 | D45 | **Investigations service model.** L1 and L2 audit how the client investigates. RAIVAN's L3 investigators may run cases for clients as a separate specialist service, within the law and D41. INV's L3 tasks are reference in the INV lesson and taught in depth in the L3 investigations track (D34). |
 | D46 | **No RAIVAN guard-hours benchmark.** Guard hours, rest and overtime are graded against the law and the contract only. |
 | D47 | **L3 specialist case studies.** Four cases, each with a Trainee Pack and an Assessor Pack in `curriculum/case-study/`: CS-02 Red team (pharma R&D campus, Pune), CS-03 Investigations (family office, Gurugram), CS-04 Close protection (Mumbai–Delhi–Jaipur trip), CS-05 Crisis (cyclone tabletop, Chennai IT campus). **5 hours**, open book, 100 marks, pass mark 70. The cap at 60 applies to **case-specific critical triggers** listed in each Assessor Pack (Critical findings, the team's own breaches, unlawful methods, life-safety and extortion decisions). Every Trainee Pack, CS-01 included, states that a cap exists but not what triggers it. Released only after the legal review (D18). |
+| D48 | **Exam papers, drawn by code.** Core L1: 40 questions from C-01 to C-07. Core L2/L3: 60 from all 11. Each stage: an L2/L3 paper of 20 from the stage bank, and an L1 paper of 15 from questions linked to an L1 task. Two forms (A, B) per paper, with Form B taking unused questions first. Quotas in proportion to each lesson; answer letters balanced; fixed seeds, so the same bank always gives the same papers. 1.5 minutes per question; pass mark 80%. Built by `source/exam_papers.py` into the assessor-only "Exam papers" sheet and `curriculum/exams/` (D29). |
 
 ### Standing rules from earlier work (still apply)
 
@@ -163,7 +164,7 @@ Core Module (all levels; must be passed first)
 
 | Level | Quiz | Case study |
 |---|---|---|
-| L1 | Required. Single-answer questions, 4 options (D33), pass mark 80%. Core exam 40 questions (D34) | No |
+| L1 | Required. Single-answer questions, 4 options (D33), pass mark 80%. Core exam 40 questions (D34); stage papers 15 (D48) | No |
 | L2 | Required | Required. A written audit of a fictional site, marked against a rubric. 4 hours, open book, pass mark 70 (D28) |
 | L3 | Required | Required: one specialist case, CS-02 to CS-05, by track. 5 hours, open book, pass mark 70 (D47) |
 
@@ -228,6 +229,8 @@ Core Module (all levels; must be passed first)
 0e. **Stage 4–6 legal review (D18):** cases fact-checked 2 Dec 2026; send to counsel, incl. the NDPS point in INV (a private drug buy is an offence: inference from NDPS s.8) and the statutory guard-training minimum in GRD (Central Model Rules 2020, rule 8).
 0g. **L3 case studies, legal points for counsel (D18, D47):** arms-licence area endorsement and carrying arms on flights, PSARA for close protection without guard deployment, beacon and police-style marking rules (CS-04); a false-document risk in using a real vendor's name for a pretext (CS-02); BNS s.305 and the BNSS s.173 complaint route, the POSH forum for household staff (Local vs Internal Committee), the DPDP domestic exemption (CS-03); CERT-In 6-hour reporting and DPDP Board intimation in an extortion (CS-05).
 
+0h. **Grow small question pools (D48):** Forms A and B share 10–15 questions where the pool is small (Stage 1, 4 and 5 L1 papers; Stage 4 L2/L3). About 10 more questions for each would make the resit forms distinct.
+
 0f. **Catalogue review pass (D41):** all 16 category lessons are drafted, so the review list (`curriculum/Catalogue_Review_List.md`) is ready for the single pass with counsel and the cyber specialist.
 0c. **Cyber specialist (D40):** name the reviewer (e.g. a CERT-In empanelled partner) for the IT/cyber tasks.
 
@@ -272,3 +275,4 @@ Core Module (all levels; must be passed first)
 | 2 Dec 2026 | All 16 category lessons approved: CRIS, GRD, TRN, TEST, INV, METR and MGMT (cases de-duplicated: METR uses PNB 2018, INV uses Ranbaxy 2008). Stage 3 fact-check fixes applied. C-02 to C-07 checklists regenerated from exact xlsx wording (58 rows). D43–D46 locked: narrowed core-taught exception (TEST 4183 and GOV 171 to L3); crisis L3 means live response; investigations service model; no guard-hours benchmark. TRN 2595 held out of the key tasks (ASIS mention). Columns L–O now filled for all 4,181 tasks; question bank at 470; review list section G added. |
 | 2 Dec 2026 | Stage 4–6 fact-check done (D22): fixes in GRD (statutory training minimum 100 + 60 hours), TRN (series of calls; I4C and PM warning), TEST (gate CCTV never installed), METR (about ₹13,000 crore; concurrent audit; ₹2 crore RBI fine), MGMT (water believed to have entered; 30–40 tonnes; two years of cost cuts) and INV (precision on the sale, deal value, tribunal finding and enforcement). Every lesson in the curriculum is now fact-checked. |
 | 2 Dec 2026 | L3 specialist case studies CS-02 to CS-05 approved (drafted by parallel Sonnet agents, task IDs checked against the xlsx, no answers in the Trainee Packs). D47 locked: 5 hours for L3 cases, case-specific cap triggers, trainees told that a cap exists (CS-01 updated too). 212 case rows added to the Case studies sheet. Legal points logged for counsel. |
+| 2 Dec 2026 | Exam papers built (D48): 14 papers × 2 forms, drawn by code from the bank. 5 L1 CRIS questions added for the Stage 4 L1 paper (bank 475). "Exam papers" sheet (assessor-only) and `curriculum/exams/` review files added. |

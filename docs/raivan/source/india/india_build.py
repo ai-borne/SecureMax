@@ -14,6 +14,7 @@ sys.path.insert(0, str(S))
 from core_method import CORE  # noqa: E402
 from case_studies import CASES  # noqa: E402
 from question_bank import Q  # noqa: E402
+from exam_papers import build_papers, review_md, sheet_rows  # noqa: E402
 from india_overrides import ADD, LEGAL, MOVE, O, RAIVAN_ADD, REMOVE, SUB_RENAME  # noqa: E402
 
 NAMES = {"GOV": "Engagement, legal & compliance", "RISK": "Threat & risk assessment",
@@ -125,9 +126,13 @@ sheet(wb.create_sheet("Case studies"), ["Case", "Section", "Ref", "Item", "Model
       CASES, [8, 16, 7, 90, 30, 10, 24])
 sheet(wb.create_sheet("Question bank"), ["ID", "Lesson", "Level", "Type", "Question", "a", "b", "c", "d", "Answer",
                                          "Explanation", "Links"], Q, [10, 7, 6, 9, 60, 30, 30, 30, 30, 7, 40, 18])
+PAPERS = build_papers(Q, S)
+sheet(wb.create_sheet("Exam papers"), ["Paper", "Form", "Level", "Questions", "Pool", "Minutes", "Pass mark", "Item",
+                                       "Question ID", "Lesson", "Answer"], sheet_rows(PAPERS),
+      [14, 6, 8, 10, 7, 8, 9, 6, 12, 8, 7])
 wb.save(S / "RAIVAN_Audit_Task_Catalogue.xlsx")
 # Trainee copy (D29): the same workbook without the assessor-only sheets.
-for name in ["Case studies", "Question bank"]:
+for name in ["Case studies", "Question bank", "Exam papers"]:
     del wb[name]
 wb.save(S / "RAIVAN_Audit_Task_Catalogue_Trainee.xlsx")
 
@@ -140,6 +145,11 @@ for lesson in sorted({q[1] for q in Q}):
         md += [f"**{qid}** · {typ} · {lvl} · {links}  ", f"{text}  ",
                " · ".join(f"{k}) {o}" for k, o in zip("abcd", opts)) + "  ", f"✅ **{ans}**. {expl}", ""]
 (S / "Question_Bank.md").write_text("\n".join(md))
+
+# ---- exam paper review files (assessors only, D29, D48)
+(S / "exams").mkdir(exist_ok=True)
+for paper in PAPERS:
+    (S / "exams" / f"{paper[0]}.md").write_text(review_md(paper))
 
 # ---- tree + tasks map + page
 tree = defaultdict(lambda: defaultdict(Counter))
