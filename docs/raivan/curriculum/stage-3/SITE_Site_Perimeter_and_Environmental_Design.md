@@ -2,7 +2,7 @@
 
 **Stage 3 Plan · All levels · 120 min**
 *Why 120: the perimeter is the first layer every client owns, the first thing an intruder tests, and where the cheapest fixes sit (a tree, a dark stretch, a drain grille). Not more, because C-02 already teaches layered defence and C-06 lux readings, most SITE tasks are fixed L1 checks, and sensors, doors and entry procedures belong to TECH, BLDG and ACC.*
-Status: ✅ Approved 1 Dec 2026. *Case facts: fact-check when Stage 3 is finished (D22, D35). Legal content: stage legal review (D18). No SITE task carries the Legal flag or the IT/cyber tag; proposed additions are on the catalogue review list.*
+Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). No SITE task carries the Legal flag or the IT/cyber tag; proposed additions are on the catalogue review list.*
 
 ---
 
@@ -13,7 +13,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts: fact-check when Stage 3 is finishe
 - There had been an advance alert, and the base sat close to the border.
 - The Parliamentary Standing Committee on Home Affairs (May 2016) found the perimeter poorly guarded, with no road along the wall for patrols.
 - It noted long shrubs and trees inside the base that helped the attackers hide and slowed the search.
-- Press reports said a tree beside the wall helped them over, and that the floodlights on that stretch were not working that night.
+- Press reports said tall trees beside the wall may have helped them over, and that floodlights on that stretch were faulty or pointing upwards.
 
 **The lesson.** A high-security site, on alert, was entered over its own wall. The failures were ordinary:
 - vegetation left to grow against the wall

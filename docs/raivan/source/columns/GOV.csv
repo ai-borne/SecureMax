@@ -173,7 +173,7 @@ task_id,level,task_type,lesson_id,quiz_weight
 168,L2,Design,GOV,Supporting
 169,L3,Do,GOV,Core
 170,L3,Do,GOV,Core
-171,L1,Do,GOV,Core
+171,L3,Do,GOV,Core
 172,L2,Do,GOV,Core
 173,L3,Do,GOV,Supporting
 174,L2,Know,GOV,Supporting

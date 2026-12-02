@@ -335,7 +335,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 | 166 | Engage legal counsel in planning and oversight of investigations; route all investigation communications through counsel | L2 |  |
 | 169 | Protect investigation, interview and consultant reports as privileged legal communications under counsel direction (BSA 2023), including custodian of record and distribution via counsel | L3 | Legal |
 | 170 | Prepare investigation records for court summons, production orders under the BNSS and examination in court | L3 |  |
-| 171 | Ensure expert opinion evidence meets BSA 2023 expert-opinion rules (s.39) and electronic-record certification (s.63), and withstands the court's reliability scrutiny | L1 | Legal |
+| 171 | Ensure expert opinion evidence meets BSA 2023 expert-opinion rules (s.39) and electronic-record certification (s.63), and withstands the court's reliability scrutiny | L3 | Legal |
 | 172 | Retain evidence and records for the period required by the statute of limitations | L2 |  |
 | 181 | Assess undercover risks: exposure, labour dispute, invasion of privacy, entrapment, constructive dismissal and resource intensity | L3 | Legal |
 | 182 | Verify legal requirements for covert surveillance and recording equipment, and that no rule prohibits the intended steps, before each deployment | L3 |  |

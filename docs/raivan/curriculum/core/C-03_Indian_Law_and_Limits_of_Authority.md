@@ -109,19 +109,19 @@ Status: ✅ Approved 30 Nov 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35)
 |---|---|---|
 | 4152 | Verify the guard agency holds a valid PSARA licence for every state where guards are deployed | |
 | 214 | Verify guard selection and licensing comply with PSARA 2005 and the relevant state PSAR Rules | |
-| 215 | Verify guards carry a valid agency-issued photo identity card and that the agency's PSARA licence is current while they are on duty | |
-| 2442 | Verify uniforms, badges and vehicle markings comply with PSARA (no resemblance to police or armed forces) | |
-| 216 | Confirm guards act only within a private person's arrest powers (BNSS s.40) and the right of private defence | Legal |
-| 222 | Verify investigators act within Indian law: privacy, data protection, and the BNS limits on impersonation | Legal |
-| 182 | Verify the legal requirements for covert surveillance and recording equipment before use | |
-| 183 | Consult counsel before covertly recording an interview. Interception is reserved to the government. | Legal |
-| 184 | Consult counsel on searches, including locker and bag searches, under employment terms, Standing Orders and the right to privacy | |
-| 189 | Ensure the interviewee is free to leave, to avoid allegations of false imprisonment | |
-| 171 | Ensure expert evidence meets the BSA rules (s.39) and electronic records carry a s.63 certificate | Legal |
-| 4155 | Verify cyber incidents are reported to CERT-In within 6 hours and logs are kept for 180 days | |
+| 215 | Verify guards carry a valid agency-issued photo identity card and the agency's PSARA licence is current while on duty | |
+| 2442 | Verify uniforms, badges and vehicle markings comply with PSARA (no resemblance to police or armed forces) and clearly identify 'Security' | |
+| 216 | Confirm guards act only within a private person's arrest powers (BNSS s.40) and the right of private defence; no police powers are implied | Legal |
+| 222 | Verify investigators act within Indian law: no national detective licence, but privacy, data protection and BNS limits on impersonation and trespass apply | Legal |
+| 182 | Verify legal requirements for covert surveillance and recording equipment, and that no rule prohibits the intended steps, before each deployment | |
+| 183 | Consult counsel before covertly recording an interview; interception of others' communications is reserved to government under the Telecommunications Act 2023 | Legal |
+| 184 | Consult counsel on searches, including locker and bag searches, under employment terms, Standing Orders and the right to privacy (Puttaswamy, 2017) | |
+| 189 | Ensure the interviewee is free to leave; avoid false imprisonment allegations | |
+| 171 | Ensure expert opinion evidence meets BSA 2023 expert-opinion rules (s.39) and electronic-record certification (s.63), and withstands the court's reliability scrutiny | Legal |
+| 4155 | Verify cyber incidents are reported to CERT-In within 6 hours and system logs are kept for 180 days | |
 | 122 | Obtain informed written consent under the DPDP Act before using an outside background-verification agency | |
-| 4163 | Use Aadhaar only for voluntary, offline verification with masked numbers | |
-| 4183 | Test staff against pretext visits, calls and fake vendors, without impersonating police or officials | Legal |
+| 4163 | Use Aadhaar only for voluntary, offline verification with masked numbers; never make it mandatory | |
+| 4183 | Test reception, staff and household staff against pretext visits, calls and fake vendors, without impersonating police or officials | Legal |
 | 4171 | Verify Arms Act licences, retainer licences and ammunition registers for armed guards and PSOs | |
 
 ## 6. Quiz questions

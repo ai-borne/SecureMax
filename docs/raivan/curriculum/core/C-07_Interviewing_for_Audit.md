@@ -130,18 +130,18 @@ Status: ✅ Approved 30 Nov 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35)
 | 3289 | Use objective, factual questions focused on evidence |
 | 3290 | Check whether an interviewee's account appears scripted or pre-prepared |
 | 3291 | Corroborate statements of witnesses and subjects against independent evidence |
-| 3293 | Plan an interview location that is fair to an objective outsider and protects privacy |
-| 3298 | Limit interview length to avoid allegations of duress |
+| 3293 | Plan interview location to be fair to an objective outsider and to protect privacy |
+| 3298 | Limit interview length to avoid duress allegations |
 | 3304 | Provide a qualified interpreter where the interviewer and interviewee do not share a language |
 | 3305 | Include a same-gender witness where interviewer and interviewee are of different sexes, or keep the door open |
-| 3306 | Interview one person at a time, where the conversation cannot be overheard |
-| 3308 | Audio or video record interviews only with consent, announced openly, after testing the equipment |
-| 3310 | Take brief notes of all responses, without opinions and without letting the subject see them |
-| 3321 | Establish rapport, and respond to hostility with control and without judgement |
-| 3325 | Use open-ended questions, and avoid leading questions that suggest the answer |
+| 3306 | Interview one person at a time and ensure conversations cannot be overheard |
+| 3308 | Audio or video record interviews with consent, announced openly, after testing the equipment |
+| 3310 | Take brief shorthand notes of all responses without opinions and without letting the subject see them |
+| 3321 | Establish rapport and respond to hostility with control and without judgement |
+| 3325 | Use open-ended questions and avoid leading questions that suggest the answer |
 | 3357 | Make no promise or reward to a witness to obtain a statement |
-| 189 | Ensure the interviewee is free to leave, to avoid allegations of false imprisonment |
-| 190 | Confirm the interviewee's voluntary consent and legal competence, and tell them consent may be withdrawn |
+| 189 | Ensure the interviewee is free to leave; avoid false imprisonment allegations |
+| 190 | Confirm voluntary consent and legal competence of the interviewee; tell them consent may be withdrawn |
 
 **New CORE rows** (approved; held on the xlsx "Core method" sheet)
 

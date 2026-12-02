@@ -111,13 +111,13 @@ Status: ✅ Approved 30 Nov 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35)
 | 105 | Verify the security approach is ESRM (asset-owner decision-making) rather than siloed traditional security |
 | 110 | Confirm the security function has a strategic seat in enterprise planning |
 | 111 | Define acceptable residual risk and approve mitigation based on cost-benefit analysis |
-| 118 | Establish a communication channel with HR, Procurement and Legal so that security requirements are built into hiring and contracts |
-| 281 | Agree with the asset owner what counts as an asset before the assessment |
-| 282 | Identify and prioritise assets by how critical they are to the mission |
-| 284 | Calculate the total cost of loss for each asset, net of insurance or indemnity |
-| 352 | Estimate the probability and size of losses, to set a prevention spend that meets due care |
-| 387 | Select a treatment for each risk: eliminate, reduce, transfer or accept |
-| 388 | Verify that risk-acceptance decisions are justified where treatment costs more than the potential loss |
+| 118 | Establish a communication channel with HR, Procurement and Legal so security requirements are embedded in hiring and contracting |
+| 281 | Agree with the asset owner what constitutes an asset before assessment |
+| 282 | Identify and prioritise assets by criticality to mission, using management guidance and asset-owner input |
+| 284 | Calculate total cost of loss for each asset, net of insurance or indemnity |
+| 352 | Estimate probability and loss of incidents to determine prevention spend meeting due-care standard (B < P x L test) |
+| 387 | Evaluate each identified risk and select a treatment option: eliminate, reduce, transfer (insurance/outsourcing) or accept, with cost-benefit justification |
+| 388 | Verify risk-acceptance decisions are justified where cost of treatment exceeds potential loss |
 
 *These are taught here as concepts. Each is covered in full, alongside the rest of its sub-category, in the Stage 1 lessons.*
 

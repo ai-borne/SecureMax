@@ -2,7 +2,7 @@
 
 **Stage 3 Plan · All levels · 120 min**
 *Why 120: the building is the delay that stands between detection and the asset, and the clash between locking and escape is where Indian sites both fail audits and lose lives. Not more, because C-02 already teaches delay against response, C-06 how to test doors and alarms, and GOV 5.12 the NBC 2016, fire NOC and egress law; much of the rest is checked against drawings and certificates.*
-Status: ✅ Approved 1 Dec 2026. *Case facts: fact-check when Stage 3 is finished (D22, D35). Legal content: stage legal review (D18). No BLDG task carries the Legal flag; 3 are tagged IT/cyber (D40).*
+Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). No BLDG task carries the Legal flag; 3 are tagged IT/cyber (D40).*
 
 ---
 
@@ -11,11 +11,11 @@ Status: ✅ Approved 1 Dec 2026. *Case facts: fact-check when Stage 3 is finishe
 **Juinagar, Navi Mumbai, Maharashtra, November 2017.**
 - Over a weekend, a gang broke into the strongroom of a Bank of Baroda branch and emptied about 30 customers' lockers.
 - They never touched the front shutter or the strongroom door. Months earlier they had rented a shop a few doors along the same row.
-- From that shop they dug a tunnel, reported at about 30 feet, under the shops in between, and came up through the strongroom floor.
+- From that shop they dug a tunnel, reported at about 25 feet, under the shops in between, and came up through the strongroom floor.
 - The branch was shut for the weekend. The break-in was found when staff opened up on Monday morning.
-- Police arrested members of the gang in the weeks that followed. The losses were reported in crores.
+- Police arrested members of the gang in the weeks that followed. Police put the loss at about ₹3.4 crore (first reports said ₹40 lakh).
 
-**The lesson.** The strongroom was strong where everyone looked: the door. The gang chose the face nobody watched, the floor, and the time nobody responded, the weekend. **The delay was not balanced, and nothing detected an attack on the weak face.**
+**The lesson.** The strongroom was strong where everyone looked: the door. The gang chose the face nobody watched, the floor, and the time nobody responded, the weekend. **The delay was not balanced, and nothing is reported to have detected an attack on the weak face.**
 
 **For the auditor.** For every protected room, ask three questions: **Which of its six faces is weakest? What detects an attack on that face? How long does it hold against the response on a holiday weekend?**
 

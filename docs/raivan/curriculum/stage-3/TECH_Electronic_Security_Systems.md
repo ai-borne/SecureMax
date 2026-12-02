@@ -2,7 +2,7 @@
 
 **Stage 3 Plan · All levels · 180 min**
 *Why 180: cameras, alarms and access control are where clients spend most, and where audits find most (CS-01: two cameras offline for six weeks, a zone bypassed for months). Not more, because C-06 already teaches testing on site, and the cyber depth goes to the specialist (D40).*
-Status: ✅ Approved 1 Dec 2026. *Case facts: fact-check when Stage 3 is finished (D22, D35). Legal content: stage legal review (D18). 2 TECH tasks carry the Legal flag; 105 are tagged IT/cyber (cyber specialist review, D40).*
+Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). 2 TECH tasks carry the Legal flag; 105 are tagged IT/cyber (cyber specialist review, D40).*
 
 ---
 
@@ -11,12 +11,12 @@ Status: ✅ Approved 1 Dec 2026. *Case facts: fact-check when Stage 3 is finishe
 **Jangpura, New Delhi, September 2023.**
 - A jewellery showroom in Bhogal, Jangpura, closed for its weekly holiday on a Monday.
 - Over the closure, a burglar reportedly came in over the roof and cut a hole through the strongroom wall.
-- Gold and diamond jewellery reportedly worth about ₹25 crore was taken.
+- Gold and diamond jewellery reportedly worth ₹20–25 crore was taken.
 - Reports said the CCTV had been tampered with.
-- The loss was found only when staff opened the shop on Tuesday morning.
-- Delhi Police later traced and arrested a suspect in Chhattisgarh.
+- The loss was found only when the owner opened the shop on Tuesday morning.
+- Police later arrested suspects in Chhattisgarh and recovered about 18 kg of gold and diamonds.
 
-**The lesson.** Nobody was overpowered. The electronics failed in silence:
+**The lesson.** Nobody was overpowered. The electronics failed in silence. As reported, nothing warned anyone before the loss was found, which points to:
 - no detection on the strongroom walls or roof, only inside
 - cameras disabled, and no tamper or video-loss alert reached anyone
 - no off-site monitoring that would have called someone on the closed day
@@ -56,7 +56,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts: fact-check when Stage 3 is finishe
 - **Video verification:** the alarm calls up the camera, so the operator sees before sending anyone.
 - **Operator load:** feeds sequenced, staff rotated off screens, and a new alarm never wipes the screen being assessed.
 - **Cry wolf:** measure false alarms. Forty a night teach the guard to ignore the forty-first.
-- **India:** microwave links need a WPC (DoT) licence. Alarms reach police through 112 or a named police contact.
+- **India:** microwave links in licensed bands need a WPC (DoT) licence. Alarms reach police through 112 or a named police contact.
 
 ### CCTV design & camera specification
 - **Every camera has a written job:** detect, observe, recognise or identify. Check resolution at the target, not on the brochure.
@@ -66,7 +66,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts: fact-check when Stage 3 is finishe
 - **India:** housings for 45°C heat, monsoon rain and dust, with sun shields. Fogged domes after the first rain are a finding.
 - **Privacy (C-03, DPDP):** masks over neighbours' windows and private areas, locked so they cannot drift.
 - **Covert cameras** need a written purpose and counsel's view. Never in washrooms or changing areas.
-- **Procurement (good faith):** IP cameras sold in India need BIS registration and MeitY/STQC security testing. Ask for the certificates.
+- **Procurement (good faith):** network (IP) CCTV cameras sold in India must be BIS-registered and pass STQC security testing under MeitY's Compulsory Registration Order (dates to be confirmed in the legal review, D18). Analogue cameras are exempt from the security tests. Ask for the BIS registration number and the STQC test report for the exact model.
 
 ### Digital evidence, device handling & TSCM
 - **Mostly L3 work** (investigations; TSCM, D37). L1 and L2 check that the client has a policy and calls the right people.
@@ -97,7 +97,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts: fact-check when Stage 3 is finishe
 ### IT/cyber — Logs, audit trails, forensics & cyber due diligence
 - **The log is the witness.** Administrators must not be able to delete or disable it.
 - **One clock:** cameras, panels, access control and firewalls on NTP. A seven-minute drift breaks the timeline.
-- **India (C-03):** cyber incidents to CERT-In within 6 hours; logs kept 180 days.
+- **India (C-03):** reportable cyber incidents to CERT-In within 6 hours; logs kept 180 days.
 - **Cloud video and SECaaS:** where the data sits, who can reach it, and the processor contract (GOV 5.4).
 - **Forensic collection is L3 work.** Check that the client commissions it, not "IT had a look".
 - **Cyber due diligence (M&A):** cyber experts in from the start.

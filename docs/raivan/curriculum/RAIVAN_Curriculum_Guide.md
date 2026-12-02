@@ -2,7 +2,7 @@
 
 **Read this before any curriculum work.** It records what has been decided, so work in a new chat does not drift. Change a locked decision only when Sunil asks, and log the change at the bottom.
 
-Last updated: 1 Dec 2026
+Last updated: 2 Dec 2026
 
 ---
 
@@ -79,13 +79,17 @@ All paths are inside the SecureMax repo. `~/Downloads/Raivan Docs` holds only fi
 | D33 | **Question bank.** Every question is single-answer with 4 options, marked automatically in Google Forms. The core bank is 150 questions: 14 each for C-01 to C-07, 13 each for C-08 to C-11. Each category lesson adds about 20. Saved per approved batch in `source/question_bank.py`; the "Question bank" sheet is assessor-only (D29). The lessons' own quizzes stay as practice. |
 | D34 | **Levels and exams.** Every level takes all 16 category lessons; the Level column sets what each level is examined on. Core exam first: L1 40 questions from C-01 to C-07; L2 and L3 60 from all 11. Then one quiz per stage after its module, pass mark 80%. The four L3 specialist case studies (red team, investigations, close protection, crisis) are built after all stage modules. |
 | D35 | **Core released early.** The Core Module's fact-check (D22) and legal review (D18) run now, for the core only. Stage modules get theirs when they are finished. |
-| D36 | **Column rules for all categories.** **Level** (the lowest level that must be able to do the task; first match wins): **L3** if the task sits in a specialist field (investigations, red team or covert entry, close protection, crisis, TSCM (D37), active cyber-attack testing (D42)) and needs that specialist to judge it; **L2** if it needs judgement or advice (any Design or Teach task; assessing adequacy, risk or liability; reading legal or contract terms; governance, strategy or more than one jurisdiction; any Legal-flagged task); **L1** otherwise (a fixed check of a document, record, licence or item, or a basic rule every auditor applies). **Exception:** a Legal-flagged task already taught to all levels in the Core Module is L1. **Task type** by the main verb: **Do** (verify, confirm, review, assess, inspect, obtain); **Know** (identify, determine, consult counsel, comply with, avoid, do not); **Design** (establish, define, draft, select, register, bind, require, appoint); **Teach** (make others aware or competent; a "Verify…" task about training stays Do). **Quiz weight:** Core = a key task shown in the lesson; Supporting = the rest. Values live in `source/columns/<CODE>.csv`. |
+| D36 | **Column rules for all categories.** **Level** (the lowest level that must be able to do the task; first match wins): **L3** if the task sits in a specialist field (investigations, red team or covert entry, close protection, crisis, TSCM (D37), active cyber-attack testing (D42)) and needs that specialist to judge it; **L2** if it needs judgement or advice (any Design or Teach task; assessing adequacy, risk or liability; reading legal or contract terms; governance, strategy or more than one jurisdiction; any Legal-flagged task); **L1** otherwise (a fixed check of a document, record, licence or item, or a basic rule every auditor applies). **Exception:** a Legal-flagged task already taught to all levels in the Core Module is L1, but only when it is a rule to know or obey; specialist work to do stays L3 (D43). **Task type** by the main verb: **Do** (verify, confirm, review, assess, inspect, obtain); **Know** (identify, determine, consult counsel, comply with, avoid, do not); **Design** (establish, define, draft, select, register, bind, require, appoint); **Teach** (make others aware or competent; a "Verify…" task about training stays Do). **Quiz weight:** Core = a key task shown in the lesson; Supporting = the rest. Values live in `source/columns/<CODE>.csv`. |
 | D37 | **TSCM is a specialist field (L3).** RAIVAN audits the client's sweep arrangements; actual sweeps are done by a specialist or referred out. Amends D36. |
 | D38 | **Family OSINT scan is standard.** Every HNI engagement includes a hostile OSINT scan of the family's footprint, run with the family's written consent and lawful public sources only. The results go in a sealed annex to named recipients only. |
 | D39 | **Household staff re-verification.** RAIVAN practice: police re-verification of household staff every year, and on any change of address or role. Taught as RAIVAN's recommendation, not as law. |
 | D40 | **Cyber depth.** L1 and L2 check only that a cyber control exists and is evidenced. A named cyber specialist (e.g. a CERT-In empanelled partner) reviews all IT/cyber tasks before release. |
 | D41 | **Catalogue review list.** Wording, Legal-flag, placement and new-task changes found while writing lessons go on `curriculum/Catalogue_Review_List.md`. They are settled in one pass with counsel and the cyber specialist once all 16 category lessons are drafted, then applied in one controlled xlsx update. Lessons quote the xlsx as it stands until then. Cases name no victims or private individuals (as in C-07, C-08, EXEC). |
 | D42 | **Active cyber-attack tests are a specialist field (L3).** Tests that attack security systems (e.g. TECH 1532, 1582, 1585, 1587, 1588, 1589) are run by the cyber specialist (D40); L1 and L2 check the specialist's report. Amends D36. |
+| D43 | **Core-taught exception narrowed.** The exception lowers a Legal-flagged task to L1 only when it is a rule to know or obey (e.g. no polygraph; firearms evidence left to the police). Specialist work to do stays L3 even if the core mentions it: TEST 4183 (running pretext tests) and GOV 171 (judging expert evidence) are L3. Amends D36. |
+| D44 | **"Crisis" as an L3 field means live response** (bomb threat, unrest, extortion, crisis communications to victims' families). Continuity work (business impact analysis, recovery objectives, plan maintenance) is L2 judgement. |
+| D45 | **Investigations service model.** L1 and L2 audit how the client investigates. RAIVAN's L3 investigators may run cases for clients as a separate specialist service, within the law and D41. INV's L3 tasks are reference in the INV lesson and taught in depth in the L3 investigations track (D34). |
+| D46 | **No RAIVAN guard-hours benchmark.** Guard hours, rest and overtime are graded against the law and the contract only. |
 
 ### Standing rules from earlier work (still apply)
 
@@ -149,7 +153,7 @@ Core Module (all levels; must be passed first)
 **New sheets**
 
 - **Lessons.** Lesson ID, title, level, objectives, the Indian case, the SF bridge, time.
-- **Question bank.** Question, type (multiple-choice or scenario), answer, explanation, lesson ID, task IDs. ✅ **Sheet exists (D33), assessor-only (D29). Holds the full core bank (150) and 20 per approved category lesson (Stages 1–3, 9 lessons): 330 in all. Review file, generated by the build: `curriculum/quiz/Question_Bank.md`.**
+- **Question bank.** Question, type (multiple-choice or scenario), answer, explanation, lesson ID, task IDs. ✅ **Sheet exists (D33), assessor-only (D29). Holds the full core bank (150) and 20 per category lesson (all 16): 470 in all. Review file, generated by the build: `curriculum/quiz/Question_Bank.md`.**
 - **Case studies.** Scenario, evidence pack contents, the expected findings, and the marking rubric. ✅ **Sheet exists, holding CS-01 (D28). Assessor-only: left out of the trainee copy (D29). Rows are defined in `source/case_studies.py`.**
 
 ---
@@ -198,7 +202,7 @@ Core Module (all levels; must be passed first)
 **Core case study:** CS-01 "Sagar Kinara", a fictional HNI bungalow in Juhu, Mumbai ✅ approved. The trainee submits 6 graded findings, an executive summary and a note on legal limits. Files: `core/case-study/CS-01_Trainee_Pack.md` and `CS-01_Assessor_Pack.md` (assessors only).
 
 
-### Stage modules (D30: one lesson per category)
+### Stage modules (D30: one lesson per category) ✅ all 16 approved
 
 | Stage | Lesson | Status |
 |---|---|---|
@@ -208,9 +212,9 @@ Core Module (all levels; must be passed first)
 | 2 Anticipate | INFO Information protection & OPSEC | ✅ approved 1 Dec 2026 (`stage-2/INFO_Information_Protection_and_OPSEC.md`) |
 | 2 Anticipate | EXEC Executive / principal protection | ✅ approved 1 Dec 2026 (`stage-2/EXEC_Executive_and_Principal_Protection.md`) |
 | 3 Plan | SITE · BLDG · ACC · TECH | ✅ all four approved 1 Dec 2026 (`stage-3/`) |
-| 4 Prepare | CRIS Emergency, crisis & continuity | |
-| 5 Train | GRD · TRN | |
-| 6 Assure | TEST · INV · METR · MGMT | |
+| 4 Prepare | CRIS Emergency, crisis & continuity | ✅ approved 2 Dec 2026 (`stage-4/`) |
+| 5 Train | GRD · TRN | ✅ both approved 2 Dec 2026 (`stage-5/`) |
+| 6 Assure | TEST · INV · METR · MGMT | ✅ all four approved 2 Dec 2026 (`stage-6/`) |
 
 ---
 
@@ -219,7 +223,9 @@ Core Module (all levels; must be passed first)
 0. **Core legal review (D18, D35):** Sunil to send the Core Module to counsel, especially C-03 (incl. the Selvi and Khotkar lines corrected in the fact-check) and the Legal-tagged core content. Also for counsel: GOV task 238 names the Employees' Compensation Act 1923, which the Code on Social Security 2020 may have replaced.
 
 0b. **Stage 1–2 legal review (D18, D35):** cases fact-checked 1 Dec 2026; send both stages to counsel with the catalogue review list.
-0d. **Stage 3 checks (D22, D18):** fact-check Pathankot 2016, Juinagar 2017, Parliament breach 2023 and Jangpura 2023, plus TECH's claim that IP cameras sold in India need BIS registration and STQC testing; then counsel.
+0d. **Stage 3 legal review (D18):** cases fact-checked 2 Dec 2026; counsel to confirm the BIS/STQC camera-rule dates (MeitY Compulsory Registration Order).
+0e. **Stage 4–6 checks (D22, D18):** fact-check Mumbai floods 2005, South Delhi cash van 2015, Ludhiana "digital arrest" 2024, Delhi High Court 2011, Ranbaxy 2008, PNB 2018 and Bhopal 1984; then counsel.
+0f. **Catalogue review pass (D41):** all 16 category lessons are drafted, so the review list (`curriculum/Catalogue_Review_List.md`) is ready for the single pass with counsel and the cyber specialist.
 0c. **Cyber specialist (D40):** name the reviewer (e.g. a CERT-In empanelled partner) for the IT/cyber tasks.
 
 1. **Google Classroom:** not yet created (Sunil is creating it). Still to confirm: the owning account and how trainees enrol (invite or class code).
@@ -260,3 +266,4 @@ Core Module (all levels; must be passed first)
 | 1 Dec 2026 | Core fact-check done (D22, D35): 8 corrections applied (C-02 Manesar injuries; C-03 Khotkar and Selvi; C-04 Satyam under appeal; C-05 Hosur; C-08 Bandra; C-09 Uphaar; C-11 post-26/11), and Q-C03-12 fixed to match. Core question bank complete (150). GOV approved (Morbi case, 150 min, 172 key tasks): the first stage lesson. D36 locked: column rules, with the core-taught exception (GOV tasks 137, 171, 183, 216, 222 set to L1). Columns L–O added to the Catalogue sheet. Question-bank review file moved to `curriculum/quiz/Question_Bank.md`. |
 | 1 Dec 2026 | RISK, PERS, INFO and EXEC approved (drafted in parallel by agents, checked against the xlsx): Stages 1 and 2 complete. D37–D41 locked: TSCM is L3; family OSINT scan standard, sealed annex; yearly household-staff re-verification; cyber depth and specialist review; the catalogue review list (`curriculum/Catalogue_Review_List.md`). Columns L–O filled for 5 categories; question bank at 250. |
 | 1 Dec 2026 | Stage 1–2 fact-check fixes applied (Morbi tender and ticket lines; Vizag cooling pipes; Wadala screening line; Shastri Bhawan charges, not the OSA; Mansa SUV and hospital), and Q-RISK-12 fixed to match. Stage 3 complete: SITE, BLDG, ACC and TECH approved. D42 locked: active cyber-attack tests are L3. Stage 3 review items merged into the review list (section F). Question bank at 330. |
+| 2 Dec 2026 | All 16 category lessons approved: CRIS, GRD, TRN, TEST, INV, METR and MGMT (cases de-duplicated: METR uses PNB 2018, INV uses Ranbaxy 2008). Stage 3 fact-check fixes applied. C-02 to C-07 checklists regenerated from exact xlsx wording (58 rows). D43–D46 locked: narrowed core-taught exception (TEST 4183 and GOV 171 to L3); crisis L3 means live response; investigations service model; no guard-hours benchmark. TRN 2595 held out of the key tasks (ASIS mention). Columns L–O now filled for all 4,181 tasks; question bank at 470; review list section G added. |

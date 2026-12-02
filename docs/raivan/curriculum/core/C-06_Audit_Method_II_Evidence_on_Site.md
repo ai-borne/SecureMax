@@ -127,19 +127,19 @@ Status: ✅ Approved 30 Nov 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35)
 | # | Task |
 |---|---|
 | 2316 | Measure guard response time from sensor activation to officer arrival |
-| 3467 | Run random silent test alarms, and measure officer transmission and response times against the SOC log |
-| 1093 | Ensure the delay time after detection is longer than the response time |
+| 3467 | Run random silent test alarms and measure officer transmission and response times against the SOC log |
+| 1093 | Design for critical detection point: ensure delay time after detection exceeds response time |
 | 1732 | Verify PACS event alarms (forced door, held open, card rejects) are configured and triaged |
-| 1800 | Verify camera focus is set at night under the lighting actually in use |
-| 1149 | Verify perimeter fence lighting meets the minimum (e.g. 2 lux) at the fence and clear zone |
+| 1800 | Verify camera focus is set at night under operating light, and remote focus calibration is available |
+| 1149 | Verify perimeter fence lighting meets the regulatory minimum (e.g. 2 lux) at the fence and clear zone |
 | 2308 | Verify post orders are physically present at each fixed post and carried by roving and vehicle patrols |
-| 2346 | Make unannounced post visits with targeted questions, direct observation and hypothetical drills on the post orders |
-| 310 | Audit local police, fire and ambulance response times for the principal's locations |
-| 3096 | Photograph key evidence twice (medium, and close with a scale), recording the photographer and date |
-| 3099 | Keep a photographic log of every photograph, with a description and location |
-| 971 | Verify corroborating evidence is contemporaneous and dated |
-| 985 | Control photography and camera-equipped devices in production, R&D and clean areas |
-| 2647 | Retain all notes, reports and evidence from an operation when the case closes |
+| 2346 | Conduct unannounced post visits with targeted questions, direct observation and hypothetical drills on post orders |
+| 310 | Audit local police, fire and EMT response times for principal locations; apply enhanced in-house mitigation where response exceeds about 8 minutes |
+| 3096 | Photograph key evidence twice (medium and close with scale), recording photographer name and date, with 360-degree coverage |
+| 3099 | Maintain a photographic log of every photograph, with description and location of the evidence |
+| 971 | Verify corroborating evidence (drawings, models, prototypes, sketches, samples) is contemporaneous and dated |
+| 985 | Prohibit or strictly control photography, video and camera-equipped or unauthorised mobile devices in production, R&D and clean areas |
+| 2647 | Retain all notes, reports, summaries and evidence from an operation at case close, including originals where duplicates are deleted |
 
 **New CORE rows** (approved; held on the xlsx "Core method" sheet)
 

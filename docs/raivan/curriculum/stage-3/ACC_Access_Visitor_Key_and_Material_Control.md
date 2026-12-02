@@ -2,7 +2,7 @@
 
 **Stage 3 Plan · All levels · 120 min**
 *Why 120: who gets in, who holds which key and what leaves by the gate produce the commonest findings at every HNI home and plant, and the fixes are cheap and fast, which wins the client's trust early. Not 150, because C-06 already teaches the register-against-CCTV and key-register checks, PERS teaches separations, and TECH teaches the electronic access hardware.*
-Status: ✅ Approved 1 Dec 2026. *Case facts: fact-check when Stage 3 is finished (D22, D35). Legal content: stage legal review (D18). No ACC task carries the Legal flag; none is tagged IT/cyber.*
+Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). No ACC task carries the Legal flag; none is tagged IT/cyber.*
 
 ---
 
@@ -11,7 +11,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts: fact-check when Stage 3 is finishe
 **Parliament House, New Delhi, 13 December 2023.**
 - During Zero Hour, two men jumped from the Lok Sabha visitors' gallery onto the floor of the House and set off canisters of coloured smoke. Members overpowered them.
 - At the same time, two others set off smoke canisters outside the building and were detained.
-- The two in the gallery held genuine visitor passes, issued on the recommendation of a sitting MP. Reports said the sponsor's office barely knew them.
+- The two in the gallery held genuine visitor passes, issued on the recommendation of a sitting MP. Reports said the pass came through a constituent's request.
 - The canisters were hidden in their shoes. Reports said shoes were not checked at the entry screening.
 - The date was the 22nd anniversary of the 2001 terror attack on Parliament.
 - Eight security staff were suspended, an inquiry was ordered and visitor passes were stopped for a time. The accused were charged under UAPA. In 2024 the CISF took over security of the Parliament complex.

@@ -133,17 +133,17 @@ Status: ✅ Approved 30 Nov 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35)
 
 | # | Task |
 |---|---|
-| 417 | Conduct a security survey on site through interviews, observation and document review, to find deficiencies and excesses and recommend improvements |
-| 1166 | Survey the neighbourhood, perimeter, building envelope and interior rings, in that order |
-| 3553 | Select a survey method: outside-inward (adversary), inside-outward (defender), by functional discipline, or SWOT |
-| 3545 | Test the survey's coverage of physical security measures against deter, detect, delay, deny and respond |
-| 452 | Monitor online channels, OSINT and local news to assess whether the facility is a target or lies near a demonstration route |
-| 940 | Conduct hostile open-source scans for exposed home addresses, phone numbers and family itineraries |
-| 2986 | Gather threat intelligence only through legal and ethical open-source means |
-| 300 | Quantify exposure to workplace violence using NCRB *Crime in India* statistics and industry data |
-| 3510 | Conduct unannounced joint and independent site inspections on day and night shifts |
-| 3549 | Coordinate all survey tests with the building owner, the manager and outside agencies |
-| 3551 | Verify that security surveys and vulnerability assessments are repeated periodically |
+| 417 | Conduct security survey on site by interviews, observation and document review to find deficiencies and excesses and recommend improvements |
+| 1166 | Survey the neighbourhood, perimeter, building envelope and interior rings in sequence |
+| 3553 | Select survey methodology: outside-inward adversary, inside-outward defender, functional discipline, or SWOT |
+| 3545 | Test survey coverage of physical security measures against deter, detect, delay, deny and respond functions |
+| 452 | Monitor online channels, OSINT and local news to assess whether the facility is a target or near a demonstration route |
+| 940 | Conduct hostile open-source (OSINT) scans for exposed home addresses, phone numbers and family itineraries |
+| 2986 | Gather competitive or threat intelligence only through legal and ethical open-source means |
+| 300 | Quantify workplace violence exposure using NCRB Crime in India statistics and industry data |
+| 3510 | Conduct unannounced joint and independent site inspections of contract operations on day and night shifts |
+| 3549 | Coordinate all survey tests with building owner, manager and outside agencies |
+| 3551 | Verify security surveys and vulnerability assessments are repeated periodically |
 
 **New CORE rows** (approved; held on the xlsx "Core method" sheet)
 

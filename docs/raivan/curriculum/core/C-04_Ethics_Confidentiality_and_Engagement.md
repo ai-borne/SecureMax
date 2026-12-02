@@ -115,18 +115,18 @@ Status: ✅ Approved 30 Nov 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35)
 
 | # | Task |
 |---|---|
-| 6 | Verify the NDA names the parties, purpose, term and jurisdiction, and is signed and dated by authorised signatories before disclosure |
+| 6 | Verify the NDA names parties, purpose, term and jurisdiction, and is signed and dated by authorised signatories before disclosure |
 | 9 | Verify third-party confidentiality obligations survive the end of the business relationship or project |
 | 27 | Control scope creep: record changes to objectives, timelines or caps in a signed written addendum with adjusted fees |
 | 28 | Define SOW boundaries, objectives and deliverables as the basis for all inspections and interviews |
-| 62 | Ensure all employees and affiliates know the conflict-of-interest definitions and consequences |
-| 68 | Verify that relevant information is disclosed only to parties with a verified right to know, without misleading statements |
-| 69 | Verify written disclosure and explicit principal approval for conflicts of interest, including consultant declarations |
+| 62 | Ensure all employees and affiliates (contractors, vendors) know conflict-of-interest definitions and consequences |
+| 68 | Verify disclosure of relevant information only to parties with a verified right to know, without misleading statements |
+| 69 | Verify written disclosure and explicit principal approval for conflicts of interest, including consultant conflict declarations and mitigation |
 | 70 | Verify professional services are represented fairly and truthfully |
-| 72 | Decline tasks beyond professional competence, and never claim competence not held |
-| 73 | Maintain confidentiality of principal information indefinitely, and never use it for personal gain |
-| 74 | Formally notify the compliance council when a colleague breaches the code of ethics |
-| 4154 | Verify POSH compliance: a written policy, an Internal Committee for 10 or more employees, awareness sessions and an annual report |
+| 72 | Decline tasks beyond professional competence and avoid claiming competence not held |
+| 73 | Maintain confidentiality of principal information indefinitely and never use it for personal gain |
+| 74 | Formally notify the internal compliance council when a colleague breaches the code of ethics |
+| 4154 | Verify POSH compliance: written policy, Internal Committee for 10 or more employees, awareness sessions and annual report |
 
 **New CORE rows** (approved; held on the xlsx "Core method" sheet)
 
