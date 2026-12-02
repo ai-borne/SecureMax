@@ -2,6 +2,7 @@
 
 **Core Module · L2, L3 · Case-study exam · 4 hours, open book (lessons and the trainee copy of the catalogue)**
 Status: ✅ Approved 30 Nov 2026
+**Marking:** 100 marks, pass mark 70. Missing a critical issue, or using an unlawful method, caps your mark at 60 (D28, D47).
 
 *Everything here is fictional. Any likeness to a real family, property or agency is unintended.*
 

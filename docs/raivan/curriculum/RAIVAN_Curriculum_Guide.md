@@ -71,7 +71,7 @@ All paths are inside the SecureMax repo. `~/Downloads/Raivan Docs` holds only fi
 | D25 | **Attribution by role.** Reports attribute interview statements by role, not by name (e.g. "a night-shift guard stated…"). A name is given only if the client needs it for corrective action and the person was told this at the start of the interview. |
 | D26 | **Grading method.** Severity = likelihood (Almost certain / Likely / Possible / Rare) × impact (Severe / Major / Moderate / Minor) on the RAIVAN 4×4 matrix in C-08. Two overrides: an immediate threat to life is Critical; gaps that form a path are graded as one finding. Fix times: Critical, interim fix within 24 hours; High, 30 days; Medium, 90 days; Low, next review or written risk acceptance. |
 | D27 | **Follow-up review by default.** A one-time Assessment & Strategic Plan engagement includes a follow-up review in its SOW by default, to verify that corrective actions are closed. |
-| D28 | **Case-study exam rules.** 4 hours, open book (lessons and the trainee copy of the catalogue). 100 marks, pass mark 70. Missing either Critical finding in the core case study caps the mark at 60. Each case study has a Trainee Pack and a separate Assessor Pack. |
+| D28 | **Case-study exam rules.** 4 hours, open book (lessons and the trainee copy of the catalogue). 100 marks, pass mark 70. Missing either Critical finding in the core case study caps the mark at 60. Each case study has a Trainee Pack and a separate Assessor Pack. *Amended by D47 for the L3 cases.* |
 | D29 | **Trainee copy of the catalogue.** The build writes `RAIVAN_Audit_Task_Catalogue_Trainee.xlsx` without the assessor-only sheets ("Case studies", and the "Question bank" when it exists). Trainees only ever get the trainee copy; the master xlsx stays internal. |
 | D30 | **Stage-module lessons: one per category (16).** Each uses the 6-part template: one Indian case, one SF bridge and one good/failure table for the category, with one short "Key concepts" block per sub-category. Each draft proposes its own time (90–180 min), set by business value. Supersedes "Sub-category = lesson" in §4. |
 | D31 | **Stage-lesson checklists.** A lesson shows 15–25 key tasks per sub-category. The full list is the trainee xlsx filtered by Lesson ID. Every task stays in the product (D17). Key tasks get Quiz weight "Core". |
@@ -90,6 +90,7 @@ All paths are inside the SecureMax repo. `~/Downloads/Raivan Docs` holds only fi
 | D44 | **"Crisis" as an L3 field means live response** (bomb threat, unrest, extortion, crisis communications to victims' families). Continuity work (business impact analysis, recovery objectives, plan maintenance) is L2 judgement. |
 | D45 | **Investigations service model.** L1 and L2 audit how the client investigates. RAIVAN's L3 investigators may run cases for clients as a separate specialist service, within the law and D41. INV's L3 tasks are reference in the INV lesson and taught in depth in the L3 investigations track (D34). |
 | D46 | **No RAIVAN guard-hours benchmark.** Guard hours, rest and overtime are graded against the law and the contract only. |
+| D47 | **L3 specialist case studies.** Four cases, each with a Trainee Pack and an Assessor Pack in `curriculum/case-study/`: CS-02 Red team (pharma R&D campus, Pune), CS-03 Investigations (family office, Gurugram), CS-04 Close protection (Mumbai–Delhi–Jaipur trip), CS-05 Crisis (cyclone tabletop, Chennai IT campus). **5 hours**, open book, 100 marks, pass mark 70. The cap at 60 applies to **case-specific critical triggers** listed in each Assessor Pack (Critical findings, the team's own breaches, unlawful methods, life-safety and extortion decisions). Every Trainee Pack, CS-01 included, states that a cap exists but not what triggers it. Released only after the legal review (D18). |
 
 ### Standing rules from earlier work (still apply)
 
@@ -164,7 +165,7 @@ Core Module (all levels; must be passed first)
 |---|---|---|
 | L1 | Required. Single-answer questions, 4 options (D33), pass mark 80%. Core exam 40 questions (D34) | No |
 | L2 | Required | Required. A written audit of a fictional site, marked against a rubric. 4 hours, open book, pass mark 70 (D28) |
-| L3 | Required | Required (specialist scenario) |
+| L3 | Required | Required: one specialist case, CS-02 to CS-05, by track. 5 hours, open book, pass mark 70 (D47) |
 
 **Case study format:**
 - The trainee receives photos, a floor plan, interview notes and documents for a fictional site.
@@ -225,6 +226,8 @@ Core Module (all levels; must be passed first)
 0b. **Stage 1–2 legal review (D18, D35):** cases fact-checked 1 Dec 2026; send both stages to counsel with the catalogue review list.
 0d. **Stage 3 legal review (D18):** cases fact-checked 2 Dec 2026; counsel to confirm the BIS/STQC camera-rule dates (MeitY Compulsory Registration Order).
 0e. **Stage 4–6 legal review (D18):** cases fact-checked 2 Dec 2026; send to counsel, incl. the NDPS point in INV (a private drug buy is an offence: inference from NDPS s.8) and the statutory guard-training minimum in GRD (Central Model Rules 2020, rule 8).
+0g. **L3 case studies, legal points for counsel (D18, D47):** arms-licence area endorsement and carrying arms on flights, PSARA for close protection without guard deployment, beacon and police-style marking rules (CS-04); a false-document risk in using a real vendor's name for a pretext (CS-02); BNS s.305 and the BNSS s.173 complaint route, the POSH forum for household staff (Local vs Internal Committee), the DPDP domestic exemption (CS-03); CERT-In 6-hour reporting and DPDP Board intimation in an extortion (CS-05).
+
 0f. **Catalogue review pass (D41):** all 16 category lessons are drafted, so the review list (`curriculum/Catalogue_Review_List.md`) is ready for the single pass with counsel and the cyber specialist.
 0c. **Cyber specialist (D40):** name the reviewer (e.g. a CERT-In empanelled partner) for the IT/cyber tasks.
 
@@ -268,3 +271,4 @@ Core Module (all levels; must be passed first)
 | 1 Dec 2026 | Stage 1–2 fact-check fixes applied (Morbi tender and ticket lines; Vizag cooling pipes; Wadala screening line; Shastri Bhawan charges, not the OSA; Mansa SUV and hospital), and Q-RISK-12 fixed to match. Stage 3 complete: SITE, BLDG, ACC and TECH approved. D42 locked: active cyber-attack tests are L3. Stage 3 review items merged into the review list (section F). Question bank at 330. |
 | 2 Dec 2026 | All 16 category lessons approved: CRIS, GRD, TRN, TEST, INV, METR and MGMT (cases de-duplicated: METR uses PNB 2018, INV uses Ranbaxy 2008). Stage 3 fact-check fixes applied. C-02 to C-07 checklists regenerated from exact xlsx wording (58 rows). D43–D46 locked: narrowed core-taught exception (TEST 4183 and GOV 171 to L3); crisis L3 means live response; investigations service model; no guard-hours benchmark. TRN 2595 held out of the key tasks (ASIS mention). Columns L–O now filled for all 4,181 tasks; question bank at 470; review list section G added. |
 | 2 Dec 2026 | Stage 4–6 fact-check done (D22): fixes in GRD (statutory training minimum 100 + 60 hours), TRN (series of calls; I4C and PM warning), TEST (gate CCTV never installed), METR (about ₹13,000 crore; concurrent audit; ₹2 crore RBI fine), MGMT (water believed to have entered; 30–40 tonnes; two years of cost cuts) and INV (precision on the sale, deal value, tribunal finding and enforcement). Every lesson in the curriculum is now fact-checked. |
+| 2 Dec 2026 | L3 specialist case studies CS-02 to CS-05 approved (drafted by parallel Sonnet agents, task IDs checked against the xlsx, no answers in the Trainee Packs). D47 locked: 5 hours for L3 cases, case-specific cap triggers, trainees told that a cap exists (CS-01 updated too). 212 case rows added to the Case studies sheet. Legal points logged for counsel. |
