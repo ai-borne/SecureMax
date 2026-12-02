@@ -2,7 +2,7 @@
 
 **Stage 5 Train · All levels · 120 min**
 *Why 120: every control in the catalogue runs on people knowing their part, and the cheapest attacks on an Indian HNI family today (the "digital arrest" call, the fake courier, the fake official at the gate) go round the guards and straight to an untrained person. Not more, because C-06 and C-07 already teach how to test knowledge, INFO owns family OPSEC, CRIS owns drills and GRD owns guard training.*
-Status: ✅ Approved 2 Dec 2026. *Case facts: fact-check when Stage 5 is finished (D22, D35). Legal content: stage legal review (D18). 1 TRN task carries the Legal flag; 12 are tagged IT/cyber (cyber specialist review, D40).*
+Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). 1 TRN task carries the Legal flag; 12 are tagged IT/cyber (cyber specialist review, D40).*
 
 ---
 
@@ -11,10 +11,10 @@ Status: ✅ Approved 2 Dec 2026. *Case facts: fact-check when Stage 5 is finishe
 **Ludhiana, Punjab, August 2024.**
 - The 82-year-old chairman of a major textile group took a call from men posing as CBI officers.
 - They said a bank account in his name was linked to a money-laundering case, and that he was now under "digital arrest".
-- He was kept on a video call for about two days, told to tell no one, and shown a fake online "Supreme Court" hearing and a forged court order.
+- Over about two days he was kept under watch by a series of video calls and shown a fake online "Supreme Court" hearing and a forged court order.
 - He transferred ₹7 crore to accounts they named.
 - Punjab Police traced the money, recovered most of it and arrested members of an inter-state gang.
-- Within weeks the Union Government warned the whole country: there is no "digital arrest" in Indian law.
+- Within weeks of the case becoming public, the Prime Minister and the Home Ministry's cyber-crime centre warned the whole country: there is no "digital arrest" in Indian law.
 
 **The lesson.** No wall, gate or guard failed. A man with every physical protection was reached by phone, alone:
 - no one had briefed him that "digital arrest" does not exist in Indian law

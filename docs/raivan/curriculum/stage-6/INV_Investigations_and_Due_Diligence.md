@@ -2,22 +2,22 @@
 
 **Stage 6 Assure · All levels · 150 min**
 *Why 150: clients lose more to fraud, theft and insiders than to break-ins, and a badly run enquiry turns a loss into a lawsuit. Not 180, because C-03, C-07 and GOV 5.8 already teach evidence, interviewing and the law, and the hands-on technique belongs to the L3 investigator track (D34).*
-Status: ✅ Approved 2 Dec 2026. *Case facts: fact-check when Stage 6 is finished (D22, D35). Legal content: stage legal review (D18). 37 INV tasks carry the Legal flag; 7 are tagged IT/cyber (cyber specialist review, D40).*
+Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). 37 INV tasks carry the Legal flag; 7 are tagged IT/cyber (cyber specialist review, D40).*
 
 ---
 
 ## 1. Why it matters
 
 **Daiichi Sankyo buys Ranbaxy, 2008.**
-- In June 2008 Japan's Daiichi Sankyo agreed to buy a controlling stake in Ranbaxy Laboratories, then India's largest drug maker, from its founding promoters. The deal was valued at about US$4.6 billion.
+- In June 2008 Japan's Daiichi Sankyo agreed to buy a controlling stake in Ranbaxy Laboratories, then India's largest drug maker, from its founding promoters. The deal, with the offer to public shareholders, was valued at about US$4.6 billion.
 - Within months the US FDA issued warning letters and an import ban for two Ranbaxy plants. In 2009 it reportedly found falsified data in drug applications from one of them.
 - In 2013 Ranbaxy's US arm pleaded guilty in the US to charges over drug safety and manufacturing data, and paid about US$500 million.
-- Daiichi sold Ranbaxy to Sun Pharma in 2014, reportedly at a heavy loss.
+- In 2014 Daiichi agreed to sell Ranbaxy to Sun Pharma (completed in 2015), reportedly at a heavy loss.
 - Daiichi went to arbitration in Singapore. It said the sellers had concealed a US investigation and an internal report on data problems before the deal. In 2016 the tribunal awarded it about ₹2,560 crore.
-- The Delhi High Court held the award enforceable in India in 2018. Recovery proceedings reportedly ran on for years.
+- In 2018 the Delhi High Court held the award enforceable against the sellers. Recovery proceedings reportedly ran on for years.
 
 **The lesson.** Nothing physical failed. Two investigation failures cost billions:
-- **Due diligence:** the buyer reportedly relied on what the sellers disclosed. It did not dig for what they left out: a regulator's open investigation and an internal report on falsified data.
+- **Due diligence:** the buyer reportedly relied on what the sellers disclosed. The tribunal found the sellers had hidden what they left out: the true scale of a regulator's investigation and an internal report on falsified data. The sellers argued the buyer could have found it.
 - **Investigation:** inside the target, a data-integrity problem was reportedly known and studied but not fixed or disclosed. A finding that is buried becomes a liability.
 - **Paper is not proof.** Warranties and an arbitration award came years after the money had gone.
 

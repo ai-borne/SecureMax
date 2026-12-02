@@ -2,7 +2,7 @@
 
 **Stage 6 Assure · All levels · 150 min**
 *Why 150: testing turns a RAIVAN finding from opinion into proof, and red-team work is a premium service clients buy on its own. Not 180, because C-06 already teaches on-site testing and TECH the system checks; red-team depth goes to the L3 specialist case study (D34).*
-Status: ✅ Approved 2 Dec 2026. *Case facts: fact-check when Stage 6 is finished (D22, D35). Legal content: stage legal review (D18). 2 TEST tasks carry the Legal flag; 4 are tagged IT/cyber (cyber specialist review, D40).*
+Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). 2 TEST tasks carry the Legal flag; 4 are tagged IT/cyber (cyber specialist review, D40).*
 
 ---
 
@@ -12,8 +12,8 @@ Status: ✅ Approved 2 Dec 2026. *Case facts: fact-check when Stage 6 is finishe
 - On a busy hearing morning, a bomb in a briefcase went off near Gate 5, where visitors queued for entry passes.
 - More than a dozen people were killed and dozens injured.
 - It was not the first warning. On 25 May 2011, a small bomb had gone off in the court's car park. Nobody was hurt.
-- After the second blast, reports said CCTV cameras at the gates were still not working, more than three months after the first.
-- The pass queue stood outside the screening point, in the open.
+- After the second blast, reports said the gates still had no CCTV, more than three months after the first. A camera project had been stuck in tenders for about three years.
+- Visitors queued in the open at the pass counter by the gate.
 - The NIA took over the investigation.
 
 **The lesson.** The first blast was a free test result. What followed it was never proved:

@@ -2,7 +2,7 @@
 
 **Stage 4 Prepare · All levels · 150 min**
 *Why 150: this is where the client's plan meets a real day of flood, fire, bomb threat, unrest or breach, and people live or die by decisions taken in the first hour. Indian sites face that day every monsoon and every heatwave, and HNI families face extortion calls. Not 180, because C-08 already grades life-safety findings, BLDG and GOV 5.12 cover egress and the fire NOC, RISK covers the hazard picture and asset values, and running a live crisis is L3 work.*
-Status: ✅ Approved 2 Dec 2026. *Case facts: fact-check when Stage 4 is finished (D22, D35). Legal content: stage legal review (D18). No CRIS task carries the Legal flag; 17 are tagged IT/cyber (D40).*
+Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). No CRIS task carries the Legal flag; 17 are tagged IT/cyber (D40).*
 
 ---
 

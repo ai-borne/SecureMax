@@ -2,16 +2,16 @@
 
 **Stage 6 Assure · All levels · 150 min**
 *Why 150: this is the verdict a board or family head actually buys: is security run as a managed programme, with an owner, a budget tied to risk and a loop that closes its own gaps? Not 180, because C-02 and GOV 5.5 already teach ESRM and governance, RISK the risk register, and METR the metrics and corrective-action tracking.*
-Status: ✅ Approved 2 Dec 2026. *Case facts: fact-check when Stage 6 is finished (D22, D35). Legal content: stage legal review (D18). No MGMT task carries the Legal flag; 10 are tagged IT/cyber (cyber specialist review, D40).*
+Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). No MGMT task carries the Legal flag; 10 are tagged IT/cyber (cyber specialist review, D40).*
 
 ---
 
 ## 1. Why it matters
 
 **Bhopal, Madhya Pradesh, night of 2–3 December 1984.**
-- Water entered a storage tank of methyl isocyanate (MIC) at the Union Carbide India Limited pesticide plant. About 40 tonnes of toxic gas escaped over the sleeping city.
+- Water is believed to have entered a storage tank of methyl isocyanate (MIC) at the Union Carbide India Limited pesticide plant. About 30 to 40 tonnes of toxic gas escaped over the sleeping city.
 - The state government's official count was 3,787 deaths. Other estimates are far higher. Over half a million people were later recognised as injured.
-- The plant was losing money. Reports and inquiries described a run of cost decisions in the months before:
+- The plant was losing money. Reports and inquiries described a run of cost decisions in the two years before:
   - the refrigeration unit meant to keep the MIC cold had been shut down
   - the gas scrubber and the flare tower were not available to neutralise a release
   - crews and training in the MIC unit had been cut

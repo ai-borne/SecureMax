@@ -2,7 +2,7 @@
 
 **Stage 6 Assure · All levels · 120 min**
 *Why 120: METR decides whether the client's leadership sees its security risk in ₹, funds the fixes and closes them, and the Assure engagement models sell exactly this. Not more, because C-02 (cost-justified controls), C-08 (grading), C-09 (the report) and C-10 (the tracker) already teach RAIVAN's side.*
-Status: ✅ Approved 2 Dec 2026. *Case facts: fact-check when Stage 6 is finished (D22, D35). Legal content: stage legal review (D18). No METR task carries the Legal flag; 4 are tagged IT/cyber (D40).*
+Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). No METR task carries the Legal flag; 4 are tagged IT/cyber (D40).*
 
 ---
 
@@ -11,10 +11,10 @@ Status: ✅ Approved 2 Dec 2026. *Case facts: fact-check when Stage 6 is finishe
 **Punjab National Bank, Mumbai, uncovered January 2018.**
 - From 2011 to 2017, staff at one Mumbai branch issued fraudulent letters of undertaking (LoUs) to overseas branches of other Indian banks, guaranteeing credit for a group of jewellery firms.
 - The LoUs were sent over SWIFT, the interbank messaging system, but never entered in the bank's core banking system. No limit was booked and no margin was taken.
-- The bank's ledgers, returns and management reports were built from core banking. None of them showed the LoUs. The exposure grew to more than ₹13,000 crore.
+- The bank's ledgers, returns and management reports were built from core banking. None of them showed the LoUs. The exposure grew to about ₹13,000 crore, depending on the count.
 - After the 2016 Bangladesh Bank SWIFT theft, the RBI repeatedly cautioned banks to tighten SWIFT controls, including reconciling SWIFT with core banking. At this bank the link was not in place.
-- Reports said SWIFT log-in credentials were shared and an official stayed on the same desk for years. Concurrent and internal audits did not pick the fraud up.
-- The bank reported the fraud in February 2018. The CBI and the Enforcement Directorate took up the case, and the RBI later fined the bank for not complying with its SWIFT directions.
+- Reports said SWIFT log-in credentials were shared and an official stayed on the same desk for years. Audits, including the concurrent audit, did not pick the fraud up.
+- The bank reported the fraud in February 2018. The CBI and the Enforcement Directorate took up the case, and the RBI fined the bank ₹2 crore in 2019 for not complying with its SWIFT directions.
 
 **The lesson.** Nothing was hidden in the reports. The reports were blind. **Every number leadership saw came from one system; the risk sat in another, and the regulator's warning was never closed.**
 

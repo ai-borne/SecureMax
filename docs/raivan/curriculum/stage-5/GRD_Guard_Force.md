@@ -2,7 +2,7 @@
 
 **Stage 5 Train · All levels · 180 min**
 *Why 180: the guard force is the commonest RAIVAN finding and, at most clients, the largest recurring line in the security budget. The fixes (rosters, night checks, post orders, a fair wage that reaches the guard) are cheap, and they change what the client gets every night. Not more, because C-03 teaches the law, GOV 5.2 the agency contract, ACC the gate duties and TRN staff awareness.*
-Status: ✅ Approved 2 Dec 2026. *Case facts: fact-check when Stage 5 is finished (D22, D35). Legal content: stage legal review (D18). 3 GRD tasks carry the Legal flag; 4 are tagged IT/cyber.*
+Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). 3 GRD tasks carry the Legal flag; 4 are tagged IT/cyber.*
 
 ---
 
@@ -12,7 +12,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts: fact-check when Stage 5 is finishe
 - A cash-logistics van was carrying about ₹22.5 crore to refill bank ATMs.
 - On the way, the guard asked the driver to stop so that he could relieve himself. When he stepped out, the driver drove off with the van.
 - Reports said the agency had completed the driver's police verification. He had no criminal record.
-- Police found the van, arrested the driver the next day and recovered almost all the cash. They treated it as criminal breach of trust, not robbery.
+- Police found the van, arrested the driver within hours, early the next morning and recovered almost all the cash. They treated it as criminal breach of trust, not robbery.
 
 **The lesson.** No lock was picked and no wall was breached. The guard force failed on its own terms:
 - **the screening worked as designed**, and still missed: a clean police verification shows the past, not the present
@@ -141,7 +141,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts: fact-check when Stage 5 is finishe
 - **Respect works better than rank** (2353). Condescension drives good guards out.
 
 ### Training & certification
-- **PSARA training is the minimum, not the standard** (2326). The pre-assignment benchmark here is 8 hours classroom and 16 supervised on the job (2370); check what the state's PSAR Rules require.
+- **PSARA training is the minimum, not the standard** (2326). The statutory minimum for a new guard is 100 hours classroom and 60 hours field training (Central Model Rules 2020, rule 8; state rules may differ). The 8 hours classroom and 16 supervised on the job here (2370) are site-specific training before duty, on top of that.
 - **What must be taught before duty** (2371, 2386): arrest, search, detention and force law within BNSS s.40 and private defence; fire and sprinklers; incident reporting.
 - **Life-saving skills current:** first aid, CPR and extinguishers (2366).
 - **Site knowledge before independent duty** (2375, 2376): exits, call points, fire panels, phones, contacts. Ask a night guard to show you the fire panel.
