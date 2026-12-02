@@ -1105,6 +1105,56 @@ After an earthquake, the facility manager wants staff back at their desks within
 a) Staff return, but avoid the stairwell · b) A structural safety sweep, damaged zones roped off, and no re-entry until a certified engineer has inspected · c) The facility manager inspects and signs off · d) Staff return if the lifts are working  
 ✅ **b**. Re-entry waits for a certified structural inspection.
 
+**Q-CRIS-26** · MC · All · 1822  
+A client's active-assailant plan says only "staff should stay calm and wait for security". What is missing?  
+a) A written promise from the guard force to reach any floor within five minutes · b) A ban on staff using mobile phones, so that rumours do not spread in the building · c) A rule that all staff must lock the doors and stay at their desks until told otherwise · d) A documented, trained options-based flowchart: run, hide, fight as a last resort, and police arrival  
+✅ **d**. Staff need pre-trained options, not a single instruction. The flowchart also covers calling 112 and the police arrival.
+
+**Q-CRIS-27** · Scenario · All · 1868  
+A data centre's access-control and billing systems are down for a day in a test. Staff say they simply waited for IT. What do you record?  
+a) Compliant: IT restored the systems in the end and no data was lost · b) A finding: there are no manual workarounds or alternate recovery site for a system outage · c) An observation only, as the outage was a test and not a real event · d) Compliant, if the vendor has a four-hour support contract in place  
+✅ **b**. Critical functions need paper or manual fall-backs and an alternate (hot or cold) recovery site ready for a system outage.
+
+**Q-CRIS-28** · MC · All · 1904  
+The CISO and the head of physical security have never met, and each has a separate plan for a cyber attack on building systems. What do you record?  
+a) A finding: no working partnership between the two for cyber-physical resilience · b) Compliant: separate plans give each head clear ownership of their own area · c) Compliant, if both heads report to the same director or board member · d) An observation only, as the two roles seldom overlap in daily work  
+✅ **a**. Attacks on doors, lifts or cooling cross both roles, so the CISO and security head must work together before a crisis.
+
+**Q-CRIS-29** · Scenario · All · 2011  
+The crisis plan says the team will meet "when something serious happens". It names no events that start it. What do you record?  
+a) Compliant: senior leaders can judge for themselves when something is serious · b) An observation only, as the MD will always know when to call the team · c) A finding: written activation triggers are missing, such as severe weather, physical failure, cyber breach and reputational incident · d) Compliant, if the plan has a call tree and a list of team phone numbers  
+✅ **c**. Written triggers remove hesitation. Without them, the team starts late or not at all.
+
+**Q-CRIS-30** · MC · All · 2045  
+A plant's security team uses its own two-way radios, and the local fire station cannot talk to them. What does the catalogue expect?  
+a) No action: responders carry their own radios and will manage on the day · b) Radio interoperability with police, fire and EMS responders, tested before the emergency · c) Guards' radios swapped for their personal mobile phones, with a shared group chat · d) Responders told to relay every message through the plant switchboard operator  
+✅ **b**. On the day, responders and the plant team must be able to talk. Interoperability is arranged and tested in advance.
+
+**Q-CRIS-31** · Scenario · All · 2069  
+A wheelchair user works on the fourth floor. The evacuation plan covers only the stairs, and no one is named to help her. What do you record?  
+a) Compliant: the lift is available to her whenever there is a fire alarm · b) An observation only, as she can always ask a colleague nearby for help · c) Compliant, if she has a mobile phone and can call for help herself · d) A finding: there is no assisted-evacuation procedure, equipment or designated buddy for people with disabilities  
+✅ **d**. People who cannot use stairs need a named buddy, a method and equipment. Lifts are not used in a fire.
+
+**Q-CRIS-32** · MC · All · 2120  
+When a staff member collapses at work, which steps should the plan set out?  
+a) Call 108 or 112, give dispatch details, stay on the call, send someone to meet the ambulance, do not move the victim, and use first aid or the AED · b) Carry the person to a car at once and drive to the nearest hospital · c) Wait for the company doctor, who visits the office once a week on Mondays · d) Move the person to the lobby and ask HR to call the family before anyone else  
+✅ **a**. The medical steps run from the emergency call to first aid or the AED. Moving the victim can make injuries worse.
+
+**Q-CRIS-33** · Scenario · All · 2166  
+After a fire, the site manager says the guards "remember what happened". There is no written record of actions, calls to the fire brigade or police liaison. What do you record?  
+a) Compliant: the guards were present throughout and can recall what happened · b) An observation only, as the fire was small and no one was hurt · c) A finding: there is no chronological incident log of actions, notifications and police liaison, and no post-incident review · d) Compliant, if the fire brigade filed its own report on the incident  
+✅ **c**. A timed log is the evidence base for the review, insurance and any inquiry. Memory fades and differs between people.
+
+**Q-CRIS-34** · MC · All · 2177  
+A generator fails at night and the diesel supplier needs a ₹3 lakh advance. Nobody present can approve it. What should have been in place?  
+a) A rule that suppliers are paid only during office hours, by cheque or bank transfer · b) A standing instruction to wait for the finance head to return in the morning · c) A personal loan from a staff member, to be repaid by the company later · d) Named crisis team members with pre-authorised emergency spending authority  
+✅ **d**. Money must not block the response. Named people hold pre-approved authority, with records kept for the insurance claim.
+
+**Q-CRIS-35** · Scenario · All · 2188  
+A coastal warehouse's security desk learns of cyclone warnings only when a guard sees them on the news. What should the audit check?  
+a) Nothing: television news channels give enough warning for a warehouse · b) That the guards carry umbrellas, torches and raincoats during the cyclone season · c) That official IMD and NDMA alert channels, such as Sachet and cell broadcast, are monitored, with radios and satellite phones as back-up · d) That the owner checks his phone each morning and tells the guards  
+✅ **c**. Official warnings come first and early. Back-up radios and satellite phones cover the time when mobile networks fail.
+
 ## EXEC
 
 **Q-EXEC-01** · Scenario · All · 4169, 1060  
@@ -1309,6 +1359,31 @@ The guards' post orders say: "Detain any suspicious person until the manager arr
 a) Guards may arrest only under BNSS s.40 and hand the person to police; the order implies powers they do not have · b) None: detaining suspects is normal guard work · c) None, if the manager arrives within an hour · d) An observation only, unless someone has been detained  
 ✅ **a**. Guards hold a private person's powers only; detention outside s.40 is wrongful restraint.
 
+**Q-GOV-21** · Scenario · All · 4  
+A client's NDA with its fit-out contractor lets the contractor share the site plans with "anyone it needs". Which recipient undertaking is missing?  
+a) A fixed fee and payment schedule for the work · b) Disclosure limited to need-to-know, with written undertakings from any downstream recipients · c) A clause naming the court that will hear any dispute between the parties · d) A requirement that every contractor worker is police-verified before entry  
+✅ **b**. A sound NDA limits disclosure to need-to-know and makes downstream recipients sign written undertakings of their own.
+
+**Q-GOV-22** · Scenario · All · 137  
+The client's HR head says: "We polygraph every guard candidate, and they all sign a consent form." What is the finding?  
+a) None: a signed consent form makes the test lawful and fair to the guard · b) None, as long as the test is used for guard candidates only · c) An observation only, provided the results are kept strictly confidential · d) A finding: polygraph must not be used in screening (Selvi v. State of Karnataka, 2010)  
+✅ **d**. RAIVAN teaches never to use polygraph in screening. Selvi (2010) held that non-consensual tests are unconstitutional.
+
+**Q-GOV-23** · Scenario · All · 132  
+A guard agency put a new guard on the client's gate on Monday. The agency says his police verification is "applied for". What is the finding?  
+a) A finding: PSARA and the state rules require police verification, training and fitness before duty · b) None: verification can follow once the guard has started work · c) None, if the agency promises to complete it within the year · d) An observation only, because the guard has an agency uniform  
+✅ **a**. PSARA 2005 and the state rules require police verification, training and fitness. "Applied for" is not verified.
+
+**Q-GOV-24** · Scenario · All · 4156  
+A CCTV vendor lost a laptop holding the visitor records of 3,000 people. The client told no one. What must you check?  
+a) Whether the vendor replaced the laptop · b) Whether the visitors have been sent a sorry note by the vendor · c) Whether the breach was notified to the Data Protection Board and the people affected · d) Nothing: a lost laptop is an IT matter, not a legal one  
+✅ **c**. Under the DPDP Act, a personal-data breach is notified to the Data Protection Board and the affected persons.
+
+**Q-GOV-25** · Scenario · All · 266  
+A client fitted fire-exit doors with a 15-second delay lock to stop pilferage. Who must approve this hardware?  
+a) The lock manufacturer, through its own certificate · b) The client's security head, in writing · c) The client's insurer, through its surveyor · d) The Authority Having Jurisdiction, usually the state fire service  
+✅ **d**. Delayed-egress hardware is life-safety equipment. The Authority Having Jurisdiction approves it, not the vendor or the client.
+
 ## GRD
 
 **Q-GRD-01** · Scenario · All · 2244, 2252, 2255  
@@ -1410,6 +1485,41 @@ a) Compliant: military service covers training and fitness · b) A finding: ex-s
 Guards keep failing to log visitors. The client proposes more training. What should you confirm first?  
 a) That the training will be in English · b) That the agency pays for it · c) That training is the right fix, not the roster, the kit, the wage or the job design · d) That the training is online  
 ✅ **c**. Training fixes a knowledge or skill gap. Check the real cause first.
+
+**Q-GRD-21** · Scenario · All · 2234  
+At the client's request the agency removes a guard from a night post. His replacement arrives three days later, and until then a guard from a neighbouring site covers the post. What do you record?  
+a) Compliant: the post was never left completely empty · b) A finding: a qualified, approved replacement was due within eight hours · c) An observation only, as the client itself asked for the removal · d) Compliant, if the agency apologised in writing for the delay  
+✅ **b**. The contract sets the clock: a qualified, approved officer within eight hours. Borrowing a guard from another post only moves the gap.
+
+**Q-GRD-22** · Scenario · All · 2310  
+The gate guard at a factory walks to the canteen for ten minutes every night at 2200. Nobody covers the gate while he is away. What do you record?  
+a) A finding: a post is never left unattended; orders must arrange relief · b) Compliant: ten minutes is a reasonable break for a night guard · c) An observation only, as nothing has been stolen from the gate · d) Compliant, as long as he takes his radio with him to the canteen  
+✅ **a**. Posts are not left unattended until a proper relief takes over. The South Delhi van case shows how one minute of absence can defeat a control.
+
+**Q-GRD-23** · Scenario · All · 2370  
+A new guard's file shows 8 hours of classroom and 16 hours of supervised on-the-job training before his first shift. The agency says this meets the training law. What do you record?  
+a) Compliant: 24 hours in all is what the law asks for · b) Compliant, because his supervisor has signed the training file · c) A finding: the statutory 100 hours classroom and 60 field are not shown · d) An observation only, as the client has made no complaint so far  
+✅ **c**. The 8 and 16 hours are site training before duty, on top of the statutory minimum of 100 hours classroom and 60 field (Central Model Rules 2020; state rules may differ). Grade hours against law and contract only.
+
+**Q-GRD-24** · MC · All · 2267  
+A gate occurrence book entry reads only 'Gate checked. Normal.' Which fields should every log entry also carry?  
+a) The guard's home address and his agency employee number · b) An entry number, day, hour, category, description and reference · c) The client's logo and the supervisor's mobile phone number · d) The weather, the guard's name and the shift in-charge's rank  
+✅ **b**. A log entry is evidence. It is numbered and timed, and it says what was checked and what was done, so it can be traced.
+
+**Q-GRD-25** · Scenario · All · 2451  
+On a night visit you find the gate guard watching a film on his personal mobile phone. What do you record?  
+a) Nothing: guards need something to do on quiet nights · b) Only a word to the guard to turn the volume down · c) A finding against the supervisor only, as he should have caught it · d) A finding on attention to duty, and check the roster and cabin as causes  
+✅ **d**. No personal mobile use on duty. Check also why: a long, quiet, fatigued night shift is often the root cause.
+
+**Q-GRD-26** · Scenario · All · 2459  
+A guard at a warehouse carries a pistol that belongs to him personally. It is not on the agency's licence and the client has not authorised it. What do you do?  
+a) Record a finding and escalate to the Lead Auditor the same day · b) Accept it, because the weapon is licensed in his own name · c) Leave it out of the report, since the weapon is unloaded · d) Note it for the next annual review of the agency contract  
+✅ **a**. Officers do not carry unauthorised weapons on client property. A personal pistol on duty is a serious finding (Arms Act; C-03).
+
+**Q-GRD-27** · Scenario · All · 2232  
+The agency's brochure says 'PSARA licensed, ISO certified, all guards trained and ex-servicemen'. What do you do before accepting these claims?  
+a) Accept them, as the brochure is the agency's own statement · b) Ask the agency to repeat the claims in a covering email · c) Check the licence, certificates and guards on post against the claims · d) Ask the client's purchase team whether they liked the brochure  
+✅ **c**. A credential is evidenced by a document that can be checked, not by marketing. Compare the claims with the licence, certificates and the guards on duty.
 
 ## INFO
 
@@ -2023,6 +2133,31 @@ A client advertises for 40 cleanroom technicians and orders specialist chillers 
 a) A labour-law risk · b) A fire risk · c) Observable indicators that let a competitor work out its strategic plans · d) A natural-hazard risk  
 ✅ **c**. Job postings, supply orders and utility upgrades give plans away. The client should assess what it signals.
 
+**Q-RISK-21** · Scenario · All · 285  
+The client's "asset register" is the accounts department's fixed-asset list. What is likely to be missing?  
+a) The depreciation values of each item · b) The purchase dates of each item · c) People, information, events and conveyances, not just property · d) The names of the original suppliers  
+✅ **c**. The assets under protection include people, IP, events, conveyances, data and IT, and property. A fixed-asset list covers only some.
+
+**Q-RISK-22** · MC · All · 401  
+Before you test a client's risk assessment, what should the client have defined and kept up to date?  
+a) Risk criteria, risk tolerance and a risk register · b) A guard roster, a camera count and a budget · c) A vendor shortlist, a design and a tender · d) A list of past incidents and the insurance premium  
+✅ **a**. A sound assessment rests on defined criteria, a stated tolerance and a maintained register.
+
+**Q-RISK-23** · Scenario · All · 412  
+The client reviews its theft and fraud risk only after a loss is found. What is the finding?  
+a) None: reviewing after a loss is the efficient time · b) Theft and fraud risk needs regular scheduled assessment, not only a review after incidents · c) None, if the loss was small · d) An observation only, because fraud cannot be predicted  
+✅ **b**. Waiting for a loss means the exposure ran unchecked. Scheduled assessment finds weak points first.
+
+**Q-RISK-24** · Scenario · All · 471  
+On a night walk you find an unlit loading bay, a camera blocked by stacked pallets and visitors waved in with no register. What do you record?  
+a) Housekeeping points, passed to the facilities team to fix · b) Inadvertent threats, which need no vulnerability entry · c) Outside threats, to be added to the threat list only · d) Physical vulnerabilities (lighting, blind spots, visitor control) for the assessment  
+✅ **d**. These are the physical gaps auditors find most often. They belong in the vulnerability list and the assessment.
+
+**Q-RISK-25** · MC · All · 373  
+A client's risk register lists floods, earthquakes and a chemical-tank leak. How should the tank leak be classified?  
+a) As a natural hazard, because it is an accident · b) As a human-caused hazard of the technological kind · c) As a terrorism hazard, until proved otherwise · d) As a workplace-violence hazard  
+✅ **b**. Hazards are natural or human-caused. Human-caused includes technological failure, sabotage, workplace violence and terrorism.
+
 ## SITE
 
 **Q-SITE-01** · Scenario · All · 1111, 1126  
@@ -2430,3 +2565,18 @@ a) The trainer's word that training happened · b) An invoice from the training 
 Which free public source can a client use to train staff in disaster response and first aid?  
 a) NDMA and NIDM courses, Civil Defence and St John Ambulance first aid · b) A foreign security association's paid certificate · c) The guard agency's sales brochure · d) Social-media videos chosen by staff  
 ✅ **a**. Free, credible public programmes exist and should be used and recorded.
+
+**Q-TRN-21** · Scenario · All · 2525  
+The client's staff do an annual security refresher. The contract receptionists and housekeepers had one briefing at joining, three years ago, and nothing since. What do you record?  
+a) Compliant: they were briefed once, at the time of joining · b) An observation only, as contract staff are the agency's concern · c) Compliant, if the agency holds their original attendance sheets · d) A finding: contractors need regular training on policy and social engineering  
+✅ **d**. Regular training covers contractors as well as staff. A single briefing years ago leaves them open to the pretext caller and the fake courier.
+
+**Q-TRN-22** · Scenario · All · 2597  
+A new residential security agent joined a Bandra penthouse two weeks ago and was shown only his post. He cannot say where the CCTV recordings are kept, what the duress code is or how fast the responders arrive. What is the gap?  
+a) None: he will pick it up on the job over the first month · b) No property-specific orientation: alarms, CCTV custody, duress codes, responders · c) The CCTV recorder should be moved into his gate cabin · d) Only his uniform and name badge, which he does not yet have  
+✅ **b**. A new residential agent is oriented to the property before independent duty: alarms, logs, CCTV custody, duress codes, responder times and access points.
+
+**Q-TRN-23** · Scenario · All · 2598  
+A principal's protection team has current firearms qualification records, and the driver has a defensive-driving certificate. No one on the team has first-aid or medical training. What do you record?  
+a) A finding: driving, firearms and medical care are all required; medical is missing · b) Compliant: firearms and driving are what a protection team needs most · c) An observation only, as an ambulance can always be called · d) Compliant, if the family doctor lives close to the principal  
+✅ **a**. Protective personnel are trained in defensive driving, firearms and medical care. Evidence of one element does not cover the others.
