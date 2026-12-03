@@ -2,7 +2,7 @@
 
 **Read this before any curriculum work.** It records what has been decided, so work in a new chat does not drift. Change a locked decision only when Sunil asks, and log the change at the bottom.
 
-Last updated: 2 Dec 2026
+Last updated: 3 Dec 2026
 
 ---
 
@@ -229,7 +229,7 @@ Core Module (all levels; must be passed first)
 0e. **Stage 4–6 legal review (D18):** cases fact-checked 2 Dec 2026; send to counsel, incl. the NDPS point in INV (a private drug buy is an offence: inference from NDPS s.8) and the statutory guard-training minimum in GRD (Central Model Rules 2020, rule 8).
 0g. **L3 case studies, legal points for counsel (D18, D47):** arms-licence area endorsement and carrying arms on flights, PSARA for close protection without guard deployment, beacon and police-style marking rules (CS-04); a false-document risk in using a real vendor's name for a pretext (CS-02); BNS s.305 and the BNSS s.173 complaint route, the POSH forum for household staff (Local vs Internal Committee), the DPDP domestic exemption (CS-03); CERT-In 6-hour reporting and DPDP Board intimation in an extortion (CS-05).
 
-0h. **Answer-length cue in the question bank (before release):** in about 85% of questions the correct option is the longest, so a trainee who always picks the longest could pass at 80% without the knowledge. Rewrite options bank-wide so the correct answer is not systematically the longest, then rebuild the papers. The exam papers are not to be used until this is fixed.
+0h. ✅ **Answer-length cue fixed (3 Dec 2026).** Options rewritten bank-wide: the correct option is the longest in 23% of questions (was 85%). "Always pick the longest" scores at most 60% on any paper. Answer key check found and fixed one wrong key (Q-RISK-19).
 
 0f. **Catalogue review pass (D41):** all 16 category lessons are drafted, so the review list (`curriculum/Catalogue_Review_List.md`) is ready for the single pass with counsel and the cyber specialist.
 0c. **Cyber specialist (D40):** name the reviewer (e.g. a CERT-In empanelled partner) for the IT/cyber tasks.
@@ -277,3 +277,4 @@ Core Module (all levels; must be passed first)
 | 2 Dec 2026 | L3 specialist case studies CS-02 to CS-05 approved (drafted by parallel Sonnet agents, task IDs checked against the xlsx, no answers in the Trainee Packs). D47 locked: 5 hours for L3 cases, case-specific cap triggers, trainees told that a cap exists (CS-01 updated too). 212 case rows added to the Case studies sheet. Legal points logged for counsel. |
 | 2 Dec 2026 | Exam papers built (D48): 14 papers × 2 forms, drawn by code from the bank. 5 L1 CRIS questions added for the Stage 4 L1 paper (bank 475). "Exam papers" sheet (assessor-only) and `curriculum/exams/` review files added. |
 | 2 Dec 2026 | Small question pools grown: 30 L1-linked questions added (GOV 5, RISK 5, CRIS 10, GRD 7, TRN 3); bank 505. Forms A and B now share 0–5 questions on every paper. Answer-length cue found across the bank (correct option longest in about 85%); logged as a release blocker (open question 0h). |
+| 3 Dec 2026 | Answer-length cue fixed: option texts rewritten for 493 of 505 questions (questions, keys, explanations unchanged; C-02 and C-06 status terms kept exact). Correct option longest in 23% (was 85%). Answer keys reviewed against explanations; Q-RISK-19 key corrected from a to b. Exam papers redrawn. |

@@ -11,102 +11,102 @@ By lesson: GRD 11 · TRN 9
 
 **1. Q-GRD-12** · Scenario  
 The armed guard at a bank gate holds a retainer licence that expired last month. What do you do?  
-a) Note it for the next annual review · b) Accept the agency's word that renewal is in hand · c) Nothing, as the weapon is never fired · d) Record a finding: he must not carry until the licence is valid; escalate to the Lead Auditor the same day  
+a) Note it for the next annual review, since the licence lapsed only a month ago and renewal is routine · b) Accept the agency's word that renewal is in hand, and record the post as compliant in the meantime · c) Nothing, as the weapon is never fired at the gate and so the lapsed licence causes no real risk · d) Record a finding: he must not carry until the licence is valid, and escalate to the Lead Auditor that day  
 ✅ **d**
 
 **2. Q-GRD-10** · Scenario  
 The agency promises a QRT 'within 5 minutes'. Your timed test, agreed with the client, takes 16. What do you do?  
-a) Accept the promise, as tests can be unlucky · b) Ask the agency to confirm 5 minutes in writing · c) Record the measured 16 minutes as a finding against the agreed response · d) Leave it out, as the QRT belongs to the agency  
+a) Accept the promise, as one timed test can be unlucky and the agency knows its own team · b) Ask the agency to confirm 5 minutes in writing, and treat that letter as the evidence · c) Record the measured 16 minutes as a finding against the agreed response time · d) Leave it out, as the QRT belongs to the agency and not to the client's security system  
 ✅ **c**
 
 **3. Q-GRD-11** · MC  
 A guard's uniform has shoulder flashes, a peaked cap and a badge that resemble those of the state police. What is the issue?  
-a) PSARA: guard uniforms must not resemble police or armed-forces uniforms, and must show 'Security' · b) Only smartness: the uniform is well kept · c) Nothing, if the client approved the design · d) Only that the badge should carry the client's logo  
+a) PSARA: guard uniforms must not resemble police or armed-forces uniforms, and must show 'Security' · b) Only smartness, as the uniform is well kept and the cap and badge look neat when the guard is on parade · c) Nothing, if the client approved the design, since the client is the one who pays for the uniform · d) Only that the badge should carry the client's logo, so guards can be told apart from police  
 ✅ **a**
 
 **4. Q-GRD-16** · Scenario  
 The night guard is found asleep. His cabin is a tin booth with no fan, and he is on his 25th straight 12-hour night. What do you report?  
-a) A discipline finding against the guard only · b) A finding on the roster, rest and cabin conditions as the root cause, as well as the lapse · c) Nothing, as he woke when you knocked · d) A recommendation to install a CCTV camera on the guard  
+a) A discipline finding against the guard only, since being found asleep on duty is his own failing · b) A finding on the roster, rest and cabin conditions as the root cause, as well as the lapse · c) Nothing, as he woke at once when you knocked and was able to answer your questions properly · d) A recommendation to install a CCTV camera on the guard post, to catch him if he sleeps again  
 ✅ **b**
 
 **5. Q-GRD-03** · Scenario  
 The client pays the agency a healthy rate per guard. The guards tell you they get less than the state minimum wage, in cash. What do you check?  
-a) Nothing: wages are the agency's business · b) Only the agency's invoice to the client · c) Only whether the guards are happy to continue · d) Payslips, bank transfers and PF and ESIC challans against the wage written into the contract  
+a) Nothing: wages are the agency's own business, and the client's only duty is to pay the invoice · b) Only the agency's invoice to the client, to see whether the rate per guard was as agreed · c) Only whether the guards are happy to continue, since they chose to take the job on those terms · d) Payslips, bank transfers and PF and ESIC challans against the wage written into the contract  
 ✅ **d**
 
 **6. Q-GRD-17** · MC  
 Relief guards cover the regular guards' weekly offs. What should you check about them?  
-a) That they know the site, are rotated through it and have had site-specific training · b) Only that they wear the right uniform · c) Only that the agency pays them · d) Nothing: relievers are temporary  
+a) That they know the site, are rotated through it and have had site-specific training · b) Only that they wear the right uniform, and that the cap and badge are the agency's · c) Only that the agency pays them on time, since a paid reliever will do the job well · d) Nothing: relievers are only temporary, so a short stay at the post needs no special checks  
 ✅ **a**
 
 **7. Q-GRD-02** · MC  
 Roughly how many guards does a post manned round the clock need, once weekly offs, leave and training are allowed for?  
-a) 2 · b) About 4.5 · c) 3 · d) 6 to 8  
+a) About 2, one guard for each 12-hour shift of the day · b) About 4.5, covering offs, leave and training · c) About 3, one guard for each 8-hour shift of the day · d) About 6 to 8, a full spare for every single shift  
 ✅ **b**
 
 **8. Q-GRD-01** · Scenario  
 A 24/7 gate post is covered by two guards on 12-hour shifts, every day of the month. The agency calls this standard. What do you record?  
-a) Compliant: 12-hour shifts are common in India · b) Compliant, if overtime is paid · c) A finding: neither guard gets a day off; reconcile the roster to the headcount and staff the post properly · d) An observation only, as both guards were awake when you visited  
+a) Compliant: 12-hour shifts are common in India, and both guards are present on every day of the month · b) Compliant, if overtime is paid, since the guards are then fairly compensated for the long hours they work · c) A finding: neither guard gets a day off; reconcile the roster to the headcount and staff the post · d) An observation only, as both guards were awake and alert when you visited the post at night  
 ✅ **c**
 
 **9. Q-GRD-18** · MC  
 Which supervision practice gives the best evidence of how guards really perform?  
-a) A weekly meeting in the agency office · b) A monthly report signed by the site in-charge · c) The supervisor staying in the control room all shift · d) Unannounced post visits with questions, observation and 'what if' drills, rated and recorded  
+a) A weekly meeting in the agency office, where each supervisor reports on how his posts are doing · b) A monthly report signed by the site in-charge, summarising how the guards performed that month · c) The supervisor staying in the control room all shift, watching every post on the screens · d) Unannounced post visits with questions, observation and 'what if' drills, rated and recorded  
 ✅ **d**
 
 **10. Q-GRD-23** · Scenario  
 A new guard's file shows 8 hours of classroom and 16 hours of supervised on-the-job training before his first shift. The agency says this meets the training law. What do you record?  
-a) Compliant: 24 hours in all is what the law asks for · b) Compliant, because his supervisor has signed the training file · c) A finding: the statutory 100 hours classroom and 60 field are not shown · d) An observation only, as the client has made no complaint so far  
+a) Compliant: 24 hours in all is what the law asks for before a first shift · b) Compliant, because his supervisor has signed the training file as complete · c) A finding: the statutory 100 hours classroom and 60 field are not shown · d) An observation only, as the client has made no complaint about him so far  
 ✅ **c**
 
 **11. Q-GRD-22** · Scenario  
 The gate guard at a factory walks to the canteen for ten minutes every night at 2200. Nobody covers the gate while he is away. What do you record?  
-a) A finding: a post is never left unattended; orders must arrange relief · b) Compliant: ten minutes is a reasonable break for a night guard · c) An observation only, as nothing has been stolen from the gate · d) Compliant, as long as he takes his radio with him to the canteen  
+a) A finding: a post is never left unattended, so orders must arrange relief · b) Compliant: ten minutes is a reasonable break for a guard on a long night shift · c) An observation only, as nothing has been stolen from the gate during his break · d) Compliant, as long as he takes his radio with him and answers any call from the canteen  
 ✅ **a**
 
 **12. Q-TRN-18** · MC  
 A senior executive is flying to an overseas trade fair with a laptop holding product plans. Which briefing should he get before travel?  
-a) None, if the laptop has antivirus · b) Pre-travel briefing on the destination, advisories, secure storage media, public Wi-Fi and elicitation at the expo · c) A briefing on the fair's catering · d) Only the company travel-expense policy  
+a) None, if the laptop has antivirus installed, since that protects the plans against any attack abroad · b) A pre-travel briefing on the destination, advisories, secure media, public Wi-Fi and elicitation at the expo · c) A briefing on the fair's catering, hotels and sightseeing, so that the whole trip goes smoothly · d) Only the company travel-expense policy, so that his claims are made correctly after he returns  
 ✅ **b**
 
 **13. Q-TRN-09** · MC  
 In the client's armed-attack training, what is the order of options taught to staff?  
-a) Escape if possible, hide if not, fight only as a last resort · b) Fight first, then escape · c) Hide in place and wait, whatever the situation · d) Gather at the assembly point and wait for instructions  
+a) Escape if possible, hide if escape is not possible, and fight only as a last resort · b) Fight first to stop the attacker, then escape once he is down, and hide last · c) Hide in place and wait, whatever the situation, until the police give the all-clear · d) Gather at the assembly point and wait there for instructions from the floor warden  
 ✅ **a**
 
 **14. Q-TRN-07** · MC  
 Briefings for contract housekeeping staff at a Pune plant are given only in English. Several staff read only Marathi. Which task does this breach most directly?  
-a) Track employee training completion against 100% target · b) Use free public training programmes for staff · c) Develop business watch and neighbourhood-style training with police · d) Adapt security awareness content to local cultural norms and to customer and staff demographics  
+a) Track employee training completion against 100% target, site by site and audience by audience · b) Use free public training programmes for staff, including those run by local government bodies · c) Develop business watch and neighbourhood-style training with police, for the plant's surrounding area · d) Adapt security awareness content to local cultural norms and to customer and staff demographics  
 ✅ **d**
 
 **15. Q-TRN-01** · Scenario  
 The client says "all staff completed security awareness training". The list holds 140 payroll names; the site also has 60 agency guards and contract housekeepers who are not on it. What do you record?  
-a) Compliant: agency staff are trained by their own agency · b) A finding: coverage is incomplete; every audience, including non-employees, is tracked against a 100% target · c) An observation only, because payroll staff are fully trained · d) Compliant, if the agency contract mentions training  
+a) Compliant: agency staff are trained by their own agency, so the client has no need to track them separately · b) A finding: coverage is incomplete; every audience, non-employees included, is tracked to a 100% target · c) An observation only, because payroll staff are fully trained and they are the main audience · d) Compliant, if the agency contract mentions training, since the duty then lies with the agency  
 ✅ **b**
 
 **16. Q-TRN-08** · Scenario  
 A newly promoted shift supervisor received a written threat against a manager on Friday night and passed it on on Monday morning. What is the training finding?  
-a) None: the threat was eventually reported · b) The manager should have been told directly by the guard · c) Supervisors were not trained before promotion, or trained to escalate security reports immediately to the threat team · d) The threat should have been logged in the guard diary only  
+a) None: the threat was eventually reported, and so the supervisor's duty was in the end discharged · b) The manager should have been told directly by the guard who received the note, not through the supervisor · c) Supervisors were not trained, before promotion, to escalate security reports to the threat team at once · d) The threat should have been logged in the guard diary only, so that the weekend duty record stayed complete  
 ✅ **c**
 
 **17. Q-TRN-14** · Scenario  
 Staff report that directors' guests walk past the badge readers unchallenged, and the MD rarely wears his badge. What is the root cause in awareness terms?  
-a) Executives do not model compliance, so staff learn the rule is optional · b) The badge readers are faulty · c) The guards need a pay rise · d) Visitors are not given badges  
+a) Executives do not model compliance, so staff learn that the rule is optional · b) The badge readers are faulty, so staff cannot rely on them to stop visitors · c) The guards need a pay rise, since low pay makes them reluctant to challenge anyone · d) Visitors are not given badges at the gate, so nobody can tell who is a guest  
 ✅ **a**
 
 **18. Q-TRN-19** · MC  
 Which training record lets you close a TRN task as evidenced?  
-a) The trainer's word that training happened · b) An invoice from the training vendor · c) A photograph of the training room · d) Who was trained, on what, when, by whom and in which language, with a test or check of understanding  
+a) The trainer's word that training happened, confirmed in an email to the security manager · b) An invoice from the training vendor, showing the date, the course title and the fee paid · c) A photograph of the training room, taken on the day with staff seated and the slides on screen · d) Who was trained, on what, when, by whom and in which language, with a test of understanding  
 ✅ **d**
 
 **19. Q-TRN-13** · MC  
 Which shows that the client's reporting culture is working?  
-a) A cash reward is paid for every report · b) Staff know the channels, including an anonymous one, reports arrive, and reporters are recognised · c) The reporting policy is on the intranet · d) Only guards are allowed to report suspicious activity  
+a) A cash reward is paid for every report, so that staff always have a reason to speak up · b) Staff know the channels, including an anonymous one, reports arrive, and reporters are recognised · c) The reporting policy is on the intranet, where every employee can read it at any time · d) Only guards are allowed to report suspicious activity, so that the reports are all of good quality  
 ✅ **b**
 
 **20. Q-TRN-17** · Scenario  
 The client's only security trainer has resigned, and no one else holds the course material or the training records. What is the finding?  
-a) None: a new trainer will be hired · b) An observation on HR retention only · c) The programme depends on one person; a shared training framework is needed · d) A finding against the guard agency  
+a) None: a new trainer will be hired, and the course will then continue just as it did before · b) An observation on HR retention only, since trainers often leave and are easily replaced · c) The programme depends on one person; a shared training framework and records are needed · d) A finding against the guard agency, because its guards were not trained by the trainer  
 ✅ **c**
 
 **Answer key, Form A:** 1-d, 2-c, 3-a, 4-b, 5-d, 6-a, 7-b, 8-c, 9-d, 10-c, 11-a, 12-b, 13-a, 14-d, 15-b, 16-c, 17-a, 18-d, 19-b, 20-c
@@ -118,102 +118,102 @@ By lesson: GRD 11 · TRN 9
 
 **1. Q-GRD-27** · Scenario  
 The agency's brochure says 'PSARA licensed, ISO certified, all guards trained and ex-servicemen'. What do you do before accepting these claims?  
-a) Accept them, as the brochure is the agency's own statement · b) Ask the agency to repeat the claims in a covering email · c) Check the licence, certificates and guards on post against the claims · d) Ask the client's purchase team whether they liked the brochure  
+a) Accept them, as the brochure is the agency's own printed statement about itself · b) Ask the agency to repeat the claims in a signed covering email to the client · c) Check the licence, certificates and guards on post against the claims · d) Ask the client's purchase team whether they were impressed by the brochure  
 ✅ **c**
 
 **2. Q-GRD-08** · MC  
 Every hourly entry in a gate occurrence book reads 'All OK', in the same handwriting and the same ink. What is wrong?  
-a) Nothing: the book is complete · b) Entries must record what was checked and done; this pattern suggests the entries were written at one sitting · c) Only that the book should be typed · d) Only that the supervisor did not countersign  
+a) Nothing wrong: the book is complete, with an entry for every hour of the night and every shift · b) Entries must record what was checked and done; this pattern suggests they were written at one sitting · c) Only that the book should be typed, so that the writing is easier for the auditor to read · d) Only that the supervisor did not countersign each page, which is the one fault in the book  
 ✅ **b**
 
 **3. Q-GRD-14** · Scenario  
 A guard catches a man stealing a laptop at night. The man is unarmed and stops resisting. What use of force is right?  
-a) Only the force needed to make the arrest, scaling down as the threat falls, and medical aid if he is hurt · b) Baton strikes to make sure he does not run · c) Handcuffs and a night in the guard room until the manager arrives · d) Pepper spray to subdue him first  
+a) Only the force needed to make the arrest, reduced as the threat falls, with medical aid if he is hurt · b) Baton strikes on the legs to make sure he does not run off, and then handing him to the police · c) Handcuffs, and holding him in the guard room overnight until the manager arrives in the morning · d) Pepper spray to subdue him first, since an unarmed thief may still resist, and then call the police  
 ✅ **a**
 
 **4. Q-GRD-13** · MC  
 How should the guard post's weapons and ammunition be stored when not in use?  
-a) Loaded, in the cabin, for quick response · b) In the guard's personal locker · c) With the ammunition in the same box, locked · d) Unloaded, separated from ammunition, and locked as the Arms Rules require  
+a) Loaded, in the cabin, so that the guard can respond quickly to any threat · b) In the guard's personal locker, so that only he holds the key to the weapon · c) With the ammunition in the same box, locked, so that the set is never separated · d) Unloaded, kept apart from the ammunition, and locked as the Arms Rules require  
 ✅ **d**
 
 **5. Q-GRD-26** · Scenario  
 A guard at a warehouse carries a pistol that belongs to him personally. It is not on the agency's licence and the client has not authorised it. What do you do?  
-a) Record a finding and escalate to the Lead Auditor the same day · b) Accept it, because the weapon is licensed in his own name · c) Leave it out of the report, since the weapon is unloaded · d) Note it for the next annual review of the agency contract  
+a) Record a finding and escalate it to the Lead Auditor on the same day · b) Accept it, because the pistol is licensed in his own name and he is trained · c) Leave it out of the report, since the weapon is kept unloaded in a holster · d) Note it for the next annual review of the agency contract, as it is not urgent  
 ✅ **a**
 
 **6. Q-GRD-09** · Scenario  
 Post orders are printed in English and pinned inside the cabin. The night guard reads only Hindi and cannot say what they require. What do you record?  
-a) Compliant: the orders are present at the post · b) A finding: orders must be usable by the guard, in his language, and he must know them · c) An observation, as the supervisor knows the orders · d) Compliant, if the guard signed for them  
+a) Compliant: the orders are present at the post, pinned up where every guard can see them · b) A finding: orders must be usable by the guard, in his language, and he must know them · c) An observation, as the supervisor knows the orders and can explain them to the guard · d) Compliant, if the guard signed for them, since the signature shows that he received them  
 ✅ **b**
 
 **7. Q-GRD-20** · MC  
 Guards keep failing to log visitors. The client proposes more training. What should you confirm first?  
-a) That the training will be in English · b) That the agency pays for it · c) That training is the right fix, not the roster, the kit, the wage or the job design · d) That the training is online  
+a) That the training will be given in English, since that is the language of the post orders · b) That the agency pays for it, so that the cost does not fall on the client's budget · c) That training is the right fix, not the roster, the kit, the wage or the job design · d) That the training is online, so that guards can complete it on their own phones  
 ✅ **c**
 
 **8. Q-GRD-25** · Scenario  
 On a night visit you find the gate guard watching a film on his personal mobile phone. What do you record?  
-a) Nothing: guards need something to do on quiet nights · b) Only a word to the guard to turn the volume down · c) A finding against the supervisor only, as he should have caught it · d) A finding on attention to duty, and check the roster and cabin as causes  
+a) Nothing: guards need something to keep them awake on a long, quiet night shift · b) Only a quiet word to the guard to turn the volume down and keep the phone away · c) A finding against the supervisor only, as he should have caught it on his rounds · d) A finding on attention to duty, and a check of the roster and cabin as causes  
 ✅ **d**
 
 **9. Q-GRD-07** · MC  
 Which is the most reliable evidence that night patrols take place?  
-a) Tour-system data, the occurrence book and CCTV, checked against each other · b) The supervisor's statement that patrols run every hour · c) The post orders, which require hourly patrols · d) The agency's monthly performance report  
+a) Tour-system data, the occurrence book and CCTV footage, checked against one another · b) The supervisor's statement that patrols run every hour, given in front of the client · c) The post orders, which require hourly patrols and are signed by every guard on the post · d) The agency's monthly performance report, which rates every post and is sent to the client  
 ✅ **a**
 
 **10. Q-GRD-24** · MC  
 A gate occurrence book entry reads only 'Gate checked. Normal.' Which fields should every log entry also carry?  
-a) The guard's home address and his agency employee number · b) An entry number, day, hour, category, description and reference · c) The client's logo and the supervisor's mobile phone number · d) The weather, the guard's name and the shift in-charge's rank  
+a) The guard's home address and his agency employee number, for tracing · b) An entry number, day, hour, category, description and a reference · c) The client's logo and the supervisor's mobile phone number, for quick calls · d) The weather, the guard's full name and the shift in-charge's rank  
 ✅ **b**
 
 **11. Q-GRD-15** · MC  
 Two guards work nights at a client and days at another site for a second agency. Which task does this breach?  
-a) Uniform standards · b) Post-order language · c) No concurrent accounts and no more than 12 continuous hours · d) Patrol route variation  
+a) Uniform standards, including the cap, badge and name tag worn on duty · b) Post-order language, so that every guard can read and follow his orders · c) No concurrent accounts, and no more than 12 continuous hours of duty · d) Patrol route variation, so that the patrols are not predictable at night  
 ✅ **c**
 
 **12. Q-TRN-12** · Scenario  
 The night console operator gets a call from "IT head office" asking for his VMS login to "fix a fault". What should training have taught him?  
-a) Give the login if the caller knows the system name · b) Give the login, then change the password next day · c) Ask the caller for his employee number and then share it · d) Refuse credential requests whoever the caller claims to be, and report the call  
+a) Give the login if the caller knows the system name, since he must then be from IT · b) Give the login, then change the password the next day, so that the risk stays short · c) Ask the caller for his employee number and then share the login, once it checks out · d) Refuse credential requests whoever the caller claims to be, and report the call at once  
 ✅ **d**
 
 **13. Q-TRN-20** · MC  
 Which free public source can a client use to train staff in disaster response and first aid?  
-a) NDMA and NIDM courses, Civil Defence and St John Ambulance first aid · b) A foreign security association's paid certificate · c) The guard agency's sales brochure · d) Social-media videos chosen by staff  
+a) NDMA and NIDM courses, and Civil Defence and St John Ambulance first-aid training · b) A foreign security association's paid certificate, which carries an international name · c) The guard agency's sales brochure, which lists the agency's own training programmes · d) Social-media videos chosen by staff, which they share on the company's WhatsApp group  
 ✅ **a**
 
 **14. Q-TRN-10** · MC  
 During a lockdown drill, staff hide behind a plasterboard partition with their phones on vibrate. What two training points are missing?  
-a) Wear ID badges and sign the visitor log · b) Silence phones completely and prefer hard cover over concealment · c) Call the media and switch on the lights · d) Leave the doors open and gather in the corridor  
+a) Wear ID badges so police can identify staff, and sign the visitor log · b) Silence phones completely, and prefer hard cover to mere concealment · c) Call the media for help, and switch on the lights to signal their position · d) Leave the doors open so police can enter, and gather in the corridor  
 ✅ **b**
 
 **15. Q-TRN-04** · Scenario  
 The e-learning dashboard shows 100% completion, but the client's own phishing test last month shows 31% of staff clicked the link. What do you conclude?  
-a) Compliant: completion meets the target · b) The phishing test was unfair and should be ignored · c) A finding: completion is not effectiveness; behaviour is assessed and the gap closed by targeted training · d) An observation, to be reviewed next year  
+a) Compliant: completion meets the 100% target, so the programme has done what it was meant to do · b) The phishing test was unfair and should be ignored, since the dashboard shows full completion · c) A finding: completion is not effectiveness; assess behaviour and close the gap with targeted training · d) An observation, to be reviewed next year, when the next round of training has been completed  
 ✅ **c**
 
 **16. Q-TRN-02** · MC  
 Which is the best evidence that a fire-safety briefing for housekeeping staff worked?  
-a) A signed attendance sheet · b) The trainer's certificate · c) The slide deck used · d) Staff correctly show the alarm, two exits and the assembly point when asked  
+a) A signed attendance sheet, showing that every housekeeper was present at the briefing · b) The trainer's certificate, showing that he is qualified to give fire-safety briefings · c) The slide deck used, showing that the briefing covered every required topic in detail · d) Staff correctly point out the alarm, two exits and the assembly point when asked  
 ✅ **d**
 
 **17. Q-TRN-03** · Scenario  
 The principal's 78-year-old father says that if the CBI called to say he was under investigation, he would "co-operate fully and keep it confidential". What do you check?  
-a) Whether the family and elders have been briefed on "digital arrest", KYC and courier scam calls, to verify through official channels and report on 1930 · b) Whether his phone has a call-recording app · c) Whether the guards screen his landline calls · d) Nothing: co-operating with the CBI is lawful  
+a) Whether elders are briefed on "digital arrest", KYC and courier scams, to verify via official channels and report on 1930 · b) Whether his phone has a call-recording app installed, so that any threatening call can be kept as evidence · c) Whether the household staff screen his landline calls, so that only known callers can reach him at home · d) Nothing: co-operating with the CBI is lawful, and a law-abiding citizen should answer any call from the agency  
 ✅ **a**
 
 **18. Q-TRN-21** · Scenario  
 The client's staff do an annual security refresher. The contract receptionists and housekeepers had one briefing at joining, three years ago, and nothing since. What do you record?  
-a) Compliant: they were briefed once, at the time of joining · b) An observation only, as contract staff are the agency's concern · c) Compliant, if the agency holds their original attendance sheets · d) A finding: contractors need regular training on policy and social engineering  
+a) Compliant: they were briefed once at joining, and that satisfies the policy · b) An observation only, as contract staff are the agency's concern and not the client's · c) Compliant, if the agency still holds their original joining attendance sheets · d) A finding: contractors need regular training on policy and social engineering  
 ✅ **d**
 
 **19. Q-TRN-11** · MC  
 What should staff be trained to do when police arrive during an armed attack?  
-a) Run towards the officers for protection · b) Point out the attacker with the weapon they took from him · c) Keep hands empty and visible, drop items, make no sudden moves and expect to be held · d) Leave the site by car before the police set a cordon  
+a) Run towards the officers for protection, shouting for help as they enter the building · b) Point out the attacker with the weapon they took from him, so the police can act quickly · c) Keep hands empty and visible, drop items, move slowly and expect to be held · d) Leave the site by car before the police set a cordon, so that they do not get in the way  
 ✅ **c**
 
 **20. Q-TRN-22** · Scenario  
 A new residential security agent joined a Bandra penthouse two weeks ago and was shown only his post. He cannot say where the CCTV recordings are kept, what the duress code is or how fast the responders arrive. What is the gap?  
-a) None: he will pick it up on the job over the first month · b) No property-specific orientation: alarms, CCTV custody, duress codes, responders · c) The CCTV recorder should be moved into his gate cabin · d) Only his uniform and name badge, which he does not yet have  
+a) None: he will pick it up on the job over the first month, as every new agent does · b) No property-specific orientation: alarms, CCTV custody, duress codes, responders · c) The CCTV recorder should be moved into his gate cabin so that he can watch it · d) Only his uniform and name badge, which he has not yet been issued by the agency  
 ✅ **b**
 
 **Answer key, Form B:** 1-c, 2-b, 3-a, 4-d, 5-a, 6-b, 7-c, 8-d, 9-a, 10-b, 11-c, 12-d, 13-a, 14-b, 15-c, 16-d, 17-a, 18-d, 19-c, 20-b

@@ -11,27 +11,27 @@ By lesson: GOV 10 · RISK 10
 
 **1. Q-GOV-12** · MC  
 When is drug or alcohol testing of staff acceptable?  
-a) At random, for all staff, without notice · b) Never, under any circumstances · c) On consent, for safety-sensitive roles or sector rules, consistent with the NDPS Act and the client's policy · d) After any incident, whether or not the person consents  
+a) At random, for all staff, without notice, so that nobody can prepare for the test · b) Never, under any circumstances, because Indian law bars all testing of staff · c) On consent, for safety-sensitive roles or sector rules, under the NDPS Act and client policy · d) After any incident or complaint, whether or not the person consents, if the supervisor orders it  
 ✅ **c**
 
 **2. Q-GOV-19** · MC  
 The client uses an outside detective agency. What do you check, given that India has no national detective licence?  
-a) The agency's national detective licence number · b) Company registration, GST, insurance, track record and police references · c) Nothing, because no licence exists · d) Only that the agency belongs to an industry association  
+a) The agency's national detective licence number, shown on its letterhead · b) Company registration, GST, insurance, track record and police references · c) Nothing, because no licence exists and so there is nothing to check · d) Only that the agency belongs to a recognised industry association  
 ✅ **b**
 
 **3. Q-GOV-03** · Scenario  
 A client relies on a two-year post-employment non-compete to protect its chief engineer's know-how. What do you advise?  
-a) It is enough, if the clause is on stamp paper · b) It is enough, if it is limited to one city · c) It is enough, if the engineer is paid during the two years · d) Do not rely on it; protect the know-how through NDAs and confidentiality terms  
+a) It is enough, if the clause is printed on stamp paper and duly signed · b) It is enough, if it is limited to one city and to the same industry · c) It is enough, if the engineer is paid half his salary during the two years · d) Do not rely on it. Protect the know-how with NDAs and confidentiality terms  
 ✅ **d**
 
 **4. Q-GOV-02** · MC  
 When must a vendor's NDA be signed?  
-a) Before any access or disclosure, by authorised signatories, and dated · b) Within 30 days of the vendor's first site visit · c) When the purchase order is issued · d) Only if the vendor will handle personal data  
+a) Before any access or disclosure, by authorised signatories, and dated · b) Within 30 days of the vendor's first site visit, if the work is routine · c) When the purchase order is issued, as that starts the vendor relationship · d) Only if the vendor will handle personal data or live customer records  
 ✅ **a**
 
 **5. Q-GOV-15** · Scenario  
 The MD wants a director's suspected fraud "handled internally, no police". What do you check?  
-a) Nothing: it is the MD's decision alone · b) Whether the director has resigned · c) Whether the board has been told informally · d) Whether the escalation policy prevents executive override of criminal referrals; escalate to the Lead Auditor and counsel  
+a) Nothing: it is the MD's decision alone, as the company's fraud losses are a private matter · b) Whether the director has resigned or repaid the money, so that the matter can be closed quietly inside the company · c) Whether the board has been told informally by the MD, which is enough for the audit file · d) Whether the policy stops executives overriding criminal referrals, then escalate to the Lead Auditor and counsel  
 ✅ **d**
 
 **6. Q-GOV-07** · MC  
@@ -41,75 +41,75 @@ a) 24 hours; 90 days · b) 72 hours; 1 year · c) 6 hours; 180 days · d) 6 hour
 
 **7. Q-GOV-10** · MC  
 Which is the best evidence that a client runs ESRM rather than siloed security?  
-a) The security head reports to the facilities manager · b) A mainly non-security governance body sets policy and resources, and asset owners sign off residual risk · c) The guard force has grown by 30% this year · d) CCTV now covers every gate  
+a) The security head reports to the facilities manager, who sets the guard budget each year · b) A largely non-security governance body sets policy, and asset owners sign off residual risk · c) The guard force has grown by 30% this year, and every post now has a supervisor · d) CCTV now covers every gate and perimeter wall, with footage kept for 90 days  
 ✅ **b**
 
 **8. Q-GOV-06** · Scenario  
 You test the client's whistle-blower line. It rings on the extension of the HR manager most complaints are about, and callers must give their name. What do you record?  
-a) A finding: the mechanism must take anonymous reports and protect callers from retaliation · b) Compliant: a line exists and is answered · c) Compliant, if HR logs every call · d) Out of scope: whistle-blowing is not a security matter  
+a) A finding: it must accept anonymous reports and protect callers from retaliation · b) Compliant: a line exists, is answered, and is shown on the staff notice board · c) Compliant, if HR logs every call and reports the count to the board each year · d) Out of scope: whistle-blowing is an HR matter and not a security matter  
 ✅ **a**
 
 **9. Q-GOV-01** · Scenario  
 The guard agency at a client's Chennai plant shows a valid PSARA licence issued in Karnataka. What do you record?  
-a) Compliant: a PSARA licence is valid across India · b) Compliant, if the agency's head office is in Karnataka · c) A finding: the agency needs a PSARA licence for Tamil Nadu, where the guards are deployed · d) An observation only, because the guards themselves are trained  
+a) Compliant: a PSARA licence from any state is valid for guards across India · b) Compliant, if the agency's head office is in Karnataka, where it was licensed · c) A finding: the agency needs a PSARA licence for Tamil Nadu, where the guards work · d) An observation only, because the guards themselves are trained and supervised  
 ✅ **c**
 
 **10. Q-GOV-13** · MC  
 What makes a client's trade-secret claim stand up?  
-a) Stamping "Confidential" on the first page once · b) Reasonable measures that are documented, communicated and consistently enforced · c) Filing a patent on the same information · d) Recording it with Indian Customs  
+a) Stamping "Confidential" once on the first page of the main document · b) Reasonable measures, documented, communicated and consistently enforced · c) Filing a patent on the same information with the Indian Patent Office · d) Recording the secret with Indian Customs, as is done for imported goods  
 ✅ **b**
 
 **11. Q-RISK-22** · MC  
 Before you test a client's risk assessment, what should the client have defined and kept up to date?  
-a) Risk criteria, risk tolerance and a risk register · b) A guard roster, a camera count and a budget · c) A vendor shortlist, a design and a tender · d) A list of past incidents and the insurance premium  
+a) Risk criteria, risk tolerance and a maintained risk register · b) A guard roster, a camera count and an approved budget for the year · c) A vendor shortlist, a draft design and a tender ready to issue · d) A list of past incidents and the latest insurance premium paid  
 ✅ **a**
 
 **12. Q-RISK-05** · MC  
 A risk register lists only "theft" and "terrorism". Which threat family is most clearly missing?  
-a) Organised crime · b) Foreign intelligence · c) Activists and protest groups · d) Inadvertent threats: training gaps, lax enforcement, deadline pressure and understaffing  
+a) Organised crime, such as gangs that extort or kidnap wealthy families · b) Foreign intelligence services, such as spies who target trade secrets · c) Activists and protest groups, such as campaigners who blockade the gates · d) Inadvertent threats: training gaps, lax enforcement and understaffing  
 ✅ **d**
 
 **13. Q-RISK-15** · Scenario  
 A data-centre client will not show you its full risk assessment. What do you work from?  
-a) Nothing: stop the audit until it is shared · b) A Design Basis Threat profile, obtained from the client or developed with it · c) The risk assessment of a similar site you audited last year · d) A generic threat list from the internet  
+a) Nothing: stop the audit until the full assessment is shared with you in writing · b) A Design Basis Threat profile, taken from the client or built with it · c) The risk assessment of a similar data centre that you audited last year · d) A generic threat list from the internet, matched to the data-centre sector  
 ✅ **b**
 
 **14. Q-RISK-20** · MC  
 A client advertises for 40 cleanroom technicians and orders specialist chillers before announcing a new plant. What risk does this create?  
-a) A labour-law risk · b) A fire risk · c) Observable indicators that let a competitor work out its strategic plans · d) A natural-hazard risk  
+a) A labour-law risk, as hiring 40 technicians at once breaks employment rules · b) A fire risk, as specialist chillers bring new electrical load to the site · c) Observable indicators that let a competitor work out its strategic plans · d) A natural-hazard risk, as a cleanroom plant is exposed to floods and quakes  
 ✅ **c**
 
 **15. Q-RISK-10** · Scenario  
 A Chennai client keeps its servers in the basement. Its back-up drives sit in the same room. The area flooded in 2015. What is the finding?  
-a) Records and servers are exposed to the same flood as their back-ups; off-site back-up and a recovery site are needed · b) None, if the servers are on raised racks · c) None, because the 2015 flood was exceptional · d) An observation only, as floods are an act of God  
+a) A finding: servers and back-ups share one flood risk, so off-site back-up and a recovery site are needed · b) None, if the servers are on raised racks and the basement has a sump pump, a door seal and a flood alarm fitted · c) None, because the 2015 flood was exceptional and the area has stayed dry ever since · d) An observation only, as floods are an act of God and the insurer will pay anyway  
 ✅ **a**
 
 **16. Q-RISK-17** · MC  
 When you compare a client's security posture with the protection it needs, what do you report?  
-a) Deficiencies only, because excess security costs the client nothing · b) Only the deficiencies the client asked about · c) Only deficiencies graded High or Critical · d) Both deficiencies and excesses  
+a) Deficiencies only, because excess security costs the client nothing extra to run · b) Only the deficiencies the client asked about in the scoping meeting · c) Only deficiencies graded High or Critical, to keep the report short · d) Both deficiencies and excesses, as over-specified security wastes money too  
 ✅ **d**
 
 **17. Q-RISK-08** · Scenario  
 A colleague wants to tap the Wiegand wiring at a reader to prove that card data travels in clear. What comes first?  
-a) Nothing: the client has signed the engagement letter · b) Counsel's clearance and specific written authority, because the task carries the Legal flag · c) A note in the report that the test was done · d) The guard supervisor's verbal permission  
+a) Nothing: the engagement letter the client signed already covers every test we run · b) Counsel's clearance and specific written authority, as the task carries the Legal flag · c) A note in the report afterwards, saying that the test was done and what it found · d) The guard supervisor's verbal permission, as he controls access to the reader  
 ✅ **b**
 
-**18. Q-RISK-19** · Scenario  
-The client's incident log shows 9 of 12 thefts last year at Gate 3, at the Sunday shift change. What should the risk treatment do?  
-a) Add guards at every gate, every day · b) Target precautions at Gate 3 at the Sunday shift change, and scale back measures that do nothing · c) Install CCTV across the whole site · d) Take no action until a 13th theft confirms the pattern  
-✅ **a**
-
-**19. Q-RISK-24** · Scenario  
+**18. Q-RISK-24** · Scenario  
 On a night walk you find an unlit loading bay, a camera blocked by stacked pallets and visitors waved in with no register. What do you record?  
-a) Housekeeping points, passed to the facilities team to fix · b) Inadvertent threats, which need no vulnerability entry · c) Outside threats, to be added to the threat list only · d) Physical vulnerabilities (lighting, blind spots, visitor control) for the assessment  
+a) Housekeeping points, passed to the facilities team to fix and kept out of the assessment · b) Inadvertent threats caused by careless staff, which need no vulnerability entry · c) Outside threats posed by intruders, to be added to the threat list only and not elsewhere · d) Physical vulnerabilities (lighting, blind spots, visitor control) for the assessment  
 ✅ **d**
+
+**19. Q-RISK-02** · Scenario  
+The client bought ₹60 lakh of CCTV in January. The risk assessment that justifies it is dated February. What is the finding?  
+a) A finding: the risk assessment must come before the measure is chosen · b) None, because a risk assessment now exists on file for the CCTV purchase · c) None, if the cameras cover all the risks that the assessment lists · d) An observation only, as the cameras are useful and the money is already spent  
+✅ **a**
 
 **20. Q-RISK-21** · Scenario  
 The client's "asset register" is the accounts department's fixed-asset list. What is likely to be missing?  
-a) The depreciation values of each item · b) The purchase dates of each item · c) People, information, events and conveyances, not just property · d) The names of the original suppliers  
+a) The depreciation value of each item as shown in the books · b) The purchase date and the invoice number of each item listed · c) People, information, events and conveyances, and not just property · d) The names and addresses of the original suppliers of each item  
 ✅ **c**
 
-**Answer key, Form A:** 1-c, 2-b, 3-d, 4-a, 5-d, 6-c, 7-b, 8-a, 9-c, 10-b, 11-a, 12-d, 13-b, 14-c, 15-a, 16-d, 17-b, 18-a, 19-d, 20-c
+**Answer key, Form A:** 1-c, 2-b, 3-d, 4-a, 5-d, 6-c, 7-b, 8-a, 9-c, 10-b, 11-a, 12-d, 13-b, 14-c, 15-a, 16-d, 17-b, 18-d, 19-a, 20-c
 
 ## Form B
 
@@ -118,102 +118,102 @@ By lesson: GOV 10 · RISK 10
 
 **1. Q-GOV-24** · Scenario  
 A CCTV vendor lost a laptop holding the visitor records of 3,000 people. The client told no one. What must you check?  
-a) Whether the vendor replaced the laptop · b) Whether the visitors have been sent a sorry note by the vendor · c) Whether the breach was notified to the Data Protection Board and the people affected · d) Nothing: a lost laptop is an IT matter, not a legal one  
+a) Whether the vendor has replaced the laptop and restored the visitor records at its own cost · b) Whether the visitors have been sent a note of apology by the vendor on the client's behalf · c) Whether the breach was notified to the Data Protection Board and the people affected · d) Nothing: a lost laptop is an IT matter for the vendor, not a legal one for the client  
 ✅ **c**
 
 **2. Q-GOV-16** · Scenario  
 A client will arm its guards next month. Which insurance checks come first?  
-a) Liability limits are raised before arming, and the insurer is told of the weapon deployment · b) None: the guards' own licences cover the risk · c) Only the agency's fidelity bond · d) Only each guard's personal accident policy  
+a) Liability limits are raised before arming, and the insurer is told of the weapons · b) None: the guards' own arms licences cover the risk to the client and the public · c) Only the agency's fidelity bond, which already covers losses from armed guards · d) Only each guard's personal accident policy, which covers any harm he causes  
 ✅ **a**
 
 **3. Q-GOV-18** · Scenario  
 A client bought a logistics company. Security was first asked to look at it a month after closing. What is the finding?  
-a) None: integration is when security starts · b) None, if the target had CCTV · c) An observation only, as the deal is done · d) Security must be engaged in due diligence before the deal is approved  
+a) None: security work begins at integration, once the deal has closed · b) None, if the target company had CCTV and guards in place at closing · c) An observation only, as the deal is done and cannot now be reversed · d) Security must be engaged in due diligence before the deal is approved  
 ✅ **d**
 
 **4. Q-GOV-08** · Scenario  
 A bungalow camera covers the neighbour's balcony, there is no CCTV notice, and the DVR keeps footage "as long as the disk lasts". What do you record?  
-a) Compliant: wider coverage is better deterrence · b) A finding: privacy masking, a notice and a set retention period are needed under privacy law · c) Compliant, because the camera is on private property · d) An observation only, unless the neighbour complains  
+a) Compliant: wider coverage of the neighbourhood is better deterrence against crime · b) A finding: masking, a notice and a set retention period are needed under privacy law · c) Compliant, because the camera is mounted on the owner's own private property · d) An observation only, unless the neighbour complains to the police or the owner  
 ✅ **b**
 
 **5. Q-GOV-14** · Scenario  
 The security head plans to question a suspected storekeeper in a locked room "until he confesses". What is the finding?  
-a) None, if an HR officer is present · b) None, if the questioning is video-recorded · c) The person must be free to leave, any statement must be voluntary, and the enquiry must follow the Standing Orders · d) None, if the loss exceeds ₹1 lakh  
+a) None, if an HR officer is present throughout and signs a note of what the storekeeper says in reply · b) None, if the questioning is video-recorded in full and the footage is kept for a year · c) The person must be free to leave, any statement voluntary, and the enquiry follow Standing Orders · d) None, if the loss exceeds ₹1 lakh, since a loss that large justifies a firm approach  
 ✅ **c**
 
 **6. Q-GOV-09** · MC  
 When must a DPDP notice be given to a person whose data the client collects?  
-a) At or before consent, itemising the data and purpose, in English or a Schedule VIII language · b) Within 30 days after the data is collected · c) Only when the person asks for it · d) Only when the data belongs to a child  
+a) At or before consent, itemising data and purpose, in English or a Schedule VIII language · b) Within 30 days after the data is collected, in plain English on the company's privacy page · c) Only when the person asks for it in writing, after the data has been collected · d) Only when the data belongs to a child, and the parent has to be told first  
 ✅ **a**
 
 **7. Q-GOV-05** · Scenario  
 A client office has 40 employees and a written POSH policy, but no Internal Committee. What do you record?  
-a) Compliant: the written policy is enough · b) Compliant, if HR handles complaints directly · c) Compliant: an Internal Committee is needed only above 100 employees · d) A finding: an Internal Committee is required where there are 10 or more employees  
+a) Compliant: the written policy is enough for an office of this size · b) Compliant, if the HR head handles complaints directly and in confidence · c) Compliant: an Internal Committee is needed only above 100 employees · d) A finding: an Internal Committee is required at 10 or more employees  
 ✅ **d**
 
 **8. Q-GOV-04** · MC  
 Under a sound guard-agency contract, who is the employer of the guards?  
-a) The client, because the guards work on its site · b) The agency, which bears wages, benefits and payroll costs · c) Client and agency jointly, in equal shares · d) Whoever the site security manager names each month  
+a) The client, because the guards work on its site and take its orders · b) The agency alone, which bears wages, benefits and payroll costs · c) Client and agency jointly, in equal shares, as set out in the contract · d) Whoever the site security manager names as the employer each month  
 ✅ **b**
 
 **9. Q-GOV-23** · Scenario  
 A guard agency put a new guard on the client's gate on Monday. The agency says his police verification is "applied for". What is the finding?  
-a) A finding: PSARA and the state rules require police verification, training and fitness before duty · b) None: verification can follow once the guard has started work · c) None, if the agency promises to complete it within the year · d) An observation only, because the guard has an agency uniform  
+a) A finding: PSARA and state rules require police verification, training and fitness before duty · b) None: verification can follow once the guard has started work, which is usual for new joiners · c) None, if the agency gives a written promise to complete the verification within the year · d) An observation only, because the guard wears an agency uniform and carries an ID card  
 ✅ **a**
 
 **10. Q-GOV-25** · Scenario  
 A client fitted fire-exit doors with a 15-second delay lock to stop pilferage. Who must approve this hardware?  
-a) The lock manufacturer, through its own certificate · b) The client's security head, in writing · c) The client's insurer, through its surveyor · d) The Authority Having Jurisdiction, usually the state fire service  
+a) The lock manufacturer, through the certificate supplied with the lock · b) The client's security head, in writing, after testing the door · c) The client's insurer, through the surveyor who inspects the premises · d) The Authority Having Jurisdiction, usually the state fire service  
 ✅ **d**
 
-**11. Q-RISK-04** · Scenario  
-A family's TVRA covers the Worli office and the Alibag farmhouse. Last year the family moved into a new Juhu bungalow. What do you record?  
-a) Compliant: the TVRA covers the main business site · b) A finding: the TVRA is stale and must cover the new residence, routes and venues · c) Compliant, if the bungalow has its own guards and CCTV · d) An observation only, because the family has had no incident  
+**11. Q-RISK-19** · Scenario  
+The client's incident log shows 9 of 12 thefts last year at Gate 3, at the Sunday shift change. What should the risk treatment do?  
+a) Add guards at every gate on every shift, every day, to spread the cover evenly · b) Target precautions at Gate 3 at the Sunday shift change, and drop measures that do nothing · c) Install CCTV across the whole site, with extra cameras at every gate and shed · d) Take no action until a 13th theft confirms the pattern and the loss is larger  
 ✅ **b**
 
 **12. Q-RISK-03** · Scenario  
 Every impact on the client's risk register reads "High", with no figures. What do you ask for?  
-a) The security head's signature on each row · b) A second opinion from the guard agency · c) The workings in ₹ and days: direct, operational, indirect and intangible costs, net of insurance · d) A software tool to recalculate the scores  
+a) The security head's signature on each row, to show that he accepts the ratings · b) A second opinion from the guard agency, since it knows the site's weak points and routines best · c) Workings in ₹ and days: direct, operational, indirect and intangible costs, net of insurance · d) A software tool to recalculate all the scores and plot them on a heat map  
 ✅ **c**
 
-**13. Q-RISK-13** · MC  
+**13. Q-RISK-04** · Scenario  
+A family's TVRA covers the Worli office and the Alibag farmhouse. Last year the family moved into a new Juhu bungalow. What do you record?  
+a) Compliant: the TVRA already covers the main business site and the farmhouse · b) A finding: the TVRA is stale and must cover the new residence, routes and venues · c) Compliant, if the new bungalow has its own guards, CCTV and a gate log · d) An observation only, because the family has had no incident at any of its homes  
+✅ **b**
+
+**14. Q-RISK-13** · MC  
 In a finance team, one person both edits the vendor master and releases payments. Which red flag is this?  
 a) A personal situational red flag · b) An organisational situational red flag · c) A personal opportunity red flag · d) An organisational opportunity red flag  
 ✅ **d**
 
-**14. Q-RISK-25** · MC  
-A client's risk register lists floods, earthquakes and a chemical-tank leak. How should the tank leak be classified?  
-a) As a natural hazard, because it is an accident · b) As a human-caused hazard of the technological kind · c) As a terrorism hazard, until proved otherwise · d) As a workplace-violence hazard  
-✅ **b**
-
 **15. Q-RISK-06** · MC  
 Which is the best evidence that the threat, vulnerability and impact levels in a client's assessment are sound?  
-a) They were set by a multidisciplinary team and each has a written reason · b) They were set by the security head, who has 20 years of experience · c) They match the levels in last year's assessment · d) They were produced by a commercial risk software tool  
+a) They were set by a multidisciplinary team and each has a written reason · b) They were set by the security head, who has 20 years of experience · c) They match the levels in last year's assessment, which the board accepted · d) They were produced by a commercial risk tool with a built-in scoring model  
 ✅ **a**
 
 **16. Q-RISK-07** · Scenario  
 The client says its CCTV is "on a closed network, so cyber does not apply". What do you do?  
-a) Accept it and note "closed network" in the report · b) Ask IT to sign a statement that the network is closed · c) Test the claim: links to the corporate network, remote access, unsupported software, who can delete footage · d) Mark all cameras as High risk until proven otherwise  
+a) Accept the claim, and record "closed network" in the report as a working cyber control for the CCTV · b) Ask IT to sign a statement that the network is closed, and file it as the evidence · c) Test the claim: corporate network links, remote access, unsupported software, who can delete footage · d) Mark all cameras as High risk until the client proves otherwise to your satisfaction  
 ✅ **c**
 
-**17. Q-RISK-09** · MC  
-Why is a compromised NVR a serious risk, beyond the loss of live view?  
-a) It raises the electricity bill · b) It slows down the access-control system · c) It voids the camera warranty · d) Video evidence can be deleted or altered, so an incident cannot be proved  
-✅ **d**
-
-**18. Q-RISK-23** · Scenario  
-The client reviews its theft and fraud risk only after a loss is found. What is the finding?  
-a) None: reviewing after a loss is the efficient time · b) Theft and fraud risk needs regular scheduled assessment, not only a review after incidents · c) None, if the loss was small · d) An observation only, because fraud cannot be predicted  
+**17. Q-RISK-25** · MC  
+A client's risk register lists floods, earthquakes and a chemical-tank leak. How should the tank leak be classified?  
+a) As a natural hazard, because it is an accident and not an attack · b) As a human-caused hazard, specifically a technological failure · c) As a terrorism hazard, until it is proved to have been accidental · d) As a workplace-violence hazard, since staff may have caused it  
 ✅ **b**
 
-**19. Q-RISK-02** · Scenario  
-The client bought ₹60 lakh of CCTV in January. The risk assessment that justifies it is dated February. What is the finding?  
-a) The risk assessment must come before any security measure is chosen · b) None, because a risk assessment now exists on file · c) None, if the cameras cover the risks the assessment lists · d) An observation only, as the cameras are useful anyway  
+**18. Q-RISK-09** · MC  
+Why is a compromised NVR a serious risk, beyond the loss of live view?  
+a) It raises the electricity bill because the hacked recorder runs at full load · b) It slows down the access-control system, so doors take longer to open · c) It voids the camera warranty, and the vendor will then refuse any repair · d) Video evidence can be deleted or altered, so an incident cannot be proved  
+✅ **d**
+
+**19. Q-RISK-14** · Scenario  
+A supervisor reports that a dismissed driver said he will "come back on payday and settle this". Payday is tomorrow. What should the client's process do first?  
+a) Assess the immediate risk of harm and start the emergency plan if it is imminent · b) Open a formal investigation, and interview the driver's family and old colleagues · c) Wait for a second, clearer threat before acting, so the case is properly proven · d) Ask the guard agency to search the driver's home for weapons before payday  
 ✅ **a**
 
 **20. Q-RISK-12** · MC  
 What does the Vizag gas leak of May 2020 teach about risk assessment?  
-a) Guards must be posted at every chemical tank · b) Chemical plants should not be near towns · c) The risk assessment must change when the situation changes, such as a long shutdown or changed cooling pipes · d) Only the regulator can assess chemical hazards  
+a) Guards must be posted at every chemical tank, round the clock, at every plant that stands near a town · b) Chemical plants should be built at least 5 km from any town or residential area · c) The assessment must be redone when the situation changes, as with a long shutdown or new pipes · d) Only the state regulator can assess chemical hazards, so the plant should wait for it  
 ✅ **c**
 
-**Answer key, Form B:** 1-c, 2-a, 3-d, 4-b, 5-c, 6-a, 7-d, 8-b, 9-a, 10-d, 11-b, 12-c, 13-d, 14-b, 15-a, 16-c, 17-d, 18-b, 19-a, 20-c
+**Answer key, Form B:** 1-c, 2-a, 3-d, 4-b, 5-c, 6-a, 7-d, 8-b, 9-a, 10-d, 11-b, 12-c, 13-b, 14-d, 15-a, 16-c, 17-b, 18-d, 19-a, 20-c

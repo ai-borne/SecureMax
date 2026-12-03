@@ -11,77 +11,77 @@ By lesson: GRD 12 · TRN 3
 
 **1. Q-GRD-12** · Scenario  
 The armed guard at a bank gate holds a retainer licence that expired last month. What do you do?  
-a) Note it for the next annual review · b) Accept the agency's word that renewal is in hand · c) Nothing, as the weapon is never fired · d) Record a finding: he must not carry until the licence is valid; escalate to the Lead Auditor the same day  
+a) Note it for the next annual review, since the licence lapsed only a month ago and renewal is routine · b) Accept the agency's word that renewal is in hand, and record the post as compliant in the meantime · c) Nothing, as the weapon is never fired at the gate and so the lapsed licence causes no real risk · d) Record a finding: he must not carry until the licence is valid, and escalate to the Lead Auditor that day  
 ✅ **d**
 
 **2. Q-GRD-16** · Scenario  
 The night guard is found asleep. His cabin is a tin booth with no fan, and he is on his 25th straight 12-hour night. What do you report?  
-a) A discipline finding against the guard only · b) A finding on the roster, rest and cabin conditions as the root cause, as well as the lapse · c) Nothing, as he woke when you knocked · d) A recommendation to install a CCTV camera on the guard  
+a) A discipline finding against the guard only, since being found asleep on duty is his own failing · b) A finding on the roster, rest and cabin conditions as the root cause, as well as the lapse · c) Nothing, as he woke at once when you knocked and was able to answer your questions properly · d) A recommendation to install a CCTV camera on the guard post, to catch him if he sleeps again  
 ✅ **b**
 
 **3. Q-GRD-10** · Scenario  
 The agency promises a QRT 'within 5 minutes'. Your timed test, agreed with the client, takes 16. What do you do?  
-a) Accept the promise, as tests can be unlucky · b) Ask the agency to confirm 5 minutes in writing · c) Record the measured 16 minutes as a finding against the agreed response · d) Leave it out, as the QRT belongs to the agency  
+a) Accept the promise, as one timed test can be unlucky and the agency knows its own team · b) Ask the agency to confirm 5 minutes in writing, and treat that letter as the evidence · c) Record the measured 16 minutes as a finding against the agreed response time · d) Leave it out, as the QRT belongs to the agency and not to the client's security system  
 ✅ **c**
 
 **4. Q-GRD-26** · Scenario  
 A guard at a warehouse carries a pistol that belongs to him personally. It is not on the agency's licence and the client has not authorised it. What do you do?  
-a) Record a finding and escalate to the Lead Auditor the same day · b) Accept it, because the weapon is licensed in his own name · c) Leave it out of the report, since the weapon is unloaded · d) Note it for the next annual review of the agency contract  
+a) Record a finding and escalate it to the Lead Auditor on the same day · b) Accept it, because the pistol is licensed in his own name and he is trained · c) Leave it out of the report, since the weapon is kept unloaded in a holster · d) Note it for the next annual review of the agency contract, as it is not urgent  
 ✅ **a**
 
 **5. Q-GRD-25** · Scenario  
 On a night visit you find the gate guard watching a film on his personal mobile phone. What do you record?  
-a) Nothing: guards need something to do on quiet nights · b) Only a word to the guard to turn the volume down · c) A finding against the supervisor only, as he should have caught it · d) A finding on attention to duty, and check the roster and cabin as causes  
+a) Nothing: guards need something to keep them awake on a long, quiet night shift · b) Only a quiet word to the guard to turn the volume down and keep the phone away · c) A finding against the supervisor only, as he should have caught it on his rounds · d) A finding on attention to duty, and a check of the roster and cabin as causes  
 ✅ **d**
 
 **6. Q-GRD-19** · Scenario  
 An ex-serviceman guard, aged 59, has no PSARA training record and no medical in three years. The agency says 'he is ex-Army, he knows the job'. What do you record?  
-a) Compliant: military service covers training and fitness · b) A finding: ex-service status does not replace PSARA training, a current medical or screening records · c) An observation only, as ex-servicemen are preferred · d) Compliant, if he passed his last army medical  
+a) Compliant: military service covers training and fitness, so no separate records are needed · b) A finding: ex-service status does not replace PSARA training, a current medical or screening records · c) An observation only, as ex-servicemen are preferred and the agency has vouched for his character · d) Compliant, if he passed his last army medical, since that shows that he is still fit for guard duty  
 ✅ **b**
 
 **7. Q-GRD-14** · Scenario  
 A guard catches a man stealing a laptop at night. The man is unarmed and stops resisting. What use of force is right?  
-a) Only the force needed to make the arrest, scaling down as the threat falls, and medical aid if he is hurt · b) Baton strikes to make sure he does not run · c) Handcuffs and a night in the guard room until the manager arrives · d) Pepper spray to subdue him first  
+a) Only the force needed to make the arrest, reduced as the threat falls, with medical aid if he is hurt · b) Baton strikes on the legs to make sure he does not run off, and then handing him to the police · c) Handcuffs, and holding him in the guard room overnight until the manager arrives in the morning · d) Pepper spray to subdue him first, since an unarmed thief may still resist, and then call the police  
 ✅ **a**
 
 **8. Q-GRD-01** · Scenario  
 A 24/7 gate post is covered by two guards on 12-hour shifts, every day of the month. The agency calls this standard. What do you record?  
-a) Compliant: 12-hour shifts are common in India · b) Compliant, if overtime is paid · c) A finding: neither guard gets a day off; reconcile the roster to the headcount and staff the post properly · d) An observation only, as both guards were awake when you visited  
+a) Compliant: 12-hour shifts are common in India, and both guards are present on every day of the month · b) Compliant, if overtime is paid, since the guards are then fairly compensated for the long hours they work · c) A finding: neither guard gets a day off; reconcile the roster to the headcount and staff the post · d) An observation only, as both guards were awake and alert when you visited the post at night  
 ✅ **c**
 
 **9. Q-GRD-18** · MC  
 Which supervision practice gives the best evidence of how guards really perform?  
-a) A weekly meeting in the agency office · b) A monthly report signed by the site in-charge · c) The supervisor staying in the control room all shift · d) Unannounced post visits with questions, observation and 'what if' drills, rated and recorded  
+a) A weekly meeting in the agency office, where each supervisor reports on how his posts are doing · b) A monthly report signed by the site in-charge, summarising how the guards performed that month · c) The supervisor staying in the control room all shift, watching every post on the screens · d) Unannounced post visits with questions, observation and 'what if' drills, rated and recorded  
 ✅ **d**
 
 **10. Q-GRD-05** · Scenario  
 The guard-tour data shows all 12 checkpoints completed in 4 minutes, at 0300 every night. What is the finding?  
-a) None: every checkpoint was scanned · b) An observation about battery life of the tour device · c) The patrol is not genuine and is predictable: checkpoints must be completed properly, with routes and timings varied · d) A finding only if something was stolen  
+a) None: every checkpoint was scanned, so the tour device shows a full and complete patrol every night · b) An observation about the battery life of the tour device, which should be replaced every quarter · c) The patrol is not genuine and is predictable: complete checkpoints properly, and vary routes and timings · d) A finding only if something was stolen on one of those nights, since otherwise the patrol did its job  
 ✅ **c**
 
 **11. Q-GRD-04** · Scenario  
 The supervisor's night-visit column is blank for 30 nights. He says he checks the guards by phone. What do you record?  
-a) A finding: unannounced night visits are not happening, so supervision is not evidenced · b) Compliant: phone checks are enough · c) An observation only, if no incident occurred · d) Compliant, if the agency manager signs the log monthly  
+a) A finding: unannounced night visits are not happening, so supervision is not evidenced · b) Compliant: phone checks are enough, since the supervisor can then reach every post at once · c) An observation only, if no incident occurred, since the guards were evidently doing their work · d) Compliant, if the agency manager signs the log monthly, since that shows senior oversight  
 ✅ **a**
 
 **12. Q-GRD-24** · MC  
 A gate occurrence book entry reads only 'Gate checked. Normal.' Which fields should every log entry also carry?  
-a) The guard's home address and his agency employee number · b) An entry number, day, hour, category, description and reference · c) The client's logo and the supervisor's mobile phone number · d) The weather, the guard's name and the shift in-charge's rank  
+a) The guard's home address and his agency employee number, for tracing · b) An entry number, day, hour, category, description and a reference · c) The client's logo and the supervisor's mobile phone number, for quick calls · d) The weather, the guard's full name and the shift in-charge's rank  
 ✅ **b**
 
 **13. Q-TRN-19** · MC  
 Which training record lets you close a TRN task as evidenced?  
-a) The trainer's word that training happened · b) An invoice from the training vendor · c) A photograph of the training room · d) Who was trained, on what, when, by whom and in which language, with a test or check of understanding  
+a) The trainer's word that training happened, confirmed in an email to the security manager · b) An invoice from the training vendor, showing the date, the course title and the fee paid · c) A photograph of the training room, taken on the day with staff seated and the slides on screen · d) Who was trained, on what, when, by whom and in which language, with a test of understanding  
 ✅ **d**
 
 **14. Q-TRN-01** · Scenario  
 The client says "all staff completed security awareness training". The list holds 140 payroll names; the site also has 60 agency guards and contract housekeepers who are not on it. What do you record?  
-a) Compliant: agency staff are trained by their own agency · b) A finding: coverage is incomplete; every audience, including non-employees, is tracked against a 100% target · c) An observation only, because payroll staff are fully trained · d) Compliant, if the agency contract mentions training  
+a) Compliant: agency staff are trained by their own agency, so the client has no need to track them separately · b) A finding: coverage is incomplete; every audience, non-employees included, is tracked to a 100% target · c) An observation only, because payroll staff are fully trained and they are the main audience · d) Compliant, if the agency contract mentions training, since the duty then lies with the agency  
 ✅ **b**
 
 **15. Q-TRN-23** · Scenario  
 A principal's protection team has current firearms qualification records, and the driver has a defensive-driving certificate. No one on the team has first-aid or medical training. What do you record?  
-a) A finding: driving, firearms and medical care are all required; medical is missing · b) Compliant: firearms and driving are what a protection team needs most · c) An observation only, as an ambulance can always be called · d) Compliant, if the family doctor lives close to the principal  
+a) A finding: driving, firearms and medical care are all required, and medical is missing · b) Compliant: firearms and driving are what a protection team needs most, and both are in order · c) An observation only, as an ambulance can always be called in an emergency by the driver · d) Compliant, if the family doctor lives close to the principal's home and can be called  
 ✅ **a**
 
 **Answer key, Form A:** 1-d, 2-b, 3-c, 4-a, 5-d, 6-b, 7-a, 8-c, 9-d, 10-c, 11-a, 12-b, 13-d, 14-b, 15-a
@@ -93,77 +93,77 @@ By lesson: GRD 12 · TRN 3
 
 **1. Q-GRD-07** · MC  
 Which is the most reliable evidence that night patrols take place?  
-a) Tour-system data, the occurrence book and CCTV, checked against each other · b) The supervisor's statement that patrols run every hour · c) The post orders, which require hourly patrols · d) The agency's monthly performance report  
+a) Tour-system data, the occurrence book and CCTV footage, checked against one another · b) The supervisor's statement that patrols run every hour, given in front of the client · c) The post orders, which require hourly patrols and are signed by every guard on the post · d) The agency's monthly performance report, which rates every post and is sent to the client  
 ✅ **a**
 
 **2. Q-GRD-23** · Scenario  
 A new guard's file shows 8 hours of classroom and 16 hours of supervised on-the-job training before his first shift. The agency says this meets the training law. What do you record?  
-a) Compliant: 24 hours in all is what the law asks for · b) Compliant, because his supervisor has signed the training file · c) A finding: the statutory 100 hours classroom and 60 field are not shown · d) An observation only, as the client has made no complaint so far  
+a) Compliant: 24 hours in all is what the law asks for before a first shift · b) Compliant, because his supervisor has signed the training file as complete · c) A finding: the statutory 100 hours classroom and 60 field are not shown · d) An observation only, as the client has made no complaint about him so far  
 ✅ **c**
 
 **3. Q-GRD-13** · MC  
 How should the guard post's weapons and ammunition be stored when not in use?  
-a) Loaded, in the cabin, for quick response · b) In the guard's personal locker · c) With the ammunition in the same box, locked · d) Unloaded, separated from ammunition, and locked as the Arms Rules require  
+a) Loaded, in the cabin, so that the guard can respond quickly to any threat · b) In the guard's personal locker, so that only he holds the key to the weapon · c) With the ammunition in the same box, locked, so that the set is never separated · d) Unloaded, kept apart from the ammunition, and locked as the Arms Rules require  
 ✅ **d**
 
 **4. Q-GRD-21** · Scenario  
 At the client's request the agency removes a guard from a night post. His replacement arrives three days later, and until then a guard from a neighbouring site covers the post. What do you record?  
-a) Compliant: the post was never left completely empty · b) A finding: a qualified, approved replacement was due within eight hours · c) An observation only, as the client itself asked for the removal · d) Compliant, if the agency apologised in writing for the delay  
+a) Compliant: the post was never left empty, as a guard from next door covered it · b) A finding: a qualified, approved replacement was due within eight hours · c) An observation only, as the client itself asked for the removal of the guard · d) Compliant, if the agency apologised in writing to the client for the delay  
 ✅ **b**
 
 **5. Q-GRD-22** · Scenario  
 The gate guard at a factory walks to the canteen for ten minutes every night at 2200. Nobody covers the gate while he is away. What do you record?  
-a) A finding: a post is never left unattended; orders must arrange relief · b) Compliant: ten minutes is a reasonable break for a night guard · c) An observation only, as nothing has been stolen from the gate · d) Compliant, as long as he takes his radio with him to the canteen  
+a) A finding: a post is never left unattended, so orders must arrange relief · b) Compliant: ten minutes is a reasonable break for a guard on a long night shift · c) An observation only, as nothing has been stolen from the gate during his break · d) Compliant, as long as he takes his radio with him and answers any call from the canteen  
 ✅ **a**
 
 **6. Q-GRD-08** · MC  
 Every hourly entry in a gate occurrence book reads 'All OK', in the same handwriting and the same ink. What is wrong?  
-a) Nothing: the book is complete · b) Entries must record what was checked and done; this pattern suggests the entries were written at one sitting · c) Only that the book should be typed · d) Only that the supervisor did not countersign  
+a) Nothing wrong: the book is complete, with an entry for every hour of the night and every shift · b) Entries must record what was checked and done; this pattern suggests they were written at one sitting · c) Only that the book should be typed, so that the writing is easier for the auditor to read · d) Only that the supervisor did not countersign each page, which is the one fault in the book  
 ✅ **b**
 
 **7. Q-GRD-15** · MC  
 Two guards work nights at a client and days at another site for a second agency. Which task does this breach?  
-a) Uniform standards · b) Post-order language · c) No concurrent accounts and no more than 12 continuous hours · d) Patrol route variation  
+a) Uniform standards, including the cap, badge and name tag worn on duty · b) Post-order language, so that every guard can read and follow his orders · c) No concurrent accounts, and no more than 12 continuous hours of duty · d) Patrol route variation, so that the patrols are not predictable at night  
 ✅ **c**
 
 **8. Q-GRD-06** · Scenario  
 A guard has been on duty for three months. His police verification is still 'applied for'. What do you record?  
-a) Compliant: the application is on file · b) An observation, as he has done well so far · c) Compliant, if the agency vouches for him · d) A finding: no officer is deployed before his screens are complete and he is approved  
+a) Compliant: the verification application is on file, which shows the agency has acted in good faith · b) An observation, as he has done well so far and no complaint has been made against him · c) Compliant, if the agency vouches for him in writing, since it carries the legal liability · d) A finding: no officer is deployed before his screens are complete and he is approved  
 ✅ **d**
 
 **9. Q-GRD-11** · MC  
 A guard's uniform has shoulder flashes, a peaked cap and a badge that resemble those of the state police. What is the issue?  
-a) PSARA: guard uniforms must not resemble police or armed-forces uniforms, and must show 'Security' · b) Only smartness: the uniform is well kept · c) Nothing, if the client approved the design · d) Only that the badge should carry the client's logo  
+a) PSARA: guard uniforms must not resemble police or armed-forces uniforms, and must show 'Security' · b) Only smartness, as the uniform is well kept and the cap and badge look neat when the guard is on parade · c) Nothing, if the client approved the design, since the client is the one who pays for the uniform · d) Only that the badge should carry the client's logo, so guards can be told apart from police  
 ✅ **a**
 
 **10. Q-GRD-09** · Scenario  
 Post orders are printed in English and pinned inside the cabin. The night guard reads only Hindi and cannot say what they require. What do you record?  
-a) Compliant: the orders are present at the post · b) A finding: orders must be usable by the guard, in his language, and he must know them · c) An observation, as the supervisor knows the orders · d) Compliant, if the guard signed for them  
+a) Compliant: the orders are present at the post, pinned up where every guard can see them · b) A finding: orders must be usable by the guard, in his language, and he must know them · c) An observation, as the supervisor knows the orders and can explain them to the guard · d) Compliant, if the guard signed for them, since the signature shows that he received them  
 ✅ **b**
 
 **11. Q-GRD-27** · Scenario  
 The agency's brochure says 'PSARA licensed, ISO certified, all guards trained and ex-servicemen'. What do you do before accepting these claims?  
-a) Accept them, as the brochure is the agency's own statement · b) Ask the agency to repeat the claims in a covering email · c) Check the licence, certificates and guards on post against the claims · d) Ask the client's purchase team whether they liked the brochure  
+a) Accept them, as the brochure is the agency's own printed statement about itself · b) Ask the agency to repeat the claims in a signed covering email to the client · c) Check the licence, certificates and guards on post against the claims · d) Ask the client's purchase team whether they were impressed by the brochure  
 ✅ **c**
 
 **12. Q-GRD-17** · MC  
 Relief guards cover the regular guards' weekly offs. What should you check about them?  
-a) That they know the site, are rotated through it and have had site-specific training · b) Only that they wear the right uniform · c) Only that the agency pays them · d) Nothing: relievers are temporary  
+a) That they know the site, are rotated through it and have had site-specific training · b) Only that they wear the right uniform, and that the cap and badge are the agency's · c) Only that the agency pays them on time, since a paid reliever will do the job well · d) Nothing: relievers are only temporary, so a short stay at the post needs no special checks  
 ✅ **a**
 
 **13. Q-TRN-02** · MC  
 Which is the best evidence that a fire-safety briefing for housekeeping staff worked?  
-a) A signed attendance sheet · b) The trainer's certificate · c) The slide deck used · d) Staff correctly show the alarm, two exits and the assembly point when asked  
+a) A signed attendance sheet, showing that every housekeeper was present at the briefing · b) The trainer's certificate, showing that he is qualified to give fire-safety briefings · c) The slide deck used, showing that the briefing covered every required topic in detail · d) Staff correctly point out the alarm, two exits and the assembly point when asked  
 ✅ **d**
 
 **14. Q-TRN-22** · Scenario  
 A new residential security agent joined a Bandra penthouse two weeks ago and was shown only his post. He cannot say where the CCTV recordings are kept, what the duress code is or how fast the responders arrive. What is the gap?  
-a) None: he will pick it up on the job over the first month · b) No property-specific orientation: alarms, CCTV custody, duress codes, responders · c) The CCTV recorder should be moved into his gate cabin · d) Only his uniform and name badge, which he does not yet have  
+a) None: he will pick it up on the job over the first month, as every new agent does · b) No property-specific orientation: alarms, CCTV custody, duress codes, responders · c) The CCTV recorder should be moved into his gate cabin so that he can watch it · d) Only his uniform and name badge, which he has not yet been issued by the agency  
 ✅ **b**
 
 **15. Q-TRN-21** · Scenario  
 The client's staff do an annual security refresher. The contract receptionists and housekeepers had one briefing at joining, three years ago, and nothing since. What do you record?  
-a) Compliant: they were briefed once, at the time of joining · b) An observation only, as contract staff are the agency's concern · c) Compliant, if the agency holds their original attendance sheets · d) A finding: contractors need regular training on policy and social engineering  
+a) Compliant: they were briefed once at joining, and that satisfies the policy · b) An observation only, as contract staff are the agency's concern and not the client's · c) Compliant, if the agency still holds their original joining attendance sheets · d) A finding: contractors need regular training on policy and social engineering  
 ✅ **d**
 
 **Answer key, Form B:** 1-a, 2-c, 3-d, 4-b, 5-a, 6-b, 7-c, 8-d, 9-a, 10-b, 11-c, 12-a, 13-d, 14-b, 15-d

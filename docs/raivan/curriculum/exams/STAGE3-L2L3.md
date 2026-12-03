@@ -11,102 +11,102 @@ By lesson: SITE 5 · BLDG 5 · ACC 5 · TECH 5
 
 **1. Q-SITE-09** · Scenario  
 Perimeter lights run on a manual switch in the guard booth, with no generator link. Half were dark after last night's power cut. What do you recommend?  
-a) A second guard to work the switch · b) Brighter lamps on the same circuit · c) Photosensors or timers, backup power for security lighting, and a way to detect outages · d) A rule that the night guard switches on at 7 p.m.  
+a) A second guard to work the switch, so that the lights are never left to one man at night · b) Brighter lamps on the same circuit, so that the half still lit gives enough light · c) Photosensors or timers, backup power for security lighting, and a way to detect outages · d) A rule that the night guard switches the lights on at 7 p.m. and signs the log  
 ✅ **c**
 
 **2. Q-SITE-17** · Scenario  
 The perimeter sensors on a factory's low-lying stretch false-alarm every monsoon, so the zone is switched off from June to September. What do you record?  
-a) A finding: sensors must be sited on suitable, unobstructed ground and alarms assessed, not switched off for a season · b) Compliant, as false alarms waste guard time · c) An observation: replace the sensors after the monsoon · d) None, as the zone is logged as off  
+a) A finding: sensors must be sited on suitable ground and alarms assessed, not switched off for a season · b) Compliant, as repeated false alarms waste guard time and the shutdown is a reasonable response · c) An observation: replace the sensors after the monsoon with a newer model of the same type · d) None, as the zone is logged as off, and the log shows that the client approved it  
 ✅ **a**
 
 **3. Q-SITE-01** · Scenario  
 A Pune plant's rear wall has a 1 m culvert under it. The grille was taken out in July because the yard flooded. What do you record?  
-a) Compliant: drainage must come first in the monsoon · b) An observation only, as the culvert is on the far side of the plant · c) Compliant, if a guard patrols that stretch twice a night · d) A finding: the opening must be secured with a locked grille that still passes water, and checked after heavy rain  
+a) Compliant: drainage must come first in the monsoon, and the open culvert stops the yard flooding · b) An observation only, as the culvert is on the far side of the plant, away from the main gate · c) Compliant, if a guard patrols that stretch twice a night and signs the rounds register · d) A finding: secure the opening with a locked grille that still passes water, and check it after heavy rain  
 ✅ **d**
 
 **4. Q-SITE-04** · Scenario  
 At a Juhu bungalow, the neighbour's tree overhangs the compound wall beside the garden. What is the gap?  
-a) None, as the tree is on the neighbour's land · b) A climbing aid in the clear zone: agree pruning with the neighbour, or raise the top guard or add detection on that stretch · c) An observation only, as the wall has razor wire · d) A finding for the garden contractor only  
+a) None, as the tree is on the neighbour's land and the client cannot be blamed for it · b) A climbing aid in the clear zone: agree pruning with the neighbour, or raise the top guard or add detection · c) An observation only, as the wall has razor wire along the top to stop anyone climbing · d) A finding for the garden contractor only, who should trim the tree on the client's side  
 ✅ **b**
 
 **5. Q-SITE-14** · Scenario  
 The main gate has a crash-rated barrier. The rear service-lane gate to the same plant is closed with a chain and padlock. What is the finding?  
-a) None, as the main gate is protected · b) An observation: add a camera at the rear gate · c) Protection is unbalanced: all approaches to critical assets should give equal delay · d) A finding for the guard agency only  
+a) None, as the main gate is protected and a chained gate cannot be driven through · b) An observation: add a camera at the rear gate, so any attempt on the chain is seen and recorded · c) Protection is unbalanced: all approaches to the critical assets should give equal delay · d) A finding for the guard agency only, who should check the padlock on every round  
 ✅ **c**
 
 **6. Q-BLDG-17** · Scenario  
 A 12-storey office has one staffed lobby. What protects the upper floors if a hostile group breaches the lobby?  
-a) Locked lifts, secured stairs and shutters that can isolate the floors above, with egress kept free · b) More guards at reception · c) Turnstiles at the lobby only · d) More CCTV cameras in the lobby  
+a) Locked lifts, secured stairs and shutters that isolate the floors above, with egress kept free · b) More guards at reception, so that a hostile group is stopped before it reaches the lifts or stairs · c) Turnstiles at the lobby only, which slow people entering the building one by one · d) More CCTV cameras in the lobby, so that the group can be recorded and later identified  
 ✅ **a**
 
 **7. Q-BLDG-12** · Scenario  
 An HNI wants a safe room at a farmhouse where the police are 40 minutes away. Beyond a strong door, what must it have?  
-a) A large window so the family can watch the approach · b) Communications independent of the house line, plus water, air and first aid · c) CCTV recording only · d) Its location briefed to all household staff in a drill  
+a) A large window so the family can watch the approach of anyone coming to the house · b) Communications independent of the house line, plus water, ventilation and first aid · c) CCTV recording of the house exterior and nothing else, as the police will review it later · d) Its location briefed to all household staff in a drill, so that everyone can reach it  
 ✅ **b**
 
 **8. Q-BLDG-10** · Scenario  
 The client keeps its backup hard drives in a fire safe rated for paper. What do you record?  
-a) Compliant, if the safe has a one-hour fire rating · b) An observation only, as the drives are in a safe · c) Compliant, if the safe is bolted to the floor · d) A finding: paper survives to about 177 °C, but digital media need about 52 °C  
+a) Compliant, if the safe has a one-hour fire rating, which suits every kind of record · b) An observation only, as the drives are in a fire safe, which gives them some protection · c) Compliant, if the safe is bolted to the floor and has a combination lock on its door · d) A finding: a paper-rated safe allows about 177 °C inside, but digital media survive only about 52 °C  
 ✅ **d**
 
 **9. Q-BLDG-16** · MC  
 A security lock on a stair door clashes with the fire-safety design. Who resolves the conflict?  
-a) The guard agency supervisor · b) The security head, alone · c) Security with the fire engineers; the resolution is coordinated and recorded · d) The lock vendor  
+a) The guard agency supervisor, who knows how the door is used on the night shift · b) The security head, alone, since the lock was fitted on his instruction and he owns the risk · c) Security together with the fire engineers, with the resolution coordinated and recorded · d) The lock vendor, who knows the product and can say whether it complies with fire rules  
 ✅ **c**
 
 **10. Q-BLDG-15** · Scenario  
 A plant on the Odisha coast expects cyclones from October. What should the client have done for its roof by the summer?  
-a) Nothing until the IMD issues a warning · b) Commissioned an engineering inspection of roof panels and flashing before the season · c) Laid loose ballast stones to hold the roof sheets down · d) Relied on insurance to cover any damage  
+a) Nothing until the IMD issues a warning, when the roof can be secured at short notice · b) Commissioned an engineering inspection of roof panels and flashing before the season · c) Laid loose ballast stones along the ridge to hold the roof sheets down against the wind · d) Relied on insurance to cover any damage, as the policy pays for storm losses in full  
 ✅ **b**
 
 **11. Q-ACC-07** · Scenario  
 The server-room door is wedged open with a fire extinguisher because the card reader is slow at shift change. What do you record?  
-a) Nothing, if a guard is nearby · b) A disciplinary matter for the staff only · c) Remove the card reader to speed up shift change · d) A finding: the control is unusable at peak times, so staff defeat it; fix its usability and keep the door shut  
+a) Nothing, if a guard is nearby, as he can see anyone who walks into the server room · b) A disciplinary matter for the staff only, who should be warned not to wedge the door · c) Remove the card reader to speed up shift change, and rely on the guard at the door · d) A finding: the control is unusable at peak times, so staff defeat it, and its usability must be fixed  
 ✅ **d**
 
 **12. Q-ACC-18** · MC  
 Who should hold the keys and combinations of an evidence store?  
-a) A few named individuals, with access controlled to keep the chain of custody · b) Every shift supervisor · c) The guard on duty · d) The facility manager and the housekeeping contractor  
+a) A few named individuals, with access controlled to keep the chain of custody · b) Every shift supervisor, so the store can be opened at any hour of the day or night · c) The guard on duty, who signs the key in and out at the post when the shift changes · d) The facility manager and the housekeeping contractor, who clean the store each week  
 ✅ **a**
 
 **13. Q-ACC-04** · Scenario  
 At the exit, a contractor refuses to let the guard check his bag. What should the guard do?  
-a) Search the bag anyway, as company property may be inside · b) Hold the contractor in the guard room until the police arrive · c) Not search; record the refusal and call the supervisor, who acts under the client's written policy · d) Let him go and record nothing  
+a) Search the bag anyway, as company property may be inside and the guard is responsible for the gate · b) Hold the contractor in the guard room until the police arrive and decide what to do · c) Not search, but record the refusal and call the supervisor, who acts under the written policy · d) Let him go and record nothing, so that the contractor is not embarrassed at the gate  
 ✅ **c**
 
 **14. Q-ACC-11** · Scenario  
 At a Juhu apartment tower, household staff and delivery riders walk past the gate with a nod from the guard; nothing is written down. What do you check against?  
-a) That full Aadhaar copies of all riders are kept on file · b) That domestic help, delivery staff and drivers are logged with photo ID at the gate, in line with the RWA's gate controls · c) Nothing, since riders stay only a few minutes · d) That the guard knows the riders by sight  
+a) That full Aadhaar copies of every rider and helper are photocopied and kept in the gate register · b) That domestic help, riders and drivers are logged with photo ID at the gate, in line with RWA controls · c) Nothing, since riders stay only a few minutes and the flats they visit can vouch for them · d) That the guard knows the riders by sight, as regular faces need no entry in a register  
 ✅ **b**
 
 **15. Q-ACC-13** · MC  
 Why do interchangeable-core locks help key control?  
-a) They cannot be picked · b) They need no keys · c) They are the cheapest locks · d) Locks can be re-keyed quickly when a key is lost or a holder leaves  
+a) They cannot be picked, so a lost key does not put the premises at risk · b) They need no keys, as the core is opened by a code entered at the door · c) They are the cheapest locks on the market, so every door can be fitted with one · d) Locks can be re-keyed quickly when a key is lost or a holder leaves  
 ✅ **d**
 
 **16. Q-TECH-17** · MC  
 The control room gets 40 forced-door alarms a night, and guards acknowledge them without looking. What comes first?  
-a) Measure false-alarm rates and find the root causes, such as misaligned doors and switches · b) Switch off the forced-door alarms · c) Add more guards to the control room · d) Discipline the guards  
+a) Measure false-alarm rates and find the root causes, such as misaligned doors and switches · b) Switch off the forced-door alarms, since they are only generating noise for the operators · c) Add more guards to the control room, so that every alarm is looked at as it arrives · d) Discipline the guards who acknowledge alarms without looking, to restore their attention  
 ✅ **a**
 
 **17. Q-TECH-12** · Scenario  
 The family's DVR can be viewed on the installer's phone through the maker's cloud app. The job ended a year ago. What do you record?  
-a) Compliant: the installer may need to fix faults · b) An observation only, if the installer is reputable · c) Compliant, if the app needs a password · d) A finding: remote access to security systems must be controlled; remove the installer's access and require MFA for any that remains  
+a) Compliant: the installer may need to fix faults later, so keeping his remote access is a sensible service arrangement · b) An observation only, if the installer is reputable and the family has known him for years · c) Compliant, if the app needs a password, because only people who know it can view the DVR · d) A finding: remote access must be controlled; remove the installer's access and require MFA on what remains  
 ✅ **d**
 
 **18. Q-TECH-02** · MC  
 A gate camera's daytime image is sharp, but at night faces are a blur. What do you check first?  
-a) The recorder hard disk · b) Whether the camera was focused at night, under the lighting actually in use · c) The number of cameras on the gate · d) The colour settings on the monitor  
+a) The recorder hard disk, in case it is failing and degrading the stored night images · b) Whether the camera was focused at night, under the lighting actually in use · c) The number of cameras on the gate, since two views would give clearer faces at night · d) The colour settings on the monitor, since a poor display would blur faces at night  
 ✅ **b**
 
 **19. Q-TECH-15** · MC  
 A complaint arrives about an incident 10 days ago. The recorder overwrites after 7 days. Which task failed?  
-a) Camera resolution · b) Camera focus at night · c) Retention periods known, and video secured before overwrite · d) Bandwidth on the video network  
+a) Camera resolution, as the image was too coarse to show what happened · b) Camera focus at night, as the lens was out of focus when the incident occurred · c) Knowing the retention period, and securing video before it is overwritten · d) Bandwidth on the video network, as the footage never reached the recorder  
 ✅ **c**
 
 **20. Q-TECH-05** · Scenario  
 A jewellery showroom closes every Monday. Its only alarm is one motion sensor inside the strongroom, sounding a siren on the shop front. What do you record?  
-a) A finding: the shell (walls, roof, floor) is not protected, and no alarm reaches anyone who will respond on closed days · b) Compliant: the strongroom is alarmed · c) An observation only, as the shop has a siren · d) Compliant, if the strongroom door is steel  
+a) A finding: the shell (walls, roof, floor) is unprotected, and no alarm reaches a responder on closed days · b) Compliant: the strongroom is alarmed, which covers the stock even when the shop is closed and empty on Mondays · c) An observation only, as the siren on the shop front would alert neighbours and passers-by · d) Compliant, if the strongroom door is steel, since a steel door resists any attack on the strongroom  
 ✅ **a**
 
 **Answer key, Form A:** 1-c, 2-a, 3-d, 4-b, 5-c, 6-a, 7-b, 8-d, 9-c, 10-b, 11-d, 12-a, 13-c, 14-b, 15-d, 16-a, 17-d, 18-b, 19-c, 20-a
@@ -118,102 +118,102 @@ By lesson: SITE 5 · BLDG 5 · ACC 5 · TECH 5
 
 **1. Q-SITE-13** · MC  
 An office building has open stilt parking under its boardroom floor, used by visitors and vendors. What does the task require?  
-a) Vehicle access points minimised, and parking beneath the facility controlled or removed · b) More CCTV in the stilt area · c) Visitors park only during office hours · d) A sign saying vehicles are parked at owner's risk  
+a) Vehicle access points minimised, and parking beneath the facility controlled or removed · b) More CCTV in the stilt area, so that every vehicle entering can be seen and recorded · c) Visitors park only during office hours, with the stilt area closed at night and weekends · d) A sign saying vehicles are parked at owner's risk, displayed at each entrance to the stilt area  
 ✅ **a**
 
 **2. Q-SITE-03** · Scenario  
 The client's survey says "perimeter lighting adequate". It was written after a morning visit. What do you do?  
-a) Accept it, as the survey was signed by the security head · b) Ask the electrician to confirm the lamp wattage · c) Return after dark and take lux readings at the fence, clear zone, gates and parking, checking uniformity and dead lights · d) Count the number of light poles against the drawing  
+a) Accept it, as the survey was signed by the security head and he knows the site best · b) Ask the electrician to confirm the lamp wattage and the date of the last maintenance · c) Return after dark and take lux readings at the fence, clear zone, gates and parking, checking uniformity · d) Count the number of light poles against the drawing and note any that are missing  
 ✅ **c**
 
 **3. Q-SITE-20** · Scenario  
 A school's boundary wall is 1.5 m high, with thick bushes along the inside. What do you record?  
-a) Compliant, if the gate is guarded · b) A finding: the wall should be at least 2.1 m with a top guard, and must not create hiding places · c) An observation: paint the wall a light colour · d) A finding for the gardener only  
+a) Compliant, if the gate is guarded, since a guard at the gate controls who gets inside · b) A finding: the wall should be at least 2.1 m with a top guard, and must not create hiding places · c) An observation: paint the wall a light colour so that anyone climbing it can be seen · d) A finding for the gardener only, who should cut the bushes back from the inside of the wall at once  
 ✅ **b**
 
 **4. Q-SITE-15** · Scenario  
 A bungalow's side wall is shared with the next plot, whose terrace sits level with the top of the wall. What do you check?  
-a) Nothing, as the neighbour is not the client · b) Only that the wall is in good repair · c) That the CCTV covers the client's own garden · d) Whether the neighbour's terrace gives a bypass route, and whether the client has coordinated with the neighbour or RWA to close it  
+a) Nothing, as the neighbour is not the client and the wall is the client's only boundary · b) Only that the wall is in good repair, with no cracks or loose copings along the top · c) That the CCTV covers the client's own garden, including the foot of the shared wall · d) Whether the terrace gives a bypass route, and whether the neighbour or RWA has agreed to close it  
 ✅ **d**
 
 **5. Q-SITE-06** · Scenario  
 Concrete planters line the front of a head office as vehicle barriers. They sit loose on the paving. What do you record?  
-a) Compliant: the planters are heavy concrete · b) Compliant, if the planters are closely spaced · c) An observation: suggest adding more planters · d) A finding: planters and Jersey barriers must be anchored into a foundation, not free-standing  
+a) Compliant: the planters are heavy concrete, and their weight alone will stop a vehicle at the kerb · b) Compliant, if the planters are closely spaced so that no car can pass between them · c) An observation: suggest adding more planters in a second row to thicken the line · d) A finding: planters and Jersey barriers must be anchored into a foundation, not free-standing  
 ✅ **d**
 
 **6. Q-BLDG-20** · Scenario  
 A fellow auditor says: "Any door falls to a good breacher in seconds, so door specifications do not matter." What is the right reply?  
-a) Agree, and spend the money on guards instead · b) Door class is matched to the client's likely threat, and delay is judged against the client's response time · c) Fit vault doors throughout the building · d) Rely on CCTV in place of doors  
+a) Agree, and spend the door budget on extra guards, who can react to any breach in a matter of seconds · b) Door class is matched to the client's likely threat, and delay judged against its response time · c) Fit vault doors throughout the building, so that no breacher can get through any door · d) Rely on CCTV in place of doors, as a camera will record every breach for the police  
 ✅ **b**
 
 **7. Q-BLDG-06** · Scenario  
 In a Mumbai office tower, managers want staff kept off other tenants' floors via the stairs. Which stair-door set-up do you look for?  
-a) Free egress into the stair from every floor; re-entry to tenant floors controlled; stair-side locks release on fire alarm or power loss · b) Stair doors locked on both sides, with keys held by the guards · c) All stair doors left unlocked at all times · d) Keyed re-entry for staff only, with no release on fire alarm  
+a) Free egress into the stair, controlled re-entry onto floors, and locks that release on fire alarm or power loss · b) Stair doors locked on both sides, so that tenants cannot cross floors, with keys held by the guards · c) All stair doors left unlocked at all times, so that people can move freely between floors · d) Keyed re-entry for staff only, with the locks held shut during a fire alarm to stop intruders  
 ✅ **a**
 
 **8. Q-BLDG-05** · MC  
 What does building hardening have to achieve to work?  
-a) Stop every attacker for as long as they keep trying · b) Deter casual intruders, and nothing more · c) Delay the attacker for longer than detection and response take · d) Meet the highest grade available on the market  
+a) Stop every attacker for as long as they keep trying, however many tools they bring · b) Deter casual intruders, and nothing more, as no door can stop a determined attacker · c) Delay the attacker for longer than detection and the response need to arrive on site · d) Meet the highest grade available on the market, whatever the client's threat and budget  
 ✅ **c**
 
 **9. Q-BLDG-18** · MC  
 From what building height does task 1293 require a progressive-collapse check?  
-a) Only buildings over 15 m · b) Only buildings over ten storeys · c) Only government buildings · d) Buildings of three or more storeys  
+a) Only buildings taller than 15 m, as shorter ones cannot collapse progressively under any load · b) Only buildings of more than ten storeys, since lower ones carry too little load · c) Only government buildings, since private owners are not covered by the task · d) Buildings of three or more storeys, checked using IS 4991 and international guidance  
 ✅ **d**
 
 **10. Q-BLDG-01** · Scenario  
 A bank strongroom has a rated door and reinforced concrete walls. Its floor is the ordinary slab over a basement shop let to a tenant. What do you record?  
-a) Nothing: the door and walls meet the grade · b) A finding: delay is not balanced, because the floor is a weak face of the room · c) An observation: add a second camera inside the strongroom · d) A finding: upgrade the door to a higher grade  
+a) Nothing: the door and walls meet the required grade, so the room as a whole meets it · b) A finding: delay is unbalanced, because the floor slab is a weak face of the strongroom · c) An observation: add a second camera inside the strongroom to cover the floor and the door · d) A finding: upgrade the door to a higher grade, since the door is the usual point of attack  
 ✅ **b**
 
 **11. Q-ACC-09** · Scenario  
 A driver was sacked last week. He is still on the RWA's list of regular staff at the society gate, and his car sticker was not returned. What is the finding?  
-a) Access was not removed: the gate roster must be current, and keys, remotes and stickers recovered · b) None, since he no longer works for the family · c) None for the client, as the gate belongs to the RWA · d) An HR matter only  
+a) Access was not removed: the roster must be current and all keys, remotes and stickers recovered · b) None, since he no longer works for the family and has no reason to come to the society · c) None for the client, as the gate belongs to the RWA and the RWA keeps its own list · d) An HR matter only, to be settled with the driver when his final dues and notice are paid in full  
 ✅ **a**
 
 **12. Q-ACC-10** · MC  
 What is the right basis for granting access to an R&D lab?  
-a) Seniority in the company · b) Approval by any manager on request · c) Current job function and need-to-know · d) Length of service  
+a) Seniority in the company, as senior staff can be trusted with every area · b) Approval by any manager on request, recorded in the access register · c) Current job function and need-to-know, reviewed whenever the role changes · d) Length of service, as long-serving staff have proved themselves over the years  
 ✅ **c**
 
 **13. Q-ACC-01** · Scenario  
 A visitor at a corporate tower holds a pass booked by a director's office, which says he is "a friend of a friend". His face matches the photo ID he shows. What is the gap?  
-a) None: a booked pass and a matching ID are enough · b) The visitor was not vetted: the pass shows who sponsored him, not who he is or why he came · c) Only that a guard should have escorted him · d) Only that a full copy of his ID should have been kept  
+a) None: a pass booked by a director's office and a photo ID that matches his face are enough · b) The visitor was not vetted: the pass shows who sponsored him, not who he is or why he came · c) Only that a guard should have escorted him through the building to the director · d) Only that a full copy of his ID card should have been scanned and kept in the visitor file  
 ✅ **b**
 
 **14. Q-ACC-06** · MC  
 The same storekeeper raises purchase orders and signs the goods-received notes. What do you record?  
-a) A segregation-of-duties finding: ordering and receiving must be split · b) Nothing, if CCTV covers the store · c) An observation, as the storekeeper is long-serving · d) A finding only once a loss is proved  
+a) A segregation-of-duties finding: ordering and receiving must be split between two people · b) Nothing, if CCTV covers the store, as the cameras would show any theft by the storekeeper · c) An observation, as the storekeeper is long-serving and has never been found at fault · d) A finding only once a loss is proved, as before that there is nothing to report  
 ✅ **a**
 
 **15. Q-ACC-05** · MC  
 A lorry is leaving an Indian plant with scrap. What should the gate check it against?  
-a) The driver's word and the lorry number · b) A phone call from the stores supervisor · c) A valid, signed material gate pass, checked against the actual load · d) The weighbridge slip alone  
+a) The driver's word and the lorry number, which the guard enters in the gate register · b) A phone call from the stores supervisor, confirming that the scrap may be released · c) A valid, signed material gate pass, checked against the actual load on the lorry · d) The weighbridge slip alone, which shows the weight of the load leaving the plant  
 ✅ **c**
 
 **16. Q-TECH-04** · MC  
 How far does an L1 or L2 auditor go on the cyber controls of the video management system?  
-a) Run a penetration test on the VMS · b) Skip them: cyber is outside physical security · c) Accept the IT team's word that the system is patched · d) Check that each control exists and is evidenced, such as patch records and a test report; the cyber specialist judges its strength  
+a) Run a penetration test on the VMS, so that the report can state how strong its controls are · b) Skip them altogether, because cyber is outside physical security and belongs entirely to the IT department · c) Accept the IT team's word that the system is patched, and record it as compliant without seeing any records · d) Check that each control exists and is evidenced, such as patch records; the cyber specialist judges its strength  
 ✅ **d**
 
 **17. Q-TECH-19** · MC  
 During a site visit you find the PC of an employee suspected of fraud switched on. What do you do?  
-a) Copy the files to a pen drive · b) Switch it off to protect the data · c) Touch nothing, photograph it, and have the client call a computer forensics specialist · d) Ask the employee for the password  
+a) Copy the files to a pen drive at once, so that nothing is lost if he returns · b) Switch it off to protect the data, so that he cannot delete anything remotely · c) Touch nothing, photograph it, and have the client call a computer forensics specialist · d) Ask the employee for the password, so that you can look through his files yourself and judge the fraud  
 ✅ **c**
 
 **18. Q-TECH-18** · Scenario  
 The server room's readers use old 125 kHz proximity cards on plain Wiegand links. What do you record?  
-a) Compliant: proximity cards are standard · b) A finding: cards can be copied and links sniffed; high-security doors need multi-factor access and encrypted reader links · c) An observation only, as the door has a camera · d) Compliant, if cards are re-issued every year  
+a) Compliant: 125 kHz proximity cards are the standard credential, and the readers are working properly at every door · b) A finding: the cards can be cloned and the links sniffed; use multi-factor access and encrypted reader links · c) An observation only, as the server room door has a camera that would record anyone entering · d) Compliant, if cards are re-issued every year, since old copies would then stop working  
 ✅ **b**
 
 **19. Q-TECH-01** · Scenario  
 At an HNI bungalow, the recorder shows two cameras offline since early last month. The guards say the screen "always looks like that". What do you record?  
-a) A finding: nobody checks system health, and no video-loss alert reaches anyone; the logs need a named owner and a daily check · b) Compliant: the other cameras are recording · c) An observation only, as the two cameras cover the rear of the house · d) Compliant, if the AMC visit is due next month  
+a) A finding: nobody checks system health or video-loss alerts; a named owner and daily check are needed · b) Compliant: the other cameras are recording, and the guards say the screen has always looked like that · c) An observation only, as the two cameras cover the rear of the house, where little activity usually occurs at night · d) Compliant, if the AMC visit is due next month, since the vendor will then repair the faults  
 ✅ **a**
 
 **20. Q-TECH-08** · MC  
 Why are sensor tamper switches wired to a 24-hour zone?  
-a) So they ring only during working hours · b) So the guard can silence them at night · c) To save panel inputs · d) So opening or cutting a sensor raises an alarm even when the system is disarmed  
+a) So they ring only during working hours, when staff can respond to a tamper · b) So the guard can silence them at night, once he has checked that the sensor is safe · c) To save panel inputs, because one zone can then serve every sensor on the floor · d) So opening or cutting a sensor raises an alarm even when the system is disarmed  
 ✅ **d**
 
 **Answer key, Form B:** 1-a, 2-c, 3-b, 4-d, 5-d, 6-b, 7-a, 8-c, 9-d, 10-b, 11-a, 12-c, 13-b, 14-a, 15-c, 16-d, 17-c, 18-b, 19-a, 20-d

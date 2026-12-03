@@ -11,27 +11,27 @@ By lesson: SITE 4 · BLDG 3 · ACC 5 · TECH 3
 
 **1. Q-SITE-01** · Scenario  
 A Pune plant's rear wall has a 1 m culvert under it. The grille was taken out in July because the yard flooded. What do you record?  
-a) Compliant: drainage must come first in the monsoon · b) An observation only, as the culvert is on the far side of the plant · c) Compliant, if a guard patrols that stretch twice a night · d) A finding: the opening must be secured with a locked grille that still passes water, and checked after heavy rain  
+a) Compliant: drainage must come first in the monsoon, and the open culvert stops the yard flooding · b) An observation only, as the culvert is on the far side of the plant, away from the main gate · c) Compliant, if a guard patrols that stretch twice a night and signs the rounds register · d) A finding: secure the opening with a locked grille that still passes water, and check it after heavy rain  
 ✅ **d**
 
 **2. Q-SITE-03** · Scenario  
 The client's survey says "perimeter lighting adequate". It was written after a morning visit. What do you do?  
-a) Accept it, as the survey was signed by the security head · b) Ask the electrician to confirm the lamp wattage · c) Return after dark and take lux readings at the fence, clear zone, gates and parking, checking uniformity and dead lights · d) Count the number of light poles against the drawing  
+a) Accept it, as the survey was signed by the security head and he knows the site best · b) Ask the electrician to confirm the lamp wattage and the date of the last maintenance · c) Return after dark and take lux readings at the fence, clear zone, gates and parking, checking uniformity · d) Count the number of light poles against the drawing and note any that are missing  
 ✅ **c**
 
 **3. Q-SITE-10** · Scenario  
 At night, the family room of an HNI home is brightly lit and fully visible from the road through glass doors. What is the gap?  
-a) Exterior and interior lighting are not balanced, so the interior is visible from outside · b) Exterior lighting is too bright · c) The CCTV cannot see the road · d) None, if the gate is guarded  
+a) Exterior and interior lighting are not balanced, so the interior is visible from outside · b) Exterior lighting is too bright and should be reduced so that the glass doors do not glare · c) The CCTV cannot see the road, so the camera should be moved to cover the glass doors · d) None, if the gate is guarded, since the guard will see anyone who watches the house  
 ✅ **a**
 
 **4. Q-SITE-20** · Scenario  
 A school's boundary wall is 1.5 m high, with thick bushes along the inside. What do you record?  
-a) Compliant, if the gate is guarded · b) A finding: the wall should be at least 2.1 m with a top guard, and must not create hiding places · c) An observation: paint the wall a light colour · d) A finding for the gardener only  
+a) Compliant, if the gate is guarded, since a guard at the gate controls who gets inside · b) A finding: the wall should be at least 2.1 m with a top guard, and must not create hiding places · c) An observation: paint the wall a light colour so that anyone climbing it can be seen · d) A finding for the gardener only, who should cut the bushes back from the inside of the wall at once  
 ✅ **b**
 
 **5. Q-BLDG-12** · Scenario  
 An HNI wants a safe room at a farmhouse where the police are 40 minutes away. Beyond a strong door, what must it have?  
-a) A large window so the family can watch the approach · b) Communications independent of the house line, plus water, air and first aid · c) CCTV recording only · d) Its location briefed to all household staff in a drill  
+a) A large window so the family can watch the approach of anyone coming to the house · b) Communications independent of the house line, plus water, ventilation and first aid · c) CCTV recording of the house exterior and nothing else, as the police will review it later · d) Its location briefed to all household staff in a drill, so that everyone can reach it  
 ✅ **b**
 
 **6. Q-BLDG-13** · MC  
@@ -41,47 +41,47 @@ a) 300 mm · b) 250 mm · c) 150 mm · d) 100 mm
 
 **7. Q-BLDG-03** · MC  
 Which arrangement is right for an electromagnetic lock on an emergency egress door?  
-a) Fail-safe: it releases on fire alarm and on power loss, with no battery holding it locked · b) Fail-secure, with a UPS so it stays locked in power cuts · c) Fail-safe, with a four-hour battery so it stays locked during power cuts · d) Replace it with an electric deadbolt and a key override at reception  
+a) Fail-safe: it releases on fire alarm and on power loss, with no battery holding it locked · b) Fail-secure, with a UPS so that it stays locked through power cuts and keeps the room secure · c) Fail-safe, but with a four-hour battery so that it stays locked during any power cut · d) Replace it with an electric deadbolt, with a key override held at reception for emergencies  
 ✅ **a**
 
 **8. Q-ACC-10** · MC  
 What is the right basis for granting access to an R&D lab?  
-a) Seniority in the company · b) Approval by any manager on request · c) Current job function and need-to-know · d) Length of service  
+a) Seniority in the company, as senior staff can be trusted with every area · b) Approval by any manager on request, recorded in the access register · c) Current job function and need-to-know, reviewed whenever the role changes · d) Length of service, as long-serving staff have proved themselves over the years  
 ✅ **c**
 
 **9. Q-ACC-06** · MC  
 The same storekeeper raises purchase orders and signs the goods-received notes. What do you record?  
-a) A segregation-of-duties finding: ordering and receiving must be split · b) Nothing, if CCTV covers the store · c) An observation, as the storekeeper is long-serving · d) A finding only once a loss is proved  
+a) A segregation-of-duties finding: ordering and receiving must be split between two people · b) Nothing, if CCTV covers the store, as the cameras would show any theft by the storekeeper · c) An observation, as the storekeeper is long-serving and has never been found at fault · d) A finding only once a loss is proved, as before that there is nothing to report  
 ✅ **a**
 
 **10. Q-ACC-19** · Scenario  
 With the bank's agreement you test the ATM vestibule duress alarm. It sounds a buzzer in an empty back office, and nobody responds. What do you record?  
-a) Compliant: the alarm exists and works · b) An observation only · c) A need for a louder buzzer · d) A finding: a duress alarm must bring a real response  
+a) Compliant: the alarm exists, and it sounds when the button is pressed · b) An observation only, as the buzzer worked and the bank had agreed to the test beforehand · c) A need for a louder buzzer, so that staff in the back office can hear it · d) A finding: a duress alarm must bring a real response from someone who can act  
 ✅ **d**
 
 **11. Q-ACC-20** · MC  
 Which master-key practice is correct?  
-a) A copy of the master key for each shift supervisor · b) The master key left at the guard post overnight · c) A justified key hierarchy, with a single master set that is never duplicated or taken off site · d) The master key held by the society manager for emergencies  
+a) A copy of the master key for each shift supervisor, so every shift can open any door · b) The master key left at the guard post overnight, so the night guard can respond to alarms · c) A justified key hierarchy, with one master set never duplicated or taken off site · d) The master key taken home by the society manager, so that it is on hand for emergencies  
 ✅ **c**
 
 **12. Q-ACC-01** · Scenario  
 A visitor at a corporate tower holds a pass booked by a director's office, which says he is "a friend of a friend". His face matches the photo ID he shows. What is the gap?  
-a) None: a booked pass and a matching ID are enough · b) The visitor was not vetted: the pass shows who sponsored him, not who he is or why he came · c) Only that a guard should have escorted him · d) Only that a full copy of his ID should have been kept  
+a) None: a pass booked by a director's office and a photo ID that matches his face are enough · b) The visitor was not vetted: the pass shows who sponsored him, not who he is or why he came · c) Only that a guard should have escorted him through the building to the director · d) Only that a full copy of his ID card should have been scanned and kept in the visitor file  
 ✅ **b**
 
 **13. Q-TECH-13** · MC  
 The camera clock is seven minutes behind the access-control system. Why does it matter?  
-a) Events cannot be matched across systems, which weakens the evidence; clocks should be synchronised (NTP) · b) It does not, as long as both record · c) Only the camera brand matters · d) It affects only the display  
+a) Events cannot be matched across systems, weakening evidence; clocks should be synchronised (NTP) · b) It does not matter, as long as both systems record every event, since each can be read separately · c) Only the camera brand matters, because better brands keep time well and need no checking · d) It affects only the display, so the stored footage is unaffected and can be used as it is  
 ✅ **a**
 
 **14. Q-TECH-19** · MC  
 During a site visit you find the PC of an employee suspected of fraud switched on. What do you do?  
-a) Copy the files to a pen drive · b) Switch it off to protect the data · c) Touch nothing, photograph it, and have the client call a computer forensics specialist · d) Ask the employee for the password  
+a) Copy the files to a pen drive at once, so that nothing is lost if he returns · b) Switch it off to protect the data, so that he cannot delete anything remotely · c) Touch nothing, photograph it, and have the client call a computer forensics specialist · d) Ask the employee for the password, so that you can look through his files yourself and judge the fraud  
 ✅ **c**
 
 **15. Q-TECH-14** · Scenario  
 The police ask for last night's gate footage. The guard supervisor copies it to a pen drive and hands it over. What should have happened?  
-a) Nothing more: the police asked for it · b) An export from the original with a BSA s.63 certificate and chain of custody, the original secured · c) The guard should have refused · d) The police should have been given the admin password  
+a) Nothing more: the police asked for it, so a copy on a pen drive handed over is enough · b) An export from the original with a BSA s.63 certificate and chain of custody, the original secured · c) The guard should have refused, because footage may be handed over only to a court on a written order · d) The police should have been given the admin password, to export the footage themselves  
 ✅ **b**
 
 **Answer key, Form A:** 1-d, 2-c, 3-a, 4-b, 5-b, 6-d, 7-a, 8-c, 9-a, 10-d, 11-c, 12-b, 13-a, 14-c, 15-b
@@ -93,77 +93,77 @@ By lesson: SITE 4 · BLDG 3 · ACC 5 · TECH 3
 
 **1. Q-SITE-18** · Scenario  
 The gate guard booth is a sealed, tinted cabin with no fan. In May the guard sits outside under a tree. What is the finding?  
-a) A discipline issue for the guard only · b) None, as the guard can still see the gate · c) An observation: issue the guard an umbrella · d) A finding: the booth must give clear sightlines and hearing, with ventilation or cooling  
+a) A discipline issue for the guard only, who must remain inside the booth during the shift · b) None, as the guard can still see the gate from under the tree and so does his duty · c) An observation: issue the guard an umbrella and a water bottle for the summer months · d) A finding: the booth must give clear sightlines and hearing, with ventilation or cooling  
 ✅ **d**
 
 **2. Q-SITE-13** · MC  
 An office building has open stilt parking under its boardroom floor, used by visitors and vendors. What does the task require?  
-a) Vehicle access points minimised, and parking beneath the facility controlled or removed · b) More CCTV in the stilt area · c) Visitors park only during office hours · d) A sign saying vehicles are parked at owner's risk  
+a) Vehicle access points minimised, and parking beneath the facility controlled or removed · b) More CCTV in the stilt area, so that every vehicle entering can be seen and recorded · c) Visitors park only during office hours, with the stilt area closed at night and weekends · d) A sign saying vehicles are parked at owner's risk, displayed at each entrance to the stilt area  
 ✅ **a**
 
 **3. Q-SITE-04** · Scenario  
 At a Juhu bungalow, the neighbour's tree overhangs the compound wall beside the garden. What is the gap?  
-a) None, as the tree is on the neighbour's land · b) A climbing aid in the clear zone: agree pruning with the neighbour, or raise the top guard or add detection on that stretch · c) An observation only, as the wall has razor wire · d) A finding for the garden contractor only  
+a) None, as the tree is on the neighbour's land and the client cannot be blamed for it · b) A climbing aid in the clear zone: agree pruning with the neighbour, or raise the top guard or add detection · c) An observation only, as the wall has razor wire along the top to stop anyone climbing · d) A finding for the garden contractor only, who should trim the tree on the client's side  
 ✅ **b**
 
 **4. Q-SITE-19** · MC  
 A data centre has one power feed and its telecom conduit runs through an unlocked pit outside the wall. Which tasks apply?  
-a) Only the fire NOC and the generator service record · b) Only the CCTV coverage of the pit · c) Looped, redundant feeds from two separate entry points, and telecom conduits secured and monitored · d) Only the access log for the server room  
+a) Only the fire NOC and the generator service record, as the data centre already has its own backup supply · b) Only the CCTV coverage of the pit, as a camera will show anyone who tampers with it · c) Looped, redundant feeds from two separate entry points, and telecom conduits secured and monitored · d) Only the access log for the server room, which shows who entered the data hall and when  
 ✅ **c**
 
 **5. Q-BLDG-19** · Scenario  
 Staff use the exterior emergency exits as a shortcut to smoke. The exits have no alarm and no camera. What do you record?  
-a) Nothing: emergency exits must stay usable · b) Lock the exits from outside after office hours · c) A finding: exterior emergency exits should be alarmed and under CCTV · d) Post a guard at each exit permanently  
+a) Nothing: emergency exits must stay usable, and staff may use them as they wish · b) Lock the exits from outside after office hours so that nobody can use them as a shortcut to smoke · c) A finding: exterior emergency exits should be alarmed and on CCTV, with no outside hardware · d) Post a guard at each exit permanently, so that staff cannot step out to smoke there  
 ✅ **c**
 
 **6. Q-BLDG-15** · Scenario  
 A plant on the Odisha coast expects cyclones from October. What should the client have done for its roof by the summer?  
-a) Nothing until the IMD issues a warning · b) Commissioned an engineering inspection of roof panels and flashing before the season · c) Laid loose ballast stones to hold the roof sheets down · d) Relied on insurance to cover any damage  
+a) Nothing until the IMD issues a warning, when the roof can be secured at short notice · b) Commissioned an engineering inspection of roof panels and flashing before the season · c) Laid loose ballast stones along the ridge to hold the roof sheets down against the wind · d) Relied on insurance to cover any damage, as the policy pays for storm losses in full  
 ✅ **b**
 
 **7. Q-BLDG-02** · Scenario  
 The client chains the fire-exit doors on two office floors each night to stop theft. How do you grade it?  
-a) Low: record it and fix at the next review · b) Medium: fix within 90 days · c) High: fix within 30 days · d) Critical: an immediate threat to life, with an interim fix within 24 hours  
+a) Low: record it and fix it at the next routine review of the site · b) Medium: a risk to property that the client should fix within 90 days · c) High: a serious risk that the client should fix within 30 days · d) Critical: an immediate threat to life, interim fix within 24 hours  
 ✅ **d**
 
 **8. Q-ACC-09** · Scenario  
 A driver was sacked last week. He is still on the RWA's list of regular staff at the society gate, and his car sticker was not returned. What is the finding?  
-a) Access was not removed: the gate roster must be current, and keys, remotes and stickers recovered · b) None, since he no longer works for the family · c) None for the client, as the gate belongs to the RWA · d) An HR matter only  
+a) Access was not removed: the roster must be current and all keys, remotes and stickers recovered · b) None, since he no longer works for the family and has no reason to come to the society · c) None for the client, as the gate belongs to the RWA and the RWA keeps its own list · d) An HR matter only, to be settled with the driver when his final dues and notice are paid in full  
 ✅ **a**
 
 **9. Q-ACC-17** · MC  
 Electrified locks sit on an escape route. What must they do on a fire alarm or a power loss?  
-a) Stay locked to keep intruders out · b) Release, so people can get out · c) Wait for a guard to unlock them by key · d) Lock and sound a local alarm  
+a) Stay locked on both, so that intruders cannot enter during the emergency · b) Release on both, so that people can leave freely without a key · c) Wait for a guard to unlock them with a key, so that exits stay supervised · d) Lock and sound a local alarm, so that the guards know where people are  
 ✅ **b**
 
 **10. Q-ACC-04** · Scenario  
 At the exit, a contractor refuses to let the guard check his bag. What should the guard do?  
-a) Search the bag anyway, as company property may be inside · b) Hold the contractor in the guard room until the police arrive · c) Not search; record the refusal and call the supervisor, who acts under the client's written policy · d) Let him go and record nothing  
+a) Search the bag anyway, as company property may be inside and the guard is responsible for the gate · b) Hold the contractor in the guard room until the police arrive and decide what to do · c) Not search, but record the refusal and call the supervisor, who acts under the written policy · d) Let him go and record nothing, so that the contractor is not embarrassed at the gate  
 ✅ **c**
 
 **11. Q-ACC-13** · MC  
 Why do interchangeable-core locks help key control?  
-a) They cannot be picked · b) They need no keys · c) They are the cheapest locks · d) Locks can be re-keyed quickly when a key is lost or a holder leaves  
+a) They cannot be picked, so a lost key does not put the premises at risk · b) They need no keys, as the core is opened by a code entered at the door · c) They are the cheapest locks on the market, so every door can be fitted with one · d) Locks can be re-keyed quickly when a key is lost or a holder leaves  
 ✅ **d**
 
 **12. Q-ACC-18** · MC  
 Who should hold the keys and combinations of an evidence store?  
-a) A few named individuals, with access controlled to keep the chain of custody · b) Every shift supervisor · c) The guard on duty · d) The facility manager and the housekeeping contractor  
+a) A few named individuals, with access controlled to keep the chain of custody · b) Every shift supervisor, so the store can be opened at any hour of the day or night · c) The guard on duty, who signs the key in and out at the post when the shift changes · d) The facility manager and the housekeeping contractor, who clean the store each week  
 ✅ **a**
 
 **13. Q-TECH-07** · Scenario  
 The kitchen-door zone shows "BYPASSED". The installer did it during a renovation three months ago, and two maintenance visits have been logged since. What do you record?  
-a) Compliant: the renovation needed it · b) An observation only, as the other zones are armed · c) A finding: point-by-point tests at maintenance should have found the bypassed zone, and the logs should show it · d) Compliant, if the house manager knew  
+a) Compliant: the renovation needed the zone bypassed, and the installer did it as an authorised part of the renovation task · b) An observation only, as the other zones are armed and the kitchen door is not the main entry · c) A finding: point-by-point maintenance tests should have found the bypass, and the logs should show it · d) Compliant, if the house manager knew about the bypass and agreed to it when the work began  
 ✅ **c**
 
 **14. Q-TECH-02** · MC  
 A gate camera's daytime image is sharp, but at night faces are a blur. What do you check first?  
-a) The recorder hard disk · b) Whether the camera was focused at night, under the lighting actually in use · c) The number of cameras on the gate · d) The colour settings on the monitor  
+a) The recorder hard disk, in case it is failing and degrading the stored night images · b) Whether the camera was focused at night, under the lighting actually in use · c) The number of cameras on the gate, since two views would give clearer faces at night · d) The colour settings on the monitor, since a poor display would blur faces at night  
 ✅ **b**
 
 **15. Q-TECH-01** · Scenario  
 At an HNI bungalow, the recorder shows two cameras offline since early last month. The guards say the screen "always looks like that". What do you record?  
-a) A finding: nobody checks system health, and no video-loss alert reaches anyone; the logs need a named owner and a daily check · b) Compliant: the other cameras are recording · c) An observation only, as the two cameras cover the rear of the house · d) Compliant, if the AMC visit is due next month  
+a) A finding: nobody checks system health or video-loss alerts; a named owner and daily check are needed · b) Compliant: the other cameras are recording, and the guards say the screen has always looked like that · c) An observation only, as the two cameras cover the rear of the house, where little activity usually occurs at night · d) Compliant, if the AMC visit is due next month, since the vendor will then repair the faults  
 ✅ **a**
 
 **Answer key, Form B:** 1-d, 2-a, 3-b, 4-c, 5-c, 6-b, 7-d, 8-a, 9-b, 10-c, 11-d, 12-a, 13-c, 14-b, 15-a

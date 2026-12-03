@@ -6,164 +6,164 @@
 
 **Q-ACC-01** · Scenario · All · 1411, 1413  
 A visitor at a corporate tower holds a pass booked by a director's office, which says he is "a friend of a friend". His face matches the photo ID he shows. What is the gap?  
-a) None: a booked pass and a matching ID are enough · b) The visitor was not vetted: the pass shows who sponsored him, not who he is or why he came · c) Only that a guard should have escorted him · d) Only that a full copy of his ID should have been kept  
+a) None: a pass booked by a director's office and a photo ID that matches his face are enough · b) The visitor was not vetted: the pass shows who sponsored him, not who he is or why he came · c) Only that a guard should have escorted him through the building to the director · d) Only that a full copy of his ID card should have been scanned and kept in the visitor file  
 ✅ **b**. A pass is only as good as the sponsor's knowledge; visitors are vetted and approved before entry.
 
 **Q-ACC-02** · MC · All · 1378, 1379  
 The key register lists 24 keys; the cabinet holds 19, and the register has never been reconciled. What is the right corrective action?  
-a) Update the register to show 19 keys · b) Fit a lock to the key cabinet · c) Ask staff to return any keys by month end · d) Treat the 5 keys as lost, re-key the locks they open, and reconcile the register on a schedule  
+a) Update the register to show 19 keys, so that it agrees with what the cabinet holds at the moment · b) Fit a stronger lock to the key cabinet, so that no further keys can go missing from it · c) Ask staff to return any stray keys by month end, and re-count the cabinet then · d) Treat the 5 keys as lost, re-key the locks they open, and reconcile the register on a schedule  
 ✅ **d**. Unaccounted keys are lost keys: re-key, then keep the register reconciled.
 
 **Q-ACC-03** · MC · All · 1335  
 Visitors to a controlled zone must not wander beyond it. Which credential arrangement fits?  
-a) Exchange badges that stay inside the zone, with the personal badge held at the guard post · b) Visitors wear their own company ID cards · c) A paper slip signed at reception · d) A visitor badge returned at the end of the week  
+a) Exchange badges that stay inside the zone, with the personal badge held at the guard post · b) Visitors wear their own company ID cards, which the guards check against their faces · c) A paper slip signed at reception, which the visitor shows to anyone who challenges him in the zone · d) A visitor badge returned at the end of the week, with the visitor's name on the log  
 ✅ **a**. Exchange badges never leave the zone; the personal badge waits at the post.
 
 **Q-ACC-04** · Scenario · All · 1348, 1326  
 At the exit, a contractor refuses to let the guard check his bag. What should the guard do?  
-a) Search the bag anyway, as company property may be inside · b) Hold the contractor in the guard room until the police arrive · c) Not search; record the refusal and call the supervisor, who acts under the client's written policy · d) Let him go and record nothing  
+a) Search the bag anyway, as company property may be inside and the guard is responsible for the gate · b) Hold the contractor in the guard room until the police arrive and decide what to do · c) Not search, but record the refusal and call the supervisor, who acts under the written policy · d) Let him go and record nothing, so that the contractor is not embarrassed at the gate  
 ✅ **c**. Bag checks need consent and a written policy; guards have no power to search or detain on their own authority (C-03).
 
 **Q-ACC-05** · MC · All · 1327, 1326  
 A lorry is leaving an Indian plant with scrap. What should the gate check it against?  
-a) The driver's word and the lorry number · b) A phone call from the stores supervisor · c) A valid, signed material gate pass, checked against the actual load · d) The weighbridge slip alone  
+a) The driver's word and the lorry number, which the guard enters in the gate register · b) A phone call from the stores supervisor, confirming that the scrap may be released · c) A valid, signed material gate pass, checked against the actual load on the lorry · d) The weighbridge slip alone, which shows the weight of the load leaving the plant  
 ✅ **c**. Nothing leaves without a valid signed pass, and the guard checks the pass against the goods.
 
 **Q-ACC-06** · MC · All · 1328  
 The same storekeeper raises purchase orders and signs the goods-received notes. What do you record?  
-a) A segregation-of-duties finding: ordering and receiving must be split · b) Nothing, if CCTV covers the store · c) An observation, as the storekeeper is long-serving · d) A finding only once a loss is proved  
+a) A segregation-of-duties finding: ordering and receiving must be split between two people · b) Nothing, if CCTV covers the store, as the cameras would show any theft by the storekeeper · c) An observation, as the storekeeper is long-serving and has never been found at fault · d) A finding only once a loss is proved, as before that there is nothing to report  
 ✅ **a**. No single person may both order and receive goods.
 
 **Q-ACC-07** · Scenario · All · 1422  
 The server-room door is wedged open with a fire extinguisher because the card reader is slow at shift change. What do you record?  
-a) Nothing, if a guard is nearby · b) A disciplinary matter for the staff only · c) Remove the card reader to speed up shift change · d) A finding: the control is unusable at peak times, so staff defeat it; fix its usability and keep the door shut  
+a) Nothing, if a guard is nearby, as he can see anyone who walks into the server room · b) A disciplinary matter for the staff only, who should be warned not to wedge the door · c) Remove the card reader to speed up shift change, and rely on the guard at the door · d) A finding: the control is unusable at peak times, so staff defeat it, and its usability must be fixed  
 ✅ **d**. A control people cannot use gets bypassed; usability is part of access control.
 
 **Q-ACC-08** · MC · All · 1379  
 When must keys and locks be re-keyed?  
-a) Only when a key is reported stolen · b) On turnover of key personnel, and after a theft or burglary · c) Every five years · d) When the lock vendor recommends it  
+a) Only when a key is reported stolen, since that is the one sure sign of risk · b) On turnover of key personnel, and after any theft or burglary at the premises · c) Every five years, whether or not any key has been lost or anyone has left · d) When the lock vendor recommends it, as he knows when the locks have worn out and need changing  
 ✅ **b**. Re-key on turnover of key personnel and after theft or burglary.
 
 **Q-ACC-09** · Scenario · All · 1396, 1397  
 A driver was sacked last week. He is still on the RWA's list of regular staff at the society gate, and his car sticker was not returned. What is the finding?  
-a) Access was not removed: the gate roster must be current, and keys, remotes and stickers recovered · b) None, since he no longer works for the family · c) None for the client, as the gate belongs to the RWA · d) An HR matter only  
+a) Access was not removed: the roster must be current and all keys, remotes and stickers recovered · b) None, since he no longer works for the family and has no reason to come to the society · c) None for the client, as the gate belongs to the RWA and the RWA keeps its own list · d) An HR matter only, to be settled with the driver when his final dues and notice are paid in full  
 ✅ **a**. The gate must know who has left, and every credential is recovered at separation.
 
 **Q-ACC-10** · MC · All · 1372, 1430  
 What is the right basis for granting access to an R&D lab?  
-a) Seniority in the company · b) Approval by any manager on request · c) Current job function and need-to-know · d) Length of service  
+a) Seniority in the company, as senior staff can be trusted with every area · b) Approval by any manager on request, recorded in the access register · c) Current job function and need-to-know, reviewed whenever the role changes · d) Length of service, as long-serving staff have proved themselves over the years  
 ✅ **c**. Access follows current duties and need-to-know, not rank.
 
 **Q-ACC-11** · Scenario · All · 4178  
 At a Juhu apartment tower, household staff and delivery riders walk past the gate with a nod from the guard; nothing is written down. What do you check against?  
-a) That full Aadhaar copies of all riders are kept on file · b) That domestic help, delivery staff and drivers are logged with photo ID at the gate, in line with the RWA's gate controls · c) Nothing, since riders stay only a few minutes · d) That the guard knows the riders by sight  
+a) That full Aadhaar copies of every rider and helper are photocopied and kept in the gate register · b) That domestic help, riders and drivers are logged with photo ID at the gate, in line with RWA controls · c) Nothing, since riders stay only a few minutes and the flats they visit can vouch for them · d) That the guard knows the riders by sight, as regular faces need no entry in a register  
 ✅ **b**. Residence gates log household staff, riders and drivers with photo ID, aligned with RWA controls (masked Aadhaar only).
 
 **Q-ACC-12** · MC · All · 1386  
 Which lock type should the auditor expect to see phased out?  
-a) Interchangeable-core cylinders · b) Lever locks on safe deposit boxes · c) High-security restricted-key cylinders · d) Warded locks  
+a) Interchangeable-core cylinders, which allow quick re-keying when a key is lost · b) Lever locks on safe deposit boxes, which have several levers to lift · c) High-security restricted-key cylinders, with controlled key blanks and register · d) Warded locks, which are obsolete and easily opened with a skeleton key  
 ✅ **d**. Warded locks are obsolete and easily defeated.
 
 **Q-ACC-13** · MC · All · 1381  
 Why do interchangeable-core locks help key control?  
-a) They cannot be picked · b) They need no keys · c) They are the cheapest locks · d) Locks can be re-keyed quickly when a key is lost or a holder leaves  
+a) They cannot be picked, so a lost key does not put the premises at risk · b) They need no keys, as the core is opened by a code entered at the door · c) They are the cheapest locks on the market, so every door can be fitted with one · d) Locks can be re-keyed quickly when a key is lost or a holder leaves  
 ✅ **d**. Swapping a core is fast, so re-keying actually gets done.
 
 **Q-ACC-14** · Scenario · All · 1349, 1350  
 At a plant, outgoing finished goods and incoming raw material share one dock, and loads are passed on the driver's paperwork. What is the gap?  
-a) Only that the dock needs more CCTV · b) Cargo must be physically segregated, and shipments observed and counted against the bill of lading or inventory · c) Only that the guard strength is too low · d) None, if the invoice totals match  
+a) Only that the dock needs more CCTV, since cameras alone would record every handover of loads · b) Cargo must be segregated, and shipments observed and counted against the bill of lading or inventory · c) Only that the guard strength at the dock is too low, as extra guards would watch every load pass the gate · d) None, provided the invoice totals match the driver's paperwork at the month-end reconciliation  
 ✅ **b**. Separate incoming and outgoing cargo, and check goods physically against the papers.
 
 **Q-ACC-15** · MC · All · 1374, 1376  
 What sets Highly Restricted access apart from Restricted access?  
-a) Highly Restricted lists are reviewed once a year · b) Highly Restricted is open to all managers · c) Highly Restricted is limited to named need-to-know people with a signed NDA and executive approval, and its list is reviewed quarterly · d) Restricted access needs executive approval for each name  
+a) Its list is reviewed once a year, and any department head may add a name without further approval · b) It is open to every manager, since their seniority already covers the need-to-know test · c) Only named need-to-know people, with a signed NDA and executive approval, and a quarterly list review · d) It is Restricted access that needs executive approval for each name, while Highly Restricted needs none  
 ✅ **c**. Highly Restricted means named people, NDA, executive approval and quarterly review.
 
 **Q-ACC-16** · Scenario · All · 1366  
 The client plans to buy a CT X-ray screening lane for its lobby next month. What do you check?  
-a) That nuisance-alarm rates and capital cost were assessed before procurement · b) That the vendor quoted the lowest price · c) That RAIVAN has recommended a vendor · d) That the guards at the lane will be armed  
+a) That nuisance-alarm rates and capital cost were assessed before procurement was approved · b) That the vendor quoted the lowest price among all the bids received for the lane · c) That RAIVAN has recommended a vendor, so the client can order straight from the approved list · d) That the guards at the lane will be armed, so any screening alarm is dealt with at once  
 ✅ **a**. Screening technology is assessed for nuisance alarms and cost before it is bought.
 
 **Q-ACC-17** · MC · All · 1436  
 Electrified locks sit on an escape route. What must they do on a fire alarm or a power loss?  
-a) Stay locked to keep intruders out · b) Release, so people can get out · c) Wait for a guard to unlock them by key · d) Lock and sound a local alarm  
+a) Stay locked on both, so that intruders cannot enter during the emergency · b) Release on both, so that people can leave freely without a key · c) Wait for a guard to unlock them with a key, so that exits stay supervised · d) Lock and sound a local alarm, so that the guards know where people are  
 ✅ **b**. Electrified locks release on fire alarm and power loss; a door that traps people is a life-safety failure.
 
 **Q-ACC-18** · MC · All · 1393, 1394  
 Who should hold the keys and combinations of an evidence store?  
-a) A few named individuals, with access controlled to keep the chain of custody · b) Every shift supervisor · c) The guard on duty · d) The facility manager and the housekeeping contractor  
+a) A few named individuals, with access controlled to keep the chain of custody · b) Every shift supervisor, so the store can be opened at any hour of the day or night · c) The guard on duty, who signs the key in and out at the post when the shift changes · d) The facility manager and the housekeeping contractor, who clean the store each week  
 ✅ **a**. Evidence-store keys go to a few named people; access control protects the chain of custody.
 
 **Q-ACC-19** · Scenario · All · 1331  
 With the bank's agreement you test the ATM vestibule duress alarm. It sounds a buzzer in an empty back office, and nobody responds. What do you record?  
-a) Compliant: the alarm exists and works · b) An observation only · c) A need for a louder buzzer · d) A finding: a duress alarm must bring a real response  
+a) Compliant: the alarm exists, and it sounds when the button is pressed · b) An observation only, as the buzzer worked and the bank had agreed to the test beforehand · c) A need for a louder buzzer, so that staff in the back office can hear it · d) A finding: a duress alarm must bring a real response from someone who can act  
 ✅ **d**. A duress alarm counts only if someone responds to it.
 
 **Q-ACC-20** · MC · All · 1382, 1392  
 Which master-key practice is correct?  
-a) A copy of the master key for each shift supervisor · b) The master key left at the guard post overnight · c) A justified key hierarchy, with a single master set that is never duplicated or taken off site · d) The master key held by the society manager for emergencies  
+a) A copy of the master key for each shift supervisor, so every shift can open any door · b) The master key left at the guard post overnight, so the night guard can respond to alarms · c) A justified key hierarchy, with one master set never duplicated or taken off site · d) The master key taken home by the society manager, so that it is on hand for emergencies  
 ✅ **c**. Master keying is justified and limited; the single master set is never copied or removed.
 
 ## BLDG
 
 **Q-BLDG-01** · Scenario · All · 1276, 1289  
 A bank strongroom has a rated door and reinforced concrete walls. Its floor is the ordinary slab over a basement shop let to a tenant. What do you record?  
-a) Nothing: the door and walls meet the grade · b) A finding: delay is not balanced, because the floor is a weak face of the room · c) An observation: add a second camera inside the strongroom · d) A finding: upgrade the door to a higher grade  
+a) Nothing: the door and walls meet the required grade, so the room as a whole meets it · b) A finding: delay is unbalanced, because the floor slab is a weak face of the strongroom · c) An observation: add a second camera inside the strongroom to cover the floor and the door · d) A finding: upgrade the door to a higher grade, since the door is the usual point of attack  
 ✅ **b**. Every face of a protected room must give equal delay. An attacker picks the weakest face (the Juinagar lesson).
 
 **Q-BLDG-02** · Scenario · All · 1244, 1250, 1311  
 The client chains the fire-exit doors on two office floors each night to stop theft. How do you grade it?  
-a) Low: record it and fix at the next review · b) Medium: fix within 90 days · c) High: fix within 30 days · d) Critical: an immediate threat to life, with an interim fix within 24 hours  
+a) Low: record it and fix it at the next routine review of the site · b) Medium: a risk to property that the client should fix within 90 days · c) High: a serious risk that the client should fix within 30 days · d) Critical: an immediate threat to life, interim fix within 24 hours  
 ✅ **d**. An immediate threat to life is Critical whatever the likelihood (D26 override). Free egress is the rule.
 
 **Q-BLDG-03** · MC · All · 1248, 1249, 1250  
 Which arrangement is right for an electromagnetic lock on an emergency egress door?  
-a) Fail-safe: it releases on fire alarm and on power loss, with no battery holding it locked · b) Fail-secure, with a UPS so it stays locked in power cuts · c) Fail-safe, with a four-hour battery so it stays locked during power cuts · d) Replace it with an electric deadbolt and a key override at reception  
+a) Fail-safe: it releases on fire alarm and on power loss, with no battery holding it locked · b) Fail-secure, with a UPS so that it stays locked through power cuts and keeps the room secure · c) Fail-safe, but with a four-hour battery so that it stays locked during any power cut · d) Replace it with an electric deadbolt, with a key override held at reception for emergencies  
 ✅ **a**. On an egress path the lock must let people out when power or the fire alarm says so. A battery that holds it locked, or an electric deadbolt, can trap them.
 
 **Q-BLDG-04** · Scenario · All · 1253, 1288  
 The client has fitted an expensive high-security lock to a hollow-core door in a gypsum partition, with an open false ceiling above. What is the finding?  
-a) None: the lock carries a recognised rating · b) An observation: add a camera to watch the door · c) A finding: protection is unbalanced, as an attacker can go through the door leaf, the wall or the ceiling · d) A finding: replace the lock with a biometric reader  
+a) None: the lock carries a recognised rating, so the door meets the standard the client asked for · b) An observation: add a camera to watch the door and the corridor outside it after hours · c) A finding: protection is unbalanced, as an attacker can go through the door, the partition or the ceiling · d) A finding: replace the lock with a biometric reader, so that only enrolled users can open it  
 ✅ **c**. Structural balance: a premium lock on a flimsy door, partition or open ceiling adds no real delay.
 
 **Q-BLDG-05** · MC · All · 1239, 1318  
 What does building hardening have to achieve to work?  
-a) Stop every attacker for as long as they keep trying · b) Deter casual intruders, and nothing more · c) Delay the attacker for longer than detection and response take · d) Meet the highest grade available on the market  
+a) Stop every attacker for as long as they keep trying, however many tools they bring · b) Deter casual intruders, and nothing more, as no door can stop a determined attacker · c) Delay the attacker for longer than detection and the response need to arrive on site · d) Meet the highest grade available on the market, whatever the client's threat and budget  
 ✅ **c**. Hardening buys time. It works only if detection and response arrive inside that time (C-02).
 
 **Q-BLDG-06** · Scenario · All · 1241, 1244  
 In a Mumbai office tower, managers want staff kept off other tenants' floors via the stairs. Which stair-door set-up do you look for?  
-a) Free egress into the stair from every floor; re-entry to tenant floors controlled; stair-side locks release on fire alarm or power loss · b) Stair doors locked on both sides, with keys held by the guards · c) All stair doors left unlocked at all times · d) Keyed re-entry for staff only, with no release on fire alarm  
+a) Free egress into the stair, controlled re-entry onto floors, and locks that release on fire alarm or power loss · b) Stair doors locked on both sides, so that tenants cannot cross floors, with keys held by the guards · c) All stair doors left unlocked at all times, so that people can move freely between floors · d) Keyed re-entry for staff only, with the locks held shut during a fire alarm to stop intruders  
 ✅ **a**. People must always get into the stair and out of the building. Re-entry can be controlled, but the locks must drop in a fire or power failure.
 
 **Q-BLDG-07** · MC · All · 4179  
 Task 4179 checks a high-rise against NBC 2016 Part 4. Which three features does it name?  
-a) Guard posts, CCTV and boom barriers · b) Safe rooms, vaults and blast film · c) Sprinklers, smoke detectors and extinguishers · d) Refuge areas, fire lifts and pressurised staircases  
+a) Guard posts, CCTV and boom barriers at the main entrance and basement ramp · b) Safe rooms, vaults and blast film on the glazing of the lower floors · c) Sprinklers, smoke detectors and extinguishers installed on each floor of the building · d) Refuge areas, fire lifts and pressurised staircases for use during a fire  
 ✅ **d**. Task 4179, an India addition, names refuge areas, fire lifts and pressurised staircases.
 
 **Q-BLDG-08** · Scenario · All · 1298, 1304  
 A Juhu bungalow has fixed MS grilles on every window. The family sleeps on the first floor, and the only stair is next to the kitchen. What do you check?  
-a) Nothing: grilles on every window are good security · b) Whether anyone on the first floor can get out if the stair is on fire; window bars must meet fire egress codes · c) Whether the grilles are painted against rust · d) Whether each grille has an alarm sensor fitted  
+a) Nothing: grilles on every window are good security and keep the family safe at night · b) Whether the first floor can escape if the stair is on fire, as window bars must meet fire egress codes · c) Whether the grilles are painted against rust, as rusted bars weaken and fail early · d) Whether each grille has an alarm sensor fitted, so that any cutting is detected at once  
 ✅ **b**. Bars and grilles must still let people escape. A sleeping floor with no way out is a life-safety finding.
 
 **Q-BLDG-09** · MC · All · 1276  
 Where should a vault be placed?  
-a) On an interior wall, not in the basement, with equal delay on all six faces · b) In the basement, against the outer wall · c) On the ground floor, on an outer wall for quick police access · d) On the top floor, under the roof slab  
+a) On an interior wall above the basement, with equal delay on all six faces · b) In the basement, against the outer wall, to keep it hidden from public view · c) On the ground floor, on an outer wall for quick police access in an emergency · d) On the top floor, under the roof slab, where flooding cannot reach it and the roof is thick  
 ✅ **a**. An interior position keeps the vault away from outside attack, flooding and tunnelling; every face must give the same delay.
 
 **Q-BLDG-10** · Scenario · All · 1274  
 The client keeps its backup hard drives in a fire safe rated for paper. What do you record?  
-a) Compliant, if the safe has a one-hour fire rating · b) An observation only, as the drives are in a safe · c) Compliant, if the safe is bolted to the floor · d) A finding: paper survives to about 177 °C, but digital media need about 52 °C  
+a) Compliant, if the safe has a one-hour fire rating, which suits every kind of record · b) An observation only, as the drives are in a fire safe, which gives them some protection · c) Compliant, if the safe is bolted to the floor and has a combination lock on its door · d) A finding: a paper-rated safe allows about 177 °C inside, but digital media survive only about 52 °C  
 ✅ **d**. Fire-rated safes must match the media: paper 177 °C, magnetic 66 °C, digital 52 °C.
 
 **Q-BLDG-11** · MC · All · 1296, 1300  
 Which glazing holds its fragments together best when struck by a blast?  
-a) Annealed glass · b) Wired glass · c) Laminated glass · d) Float glass with a tinted solar film  
+a) Annealed glass in a thick section, such as 12 mm, fitted in a strong frame · b) Wired glass, with a steel mesh set into the sheet during manufacture · c) Laminated glass, with a plastic interlayer between sheets · d) Float glass with a tinted solar film on the outer face of the pane  
 ✅ **c**. Laminated glass holds its fragments on the interlayer. Annealed glass breaks into dangerous shards.
 
 **Q-BLDG-12** · Scenario · All · 1237, 1238  
 An HNI wants a safe room at a farmhouse where the police are 40 minutes away. Beyond a strong door, what must it have?  
-a) A large window so the family can watch the approach · b) Communications independent of the house line, plus water, air and first aid · c) CCTV recording only · d) Its location briefed to all household staff in a drill  
+a) A large window so the family can watch the approach of anyone coming to the house · b) Communications independent of the house line, plus water, ventilation and first aid · c) CCTV recording of the house exterior and nothing else, as the police will review it later · d) Its location briefed to all household staff in a drill, so that everyone can reach it  
 ✅ **b**. Where response is slow, the room must sustain the family and let them call for help. Its location stays need-to-know.
 
 **Q-BLDG-13** · MC · All · 1254  
@@ -173,64 +173,64 @@ a) 300 mm · b) 250 mm · c) 150 mm · d) 100 mm
 
 **Q-BLDG-14** · Scenario · All · 1257, 1258  
 A data centre's fresh-air intake is at pavement level beside a public road. What do you check?  
-a) That it is raised or protected by a baffle, grille and sensors, with isolation dampers the SOC can close · b) Only that a camera covers it · c) That it is painted to blend into the wall · d) That its filter is changed every month  
+a) That it is raised or shielded with grille and sensors, and has dampers the SOC can close · b) Only that a camera covers it and that the footage is kept for the standard period · c) That it is painted to blend into the wall, so that it does not attract attention · d) That its filter is changed every month and the change is signed in the maintenance log by the vendor  
 ✅ **a**. A low intake is open to tampering or a release of smoke or chemicals. Raise or shield it, and let the SOC shut it off.
 
 **Q-BLDG-15** · Scenario · All · 1268, 1287  
 A plant on the Odisha coast expects cyclones from October. What should the client have done for its roof by the summer?  
-a) Nothing until the IMD issues a warning · b) Commissioned an engineering inspection of roof panels and flashing before the season · c) Laid loose ballast stones to hold the roof sheets down · d) Relied on insurance to cover any damage  
+a) Nothing until the IMD issues a warning, when the roof can be secured at short notice · b) Commissioned an engineering inspection of roof panels and flashing before the season · c) Laid loose ballast stones along the ridge to hold the roof sheets down against the wind · d) Relied on insurance to cover any damage, as the policy pays for storm losses in full  
 ✅ **b**. Inspection comes before the season, not after the warning. Loose ballast becomes a missile in high winds.
 
 **Q-BLDG-16** · MC · All · 1324, 1243  
 A security lock on a stair door clashes with the fire-safety design. Who resolves the conflict?  
-a) The guard agency supervisor · b) The security head, alone · c) Security with the fire engineers; the resolution is coordinated and recorded · d) The lock vendor  
+a) The guard agency supervisor, who knows how the door is used on the night shift · b) The security head, alone, since the lock was fitted on his instruction and he owns the risk · c) Security together with the fire engineers, with the resolution coordinated and recorded · d) The lock vendor, who knows the product and can say whether it complies with fire rules  
 ✅ **c**. Fire and life-safety conflicts are resolved with fire engineers, never by security alone.
 
 **Q-BLDG-17** · Scenario · All · 1320  
 A 12-storey office has one staffed lobby. What protects the upper floors if a hostile group breaches the lobby?  
-a) Locked lifts, secured stairs and shutters that can isolate the floors above, with egress kept free · b) More guards at reception · c) Turnstiles at the lobby only · d) More CCTV cameras in the lobby  
+a) Locked lifts, secured stairs and shutters that isolate the floors above, with egress kept free · b) More guards at reception, so that a hostile group is stopped before it reaches the lifts or stairs · c) Turnstiles at the lobby only, which slow people entering the building one by one · d) More CCTV cameras in the lobby, so that the group can be recorded and later identified  
 ✅ **a**. Layers behind the lobby must be able to isolate upper floors without trapping the people on them.
 
 **Q-BLDG-18** · MC · All · 1293  
 From what building height does task 1293 require a progressive-collapse check?  
-a) Only buildings over 15 m · b) Only buildings over ten storeys · c) Only government buildings · d) Buildings of three or more storeys  
+a) Only buildings taller than 15 m, as shorter ones cannot collapse progressively under any load · b) Only buildings of more than ten storeys, since lower ones carry too little load · c) Only government buildings, since private owners are not covered by the task · d) Buildings of three or more storeys, checked using IS 4991 and international guidance  
 ✅ **d**. Task 1293: buildings of three or more storeys, using IS 4991 and international guidance, with redundant load paths.
 
 **Q-BLDG-19** · Scenario · All · 1263, 1233  
 Staff use the exterior emergency exits as a shortcut to smoke. The exits have no alarm and no camera. What do you record?  
-a) Nothing: emergency exits must stay usable · b) Lock the exits from outside after office hours · c) A finding: exterior emergency exits should be alarmed and under CCTV · d) Post a guard at each exit permanently  
+a) Nothing: emergency exits must stay usable, and staff may use them as they wish · b) Lock the exits from outside after office hours so that nobody can use them as a shortcut to smoke · c) A finding: exterior emergency exits should be alarmed and on CCTV, with no outside hardware · d) Post a guard at each exit permanently, so that staff cannot step out to smoke there  
 ✅ **c**. Exits stay free for escape, but use of them is detected: alarmed, on camera, no outside hardware.
 
 **Q-BLDG-20** · Scenario · All · 1226, 1239  
 A fellow auditor says: "Any door falls to a good breacher in seconds, so door specifications do not matter." What is the right reply?  
-a) Agree, and spend the money on guards instead · b) Door class is matched to the client's likely threat, and delay is judged against the client's response time · c) Fit vault doors throughout the building · d) Rely on CCTV in place of doors  
+a) Agree, and spend the door budget on extra guards, who can react to any breach in a matter of seconds · b) Door class is matched to the client's likely threat, and delay judged against its response time · c) Fit vault doors throughout the building, so that no breacher can get through any door · d) Rely on CCTV in place of doors, as a camera will record every breach for the police  
 ✅ **b**. The client is not facing an SF assault team. Hardening is matched to the client's threat and response time.
 
 ## C-01
 
 **Q-C01-01** · Scenario · All · Method: nothing assumed  
 A client's guard agency says its guards are "fully trained". When is this task closed?  
-a) When the agency confirms it in writing · b) When the client accepts the agency's word · c) When training records and a test of the guards show it · d) When the guard supervisor signs it off  
+a) When the agency confirms it in writing on its own letterhead · b) When the client accepts the agency's word after a meeting · c) When training records and a test of the guards show it · d) When the guard supervisor signs off the training register  
 ✅ **c**. A task closes on evidence, never on someone's word.
 
 **Q-C01-02** · MC · All · Framework  
 Which RAIVAN stage covers insider threat?  
-a) 1 Assess · b) 2 Anticipate · c) 5 Train · d) 6 Assure  
+a) 1 Assess · b) 2 Anticipate · c) 4 Prepare · d) 6 Assure  
 ✅ **b**. Personnel and insider threat sit in Stage 2 Anticipate.
 
 **Q-C01-03** · MC · All · CORE-03  
 A task in scope carries the Legal flag. What do you do first?  
-a) Do it carefully and note the flag · b) Skip it · c) Ask the client's security head · d) Get counsel's clearance before acting  
+a) Do it with care and note the flag · b) Skip the task and leave it unrecorded · c) Ask the client's security head to approve it · d) Get counsel's clearance before acting  
 ✅ **d**. Legal-flagged tasks are cleared with counsel before fieldwork.
 
 **Q-C01-04** · MC · All · Engagement models  
 In which model does an ex-SF executive run Train and Assure on site every day?  
-a) Comprehensive Assurance with a Dedicated RAIVAN Executive · b) Assessment & Strategic Plan · c) Comprehensive Assurance with Periodic Independent Reviews · d) All three  
+a) Comprehensive Assurance with a Dedicated RAIVAN Executive · b) Assessment & Strategic Plan, a one-off project with no daily presence · c) Comprehensive Assurance with Periodic Independent Reviews · d) All three, since each model puts an executive on site daily  
 ✅ **a**. The Dedicated Executive model puts an ex-SF executive on site.
 
 **Q-C01-05** · Scenario · All · CORE-02  
 The client has two days and asks you to "just check the cameras". What do you do?  
-a) Check the cameras and report nothing else · b) Refuse the engagement · c) Audit the Electronic security systems tasks, tell the client in writing which stages remain unaudited, and record the excluded sub-categories · d) Try to cover all 4,181 tasks in two days  
+a) Check the cameras as asked and report nothing about the other stages, so that the client is not alarmed by the gaps · b) Refuse the engagement, because two days is too short for any audit worth putting the RAIVAN name to · c) Audit the Electronic security systems tasks, tell the client in writing which stages stay unaudited, and record the exclusions · d) Try to cover all 4,181 tasks in two days by splitting the team across every stage, category and site area  
 ✅ **c**. A reduced scope is fine if it is recorded and the client knows what was not covered.
 
 **Q-C01-06** · MC · All · Framework  
@@ -240,27 +240,27 @@ a) 6 stages, 16 categories, 184 sub-categories, 4,181 tasks · b) 7 domains, 16 
 
 **Q-C01-07** · MC · All · D6  
 Which statement describes RAIVAN correctly?  
-a) A guard agency with an audit division · b) A CPP-aligned security consultancy · c) An independent assurance firm that sells no equipment and is not a guard agency · d) A security-systems integrator  
+a) A guard agency with a separate audit division that grades its own client sites · b) A CPP-aligned security consultancy that certifies clients against CPP standards · c) An independent assurance firm that sells no equipment and is not a guard agency · d) A security-systems integrator that installs and audits its own systems for clients  
 ✅ **c**. RAIVAN is independent and claims no CPP or ASIS status.
 
 **Q-C01-08** · MC · All · CORE-02  
 What is your audit plan built from?  
-a) A walk of the site, using your experience · b) The catalogue, filtered to the client's applicable sub-categories · c) The client's own list of concerns · d) Last year's report  
+a) A walk of the site, using your experience of similar clients · b) The catalogue, filtered to the client's applicable sub-categories · c) The client's own list of concerns, as given at the first meeting · d) Last year's report, updated with whatever has changed since  
 ✅ **b**. The filtered catalogue is the audit plan.
 
 **Q-C01-09** · Scenario · All · CORE-02  
 A private residence has no armed guards, so the armed-guard sub-category does not apply. What do you record?  
-a) Nothing. It is obvious · b) "N/A" with no further note · c) The reason it does not apply · d) A finding against the client  
+a) Nothing, as it is obvious · b) "N/A" with no note on why · c) The reason it does not apply · d) A finding against the client  
 ✅ **c**. Every excluded sub-category is recorded with its reason.
 
 **Q-C01-10** · MC · All · Roles  
 Who grades the findings, writes the report and faces the client?  
-a) L1 Field Auditor · b) L3 Specialist · c) The client's security head · d) L2 Lead Auditor  
+a) L1 Field Auditor · b) L3 Specialist · c) The client's MD · d) L2 Lead Auditor  
 ✅ **d**. The Lead Auditor owns grading, the report and the client.
 
 **Q-C01-11** · MC · All · CORE-01  
 What must be confirmed in writing before any work starts?  
-a) The engagement model and the scope · b) The final grades · c) The team's arms licences · d) The client's insurance policy  
+a) The engagement model and the scope · b) The final grades and report layout · c) The team's arms licences and permits · d) The client's insurance policy details  
 ✅ **a**. Model and scope are confirmed in writing first.
 
 **Q-C01-12** · MC · All · Framework  
@@ -275,39 +275,39 @@ a) To whoever is free on the day · b) To the client's staff · c) To the Lead A
 
 **Q-C01-14** · Scenario · All · SF bridge: what to unlearn  
 The client decides not to fix a gap you consider serious. What is your role?  
-a) Order the security head to fix it · b) Make sure the client's decision is an informed one; the client owns the risk · c) Refuse to sign the report · d) Fix it yourself before you leave  
+a) Order the security head to fix it before the report is signed off · b) Make sure the decision is an informed one, as the client owns the risk · c) Refuse to sign the report until the client agrees to fix the gap · d) Fix it yourself before you leave, so the report shows no open gap  
 ✅ **b**. You advise; you do not command.
 
 ## C-02
 
 **Q-C02-01** · MC · All · 105  
 Who owns a risk?  
-a) The security head · b) The guard agency · c) The RAIVAN Lead Auditor · d) The asset owner: the MD, the family head or the business-unit head  
+a) The security head, who runs the controls day to day · b) The guard agency, which operates the controls on site · c) The RAIVAN Lead Auditor, who grades the risk in the report · d) The asset owner (the MD, family head or business-unit head)  
 ✅ **d**. The asset owner owns the risk; security advises.
 
 **Q-C02-02** · MC · All · Risk formula  
 Risk = Threat × Vulnerability × …?  
-a) Impact · b) Likelihood · c) Response time · d) Cost  
+a) Impact · b) Likelihood · c) Response · d) Budget  
 ✅ **a**. Risk = Threat × Vulnerability × Impact.
 
 **Q-C02-03** · Scenario · All · Layered defence  
 An intruder needs 3 minutes to reach the vault. The response takes 8 minutes. What is the finding?  
-a) None. Both times are short · b) A 5-minute gap between delay and response · c) The guards need more training · d) Add more cameras  
+a) None, because 3 and 8 minutes are both short · b) A 5-minute gap between delay and response · c) The guards need more training to arrive faster · d) Add more cameras at the vault and the approach  
 ✅ **b**. Delay must last longer than the response time.
 
 **Q-C02-04** · MC · All · 388  
 A client decides not to fix a low-value risk. What makes that acceptable?  
-a) A verbal agreement · b) The auditor's approval · c) A written acceptance, signed by the asset owner · d) Nothing. Every risk must be fixed  
+a) A verbal agreement made at the exit meeting · b) The auditor's approval noted in the report · c) A written acceptance, signed by the asset owner · d) Nothing, as every risk must be fixed in full  
 ✅ **c**. Risk acceptance is written and signed by the asset owner.
 
 **Q-C02-05** · Scenario · All · 111, 352  
 You recommend ₹40 lakh of CCTV to protect ₹10 lakh of stock. What went wrong?  
-a) The control costs more than the loss it prevents · b) Nothing. Better kit is always safer · c) The CCTV brand was wrong · d) The client should have asked for more  
+a) The control costs more than the loss it prevents · b) Nothing, as better equipment is always safer · c) The CCTV brand chosen was not the market leader · d) The client should have asked for even more cover  
 ✅ **a**. Recommend a proportionate control, or record the client's acceptance of the risk.
 
 **Q-C02-06** · MC · All · 281  
 Who decides what counts as an asset?  
-a) The asset owner, agreed before the assessment · b) The auditor · c) The insurer · d) The guard supervisor  
+a) The asset owner, agreed before the assessment · b) The auditor, from experience of similar clients · c) The insurer, from the schedule in the policy · d) The guard supervisor, from the site's stock list  
 ✅ **a**. Assets are agreed with the owner before the assessment.
 
 **Q-C02-07** · MC · All · 387  
@@ -322,22 +322,22 @@ a) Avoid · b) Reduce · c) Transfer · d) Accept
 
 **Q-C02-09** · Scenario · All · Risk formula  
 An organised gang operates near the client's warehouse. The client cannot change that. Where should the treatment focus?  
-a) Nowhere. The risk cannot change · b) On the threat only · c) On the vulnerability and the impact · d) On moving the warehouse at any cost  
+a) Nowhere, as the risk cannot change · b) On the threat only, not the asset · c) On the vulnerability and the impact · d) On moving the warehouse at any cost  
 ✅ **c**. If one factor cannot move, cut the others, starting with the cheapest.
 
 **Q-C02-10** · MC · All · Speak business  
 Which sentence would you use with an MD?  
-a) "The perimeter is weak." · b) "Your guards are useless." · c) "This is a high threat." · d) "An intruder can reach the server room in 90 seconds. Guards respond in 8 minutes."  
+a) "The perimeter is weak, and our overall security posture needs a lot of work." · b) "Your guards are useless, and they would not stop a determined intruder even in daylight." · c) "This is a high threat, so the risk to the server room is serious and urgent." · d) "An intruder can reach the server room in 90 seconds. Guards respond in 8 minutes."  
 ✅ **d**. Speak business: measured facts, not tactical labels.
 
 **Q-C02-11** · MC · All · 118  
 What failed at Manesar in 2012?  
-a) The perimeter fence · b) A people risk the business never treated as a security risk · c) The CCTV system · d) The fire plan  
+a) The perimeter fence, which was breached by outside intruders · b) A people risk the business never treated as a security risk · c) The CCTV system, which did not cover the shop floor · d) The fire plan, which was not rehearsed with the staff  
 ✅ **b**. No perimeter failed; an untreated people risk did.
 
 **Q-C02-12** · MC · All · 284  
 How is the total cost of loss for an asset calculated?  
-a) Net of insurance or indemnity · b) At replacement price only · c) At the book value · d) Doubled for safety  
+a) Net of any insurance or indemnity · b) At the replacement price alone · c) At the book value of the asset · d) Doubled, to allow a safety margin  
 ✅ **a**. Total cost of loss is net of insurance or indemnity.
 
 **Q-C02-13** · MC · All · Layered defence  
@@ -347,265 +347,265 @@ a) Detect → Deter → Respond → Delay · b) Deter → Delay → Detect → R
 
 **Q-C02-14** · Scenario · All · Who you deal with  
 You are briefing the CFO on a finding. What should you frame it in?  
-a) Tactical terms · b) ₹: the cost of the loss against the cost of the fix · c) Liability · d) Staff morale  
+a) Tactical terms such as camera angles and posts · b) ₹, the cost of the loss against the cost of the fix · c) Liability, citing the sections of law that apply · d) Staff morale, and how it affects guard turnover  
 ✅ **b**. The CFO wants ₹, Legal wants liability, HR wants people.
 
 ## C-03
 
 **Q-C03-01** · Scenario · All · 216  
 At night, a guard catches a man stealing a laptop. What may the guard do?  
-a) Lock him in the guardroom until the MD decides in the morning · b) Arrest him under BNSS s.40, use only the force necessary, and hand him to the police within 6 hours · c) Take a statement and let him go · d) Hold him for 24 hours  
+a) Lock him in the guardroom overnight and let the MD decide what to do with him in the morning · b) Arrest him under BNSS s.40 with only necessary force, and hand him to the police within 6 hours · c) Take a written statement, note his address and let him go once the laptop is returned · d) Hold him for 24 hours, questioning him in turns, and then hand him over to the police  
 ✅ **b**. Holding him beyond this is wrongful confinement (BNS ss.126–127).
 
 **Q-C03-02** · Scenario · All · 4183  
 During a pretext test, may you tell reception you are from the local police station?  
-a) Yes, if the client agreed · b) Yes, if you do not show a badge · c) Only at night · d) No. That is personating a public servant (BNS s.204); use a neutral cover such as a courier  
+a) Yes, as long as the client has agreed to the test and the police are told afterwards · b) Yes, provided you do not show a badge or any police identity card to reception staff on duty · c) Only at night, when reception is staffed by a guard who cannot check the claim with the station · d) No, that is personating a public servant (BNS s.204), so use a neutral cover such as a courier  
 ✅ **d**. Pretext tests use a neutral cover only.
 
 **Q-C03-03** · Scenario · All · Written authorisation  
 The client wants a covert entry test "tonight, informally". What do you do?  
-a) Proceed, because the client asked · b) Proceed, but take photos · c) First get a written authorisation stating the scope, dates, names and methods · d) Proceed, and inform the police afterwards  
+a) Proceed, since the client has asked for it and is paying for the audit · b) Proceed, but photograph every step so that a full record of the test exists · c) Get written authorisation first, stating scope, dates, names and methods · d) Proceed, and inform the police station afterwards so they have the details  
 ✅ **c**. Without it, entry is criminal trespass (BNS s.329).
 
 **Q-C03-04** · MC · All · 171  
 What makes CCTV footage admissible in court?  
-a) A pen-drive copy signed by the guard · b) The client's verbal confirmation · c) A screenshot printed on letterhead · d) A BSA s.63 certificate and a logged chain of custody  
+a) A pen-drive copy signed by the guard on duty that night · b) The client's verbal confirmation that it is genuine · c) A screenshot printed on the client's letterhead and stamped · d) A BSA s.63 certificate and a logged chain of custody  
 ✅ **d**. Electronic records need a s.63 certificate and a chain of custody.
 
 **Q-C03-05** · MC · All · 4155  
 Within how many hours must a cyber incident be reported to CERT-In?  
-a) 6 · b) 24 · c) 48 · d) 72  
+a) 6 hours · b) 8 hours · c) 24 hours · d) 72 hours  
 ✅ **a**. 6 hours; logs are kept for 180 days.
 
 **Q-C03-06** · Scenario · All · 4152  
 A guard agency shows a Maharashtra PSARA licence for guards posted in Gujarat. What is the finding?  
-a) None. One licence covers India · b) Low: paperwork only · c) Critical: the agency is not licensed in Gujarat · d) Ask the agency to email a copy later  
+a) None, as one PSARA licence covers all of India · b) Low, because it is a paperwork matter only · c) Critical: the agency is not licensed in Gujarat · d) Ask the agency to email its Gujarat licence next week  
 ✅ **c**. A PSARA licence is needed in every state of deployment.
 
 **Q-C03-07** · Scenario · All · D19  
 An auditor holds a valid arms licence. May they carry the weapon on an audit?  
-a) Yes, within the licence's terms and area, with the client's knowledge and within the site's rules; never on a covert or red-team test · b) Yes, anywhere and any time · c) Only on covert tests, for protection · d) Never, under any circumstances  
+a) Yes, within the licence's terms and area and the site's rules, with the client's knowledge, but never on a covert or red-team test · b) Yes, anywhere in India and at any hour, because a valid arms licence is a national permit that the auditor holds as of right · c) Only on covert tests, for personal protection, when the client has not been told and the site's own rules are set aside · d) Never, under any circumstances, because RAIVAN auditors may not carry arms on any client site in India, even when licensed  
 ✅ **a**. RAIVAN weapons policy; any use stays within private defence.
 
 **Q-C03-08** · Scenario · All · 184  
 The client wants staff bags searched at the exit. When is that lawful?  
-a) Only with the person's consent, under the client's written policy, and women searched by women · b) Whenever a guard is suspicious · c) Only at night · d) Never  
+a) Only with consent, under the client's written policy, and with women searched by women · b) Whenever a guard is suspicious, provided he logs the time and the name of the person · c) Only at night, when the site is quiet and the guard on duty has a supervisor present · d) Never, because any search of a person's bag by a private guard is unlawful in India  
 ✅ **a**. Searches need consent and a written policy; counsel advises on the policy.
 
 **Q-C03-09** · MC · All · 183  
 How may an audit interview be recorded?  
-a) Secretly on your phone · b) By intercepting the person's calls later · c) Openly, with consent; covert recording needs counsel first, and interception is reserved to the government · d) Recording is never allowed  
+a) Secretly on your phone, because the interview is yours and the notes are only for your own later use in the report · b) By intercepting the person's calls later, once the client has given written permission for the interception to be done · c) Openly with consent, since covert recording needs counsel first and interception is only for the government · d) Recording is never allowed, because any recording of a staff member's voice breaches the DPDP Act and the NDA  
 ✅ **c**. Open, consented recording only.
 
 **Q-C03-10** · MC · All · 4163  
 How may Aadhaar be used in staff verification?  
-a) Mandatory for every staff member · b) Photocopied and kept on file · c) Shared with the guard agency · d) Only voluntarily, offline, with the number masked  
+a) Mandatory for every staff member, to prove identity · b) Photocopied and kept on file with the HR records · c) Shared with the guard agency for its own records · d) Only voluntarily, offline, with the number masked  
 ✅ **d**. Aadhaar is voluntary, offline and masked; never mandatory.
 
 **Q-C03-11** · MC · All · 122  
 What do you need before using an outside agency for background checks?  
-a) The person's informed written consent (DPDP) · b) A police complaint · c) The guard supervisor's approval · d) Nothing, if the client pays  
+a) The person's informed written consent (DPDP) · b) A clearance letter from the local police station · c) The guard supervisor's approval on the form · d) Nothing, if the client pays the agency's fee  
 ✅ **a**. Background checks need informed written consent.
 
 **Q-C03-12** · Scenario · All · Personal data  
 The client asks for a polygraph test on a suspected cook. What do you advise?  
-a) Arrange it through a private lab · b) Only if the cook signs a resignation · c) Only during the audit week · d) Never. Under Selvi (2010) no one can be forced to take one, and a private auditor has no part in it  
+a) Arrange it through a private forensic lab and give the client the result in the report as supporting evidence · b) Only if the cook signs a resignation letter first, so that the client faces no claim from him later on · c) Only during the audit week, when the team is on site to supervise the test and the cook properly · d) Never, as under Selvi (2010) no one can be forced to take one and a private auditor has no role  
 ✅ **d**. Polygraph and narco tests are never used by RAIVAN. Even a voluntary test needs consent and safeguards, and its result is not proof by itself.
 
 **Q-C03-13** · Scenario · All · 2442  
 The guards' uniforms and caps closely resemble the state police uniform. What is this?  
-a) Good deterrence · b) A matter of style only · c) A finding: PSARA bars uniforms that resemble police or the armed forces · d) Acceptable if the guards are ex-servicemen  
+a) Good deterrence, as intruders respect a uniform that looks like the police's · b) A matter of style only, for the client and agency to settle between them · c) A finding, as PSARA bars uniforms that resemble the police or armed forces · d) Acceptable if the guards are ex-servicemen used to wearing such a uniform  
 ✅ **c**. Uniforms must not resemble police or armed forces.
 
 **Q-C03-14** · MC · All · Written authorisation  
 Who must sign the written authorisation for a test?  
-a) The guard supervisor · b) The client's security head · c) The RAIVAN Lead Auditor · d) The person with legal authority over the asset (owner, MD or family head)  
+a) The guard supervisor, who knows the site's night routine and its weak points · b) The client's security head, as the day-to-day manager of the site · c) The RAIVAN Lead Auditor, as the person who plans and runs the test · d) The person with legal authority over the asset (owner, MD or family head)  
 ✅ **d**. Only the person with legal authority over the asset can authorise a test.
 
 ## C-04
 
 **Q-C04-01** · Scenario · All · Independence; D21  
 The client asks you to remove a High finding before the board sees it. What do you do?  
-a) Remove it if the MD asks in writing · b) Downgrade it to Medium and note the client's concern · c) Move it to an annex that the board does not receive · d) Keep it; the client may record a written risk acceptance, which is attached to the report  
+a) Remove it if the MD asks in writing, and record the request in the audit file · b) Downgrade it to Medium, and note the client's concern in the working papers · c) Move it to an annex that the board does not receive, so the main report stays clean · d) Keep it, and let the client record a written risk acceptance to attach to the report  
 ✅ **d**. (Lesson quiz) A finding is never removed or softened because the client asks. The client may accept the risk in writing.
 
 **Q-C04-02** · Scenario · All · CORE-05; 69  
 Your former course-mate heads operations at the guard agency you are about to audit. What do you do first?  
-a) Declare it in writing; the client approves it, or you step off · b) Audit as normal, because regimental loyalty will not affect you · c) Tell your Lead Auditor verbally once fieldwork has started · d) Warn him informally so the audit goes smoothly  
+a) Declare it in writing, and the client approves it or you step off · b) Audit as normal, because regimental loyalty will not affect you · c) Tell your Lead Auditor verbally, once fieldwork is under way · d) Warn him informally about the audit, so that it goes smoothly  
 ✅ **a**. (Lesson quiz) Declare the conflict in writing before the engagement starts. The client approves, or you step off.
 
 **Q-C04-03** · Scenario · All · D21  
 The CCTV vendor you recommended offers you a 5% "referral fee". What do you do?  
-a) Accept it, since the client is not paying it · b) Accept it and pass it to RAIVAN · c) Refuse it and declare the offer · d) Accept it only if the vendor was the best on merit  
+a) Accept it, since the client is not paying it · b) Accept it and pass it to RAIVAN as a fee · c) Refuse it and declare the offer to RAIVAN · d) Accept it only if the vendor was the best on merit  
 ✅ **c**. (Lesson quiz) RAIVAN takes no commission, referral fee or gift from any vendor it recommends. Declare the offer to your Lead Auditor.
 
 **Q-C04-04** · Scenario · All · 27; CORE-06  
 During a walk-through, the MD asks you to "also look at the warehouse", which is not in scope. What do you do?  
-a) Look at it now, since the MD is the client · b) Agree verbally and add it to the report later · c) Take a quick look and treat it as part of the existing scope · d) Get a signed addendum first  
+a) Look at it now, as the MD is the client · b) Agree verbally, and add it to the report · c) Look quickly and treat it as in scope · d) Get a signed addendum to the scope first  
 ✅ **d**. (Lesson quiz) Scope changes only by signed addendum, never by a verbal "while you're here".
 
 **Q-C04-05** · MC · All · CORE-06  
 Where may site photos be stored?  
-a) On your personal phone, if it has a screen lock · b) Only on RAIVAN-issued encrypted devices · c) In a personal WhatsApp group, so the team can see them · d) On your personal phone, deleted after the audit  
+a) On your phone, if it has a screen lock · b) Only on RAIVAN-issued encrypted devices · c) In a team WhatsApp group, for all to see · d) On your phone, deleted after the audit  
 ✅ **b**. (Lesson quiz) Client photos and documents go only on RAIVAN-issued, encrypted devices.
 
 **Q-C04-06** · Scenario · All · Wrongdoing; escalation  
 During document review you find evidence that a client manager is stealing stock. What do you do?  
-a) Gather more proof quietly before telling anyone · b) Stop, escalate to the Lead Auditor and take counsel's advice · c) Tell the client's MD yourself and leave the audit · d) Leave it out of the report to protect the engagement  
+a) Keep gathering proof quietly before you tell anyone at all · b) Stop, escalate to the Lead Auditor and take counsel's advice · c) Tell the client's MD yourself, then leave the audit at once · d) Leave it out of the report, so as to protect the engagement  
 ✅ **b**. (Lesson quiz) Stop and escalate. Never conceal it, and never investigate beyond your scope without new authorisation.
 
 **Q-C04-07** · MC · All · 6  
 When must the NDA be signed, and by whom?  
-a) Before the client shares any detail, by both sides · b) After the scope is agreed, by the client only · c) Before fieldwork starts, by the RAIVAN team lead only · d) Once the report is ready for delivery, by both sides  
+a) Before the client shares any detail, signed by both · b) After the scope is agreed, signed by the client only · c) Before fieldwork starts, by the RAIVAN team lead only · d) Once the report is ready for delivery, by both sides  
 ✅ **a**. The NDA is signed both ways before the client shares any detail.
 
 **Q-C04-08** · MC · All · 73; 9  
 How long does your duty of confidentiality to a client last?  
-a) Until the report is delivered · b) For ever: it continues after the engagement ends and after you leave RAIVAN · c) For the term stated in the NDA · d) Until the client data has been deleted  
+a) Until the final report has been delivered and accepted by the client · b) For ever, even after the engagement ends and after you leave RAIVAN · c) For the term stated in the NDA, usually two to five years from signing · d) Until the client data has been deleted or returned under the contract  
 ✅ **b**. The duty lasts for ever. Third-party confidentiality obligations also survive the end of the relationship.
 
 **Q-C04-09** · Scenario · All · Gifts and hospitality  
 The guard agency you are auditing offers you a lavish dinner. What do you do?  
-a) Accept if it is modest, and mention it in the final report · b) Accept, because refusing would insult the host · c) Refuse anything beyond a cup of tea, and declare the offer to your Lead Auditor · d) Accept if the whole team shares it  
+a) Accept the dinner if it is modest, and mention it in the final report · b) Accept, because refusing a host's hospitality would insult him and sour the audit · c) Refuse anything beyond a cup of tea, and declare the offer to your Lead Auditor · d) Accept, if the whole team goes along so that nobody is singled out  
 ✅ **c**. From anyone under audit, refuse anything beyond a cup of tea and declare any offer to your Lead Auditor.
 
 **Q-C04-10** · Scenario · All · CORE-05; D21  
 An ex-SF officer who runs the agency you are auditing says, "Let us sort this out among ourselves." What do you do?  
-a) Record the finding as normal; it goes on record · b) Give him two weeks to fix it before you record it · c) Soften the grade, since he served in your unit · d) Settle it verbally and leave it out of the report  
+a) Record the finding as normal, so that it goes on record · b) Give him two weeks to fix it quietly before you record it · c) Soften the grade a little, since he served in your unit · d) Settle it verbally with him and leave it out of the report  
 ✅ **a**. Regimental loyalty does not soften a finding. At RAIVAN the finding goes on record.
 
 **Q-C04-11** · Scenario · All · 72  
 The client also asks you to assess the structural safety of the building. You are not qualified for this. What do you do?  
-a) Do it from your site experience, and call it an estimate · b) Decline it, or bring in a specialist · c) Hand it to the guard agency's engineer · d) Include it, but say the finding is not graded  
+a) Do it from site experience as an estimate · b) Decline it, or bring in a specialist · c) Hand it to the agency's own engineer · d) Include it, but mark it as not graded  
 ✅ **b**. Decline what you cannot do, or bring in a specialist (cyber, structural, legal).
 
 **Q-C04-12** · MC · All · 70  
 A client asks whether RAIVAN is CPP or ASIS certified. What is the truthful answer?  
-a) Yes, because we follow the same method · b) No. RAIVAN holds no CPP or ASIS certification and never claims it · c) Not yet; it is pending, which helps to win the work · d) We are CPP-aligned, which is nearly the same  
+a) Yes, because we follow the same method and standards as they do · b) No, RAIVAN holds no CPP or ASIS certification and never claims one · c) Not yet, as it is pending, and saying so helps us to win the work · d) We are CPP-aligned, which is nearly the same as being certified  
 ✅ **b**. We describe RAIVAN truthfully. We hold no CPP or ASIS certification and never claim it.
 
 **Q-C04-13** · MC · All · CORE-06; 68  
 How is the final report delivered?  
-a) By personal email to the client's whole management team · b) In a shared WhatsApp group with the client's staff · c) By hand or through an encrypted channel, to named recipients only · d) By hand to the front-desk staff, who pass it on  
+a) By personal email, to the client's whole management team and board · b) In a shared WhatsApp group with the client's senior management · c) By hand or through an encrypted channel, to named recipients only · d) By hand to the front-desk staff, who will pass it on to the MD  
 ✅ **c**. The report goes by hand or an encrypted channel to named recipients only, because it lists every weakness.
 
 **Q-C04-14** · Scenario · All · CORE-07  
 The engagement has closed. What do you do with the client's data?  
-a) Keep it in case the client calls back · b) Keep it on your personal laptop for your own records · c) Return or delete it as the contract requires, and record the date and method · d) Delete it quietly without recording anything  
+a) Keep it for a year, in case the client calls you back with questions · b) Keep it on your personal laptop, as a reference for your later audits · c) Return or delete it as the contract says, and record the date and method · d) Delete it quietly, without recording anything, so no trace is left of it  
 ✅ **c**. At closure, return or delete client data as the contract requires, and record the date and method.
 
 ## C-05
 
 **Q-C05-01** · MC · All · 3553; 1166  
 Which survey method do you use for the first walk-through?  
-a) Inside-out, the defender's view · b) By discipline, going through the catalogue · c) SWOT · d) Outside-in, following the adversary's path  
+a) Inside-out, following the defender's view · b) By discipline, going through the catalogue · c) SWOT, a table of strengths and weaknesses · d) Outside-in, following the adversary's path  
 ✅ **d**. (Lesson quiz) Always walk outside-in first: neighbourhood, perimeter, building, interior and finally the asset.
 
 **Q-C05-02** · Scenario · All · CORE-09  
 The client says, "We don't have post orders." What is this?  
-a) A gap you fix by asking the supervisor to write them tonight · b) Nothing; the guards know their duty anyway · c) A note for the exit meeting, not for the report · d) A finding: record it as a missing document  
+a) A gap the supervisor can fix by writing them tonight · b) Nothing, as the guards know their duty anyway · c) A note for the exit meeting, not for the report · d) A finding, to be recorded as a missing document  
 ✅ **d**. (Lesson quiz) A missing document is itself a finding.
 
 **Q-C05-03** · MC · All · CORE-11; 3510  
 Why schedule a visit at shift change?  
-a) Guards are most alert as they hand over · b) It is when most visitors arrive · c) It is the weakest point in guard coverage · d) It lets you meet both supervisors together  
+a) Guards are most alert as they hand over · b) It is the time when most visitors arrive · c) It is the weakest point in guard coverage · d) It lets you meet both supervisors together  
 ✅ **c**. (Lesson quiz) Shift change is the weakest minutes of any guard force.
 
 **Q-C05-04** · Scenario · All · CORE-08; 2986  
 During the desk study, may you call the client's receptionist posing as a courier?  
-a) Yes, because it is quick · b) Yes, if you give a false name · c) No. A pretext call needs written authorisation; the desk study uses public sources only · d) Yes, once the NDA is signed  
+a) Yes, because it is quick and lets the team start fieldwork with a clear picture of how reception behaves · b) Yes, provided you give a false name and make no claim to any official position or any police connection · c) No, as a pretext call needs written authorisation and the desk study uses only public sources · d) Yes, once the NDA is signed, since the client then knows what the audit involves and what the team may do  
 ✅ **c**. (Lesson quiz) The desk study uses lawful public sources only. No pretexting.
 
 **Q-C05-05** · Scenario · All · CORE-08; CORE-09; CORE-02  
 You are to audit an HNI residence, with fieldwork in 10 days. What are your first three actions?  
-a) Start the desk study, send the document request under NDA, and filter the catalogue to the sub-categories that apply to an HNI residence · b) Visit unannounced, photograph the perimeter, and interview the guards · c) Book a night stakeout outside the house, order a drone survey, and then request documents on arrival · d) Call the household staff, buy data on the family from a broker, and plan a covert recce  
+a) Start the desk study, send the document request under NDA, and filter the catalogue to the sub-categories that apply · b) Visit unannounced, photograph the whole perimeter, and interview the guards about their routine and post orders · c) Book a night stakeout outside the house, order a drone survey, and then request documents only on arrival · d) Call the household staff as a pretext, buy data on the family from a broker, and plan a covert recce  
 ✅ **a**. (Lesson quiz) Desk study, document request under NDA, and the filtered catalogue come before any visit.
 
 **Q-C05-06** · MC · All · CORE-08  
 Scope is confirmed. Which step of the planning sequence comes next?  
-a) The recce · b) The team brief · c) The desk study · d) The document request  
+a) The ground recce · b) The team brief · c) The desk study · d) The document request  
 ✅ **c**. The order is scope, desk study, document request, catalogue filter, recce, audit plan, team brief.
 
 **Q-C05-07** · MC · All · CORE-09  
 When do you issue the document request list?  
-a) On arrival, so the client has no time to tidy up · b) At least a week before fieldwork, under the NDA · c) Before the NDA, to save time · d) After the first walk-through shows what is missing  
+a) On arrival, so the client has no time to tidy up · b) At least a week before fieldwork, under the NDA · c) Before the NDA is signed, to save a few days · d) After the first walk-through shows what is missing  
 ✅ **b**. Send the request under NDA at least a week ahead, and log every document received and every one missing.
 
 **Q-C05-08** · MC · All · 300; 2986  
 Which source may you use in the desk study?  
-a) NCRB crime data and local news reports · b) A paid data broker's profile of the family · c) A pretext call to household staff · d) The principal's private social media, through a friend's login  
+a) NCRB crime data and local news reports on the area · b) A paid data broker's profile of the family and staff · c) A pretext call to the household staff and drivers · d) The principal's private social media, using a login  
 ✅ **a**. Public sources only: crime data, local news and the client's public footprint.
 
 **Q-C05-09** · Scenario · All · SF bridge; D19  
 You want to watch an HNI's home from the street at dusk and photograph the neighbours' houses, as you would on a ground recce. What do you do?  
-a) Do it covertly, as on an SF ground recce · b) Keep the recce overt; covert observation only if a covert test is authorised in writing · c) Do it covertly, but photograph only the gate · d) Do it, if the family head agrees verbally  
+a) Do it covertly from a parked car, as on an SF ground recce, without telling the family · b) Keep it overt, using covert observation only if a covert test is authorised in writing · c) Do it covertly, but photograph only the gate and the road outside, not the neighbours · d) Do it, if the family head agrees verbally, and note the agreement in your diary  
 ✅ **b**. A RAIVAN recce is overt unless a covert test has been authorised in writing. Do not loiter outside a home photographing neighbours.
 
 **Q-C05-10** · MC · All · Interview plan  
 In what order do you plan the interviews?  
-a) Front line first, so management cannot influence them · b) Vendors first, since they know the system best · c) Whoever is free on the day · d) Management first, to learn what is intended; then the front line, to learn what happens  
+a) Front line first, so that management cannot influence them or coach their answers · b) Vendors first, since they know the installed systems best and speak freely · c) Whoever is free on the day, to avoid disrupting the client's routine · d) Management first for what is intended, then the front line for what happens  
 ✅ **d**. Management first for what is intended, then the front line for what actually happens.
 
 **Q-C05-11** · MC · All · CORE-10  
 Who approves the one-page audit plan?  
-a) The Lead Auditor · b) The client's security head · c) The asset owner · d) Each team member for their own tasks  
+a) The Lead Auditor · b) The security head · c) The asset owner · d) Each team member  
 ✅ **a**. The one-page plan is approved by the Lead Auditor.
 
 **Q-C05-12** · Scenario · All · CORE-11; 3510  
 Which visit schedule is correct for an audit?  
-a) Daytime only, when everyone is available · b) Day and night visits, including at least one shift change · c) Weekday office hours, so the client can host you · d) One unannounced night visit with no written authorisation  
+a) Daytime only, when everyone is available to meet you · b) Day and night visits, including at least one shift change · c) Weekday office hours, so the client can host you well · d) One unannounced night visit with no written authorisation  
 ✅ **b**. Lighting, alertness and CCTV change after dark. Unannounced elements are only within the written authorisation.
 
 **Q-C05-13** · MC · All · CORE-12  
 What must the team brief cover before fieldwork?  
-a) Only the schedule; legal limits are the Lead Auditor's concern · b) The expected findings, so the team knows what to look for · c) The plan, roles, legal limits and safety · d) The weaknesses found in the desk study, already graded  
+a) Only the schedule, since legal limits are the Lead Auditor's concern · b) The expected findings, so the team knows what to look for · c) The plan, the roles, the legal limits and safety arrangements · d) The weaknesses found in the desk study, already graded and ranked  
 ✅ **c**. The brief covers the plan, roles, legal limits and safety.
 
 **Q-C05-14** · Scenario · All · 940; 452  
 In the desk study you find the principal's home address and travel pattern posted online. What is this?  
-a) Outside scope, because only physical measures are audited · b) Something to remove yourself by writing to the websites · c) An exposure to record from the desk study · d) Something to keep to yourself until the exit meeting  
+a) Outside scope, as only physical measures are audited · b) Something to remove yourself, by writing to the websites · c) An exposure to record in the report from the desk study · d) Something to keep to yourself until the exit meeting  
 ✅ **c**. A home address, phone numbers or travel patterns visible online are an exposure found in the desk study.
 
 ## C-06
 
 **Q-C06-01** · Scenario · All · 2316; 3467  
 The agency says the response time is "under 2 minutes". How do you close the task?  
-a) Record the agency's figure and mark it Compliant · b) Trigger an alarm, time it with a stopwatch, and record it against the control-room log · c) Ask the guards how long it takes and take the average · d) Note it as a claim and mark the task Not applicable  
+a) Record the agency's figure in the file and mark the task Compliant · b) Trigger an alarm, time it, and record it against the control-room log · c) Ask the guards how long it usually takes, and take the average · d) Note it down as the agency's claim, and mark the task Not applicable  
 ✅ **b**. (Lesson quiz) A claim is not evidence. Measure the response time and compare it with the log.
 
 **Q-C06-02** · Scenario · All · 971  
 A whole day of the visitor register is in one pen and one hand. What does that suggest?  
-a) A tidy guard, which is a sign of good discipline · b) Nothing; handwriting is not evidence · c) Proof of fraud, so report the guard at once · d) It was written up afterwards; check it against the CCTV  
+a) A tidy guard, which is a sign of good discipline and training · b) Nothing, because one pen and one hand are not evidence of anything · c) Proof of fraud, so report the guard to the client at once · d) It was written up afterwards, so check it against the CCTV  
 ✅ **d**. (Lesson quiz) One pen and one hand suggests the register was written up later. Compare the register with the CCTV.
 
 **Q-C06-03** · Scenario · All · CORE-16  
 On day 1 you find a fire exit chained shut. When do you report it?  
-a) At once, to the client contact · b) In the daily wash-up · c) In the final report, graded with the rest · d) After you confirm it again on day 3  
+a) At once, to the client contact · b) In the daily wash-up tonight · c) In the final report, with the rest · d) After confirming it again on day 3  
 ✅ **a**. (Lesson quiz) A life-safety (Critical) finding goes to the client contact immediately, not in the report.
 
 **Q-C06-04** · Scenario · All · CORE-14  
 The server room was locked, so you could not check a task. What status does it get?  
-a) Not verified, with the reason recorded and the task re-planned · b) Compliant · c) Not applicable · d) Partly compliant  
+a) Not verified, with the reason recorded and the task re-planned · b) Compliant, with a note that the server room was locked at the time · c) Not applicable, because the server room was locked on the day · d) Partly compliant, because the room could not be checked that day  
 ✅ **a**. (Lesson quiz) Not verified: record the reason and re-plan the task.
 
 **Q-C06-05** · Scenario · All · CORE-14  
 The site has three years of visitor logs. Do you read all of them?  
-a) Yes; the task is only closed when every entry is read · b) No; skip the task and mark it Not applicable · c) No; check a recorded selection, such as the last 30 days plus three random weeks, and write it into the evidence · d) No; check whichever pages look interesting and note the findings  
+a) Yes, because the task is closed only when every entry across all three years has been read in full by the team · b) No, skip the task because three years of logs is too much to check, and mark it Not applicable in the file · c) No, check a recorded selection such as the last 30 days plus three random weeks, and note it in the evidence · d) No, check whichever pages look interesting to you, and note the findings in your daily notes for the report  
 ✅ **c**. (Lesson quiz) Check a recorded selection and write it into the evidence. The task itself is still fully audited.
 
 **Q-C06-06** · MC · All · 3096; 3099; CORE-15  
 What makes a photo good evidence?  
-a) A single sharp close-up, sent to the team on WhatsApp · b) Consent, a context shot, a scale where needed, a photo-log entry and unneeded personal data masked · c) Close-ups taken quickly so that staff are not alerted · d) A wide shot of the whole site, with every face clear  
+a) A single sharp close-up of the fault, sent to the whole team on WhatsApp at once · b) Consent, a context shot, a scale, a photo-log entry and unneeded personal data masked · c) Close-ups taken quickly and quietly, so that staff are not alerted to what you photograph · d) A wide shot of the whole site, with every face clear, so that people can be identified  
 ✅ **b**. (Lesson quiz) Consent, a context shot first, a scale where size matters, a photo log, and masking of unneeded personal data.
 
 **Q-C06-07** · MC · All · Corroborate  
 When does evidence become a finding?  
-a) When two sources agree · b) When an experienced auditor sees it once · c) When the client's manager confirms it · d) When it is written up that evening  
+a) When two separate sources agree · b) When a senior auditor sees it once · c) When the client's manager agrees · d) When it is written up that night  
 ✅ **a**. One source is a lead. Two sources that agree make a finding.
 
 **Q-C06-08** · MC · All · A claim is not evidence  
 Which of these is evidence that the guards are trained?  
-a) The training records together with the guards' correct answers · b) The agency manager's statement · c) The certificate framed at the guard post · d) Your impression after watching a guard for a minute  
+a) Training records together with the guards' correct answers · b) The agency manager's signed statement that all are trained · c) The agency's training certificate framed at the guard post · d) Your impression after watching one guard for a minute or two  
 ✅ **a**. "The guards are trained" is a claim. Records plus correct answers are evidence.
 
 **Q-C06-09** · MC · All · CORE-14  
@@ -615,678 +615,678 @@ a) Compliant · b) Non-compliant · c) Not verified · d) Partly compliant
 
 **Q-C06-10** · MC · All · CORE-14  
 You check a selection of a large record set. What must go into the evidence?  
-a) Which records you checked, and why those · b) Only the result of the check · c) Only the number of records checked · d) Nothing; the selection is your judgement  
+a) Which records you checked, and why you chose those · b) Only the result of the check and any findings · c) Only the number of records checked out of the total · d) Nothing, as the selection is your own judgement  
 ✅ **a**. The selection itself goes into the evidence: which records, and why those.
 
 **Q-C06-11** · MC · All · CORE-13; 971  
 When must you record an observation?  
-a) That evening at the hotel, while it is fresh · b) At the daily wash-up, when the team pools evidence · c) When you write the report · d) At the time, with task ID, date, time, location, evidence reference and your initials  
+a) That evening at the hotel, while it is fresh, using the task ID and the day's date · b) At the daily wash-up, when the team pools evidence, with a task ID and the date · c) When you write the report, working from memory with the task ID and the date · d) At the time, with task ID, date, time, location, evidence reference and initials  
 ✅ **d**. Evidence must be contemporaneous: recorded at the time, not from memory.
 
 **Q-C06-12** · Scenario · All · On-site discipline  
 On day 2 you find a CCTV camera pointing at a wall. You could turn it by hand in seconds. What do you do?  
-a) Turn it, then record the fault as fixed · b) Turn it quietly so the guards are not blamed · c) Ask the guards to correct it before you record anything · d) Leave it and record it as found  
+a) Turn it, then record it as fixed · b) Turn it quietly to spare the guards · c) Ask the guards to fix it before recording · d) Leave it alone and record it as found  
 ✅ **d**. Do not fix anything and do not tip anyone off. Record what you find, as it is.
 
 **Q-C06-13** · Scenario · All · 985; CORE-15  
 The R&D lab is covered by your written authorisation for the site. May you photograph inside it?  
-a) Not without specific permission for that area · b) Yes, because the authorisation covers the site · c) Yes, if you mask the faces · d) Yes, but close-ups only  
+a) Not without specific permission for that area · b) Yes, because the authorisation covers the site · c) Yes, if you promise to mask every face later · d) Yes, but only close-ups of the equipment, not people  
 ✅ **a**. Never photograph restricted areas (R&D, server rooms) without specific permission.
 
 **Q-C06-14** · MC · All · CORE-17  
 What do you do at the daily wash-up?  
-a) Grade each finding and send the grades to the client · b) Rewrite the day's notes into one clean version · c) Pool the evidence, list the Not-verified tasks, and re-plan for the next day · d) Hand each auditor's evidence to the client contact  
+a) Grade each finding and send the day's grades to the client's contact · b) Rewrite the day's notes into one clean version and discard the rough ones · c) Pool the evidence, list the Not-verified tasks and re-plan for the next day · d) Hand each auditor's evidence to the client contact for them to confirm  
 ✅ **c**. The daily wash-up pools evidence, lists the Not-verified tasks and re-plans.
 
 ## C-07
 
 **Q-C07-01** · MC · All · 3306; CORE-18  
 Where do you interview a guard?  
-a) At the gate, with the supervisor present · b) In the client's office, with the MD · c) Privately, away from the supervisor, mid-shift · d) In the guardroom, with his colleagues sitting in  
+a) At the gate, with the supervisor standing by · b) In the client's office, with the MD sitting in · c) Privately, away from the supervisor, mid-shift · d) In the guardroom, with two colleagues sitting in  
 ✅ **c**. (Lesson quiz) Interview privately where you cannot be overheard, never in front of the supervisor, and during the shift but not in its last hour.
 
 **Q-C07-02** · MC · All · 3325  
 Which question is the best rewrite of "You always check bags, don't you?"  
-a) "Bags get checked at the gate, correct?" · b) "Do you check bags every time, yes or no?" · c) "You do check bags, as the post orders say, right?" · d) "Tell me what you do when someone arrives with a bag."  
+a) "Bags get checked at the gate every time, correct?" · b) "Do you check every bag every time, yes or no?" · c) "You do check bags, as the post orders say, right?" · d) "Tell me what you do when someone arrives with a bag."  
 ✅ **d**. (Lesson quiz) Use open questions. A leading question invites a yes, not the truth.
 
 **Q-C07-03** · Scenario · All · 3321; SF bridge  
 An ex-serviceman guard answers "Yes, Sir" to everything. What do you change?  
-a) Use your rank to make him speak frankly · b) Drop the rank, set a collegial tone, and use "show me" questions · c) Ask his supervisor to sit in and prompt him · d) Take "Yes, Sir" as agreement and move on  
+a) Use your rank firmly, so that he feels he must speak frankly · b) Drop the rank, set a collegial tone, and use "show me" questions · c) Ask his supervisor to sit in and prompt him when he stalls · d) Take "Yes, Sir" as full agreement and move on to the next question  
 ✅ **b**. (Lesson quiz) Rank silences guards. Drop it, stay collegial and ask them to show you.
 
 **Q-C07-04** · Scenario · All · C-04; 189  
 During an interview, a storekeeper hints that a colleague is stealing. What do you do?  
-a) Probe gently to confirm the details, then report · b) Ask him to name the colleague and write it down · c) Stop without probing further, and escalate to the Lead Auditor · d) Note it and carry on; you are not an investigator  
+a) Probe gently to confirm the details, then report them to the client · b) Ask him to name the colleague and write down what he says · c) Stop without probing further, and escalate to the Lead Auditor · d) Note it and carry on, since an audit is not an investigation  
 ✅ **c**. (Lesson quiz) An audit interview never turns into an investigation. Stop and escalate.
 
 **Q-C07-05** · Scenario · All · 3291; CORE-21  
 The manager says, "Our guards patrol every hour." How do you close the task?  
-a) Corroborate it against the patrol logs, the guard-tour records or the CCTV · b) Record it as Compliant on the manager's authority · c) Ask a second manager to confirm it · d) Accept it, because management knows its own guards  
+a) Corroborate it against the patrol logs, the guard-tour records or the CCTV · b) Record it as Compliant on the manager's authority, since he runs the site · c) Ask a second manager to confirm it and close the task on that basis · d) Accept it, because management knows its own guards better than any auditor  
 ✅ **a**. (Lesson quiz) A claim in an interview is a lead. Corroborate it against independent evidence.
 
 **Q-C07-06** · MC · All · Interview vs interrogation  
 What is the purpose of an audit interview?  
-a) To obtain an admission · b) To test whether a person is honest · c) To confirm what management intends · d) To learn how security actually works  
+a) To obtain an admission of a lapse · b) To test whether a person is honest · c) To confirm what management intends · d) To learn how security actually works  
 ✅ **d**. An audit interview is not an interrogation. It focuses on the system, not the person.
 
 **Q-C07-07** · MC · All · CORE-19; 190  
 How do you open every interview?  
-a) Go straight to the first task question to save the guard's time · b) Say your name, RAIVAN, the purpose, that it is voluntary, and how the notes will be used · c) State your rank and background to establish authority · d) Ask the supervisor to introduce you and explain the audit  
+a) Go straight to the first task question, to save the guard's time and the supervisor's · b) State your name, RAIVAN, the purpose, that it is voluntary, and how notes will be used · c) State your rank and background in the Special Forces, to establish your authority · d) Ask the supervisor to introduce you and to explain the purpose of the audit to the guard  
 ✅ **b**. Introduce yourself, explain it is about the system, say it is voluntary, and explain how notes will be used.
 
 **Q-C07-08** · Scenario · All · CORE-20  
 You want to know whether a guard really checks visitors. Which question is best?  
-a) "You check every visitor, right?" · b) "Do you follow the post orders on visitors?" · c) "Show me how you check a visitor." · d) "Do your supervisors check how you handle visitors?"  
+a) "You check every single visitor, right?" · b) "Do you follow the post orders on visitors?" · c) "Show me how you check a visitor at the gate." · d) "Do your supervisors check how you handle visitors?"  
 ✅ **c**. "Show me" questions test what a guard does, not what he says. Use them more than "tell me" with guards.
 
 **Q-C07-09** · Scenario · All · 3290  
 Three guards give you the same answer, word for word. What do you do?  
-a) Record it as strong corroboration · b) Record it, and ask them again as a group · c) Treat it as proof of lying and challenge them · d) Ask the same question another way; scripted answers may mean coaching  
+a) Record it as strong corroboration, since three guards gave the same account · b) Record it, then put the question to all three again together as a group · c) Treat it as proof of lying and challenge them in front of each other · d) Ask the same question another way, as scripted answers may mean coaching  
 ✅ **d**. Scripted answers may mean the person was coached. Ask the same question another way.
 
 **Q-C07-10** · Scenario · All · 3304; CORE-18  
 A guard speaks Marathi. You speak Hindi and English. What do you do?  
-a) Use Hindi; he will cope · b) Interview him in Marathi, with an interpreter if needed · c) Ask his supervisor to translate · d) Give him a written questionnaire in English  
+a) Use Hindi, because most guards in India will cope with it · b) Interview him in Marathi, with an interpreter if needed · c) Ask his supervisor to translate for the whole interview · d) Give him a written questionnaire in English to fill in  
 ✅ **b**. Interview in the interviewee's own language, using an interpreter if needed.
 
 **Q-C07-11** · Scenario · All · 3305  
 A male auditor must interview a woman member of the household staff. What do you do?  
-a) Have a woman colleague present, or keep the door open, and reassure her · b) Interview her in the drawing room with the lady of the house present · c) Close the door for privacy and keep it short · d) Skip it; household staff add nothing  
+a) Have a woman colleague present or keep the door open, and reassure her · b) Interview her in the drawing room with the lady of the house present · c) Close the door for her privacy and keep it short, so she is not kept long · d) Skip it, because household staff add nothing to a security audit of a home  
 ✅ **a**. Use a same-gender witness or keep the door open. Reassure household staff, who fear for their jobs.
 
 **Q-C07-12** · Scenario · All · 3291; SF bridge  
 A guard avoids eye contact and stays silent. Do you conclude he is hiding something?  
-a) Yes; note it as a sign of deception · b) No. Body language is unreliable; corroborate instead · c) Yes, if two other guards do the same · d) Probe harder until he looks up  
+a) Yes, and note it as a sign of deception in the report · b) No, as body language is unreliable, so corroborate instead · c) Yes, if two other guards do the same when you question them · d) Probe harder until he looks up and starts to talk  
 ✅ **b**. Do not detect lies from body language. A guard's silence is usually fear of the agency, not guilt.
 
 **Q-C07-13** · MC · All · D25; 3310  
 How do you attribute a guard's statement in your notes?  
-a) By his full name, to make it credible · b) By his initials, in the report · c) Not at all; record only your conclusion · d) By role, such as "a night-shift guard stated"; a name only if the client needs it for corrective action and he was told at the start  
+a) By his full name and post, so that the statement is credible and can be traced straight back to him in the report · b) By his initials in the report, which the client can then use to identify him and act on whatever he said to you · c) Not at all, recording only your own conclusion and leaving the guard's actual words out of the audit file altogether · d) By role, such as "a night-shift guard stated", naming him only if corrective action needs it and he was told at the start  
 ✅ **d**. Attribute by role, not by name (D25).
 
 **Q-C07-14** · Scenario · All · 3357; 189  
 A guard hesitates to describe lapses on his shift. What may you say?  
-a) That his job is safe if he tells you everything · b) That the MD rewards honest guards · c) That you will tell the police if he stays silent · d) That it is voluntary and about the system, not him, with no promises  
+a) That his job is safe if he tells you everything about his shift · b) That the MD personally rewards guards who are honest with the auditors · c) That you will report him to the police if he stays silent about it · d) That it is voluntary and about the system, not him, and promise nothing  
 ✅ **d**. No promises, threats or rewards. The interview is voluntary and about the system.
 
 ## C-08
 
 **Q-C08-01** · Scenario · L2/L3 · Compensating controls  
 No CCTV covers the rear gate. A dog and a verified hourly patrol cover it instead. What does that change?  
-a) Likelihood drops, so the grade may drop · b) Nothing. The gap is the gap, and it keeps its grade · c) Impact drops, because less would be lost · d) The grade falls to Low, because a control now exists  
+a) Likelihood drops, so the grade may be lowered · b) Nothing: the gap stays a gap and keeps its grade · c) Impact drops, because less would be lost there · d) The grade falls to Low, as a control now exists  
 ✅ **a**. (Lesson quiz) Compensating controls lower likelihood, not impact. The gap is still recorded.
 
 **Q-C08-02** · Scenario · L2/L3 · D26, CORE-16  
 A fire exit on the family floor is chained shut. What grade, and when do you report it?  
-a) High, because the matrix gives High. Report it in the draft report · b) Critical, because it is life safety. Report it at once to the client contact · c) Critical, but report it with the other findings at the exit meeting · d) High, with a 30-day fix, because no fire has happened yet  
+a) High, because the matrix gives High, and report it in the draft report for review · b) Critical, because it is life safety, and report it at once to the client contact · c) Critical, but report it with the other findings at the exit meeting on the last day · d) High with a 30-day fix, because no fire has happened yet and the exit is rarely used  
 ✅ **b**. (Lesson quiz) An immediate threat to life is Critical whatever the matrix says, and is reported on the spot.
 
 **Q-C08-03** · Scenario · L2/L3 · D26, CORE-23  
 You find an unlit service staircase, a guard asleep and an unlocked utility-duct door on the family floor. How do you grade them?  
-a) As three separate Mediums, each on its own evidence · b) As three findings, each at its worst case, so three Criticals · c) As one path to the principal, graded Critical, with the three gaps listed inside it · d) As one finding, graded at the level of its mildest part  
+a) As three separate Mediums, each graded on its own evidence and listed on its own · b) As three findings, each graded at its worst case, so three Criticals in total · c) As one path to the principal, graded Critical, with the three gaps listed in it · d) As one finding, graded at the level of its mildest part, which is the unlit staircase  
 ✅ **c**. (Lesson quiz) Gaps that form a path are graded as one, and the path's grade sits above its parts.
 
 **Q-C08-04** · Scenario · L2/L3 · CORE-24  
 A report says: "Root cause: the night guard was negligent." What is wrong with this?  
-a) Nothing. A negligent guard is a valid root cause if the evidence shows it · b) It is too soft. The guard should be named so the client can act · c) It is a technology cause, not a people cause · d) It names a person, not a cause. Ask why: shift length, supervision, training  
+a) Nothing wrong. Negligence is a valid root cause if the evidence shows it · b) It is too soft. The guard should be named so that the client can act · c) It is a technology cause, and the report should name the failed system · d) It names a person, not a cause. Ask why: hours, supervision, training  
 ✅ **d**. (Lesson quiz) A person is not a root cause. Ask why until you reach something management controls.
 
 **Q-C08-05** · MC · L2/L3 · D26, 4x4 matrix  
 Grade it: a Likely event with a Major impact.  
-a) Critical · b) High · c) Medium · d) Low  
+a) Critical, interim fix in 24 hours · b) High, with a fix due within 30 days · c) Medium, to be fixed within 90 days · d) Low, to be fixed at the next review  
 ✅ **b**. (Lesson quiz) Likely × Major = High on the RAIVAN matrix.
 
 **Q-C08-06** · MC · L2/L3 · D26, C-11  
 Why not grade every gap Critical "to be safe"?  
-a) Worst-case grading is correct practice, but clients dislike long Critical lists · b) It would make the report too long for the MD to read · c) It is fine for safety, as the Lead Auditor will lower them later · d) The client cannot fix everything at once, stops trusting the grades, and it looks like fear-selling  
+a) Worst-case grading is correct practice, but clients dislike long Critical lists and push back · b) It would make the report too long for the MD to read, and the MD would skip the findings · c) It is fine for safety, as the Lead Auditor will lower the grades later if the client objects · d) Clients cannot fix everything at once, lose trust in the grades, and it looks like fear-selling  
 ✅ **d**. (Lesson quiz) Thirty Criticals is crying wolf. Grade the likely case on the evidence.
 
 **Q-C08-07** · Scenario · L2/L3 · D26, 4x4 matrix  
 Visitors walk into a flat unchecked every day. If a visitor were hostile, the loss would be limited and contained. What grade?  
-a) High · b) Critical · c) Medium · d) Low  
+a) High, with a fix due within 30 days · b) Critical, with an interim fix in 24 hours · c) Medium, to be fixed within 90 days · d) Low, to be fixed at the next review  
 ✅ **a**. Almost certain × Moderate = High on the matrix.
 
 **Q-C08-08** · Scenario · L2/L3 · D26, 4x4 matrix  
 Using a gap needs inside knowledge and good timing. If it were used, the principal could be kidnapped. What grade?  
-a) Critical · b) Medium · c) High · d) Low  
+a) Critical, with an interim fix in 24 hours · b) Medium, fixed within 90 days · c) High, to be fixed within 30 days · d) Low, to be fixed at the next review  
 ✅ **c**. Possible × Severe = High. Critical needs Almost certain with Major or Severe, or Likely with Severe.
 
 **Q-C08-09** · Scenario · L2/L3 · D26, 4x4 matrix  
 A gap would need several failures at once to be used. If it were, a guest would be injured. What grade?  
-a) High · b) Low · c) Critical · d) Medium  
+a) High, to be fixed within 30 days · b) Low, to be fixed at the next review · c) Critical, interim fix in 24 hours · d) Medium, to be fixed within 90 days  
 ✅ **d**. Rare × Major = Medium on the matrix.
 
 **Q-C08-10** · MC · L2/L3 · D26, overrides  
 Which statement about the two override rules is correct?  
-a) An immediate threat to life is Critical whatever the matrix says; gaps that form a path are graded as one · b) An immediate threat to life follows the matrix but is reported at once; a path takes the grade of its highest part · c) An immediate threat to life is Critical only if the client agrees; a path is graded as the average of its parts · d) An immediate threat to life is Critical whatever the matrix says; a path is graded part by part and listed together  
+a) An immediate threat to life is Critical whatever the matrix says; gaps that form a path get one grade of their own · b) An immediate threat to life follows the matrix but is reported at once; a path takes the grade of its highest part · c) An immediate threat to life is Critical only if the client agrees; a path is graded as the average of its parts · d) An immediate threat to life is Critical whatever the matrix says; a path is graded part by part and listed together  
 ✅ **a**. The path gets its own grade, above the grades of its parts. A threat to life is Critical regardless of the matrix.
 
 **Q-C08-11** · MC · L2/L3 · D26, fix times  
 Which set of fix times is correct?  
-a) Critical: interim fix in 24 hours. High: 90 days. Medium: 30 days. Low: next review, or written risk acceptance · b) Critical: interim fix in 48 hours. High: 30 days. Medium: 90 days. Low: fixed within 6 months · c) Critical: interim fix in 24 hours. High: 30 days. Medium: 90 days. Low: next review, or written risk acceptance · d) Critical: interim fix in 24 hours. High: 30 days. Medium: 90 days. Low: left alone, no record needed  
+a) Critical: interim fix in 24 hours. High: 90 days. Medium: 30 days. Low: next review, or written risk acceptance · b) Critical: interim fix in 48 hours. High: 30 days. Medium: 90 days. Low: fixed within 6 months, no acceptance allowed · c) Critical: interim fix in 24 hours. High: 30 days. Medium: 90 days. Low: next review, or written risk acceptance · d) Critical: interim fix in 24 hours. High: 30 days. Medium: 90 days. Low: left alone, with no record or sign-off  
 ✅ **c**. D26 sets the fix times. A Low is fixed at the next review or the risk is accepted in writing.
 
 **Q-C08-12** · Scenario · L2/L3 · Compensating controls, C-06  
 The register shows an hourly patrol on the rear wall, but you find no other evidence of it. The wall has no CCTV. How do you treat the patrol?  
-a) Lower the likelihood, because the register is the client's own record · b) Give it no credit. Likelihood stays as it would be without the patrol · c) Lower the likelihood by one level, to be fair to the client · d) Raise the impact, because the client's records are unreliable  
+a) Lower the likelihood, because the register is the client's own record · b) Give it no credit. Likelihood stays as it would be without the patrol · c) Lower the likelihood by one level, to be fair to the client's guards · d) Raise the impact, as records that cannot be trusted hint at worse gaps  
 ✅ **b**. Count only controls you have evidence for (C-06). A patrol that exists only in the register does not count.
 
 **Q-C08-13** · Scenario · L2/L3 · SF bridge, D26  
 A colleague says: "Plan for the worst case. Grade every gap as if the enemy will use it tonight." What is wrong with this in an audit?  
-a) Everything becomes Critical and nothing gets fixed. Grade the likely case on the evidence · b) Nothing. The worst case is the safest grade, and the client can lower it · c) It ignores impact, which alone should decide the grade · d) It is right for Critical gaps but wrong for Low ones  
+a) Everything turns Critical and nothing gets fixed. Grade the likely case on evidence · b) Nothing wrong. The worst case is the safest grade, and the client can lower it later · c) It ignores impact: the size of the loss alone should decide the grade of each gap · d) It is right for Critical gaps but wrong for Low ones, which need a best-case grade  
 ✅ **a**. On operations the worst case drives the plan. In an audit, grade the likely case on the evidence.
 
 ## C-09
 
 **Q-C09-01** · Scenario · L2/L3 · CORE-26, Condition  
 Rewrite as a Condition: "CCTV at the gate is useless at night."  
-a) The gate camera is of very poor quality and fails at night · b) At 0200 on 12 Nov, the gate camera could not identify a face at 3 m (clip C-07) · c) The night guard did not report that the gate camera was useless · d) The gate camera must be replaced with a face-recognition model  
+a) The gate camera is of very poor quality and fails to see anything at night · b) At 0200 on 12 Nov, the gate camera could not identify a face at 3 m (clip C-07) · c) The night guard never told the supervisor that the gate camera was useless · d) The gate camera must be replaced with a face-recognition model with night vision  
 ✅ **b**. (Lesson quiz) A Condition is a dated, located, measured fact with its evidence, not an adjective, a person or a fix.
 
 **Q-C09-02** · MC · L2/L3 · CORE-26, Cause  
 Which part of the finding is "the key is kept by housekeeping and no one checks the door"?  
-a) Condition · b) Standard · c) Consequence · d) Cause  
+a) Condition: the dated, measured fact found on site · b) Standard: the rule or SOP that should have applied · c) Consequence: the loss that follows if it is used · d) Cause: why the gap exists, in process or oversight  
 ✅ **d**. (Lesson quiz) It says why the gap happens (process, oversight), so it is the Cause.
 
 **Q-C09-03** · MC · L2/L3 · CORE-27, Executive summary  
 Where does the MD find the decisions they need to take?  
-a) In the executive summary, on page 1 · b) In the findings section, next to the Critical findings · c) In the corrective action plan, under each owner · d) In the annexes, with the status of every task  
+a) In the executive summary, on page 1, with their dates · b) In the findings section, beside the Critical findings · c) In the corrective action plan, listed under each action owner · d) In the annexes, with the status of every task done  
 ✅ **a**. (Lesson quiz) The executive summary ends with the decisions needed, with dates.
 
 **Q-C09-04** · Scenario · L2/L3 · D21  
 The client asks you to recommend a specific camera brand. What do you write?  
-a) The brand the client prefers, if it is the cheapest that works · b) Two brands, so the client has a real choice · c) The outcome the camera must deliver, such as identifying faces at the gate at night · d) The brand your own team found best on past operations  
+a) The brand the client already prefers, if it is the cheapest one that works · b) Two or three brands, so that the client has a real choice between vendors · c) The outcome it must deliver, such as identifying faces at the gate at night · d) The brand your own team found most reliable on past operations in the field  
 ✅ **c**. (Lesson quiz) Recommend outcomes, not brands. RAIVAN takes nothing from vendors.
 
 **Q-C09-05** · Scenario · L2/L3 · CORE-28, D23  
 Three tasks could not be checked because the server room was locked. Where do they appear in the report?  
-a) Nowhere. They are not findings, so they stay in your notes · b) In the findings, graded Low until the room is opened · c) In the annexes only, with the other task statuses · d) In the scope and method section, as Not verified, with the reason  
+a) Nowhere. They are not findings, so they stay in your notes · b) In the findings, graded Low until the room is opened and checked · c) In the annexes only, with the status of the other tasks done · d) In scope and method, listed as Not verified, with the reason  
 ✅ **d**. (Lesson quiz) Not-verified tasks are listed openly in scope and method, with reasons. Gaps are never silently left out.
 
 **Q-C09-06** · MC · L2/L3 · CORE-26  
 Which set lists the five parts of every finding?  
-a) Condition, Standard, Cause, Consequence, Corrective action · b) Observation, Evidence, Risk, Recommendation, Owner · c) Condition, Standard, Consequence, Grade, Fix · d) Condition, Evidence, Cause, Recommendation, Deadline  
+a) Condition, Standard, Cause, Consequence, Corrective action · b) Observation, Evidence, Risk rating, Recommendation, Responsible owner · c) Condition, Standard, Consequence, Grade, Recommendation · d) Condition, Evidence, Cause, Consequence, Recommendation  
 ✅ **a**. The five parts answer: what we found, what should be in place, why, so what, and what to do, who and by when.
 
 **Q-C09-07** · MC · L2/L3 · Report structure  
 In the findings section, what is the order of findings?  
-a) The order you walked the site, area by area · b) By catalogue stage, 1 to 6, whatever the grade · c) Critical first, then High, Medium and Low · d) By cost of fix, cheapest first  
+a) By the route of the site walk, area by area, as in the notes · b) By catalogue stage, 1 to 6, whatever the grade of the finding · c) By grade: Critical first, then High, Medium and then Low · d) By cost of fix, cheapest first, so quick wins come early  
 ✅ **c**. Findings run from Critical to Low, so the reader meets the worst first.
 
 **Q-C09-08** · MC · L2/L3 · CORE-27, BLUF  
 When is the executive summary written, and what comes first in it?  
-a) First, before fieldwork, so the team knows the bottom line · b) Last, once findings are final. The bottom line comes first · c) Last, but it opens with the scope and method · d) First, then updated, and it opens with the list of task IDs  
+a) First, before fieldwork, so the team knows the bottom line · b) Last, once findings are final. The bottom line comes first · c) Last, but it opens with the scope and method of the audit · d) First, then updated, and it opens with the list of task IDs  
 ✅ **b**. Written last, read first. It opens with one sentence on the overall picture.
 
 **Q-C09-09** · Scenario · L2/L3 · D25  
 In interview, a guard says he sleeps from 0200 because he works 12-hour night shifts. How do you write it?  
-a) "A night-shift guard stated that he sleeps from 0200 because of 12-hour shifts." · b) "Guard Ramesh Singh admitted sleeping on duty from 0200 each night." · c) "A guard confessed to sleeping on duty because of long shifts." · d) Leave it out. An interview is not evidence for a finding.  
+a) "A night guard stated that he sleeps from 0200 because of 12-hour shifts." · b) "Guard Ramesh Singh admitted to sleeping on duty from 0200 every night." · c) "A guard confessed to sleeping on duty at night because of long shifts." · d) Leave it out. An interview is only hearsay and not evidence for a finding.  
 ✅ **a**. Attribute by role (D25). State the fact, not guilt. A name is given only if the client needs it and the person was told at the start.
 
 **Q-C09-10** · Scenario · L2/L3 · Writing rules  
 The visitor register does not match the CCTV on 4 of 6 checked days. Which wording is right?  
-a) "The guard forged the visitor register on 4 of 6 days." · b) "The register is clearly falsified and the gate staff are dishonest." · c) "The register shows signs of tampering by the gate staff." · d) "The visitor register does not match the CCTV on 4 of 6 checked days."  
+a) "The guard forged the visitor register on 4 of 6 days to hide visitors." · b) "The register is clearly falsified and the gate staff are dishonest." · c) "The register shows signs of tampering by the gate staff on 4 of 6 days." · d) "The visitor register does not match the CCTV on 4 of 6 checked days."  
 ✅ **d**. State facts, not guilt. Measurements leave the client nothing to argue with.
 
 **Q-C09-11** · MC · L2/L3 · CORE-26, Standard  
 Where does the Standard in a finding come from?  
-a) The auditor's own military experience of what is normal · b) The cheapest practice the client's vendor quotes · c) The client's own SOP, the law, or the catalogue task, named in the finding · d) The client's wishes on how strict the audit should be  
+a) The auditor's own military experience of what a well-run site looks like · b) The cheapest practice that the client's security vendor offers in its quote · c) The client's SOP, the law, or the catalogue task, named in the finding · d) The client's wishes on how strict the audit should be, set at kick-off  
 ✅ **c**. Name the standard. It comes from the client's SOP, the law (C-03) or the catalogue task.
 
 **Q-C09-12** · MC · L2/L3 · CORE-29  
 Who signs the report, and after what check?  
-a) The L1 Field Auditor who found the gaps, after rereading the notes · b) The Lead Auditor, after checking that every finding traces to recorded evidence · c) The client's security head, after the factual check · d) The Lead Auditor, after the client approves the grades  
+a) The L1 Field Auditor who found the gaps, after rereading the notes · b) The Lead Auditor, after tracing every finding to recorded evidence · c) The client's security head, after checking the facts and the grades · d) The Lead Auditor, after the client's MD approves the grades in writing  
 ✅ **b**. The Lead Auditor signs only after every finding is traced to evidence (C-06).
 
 **Q-C09-13** · MC · L2/L3 · CORE-27  
 Which of these belongs in the executive summary?  
-a) Task IDs and the status of each task, so the MD can verify · b) Each finding in its five parts, to give the full picture · c) The photo log and measurements, in short form · d) Counts by grade, top risks in business terms, and the decisions needed with dates  
+a) Task IDs and the status of each task, so the MD can verify the work done · b) Each finding in its five parts, so the MD sees the full picture at once · c) The photo log and key measurements in short form, to back up each claim · d) Counts by grade, top risks in business terms, and decisions needed with dates  
 ✅ **d**. The summary has no task IDs, no jargon and no supporting detail. One sentence per major point.
 
 ## C-10
 
 **Q-C10-01** · Scenario · L2/L3 · CORE-33  
 The facility manager sends a photo of a new lock and asks you to close the action. Do you?  
-a) Yes. The photo is evidence that the lock is fitted · b) Close it at the next annual review · c) Mark it "Done, awaiting check", then retest that the door is locked and alarmed at night · d) Close it now, and retest only if the problem returns  
+a) Yes. The photo shows the lock is fitted, so the action can be closed · b) Leave it as it is and close it at the next annual review without a retest · c) Mark it "Done, awaiting check", then retest the door locks and alarms at night · d) Close it now to keep the client happy, and retest only if the problem returns  
 ✅ **c**. (Lesson quiz) "Done" is a claim. "Closed" is evidence. Retest the way you tested.
 
 **Q-C10-02** · Scenario · L2/L3 · CORE-31, CORE-34  
 The MD says, "Change the High to Medium. The board meets tomorrow." What do you do?  
-a) Keep the grade. Offer to show the evidence, or record a written risk acceptance · b) Change it, because the MD owns the risk and the board meets tomorrow · c) Change it in the board copy only, and keep High in your file · d) Keep the grade, but drop the finding from the board summary  
+a) Keep the grade. Offer the evidence, or record a written risk acceptance · b) Change it, because the MD owns the risk and the board meets tomorrow · c) Change it in the board copy only, and quietly keep High in your own file · d) Keep the grade, but drop the finding from the board summary to save time  
 ✅ **a**. (Lesson quiz) The client may not change grades or remove findings. It may accept a risk, in writing.
 
 **Q-C10-03** · Scenario · L2/L3 · Briefing the HNI principal  
 Who hears a Critical finding about the principal's daughter's school run first?  
-a) The security head, who will make the fix · b) The family office, which holds the budget · c) The guard agency, so it can change the route at once · d) The principal, privately. The principal decides who else is told  
+a) The security head, who will have to make the fix and needs time · b) The family office, which holds the budget and must approve the fix · c) The guard agency, so that it can change the school route at once · d) The principal, in private. The principal decides who else is told  
 ✅ **d**. (Lesson quiz) The principal decides who is in the room. The agency hears only what concerns it, with the client's approval.
 
 **Q-C10-04** · Scenario · L2/L3 · CORE-33  
 An action is 60 days overdue. Who do you tell?  
-a) Only the owner, with a reminder in the tracker · b) The decision-maker, not just the owner · c) The guard agency's supervisor, as the work is theirs · d) No one. You wait for the next review  
+a) Only the owner, with a reminder in the tracker and a new date · b) The decision-maker as well as the owner, with the days overdue · c) The guard agency's supervisor, as the work is theirs to complete · d) No one. You wait for the next scheduled review to raise it  
 ✅ **b**. (Lesson quiz) Overdue actions go to the decision-maker, not just the security head.
 
 **Q-C10-05** · Scenario · L2/L3 · Re-opened, C-08  
 A tailgating finding closed in March reappears in September. What does that tell you?  
-a) The root cause was never fixed. Re-open the action and look at the cause · b) The guards have become careless again, so the guards should be replaced · c) A new, separate finding. Open a new action and leave March closed · d) The finding was graded too low the first time  
+a) The root cause was never fixed. Re-open the action and look at the cause · b) The guards have become careless again, so the guards should be replaced · c) A new, separate finding. Open a new action and leave the March one closed · d) The finding was graded too low the first time, so grade it again now  
 ✅ **a**. (Lesson quiz) A recurring problem points to an unfixed root cause (C-08). The status is Re-opened.
 
 **Q-C10-06** · MC · L2/L3 · CORE-30, CORE-16  
 Which is the correct order of the briefing sequence?  
-a) Exit meeting, draft report, Critical on the spot, final report, follow-up, decision-maker briefing · b) Draft report, exit meeting, Critical on the spot, decision-maker briefing, final report, follow-up · c) Critical on the spot, exit meeting, draft for factual check, final report, decision-maker briefing, follow-up · d) Critical with the final report, exit meeting, draft for factual check, decision-maker briefing, follow-up  
+a) Exit meeting, draft for factual check, Critical on the spot, final report, follow-up, decision-maker briefing · b) Draft for factual check, exit meeting, Critical on the spot, decision-maker briefing, final report, follow-up · c) Critical on the spot, exit meeting, draft for factual check, final report, decision-maker briefing, follow-up · d) Critical with the final report, exit meeting, draft for factual check, decision-maker briefing, follow-up  
 ✅ **c**. No surprises: Critical findings are reported on the spot, and every finding is heard at the exit meeting before the report.
 
 **Q-C10-07** · Scenario · L2/L3 · CORE-31  
 In the draft check the client says, "That door was replaced on 10 Nov. Here's the invoice," and also asks you to lower two grades. What do you do?  
-a) Correct the fact and lower the grades, since the client knows the site best · b) Correct the fact if the evidence holds, and keep both grades unchanged · c) Reject the invoice because it came from the client, and keep the finding as written · d) Correct the fact, and lower the grades only if the MD asks in writing  
+a) Correct the fact and lower the grades, since the client knows the site best · b) Correct the fact if the evidence holds up, and keep both grades unchanged · c) Reject the invoice as it came from the client, and keep the finding as written · d) Correct the fact, and lower the grades only if the MD asks for it in writing  
 ✅ **b**. The draft is for a factual-accuracy check only. Facts proven wrong are corrected. Grades are never changed on request.
 
 **Q-C10-08** · MC · L2/L3 · CORE-33  
 On the tracker, what does the status "Closed" mean?  
-a) The client says it has been fixed · b) The vendor has sent an email confirming the work · c) The owner and the decision-maker have both signed it off · d) RAIVAN has evidence that the fix works  
+a) The client's security head says the work has been fixed · b) The vendor has sent an email confirming that the work is complete · c) The owner and the decision-maker have both signed it off · d) RAIVAN has retested and holds evidence that the fix works  
 ✅ **d**. Closed is evidence. Done, awaiting check is only the client's claim.
 
 **Q-C10-09** · MC · L2/L3 · CORE-34  
 What makes a risk acceptance valid?  
-a) The MD agrees at the exit meeting, and you note it · b) It is signed by the security head, who knows the site best · c) It is in writing, signed and dated by the decision-maker, with a review date · d) The family office agrees by email, with no review date needed  
+a) The MD agrees at the exit meeting, and you note it in the meeting minutes · b) Signed and dated by the security head, who knows the site best and runs it · c) In writing, signed and dated by the decision-maker, with a review date · d) The family office agrees by email, and no review date is needed for it  
 ✅ **c**. "Sir said it's fine" is a failure. Record every acceptance in writing with a review date.
 
 **Q-C10-10** · MC · L2/L3 · CORE-32, Know the room  
 How do you brief an HNI principal and family?  
-a) In person, at a place they choose. Keep it short, and let the principal decide who is in the room · b) With a full slide deck in the boardroom, with the staff present · c) Through the security head, who relays the findings in their own words · d) By emailed report, so the family can read it in their own time  
+a) In person, where they choose. Keep it short, and let the principal decide who attends · b) With a full slide deck in the boardroom, with the security staff present to take notes · c) Through the security head, who relays the findings to the family in their own words · d) By emailed report, so each family member can read it in their own time and keep a copy  
 ✅ **a**. Leave no paper unless asked. Discretion matters to the family.
 
 **Q-C10-11** · Scenario · L2/L3 · Hierarchy and face  
 The MD's own habit of posting live location is the biggest risk, and a group meeting is planned. What do you do?  
-a) Raise it in the meeting, so the whole team sees the risk · b) Leave it out, because it is the MD's private choice · c) Ask the security head to speak to the MD · d) Tell the MD privately before the meeting, respectfully and clearly  
+a) Raise it in the meeting, so that the whole team sees the risk and acts · b) Leave it out of the report, because it is the MD's own private choice · c) Ask the security head to speak to the MD, as he knows him best · d) Tell the MD privately before the meeting, respectfully and clearly  
 ✅ **d**. Give the principal hard news privately first. Never leave out a serious finding, and never contradict the MD in front of staff.
 
 **Q-C10-12** · Scenario · L2/L3 · Delivering bad news  
 The security head says, "Our guards are ex-army." The rear door was unlocked on two nights. What do you say?  
-a) Agree that ex-army guards are strong, and soften the finding · b) Go back to the evidence: the rear door was unlocked on two nights, and here are the photos · c) Argue that ex-army guards can still fail, and name the guard who left the door · d) Point out that your own team is ex-SF, so your judgement carries more weight  
+a) Agree that ex-army guards are reliable, and soften the finding to keep goodwill with the security head · b) Return to the evidence: the rear door was unlocked on two nights, here are the photos · c) Argue that ex-army guards can still fail, and name the guard who left the door · d) Point out that your own team is ex-SF, so your judgement carries more weight  
 ✅ **b**. Expect pushback and return to the evidence. Speak about systems, not people (D25).
 
 **Q-C10-13** · MC · L2/L3 · D27, engagement models  
 In a one-time Assessment & Strategic Plan, who tracks the actions?  
-a) A RAIVAN executive runs the tracker day to day · b) No one. The engagement ends when the report is handed over · c) The client tracks, and RAIVAN runs a follow-up review included in the SOW by default · d) RAIVAN tracks, but only if the client signs a separate engagement later  
+a) A dedicated RAIVAN executive runs the tracker day to day after the report · b) No one. The engagement ends when the report is handed over and signed · c) The client tracks, and RAIVAN runs a follow-up review included in the SOW · d) RAIVAN tracks, but only if the client signs a separate engagement later  
 ✅ **c**. D27: a one-time assessment includes a follow-up review by default, to verify that actions are closed.
 
 ## C-11
 
 **Q-C11-01** · Scenario · L2/L3 · Engagement models, CORE-36  
 A family office with a capable in-house security team wants an independent check twice a year. Which model?  
-a) Assessment & Strategic Plan · b) Comprehensive Assurance with a Dedicated RAIVAN Executive · c) Assessment & Strategic Plan, repeated twice a year · d) Comprehensive Assurance with Periodic Independent Reviews  
+a) Assessment & Strategic Plan, with one follow-up review · b) Comprehensive Assurance with a Dedicated RAIVAN Executive · c) Assessment & Strategic Plan, repeated twice a year · d) Comprehensive Assurance with Periodic Independent Reviews  
 ✅ **d**. (Lesson quiz) A capable in-house team that wants independent assurance fits Periodic Independent Reviews.
 
 **Q-C11-02** · MC · L2/L3 · CORE-37  
 Which of these is fear-selling?  
-a) Showing the honest cost of doing nothing · b) Recommending an interim fix · c) "After the Bandra attack, your family could be next" · d) Saying which risks we reduce, and how we prove it  
+a) Showing the honest cost of doing nothing, in rupees and days · b) Recommending an interim fix while a permanent one is arranged · c) "After the Bandra attack, your family could be next, so sign today" · d) Saying which risks we reduce, and how we prove that to the client  
 ✅ **c**. (Lesson quiz) Using a recent tragedy as a hook is fear-selling. The honest cost of doing nothing is fair to show.
 
 **Q-C11-03** · Scenario · L2/L3 · CORE-37, C-04  
 A prospect asks, "Who else have you done this for?" What do you say?  
-a) Name two past clients who were happy, but share no findings · b) Describe the method and the team, not the clients. Client identity is never disclosed · c) Describe a past client's case with the name removed, as a short story · d) Offer a reference call with a past client, if they agree  
+a) Name two past clients who were happy with the work, but share no findings · b) Describe the method and the team, not the clients. Identities are never disclosed · c) Describe a past client's case with the name removed, as a short, vivid story · d) Offer a reference call with a past client, if that client agrees to take it  
 ✅ **b**. (Lesson quiz) Describe the method, not who we worked for (C-04).
 
 **Q-C11-04** · Scenario · L2/L3 · C-03, CORE-37  
 To impress a prospect, a colleague offers to "show them how easily we can get in tonight". What do you do?  
-a) Stop it. No testing without written authorisation · b) Allow it if the prospect agrees verbally at the meeting · c) Allow it, but keep clear of the main house · d) Allow it, if the team keeps to a quiet night entry only  
+a) Stop it. No test or demo may run without written authorisation · b) Allow it if the prospect's MD agrees verbally at the meeting · c) Allow it, but keep clear of the main house and any guards on post · d) Allow it, if the team keeps to a quiet night entry and breaks nothing  
 ✅ **a**. (Lesson quiz) An unauthorised "free demo" break-in is not allowed. Test only under written authorisation (C-03).
 
 **Q-C11-05** · MC · L2/L3 · CORE-35  
 Which set is made up only of things to learn in scoping before a proposal?  
-a) The threat list, the cameras fitted, the guard strength, and the shift roster · b) Who else bids, the cheapest option, the brands in use, and the contract term · c) Who's who, why now, what we protect, and what success looks like · d) The client's competitors, the staff list, the weapons held, and the vendor list  
+a) The threat list, the cameras fitted, the guard strength, and the shift roster · b) Who else bids, the cheapest option, the brands in use, and the contract term · c) Who's who, why now, what we protect, what success looks like, and constraints · d) The client's competitors, the staff list, the weapons held, and the vendor list  
 ✅ **c**. (Lesson quiz) Scoping covers who's who, why now, assets, sites, success, constraints and testing needs.
 
 **Q-C11-06** · Scenario · L2/L3 · D6, D20  
 A prospect asks whether RAIVAN is CPP certified and PSARA licensed. What do you say?  
-a) The team is CPP certified through its ex-SF training, and the PSARA licence is pending · b) The team is 100% ex-SF, no CPP or ASIS status is claimed, and a PSARA licence is being obtained · c) The team follows CPP, so it is CPP-aligned, and the PSARA licence is in hand · d) Yes to both, as it is the same standard that RAIVAN audits against  
+a) The team is CPP certified through its ex-SF training, and the PSARA licence is pending · b) The team is 100% ex-SF, no CPP or ASIS status is claimed, and PSARA is being obtained · c) The team follows CPP, so it is CPP-aligned, and the PSARA licence is already in hand · d) Yes to both, since it is the same CPP standard that RAIVAN audits clients against  
 ✅ **b**. Never claim CPP or ASIS status (D6). The PSARA licence is described as being obtained (D20).
 
 **Q-C11-07** · Scenario · L2/L3 · CORE-36, Engagement models  
 A large family across several homes has ongoing exposure and no in-house security leader. Which model do you recommend?  
-a) Assessment & Strategic Plan, as the first look is enough · b) Comprehensive Assurance with Periodic Independent Reviews · c) All three, so the family can choose later · d) Comprehensive Assurance with a Dedicated RAIVAN Executive  
+a) Assessment & Strategic Plan, as the first look is enough · b) Comprehensive Assurance with Periodic Independent Reviews · c) All three models, so the family can choose later on its own · d) Comprehensive Assurance with a Dedicated RAIVAN Executive  
 ✅ **d**. Recommend one model and say why (CORE-36). Offering all three is a failure.
 
 **Q-C11-08** · Scenario · L2/L3 · SF bridge, CORE-37  
 A colleague says, "Open the pitch with the enemy, as in a military brief." What do you say?  
-a) Start from the client's goals. Opening with the threat sounds like fear-selling · b) Agree. The threat is what makes the client need us · c) Open with the threat, but only for clients who have had an incident · d) Open with our ex-SF badge, as it wins the work by itself  
+a) Start with the client's goals. Opening with the threat sounds like fear-selling · b) Agree. The threat is what makes the client need us, so it must come first · c) Open with the threat, but only for clients who have already had an incident · d) Open with our ex-SF badge and service record, as it wins the work by itself  
 ✅ **a**. A military brief starts with the enemy. A client brief starts with the client's goals.
 
 **Q-C11-09** · Scenario · L2/L3 · Objections, CORE-37  
 A prospect says, "It's too much." What do you say?  
-a) "The risks are serious, and a smaller audit will miss them." · b) "Let's narrow the scope, or phase it." · c) "We can give a discount if you decide today." · d) "After the recent attacks, you can't afford to wait."  
+a) "The risks are serious, and a smaller audit will miss them." · b) "Let's narrow the scope or phase the work to fit your budget." · c) "We can give you a discount if you decide and sign today." · d) "After the recent attacks in the city, you can't afford to wait."  
 ✅ **b**. Never fear, never a discount pitch. Narrow the scope or phase it.
 
 **Q-C11-10** · Scenario · L2/L3 · CORE-37  
 A prospect asks, "Can you guarantee nothing will happen?" What do you say?  
-a) "Yes, once every Critical and High finding is closed, you will be safe." · b) "Yes, for the sites we audit, and the client signs the report to confirm it." · c) "Yes, within the scope of the engagement, we guarantee no incident." · d) "No one honestly can. We reduce the risk and show you the evidence."  
+a) "Yes, once all Critical and High findings are closed, you will be safe." · b) "Yes, for the sites we audit, once the client signs the report." · c) "Yes, within the scope of the engagement, we guarantee no incident." · d) "No one honestly can. We reduce the risk and show you the evidence."  
 ✅ **d**. Never promise "100% safe". Say which risks we reduce, and how we prove it.
 
 **Q-C11-11** · Scenario · L2/L3 · C-04, Avoiding fear-selling  
 A prospect wants a clean certificate to show its insurer, not an audit. What do you do?  
-a) Walk away. RAIVAN audits; it does not issue a clean certificate on request · b) Agree, but add a note that the certificate depends on the findings · c) Agree, if the client accepts the grades in writing · d) Agree for the first year, and audit properly the next  
+a) Walk away. RAIVAN audits and does not issue a clean certificate on request · b) Agree, but add a note that the certificate holds only for the audited areas · c) Agree, if the client accepts the grades in writing and pays in advance · d) Agree for the first year, and audit properly from the second year onward  
 ✅ **a**. Walk away from a client who wants a certificate, not an audit (C-04).
 
 **Q-C11-12** · Scenario · L2/L3 · Objections, C-04  
 A prospect says, "We already have a guard agency." What do you say?  
-a) "Then we will audit them first and report on their weaknesses." · b) "Agencies often cut corners, so you need us to watch them." · c) "We don't replace them. We check independently that the system works." · d) "We can replace them with our own guards."  
+a) "Then we will audit them first and report on all their weaknesses to you." · b) "Agencies often cut corners, so you need us to watch over them closely." · c) "We don't replace them. We check independently that the system works." · d) "We can replace them with our own guards at a lower monthly cost."  
 ✅ **c**. RAIVAN is independent assurance, not guards, and does not run down the current agency.
 
 **Q-C11-13** · MC · L2/L3 · Proposal, CORE-36  
 Where do commercial terms go in a RAIVAN proposal?  
-a) On the front page of the proposal, so the client sees the cost first · b) In the executive summary of the proposal, beside the engagement model · c) On a slide near the end of the deck, for the board · d) In a separate confidential schedule. No prices appear in published RAIVAN material  
+a) On the front page of the proposal, so that the client sees the cost first · b) In the executive summary of the proposal, beside the engagement model · c) On a slide near the end of the proposal deck, for the board to review · d) In a separate confidential schedule, as no prices appear in RAIVAN material  
 ✅ **d**. The proposal keeps commercial terms in a separate confidential schedule.
 
 ## CRIS
 
 **Q-CRIS-01** · Scenario · All · 2103, 2085, 1995  
 Mumbai, 1 pm. IMD has issued a red warning and roads near the office are flooding. The plan says "release staff when necessary". What do you record?  
-a) Compliant: the plan allows staff to be released · b) An observation only, as staff can decide for themselves · c) A finding: no trigger, no named decision-maker, no latest safe release time and no stay-put provision · d) Compliant, if the office has a generator  
+a) Compliant: the plan allows staff to be released when necessary, so the manager can act on the day · b) An observation only, as staff can decide for themselves when to leave and make their way home · c) A finding: no trigger, no named decision-maker, no latest safe release time and no stay-put rule · d) Compliant, if the office has a generator, since power would keep the lifts and lights working  
 ✅ **c**. A dismissal decision needs a trigger, an owner and a cut-off time, plus food, water and bedding if staff must stay (the Mumbai 2005 lesson).
 
 **Q-CRIS-02** · MC · All · 1859, 1860  
 The BIA gives payroll a maximum tolerable period of disruption (MTPD) of 48 hours. The BCP sets payroll's recovery time objective (RTO) at 72 hours. What do you record?  
-a) A finding: the RTO must sit below the MTPD · b) Compliant: the RTO is set by IT, the MTPD by the business · c) Compliant, if payroll can be run by hand · d) An observation only, as the gap is a single day  
+a) A finding: the RTO must be shorter than the MTPD, so 72 hours exceeds the 48 allowed · b) Compliant: the RTO is set by IT and the MTPD by the business, so they can differ · c) Compliant, if payroll can be run by hand, since staff would still be paid on time · d) An observation only, as the gap is a single day and payroll is not a critical function  
 ✅ **a**. Recovery must come before the harm becomes intolerable, so the RTO is always below the MTPD.
 
 **Q-CRIS-03** · Scenario · All · 1846, 1845, 1844  
 A receptionist takes a call saying a bomb is in the building. What should she have been trained to do first?  
-a) Hang up at once and evacuate the building · b) Keep the caller talking, fill in the bomb-threat checklist and report it internally · c) Call the media to warn the public · d) Ignore it unless the caller names a time  
+a) Hang up at once and evacuate the building, so that nobody is hurt if the threat is real · b) Keep the caller talking, fill in the bomb-threat checklist and report it internally · c) Call the media at once to warn the public, so that people nearby can keep away · d) Ignore it unless the caller names a time, because most such calls are hoaxes  
 ✅ **b**. Front-line staff keep the caller on the line and capture the details; the threat is then reported and evaluated.
 
 **Q-CRIS-04** · MC · All · 1848  
 Where should staff assemble when a building is evacuated after a bomb threat?  
-a) At the fire assembly point in the car park beside the building · b) In the basement car park, away from the windows · c) In the main lobby, so they can be counted quickly · d) At least 90–150 m away, at a point distinct from the fire assembly point  
+a) At the fire assembly point in the car park beside the building, where they are counted · b) In the basement car park, away from the windows, so that glass cannot injure them · c) In the main lobby, so that they can be counted quickly by the floor wardens · d) At least 90–150 m away, at a point that is separate from the fire assembly point  
 ✅ **d**. A bomb-threat assembly point sits outside the blast and fragment radius and is not the fire point, which an attacker may expect.
 
 **Q-CRIS-05** · Scenario · All · 1855, 1847  
 A guard finds an unattended bag by the loading dock and carries it to the open ground outside. What do you record?  
-a) Good practice: he moved the risk away from the building · b) An observation only, as nothing happened · c) A finding: a suspicious object is not touched; set a 100 m cordon and call the police and the bomb disposal squad · d) Compliant, if he wore gloves  
+a) Good practice: he moved the possible bomb away from the building, so the staff inside were kept safe from harm · b) An observation only, as nothing happened and the guard acted in good faith to protect the staff · c) A finding: a suspicious object is not touched; set a 100 m cordon and call police and the bomb disposal squad · d) Compliant, if he wore gloves, since that avoids spoiling any fingerprints on the bag he moved  
 ✅ **c**. Never touch, move or open a suspicious object. Cordon, call police and BDDS, and coordinate evacuation.
 
 **Q-CRIS-06** · MC · All · 1850, 1854, 1856  
 Who judges whether the client's bomb-threat credibility evaluation and search method are sound?  
-a) Any L1 auditor, by reading the plan · b) The client's receptionist · c) The police, during the audit · d) The L3 crisis specialist; L1 and L2 check that the matrix, the team and the records exist  
+a) Any L1 auditor, by reading the plan and comparing it with the standard checklist · b) The client's receptionist, who takes the calls and so knows what works in practice · c) The police, during the audit, since they are the ones who handle real bomb threats on the ground · d) The L3 crisis specialist; L1 and L2 check that the matrix, the team and the records exist  
 ✅ **d**. Credibility evaluation, search and standoff are crisis-specialist craft (D36). Other levels check existence and evidence.
 
 **Q-CRIS-07** · Scenario · All · 2004, 2025, 2020  
 The CMT list names six executives, with no alternates. The MD is abroad and two members left last year. What do you record?  
-a) Compliant: the MD can join by phone · b) A finding: roles are held by position, with at least two trained alternates for each critical role · c) An observation only, if the list is updated next year · d) Compliant, if HR keeps a copy  
+a) Compliant: the MD can join by phone, and the remaining executives can run the response without him · b) A finding: roles go by position, with at least two trained alternates for each critical role · c) An observation only, if the list is updated next year, once the new executives have joined · d) Compliant, if HR keeps a copy of the list, so that the names can be found when needed  
 ✅ **b**. A crisis team must work when people are absent. Positions with tested alternates, and the on-site senior authorised to start the plan.
 
 **Q-CRIS-08** · MC · All · 2039, 2041  
 Which Indian framework should the client's internal incident structure align with?  
-a) The NDMA Incident Response System and the district disaster management plan · b) The Factories Act welfare provisions only · c) The ISO 27001 incident clauses · d) The PSARA licensing rules  
+a) The NDMA Incident Response System and the district disaster management plan · b) The Factories Act welfare provisions, which cover canteens, rest rooms and first-aid boxes · c) The ISO 27001 incident clauses, which set the rules for information-security incidents · d) The PSARA licensing rules, which govern how guard agencies are licensed and run  
 ✅ **a**. Tasks 2039 and 2041 align the internal structure with the NDMA Incident Response System and the district plan under the DM Act 2005.
 
 **Q-CRIS-09** · Scenario · All · 4172, 2088, 2109  
 A Chennai office's generator, diesel tank and main electrical panel are all in the basement, in a known flood area. What do you record?  
-a) Compliant, if the generator is load-tested every month · b) An observation only, as floods are an act of God · c) A finding: back-up power must survive the flood that cuts the mains; raise or protect the equipment · d) Compliant, if the landlord owns the generator  
+a) Compliant, if the generator is load-tested every month, since it would then start whenever it is needed · b) An observation only, as floods are an act of God and no client can reasonably plan against them · c) A finding: back-up power must survive the flood that cuts the mains; raise or protect the equipment · d) Compliant, if the landlord owns the generator, since the building owner is then responsible for it  
 ✅ **c**. Back-up systems must survive the same hazard. Raised critical equipment is part of monsoon preparation.
 
 **Q-CRIS-10** · MC · All · 2063  
 The evacuation plan names a muster point "Chairman's assembly area". Why is that a finding?  
-a) Muster point names should be coded and neutral, so they do not reveal where protected people will be · b) Muster points must be named after the floor · c) The chairman must use the general muster point · d) Muster points need no names  
+a) Muster point names should be coded and neutral, so they do not reveal where protected people gather · b) Muster points must be named after the floor they serve, so that staff can find the right one quickly in an emergency · c) The chairman must use the general muster point, since a separate one splits the headcount and wastes time · d) Muster points need no names at all, because staff learn the assembly places during their induction  
 ✅ **a**. A named muster point tells an attacker where the principal will stand after an alarm.
 
 **Q-CRIS-11** · Scenario · All · 2073, 2061  
 During a drill, the headcount is taken from the staff attendance system. Contractors and visitors are not counted. What do you record?  
-a) Compliant: staff were all counted · b) An observation only, as visitors are escorted · c) Compliant, if the visitor book is kept at reception · d) A finding: accountability must cover employees, contractors, vendors and visitors, with a rapid central headcount  
+a) Compliant: every member of staff was counted from the attendance system, and the totals matched · b) An observation only, as visitors are escorted and contractors are the agency's own responsibility · c) Compliant, if the visitor book is kept at reception, since it lists every visitor who came in that day · d) A finding: accountability must cover employees, contractors, vendors and visitors, with a rapid headcount  
 ✅ **d**. Rescuers act on the headcount. Anyone not counted is either searched for needlessly or left behind.
 
 **Q-CRIS-12** · MC · All · 1957, 1968, 1965  
 Which approach to crisis communications should the client's plan require?  
-a) Say nothing until the investigation ends · b) Honest, transparent and rapid statements, with no "no comment" · c) Let each manager brief the media in turn · d) Release all details at once, including names  
+a) Say nothing until the investigation has ended and the cause is known · b) Honest, transparent and rapid statements, with no "no comment" replies · c) Let each manager brief the media in turn, as each knows his own area · d) Release every detail at once, including the names of the injured  
 ✅ **b**. Silence and spin destroy trust. One trained spokesperson gives fast, factual, consistent statements.
 
 **Q-CRIS-13** · Scenario · All · 1970, 1978  
 After a boiler explosion at the plant, the PR team wants to publish the names of the dead within the hour to show transparency. What should the plan say?  
-a) Publish at once: transparency comes first · b) Publish only the names of contractors · c) Withhold names until next of kin have been told, and give each family one point of contact · d) Let the media find the names themselves  
+a) Publish at once, since transparency comes first and the public has a right to know the facts · b) Publish only the names of contractors, since their families are the agency's concern, not the plant's · c) Withhold names until next of kin have been told, and give each family one point of contact · d) Let the media find the names themselves, so that the company is never blamed for the leak  
 ✅ **c**. Families must never learn of a death from the news. Notification comes first, through one empathetic contact.
 
 **Q-CRIS-14** · MC · All · 2050, 2051  
 Where should the alternate emergency operations centre (EOC) be?  
-a) In the same room as the primary, with a spare laptop · b) At the CEO's home · c) On the floor above the primary EOC · d) In a separate building or zone, with its own communications, power, water and supplies for several days  
+a) In the same room as the primary, with a spare laptop, a second phone line and a separate power socket · b) At the CEO's home, which is private, quiet and already has broadband and a landline telephone · c) On the floor above the primary EOC, with its own door, so that staff can move up within minutes · d) In a separate building or zone, with its own communications, power, water and several days' supplies  
 ✅ **d**. An alternate that shares the primary's building fails with it.
 
 **Q-CRIS-15** · Scenario · All · 4175, 4176  
 An HNI's family receives a call demanding ₹5 crore, with a threat to their son. They want to pay quietly and tell no one. What should their plan say?  
-a) Record the details, preserve the evidence, inform the police, and do not negotiate directly without police advice; register an FIR and ask for protection · b) Pay quickly to end the matter · c) Let the house manager negotiate the amount down · d) Ignore the call unless it is repeated  
+a) Record details, keep evidence, inform the police, register an FIR and ask for protection; do not negotiate without police advice · b) Pay quickly and quietly through the house manager, so that the matter ends before the son comes to any harm · c) Let the house manager negotiate the amount down on the phone, and pay once the caller proves he holds the son · d) Ignore the first call and wait for it to be repeated, and only then decide whether the police should be told  
 ✅ **a**. Extortion is a crime that grows when paid in secret. Police come first; the L3 specialist judges the protocol.
 
 **Q-CRIS-16** · MC · All · 1903, 1909  
 Ransomware disables the access-control servers of a plant. Which arrangement should already exist?  
-a) A promise from the vendor to fix it within a week · b) A cyber-physical crisis plan, with doors, HVAC and power able to switch to manual or local control · c) Doors left locked until IT restores the server · d) Guards told to prop all doors open  
+a) A promise from the vendor to fix the servers within a week, backed by a call-out clause in the contract · b) A cyber-physical crisis plan, with doors, HVAC and power able to switch to manual or local control · c) Doors left locked until IT restores the server, so that the building stays secure during the outage · d) Guards told to prop all doors open, so that staff can move freely and work can continue until the system returns  
 ✅ **b**. Plan for attacks that disable building systems, and keep manual modes ready. The cyber specialist judges the technical controls (D40).
 
 **Q-CRIS-17** · Scenario · All · 1931, 1932  
 The company's original title deeds, board minutes and licences are kept only in a steel cupboard at head office. What do you record?  
-a) Compliant: the cupboard is locked · b) An observation only, as copies can be obtained later · c) A finding: vital records must be identified and held in fire-rated vaults, off-site storage or secure digital copies · d) Compliant, if the office has sprinklers  
+a) Compliant: the steel cupboard is locked at head office, so the originals are safe from theft or misuse · b) An observation only, as copies can be obtained later from the registrar or the issuing authority · c) A finding: vital records must be identified and held in fire-rated vaults, off-site or as secure digital copies · d) Compliant, if the office has sprinklers, since water would put out any fire before it reached the cupboard  
 ✅ **c**. Governance and legal records are vital records. A single copy in one cupboard can be lost to one fire or flood.
 
 **Q-CRIS-18** · MC · All · 4173  
 Task 4173, an India addition, applies to hazardous-chemical sites. What does it require?  
-a) A chemical engineer on site at all times · b) Quarterly evacuation of the neighbouring villages · c) Annual third-party audit of chemical stocks · d) On-site emergency plans and six-monthly mock drills  
+a) A chemical engineer on site at all times, covering every shift and every holiday · b) Quarterly evacuation of the neighbouring villages, as a rehearsal of the plan · c) An annual third-party audit of chemical stocks, filed with the regulator · d) On-site emergency plans, with mock drills held every six months at the site  
 ✅ **d**. Task 4173 checks on-site emergency plans and mock drills every six months at hazardous-chemical sites.
 
 **Q-CRIS-19** · Scenario · All · 2157, 2159, 2164  
 The client's BCP is dated 2019. There have been a pandemic and a flood since, but no after-action review and no revision. What do you record?  
-a) Compliant: the plan is signed · b) A finding: plans must be living documents, revised from exercises and incidents through after-action reviews · c) An observation only, as nothing went badly wrong · d) Compliant, if the plan meets ISO 22301  
+a) Compliant: the plan is signed and dated, and the signature shows that the management has approved it · b) A finding: plans must be living documents, revised from exercises and incidents through after-action reviews · c) An observation only, as nothing went badly wrong during the pandemic or the flood, so the plan evidently held · d) Compliant, if the plan meets ISO 22301, since the standard approves a plan once it has been written  
 ✅ **b**. A plan that ignores what the client has lived through is a plan for a different company.
 
 **Q-CRIS-20** · Scenario · All · 2061, 2066  
 During your audit the fire alarm sounds and smoke is reported on the floor below. What do you do?  
-a) Evacuate with the occupants under the client's wardens, observe how the plan works, and report what you saw · b) Take command of the evacuation, as you have the most experience · c) Stay at your desk to finish the document review · d) Go to the floor below to find the source of the smoke  
+a) Evacuate with the occupants under the client's wardens, observe how the plan works and report it · b) Take command of the evacuation, as you have the most experience of emergency control in the room · c) Stay at your desk to finish the document review, as the alarm may be only a drill and the audit has a deadline · d) Go to the floor below to find the source of the smoke, so that you can report it to the warden at once  
 ✅ **a**. You audit; the client's named positions decide. Protect life, follow the plan and report what you saw.
 
 **Q-CRIS-21** · Scenario · All · 2065, 2078  
 On a site walk you find the alternate fire exit on the third floor blocked by stacked chairs. The primary exit is clear. What do you record?  
-a) A finding: primary and alternate exits must both be marked, unobstructed and inspected · b) Compliant, because the primary exit is clear · c) An observation only, as the chairs can be moved in an emergency · d) Nothing, if the floor has fewer than 50 staff  
+a) A finding: primary and alternate exits must both be marked, clear and inspected · b) Compliant, because the primary exit is clear and is the one staff normally use · c) An observation only, as the chairs can easily be moved aside in an emergency · d) Nothing to record, if the floor holds fewer than 50 staff and the fire alarm works  
 ✅ **a**. Both exits must be usable. A blocked exit is a life-safety issue and is reported at once (C-06, D26).
 
 **Q-CRIS-22** · MC · All · 2186  
 The emergency store holds 2 litres of water per person for one day and no food. What does the catalogue expect?  
-a) 1 litre per person for one day · b) About 4 litres per person per day, purification tablets and a 3-day food supply · c) Water only; food is not needed · d) Whatever the facility manager thinks is enough  
+a) 1 litre per person for one day, and food only if the emergency lasts longer than a day · b) About 4 litres per person per day, purification tablets and a 3-day food supply · c) Water only, since food is not needed in the first 72 hours of any emergency · d) Whatever the facility manager thinks is enough, as stock levels are a local matter  
 ✅ **b**. The benchmark is about 4 litres per person per day and a 3-day food supply.
 
 **Q-CRIS-23** · Scenario · All · 2190  
 The crisis team's contact list, site maps and spare access cards exist only on the office server. Power and network are down. What is the gap?  
-a) None, if the server has a backup · b) None, because staff carry mobile phones · c) Hard-copy contact lists, local maps, cash and backup keys or access cards must be held for when systems fail · d) Only the cash is missing  
+a) None, if the server is backed up every night to a cloud account that the crisis team can open · b) None, because every crisis team member carries a mobile phone with the contacts saved in it · c) Hard-copy contact lists, local maps, cash and backup keys or cards held for when systems fail · d) Only the cash is missing, as maps and contact lists can be printed when the need arises  
 ✅ **c**. A crisis kit must work when the systems do not.
 
 **Q-CRIS-24** · MC · All · 2013  
 The crisis plan says only the MD may activate the crisis team. The MD is often abroad. What do you check?  
-a) Nothing; one authority is clearer · b) That the MD's phone is always on · c) That the security head activates it informally when needed · d) That activation authority is held by named positions with designated alternates  
+a) Nothing, because a single authority is clearer and faster to follow in a crisis · b) That the MD's phone is always on and he answers it wherever he is abroad · c) That the security head quietly activates it informally whenever the need arises · d) That activation authority is held by named positions with designated alternates  
 ✅ **d**. Activation must not depend on one person being reachable.
 
 **Q-CRIS-25** · Scenario · All · 2209, 1953  
 After an earthquake, the facility manager wants staff back at their desks within the hour. Cracks are visible in a stairwell. What must happen first?  
-a) Staff return, but avoid the stairwell · b) A structural safety sweep, damaged zones roped off, and no re-entry until a certified engineer has inspected · c) The facility manager inspects and signs off · d) Staff return if the lifts are working  
+a) Staff return to their desks, but are told to avoid the cracked stairwell and use the other one · b) A safety sweep, damaged zones roped off, and no re-entry until a certified engineer inspects · c) The facility manager inspects the building himself and signs a certificate allowing re-entry · d) Staff return once the lifts are working and the main power has been restored in the building  
 ✅ **b**. Re-entry waits for a certified structural inspection.
 
 **Q-CRIS-26** · MC · All · 1822  
 A client's active-assailant plan says only "staff should stay calm and wait for security". What is missing?  
-a) A written promise from the guard force to reach any floor within five minutes · b) A ban on staff using mobile phones, so that rumours do not spread in the building · c) A rule that all staff must lock the doors and stay at their desks until told otherwise · d) A documented, trained options-based flowchart: run, hide, fight as a last resort, and police arrival  
+a) A written promise from the guard force to reach any floor within five minutes of the alarm · b) A ban on staff using mobile phones, so that rumours do not spread in the building · c) A rule that all staff must lock the doors and stay at their desks until told otherwise · d) A trained options flowchart: run, hide, fight as a last resort, and police arrival  
 ✅ **d**. Staff need pre-trained options, not a single instruction. The flowchart also covers calling 112 and the police arrival.
 
 **Q-CRIS-27** · Scenario · All · 1868  
 A data centre's access-control and billing systems are down for a day in a test. Staff say they simply waited for IT. What do you record?  
-a) Compliant: IT restored the systems in the end and no data was lost · b) A finding: there are no manual workarounds or alternate recovery site for a system outage · c) An observation only, as the outage was a test and not a real event · d) Compliant, if the vendor has a four-hour support contract in place  
+a) Compliant: IT restored the systems in the end and no data was lost during the outage · b) A finding: there are no manual workarounds or alternate recovery site for a system outage · c) An observation only, as the outage was a test and not a real event with real losses · d) Compliant, if the vendor has a four-hour support contract in place with penalties  
 ✅ **b**. Critical functions need paper or manual fall-backs and an alternate (hot or cold) recovery site ready for a system outage.
 
 **Q-CRIS-28** · MC · All · 1904  
 The CISO and the head of physical security have never met, and each has a separate plan for a cyber attack on building systems. What do you record?  
-a) A finding: no working partnership between the two for cyber-physical resilience · b) Compliant: separate plans give each head clear ownership of their own area · c) Compliant, if both heads report to the same director or board member · d) An observation only, as the two roles seldom overlap in daily work  
+a) A finding: no working partnership between the two for cyber-physical resilience · b) Compliant: separate plans give each head clear ownership of their own area of risk · c) Compliant, if both heads report to the same director or board member of the company · d) An observation only, as the two roles seldom overlap in the daily work of either head  
 ✅ **a**. Attacks on doors, lifts or cooling cross both roles, so the CISO and security head must work together before a crisis.
 
 **Q-CRIS-29** · Scenario · All · 2011  
 The crisis plan says the team will meet "when something serious happens". It names no events that start it. What do you record?  
-a) Compliant: senior leaders can judge for themselves when something is serious · b) An observation only, as the MD will always know when to call the team · c) A finding: written activation triggers are missing, such as severe weather, physical failure, cyber breach and reputational incident · d) Compliant, if the plan has a call tree and a list of team phone numbers  
+a) Compliant: senior leaders can be trusted to judge for themselves when something is serious enough to call the team · b) An observation only, as the MD will always know when something serious has happened and call the team · c) A finding: no written triggers, such as severe weather, physical failure, cyber breach or reputational incident · d) Compliant, if the plan has a call tree and an up-to-date list of phone numbers for every team member  
 ✅ **c**. Written triggers remove hesitation. Without them, the team starts late or not at all.
 
 **Q-CRIS-30** · MC · All · 2045  
 A plant's security team uses its own two-way radios, and the local fire station cannot talk to them. What does the catalogue expect?  
-a) No action: responders carry their own radios and will manage on the day · b) Radio interoperability with police, fire and EMS responders, tested before the emergency · c) Guards' radios swapped for their personal mobile phones, with a shared group chat · d) Responders told to relay every message through the plant switchboard operator  
+a) No action: responders carry their own radios and will manage on the day without help · b) Radio interoperability with police, fire and EMS responders, tested before the emergency · c) Guards' radios swapped for their personal mobile phones, with a shared group chat · d) Responders told to relay every message through the plant switchboard operator on duty  
 ✅ **b**. On the day, responders and the plant team must be able to talk. Interoperability is arranged and tested in advance.
 
 **Q-CRIS-31** · Scenario · All · 2069  
 A wheelchair user works on the fourth floor. The evacuation plan covers only the stairs, and no one is named to help her. What do you record?  
-a) Compliant: the lift is available to her whenever there is a fire alarm · b) An observation only, as she can always ask a colleague nearby for help · c) Compliant, if she has a mobile phone and can call for help herself · d) A finding: there is no assisted-evacuation procedure, equipment or designated buddy for people with disabilities  
+a) Compliant: the lift is available to her whenever there is a fire alarm, so she can leave on her own · b) An observation only, as she can always ask a friendly colleague sitting nearby to help her down · c) Compliant, if she has a mobile phone and can call the security desk or the fire service herself · d) A finding: no assisted-evacuation procedure, equipment or named buddy for people with disabilities  
 ✅ **d**. People who cannot use stairs need a named buddy, a method and equipment. Lifts are not used in a fire.
 
 **Q-CRIS-32** · MC · All · 2120  
 When a staff member collapses at work, which steps should the plan set out?  
-a) Call 108 or 112, give dispatch details, stay on the call, send someone to meet the ambulance, do not move the victim, and use first aid or the AED · b) Carry the person to a car at once and drive to the nearest hospital · c) Wait for the company doctor, who visits the office once a week on Mondays · d) Move the person to the lobby and ask HR to call the family before anyone else  
+a) Call 108 or 112 and stay on the line, meet the ambulance, leave the victim unmoved, and use first aid or the AED · b) Carry the person to a car at once and drive to the nearest hospital, since waiting for an ambulance wastes time · c) Wait for the company doctor, who visits the office once a week on Mondays, and keep the person comfortable meanwhile · d) Move the person to the lobby, ask HR to call the family before anyone else, and let the person rest there quietly  
 ✅ **a**. The medical steps run from the emergency call to first aid or the AED. Moving the victim can make injuries worse.
 
 **Q-CRIS-33** · Scenario · All · 2166  
 After a fire, the site manager says the guards "remember what happened". There is no written record of actions, calls to the fire brigade or police liaison. What do you record?  
-a) Compliant: the guards were present throughout and can recall what happened · b) An observation only, as the fire was small and no one was hurt · c) A finding: there is no chronological incident log of actions, notifications and police liaison, and no post-incident review · d) Compliant, if the fire brigade filed its own report on the incident  
+a) Compliant: the guards were present throughout the fire and can recall in detail what happened and who did what · b) An observation only, as the fire was small, no one was hurt and the damage was covered by insurance · c) A finding: no timed incident log of actions, notifications and police liaison, and no post-incident review · d) Compliant, if the fire brigade filed its own report on the incident and gave the client a copy of it  
 ✅ **c**. A timed log is the evidence base for the review, insurance and any inquiry. Memory fades and differs between people.
 
 **Q-CRIS-34** · MC · All · 2177  
 A generator fails at night and the diesel supplier needs a ₹3 lakh advance. Nobody present can approve it. What should have been in place?  
-a) A rule that suppliers are paid only during office hours, by cheque or bank transfer · b) A standing instruction to wait for the finance head to return in the morning · c) A personal loan from a staff member, to be repaid by the company later · d) Named crisis team members with pre-authorised emergency spending authority  
+a) A rule that suppliers are paid only in office hours, by cheque or bank transfer · b) A standing instruction to wait for the finance head to return in the morning · c) A personal loan from a staff member, to be repaid by the company later · d) Named crisis team members with pre-authorised emergency spending authority  
 ✅ **d**. Money must not block the response. Named people hold pre-approved authority, with records kept for the insurance claim.
 
 **Q-CRIS-35** · Scenario · All · 2188  
 A coastal warehouse's security desk learns of cyclone warnings only when a guard sees them on the news. What should the audit check?  
-a) Nothing: television news channels give enough warning for a warehouse · b) That the guards carry umbrellas, torches and raincoats during the cyclone season · c) That official IMD and NDMA alert channels, such as Sachet and cell broadcast, are monitored, with radios and satellite phones as back-up · d) That the owner checks his phone each morning and tells the guards  
+a) Nothing: television news channels give enough warning for a warehouse, since they report every cyclone early · b) That the guards carry umbrellas, torches and raincoats during the cyclone season, and the cabin has a spare set · c) That official IMD and NDMA alerts (Sachet, cell broadcast) are monitored, with radios and satellite phones as back-up · d) That the owner checks the weather app on his phone every morning and passes any warning on to the guards  
 ✅ **c**. Official warnings come first and early. Back-up radios and satellite phones cover the time when mobile networks fail.
 
 ## EXEC
 
 **Q-EXEC-01** · Scenario · All · 4169, 1060  
 The state cuts a client's police cover from four PSOs to two, and the list is published. What do you check first?  
-a) Whether the plan was adjusted the same day and the change kept confidential · b) Whether the two remaining PSOs are armed · c) Whether the principal's car has tinted glass · d) Whether the cut can be appealed in court  
+a) Whether the plan was adjusted the same day and the change kept confidential · b) Whether the two remaining PSOs are armed and have been told to stay with the principal · c) Whether the principal's car has tinted glass to hide who is sitting inside the vehicle · d) Whether the cut can be appealed in court, so that the original four PSOs are restored  
 ✅ **a**. A change in cover is a change in risk; the plan must adjust at once, and the news must not help the adversary.
 
 **Q-EXEC-02** · MC · All · 1060  
 What is the core protective mandate of a close-protection detail?  
-a) Engage any attacker before he reaches the principal · b) Keep the principal out of harm through advance planning, and evacuate when threatened · c) Make the detail as visible as possible to deter attack · d) Arrest anyone who approaches the principal  
+a) Engage any attacker before he reaches the principal, using the force the detail carries · b) Keep the principal out of harm through advance planning, and evacuate when threatened · c) Make the detail as visible as possible, so that any would-be attacker is deterred · d) Arrest anyone who approaches the principal, and hand them over to the local police  
 ✅ **b**. Avoid first, escape second. The detail is not there to fight.
 
 **Q-EXEC-03** · Scenario · All · 1059, 1060  
 The detail's written drill under attack is "return fire and hold position around the car". What do you record?  
-a) Compliant, if every officer is licensed · b) Compliant, if the car is armoured · c) A finding: the drill should be cover and evacuate; armour and alarms only buy time to leave · d) An observation only, as drills are the detail leader's choice  
+a) Compliant, if every officer is licensed to carry and has passed the annual firing test · b) Compliant, if the car is armoured, since the armour will protect the detail while it returns fire · c) A finding: the drill should be cover and evacuate, as armour and alarms only buy time to leave · d) An observation only, as drills are the detail leader's choice and he knows the principal best  
 ✅ **c**. The conditioned response is cover and evacuate; any force must also stay within private defence.
 
 **Q-EXEC-04** · Scenario · All · 1063, 1065  
 The principal's son goes to school at 0715 every weekday, by the same road, in the same car. What do you record?  
-a) Compliant: the fastest route is the safest · b) An observation only, unless a threat is known · c) Compliant, if the driver is police-verified · d) A finding: the movement is predictable; drivers must run primary and alternate routes  
+a) Compliant: the fastest route is the safest, as it keeps the boy on the road for less time · b) An observation only, unless a threat against the family is already known to the police · c) Compliant, if the driver is police-verified and has driven the family for several years · d) A finding: the movement is predictable, so drivers must run primary and alternate routes  
 ✅ **d**. A fixed time and route is the pattern a watcher looks for.
 
 **Q-EXEC-05** · MC · All · 1067  
 During an evening event, where should the security driver be?  
-a) With the vehicle, ready to depart · b) Beside the principal inside the hall · c) At the venue entrance checking guests · d) In the hold room with the principal's bags  
+a) With the vehicle, engine ready and route known, so the principal can leave at once · b) Beside the principal inside the hall, acting as an extra close-protection officer · c) At the venue entrance, checking the guests' names against the invitation list · d) In the hold room with the principal's bags, guarding them until the event ends and the principal leaves  
 ✅ **a**. The security driver does not double as close protection; the car must be ready to leave.
 
 **Q-EXEC-06** · MC · All · 4170  
 The principal's armoured car was modified by a private armourer. What document do you ask for?  
-a) The dealer's sale invoice only · b) The armourer's marketing brochure · c) The RTO approval and endorsement of the armouring · d) The driver's licence  
+a) The dealer's sale invoice for the original car, which shows who sold it and at what price · b) The armourer's marketing brochure, listing the ballistic grades that his workshop can fit · c) The RTO approval and endorsement of the armouring on the registration certificate · d) The driver's licence and his police verification, as the driver now operates a modified car  
 ✅ **c**. Any armouring or modification must be approved and endorsed by the RTO.
 
 **Q-EXEC-07** · Scenario · All · 1071  
 The principal's car was left at a service centre overnight. It goes back into use the next morning with no check. What is the finding?  
-a) None, if the service centre is authorised · b) None, if the car has a GPS tracker · c) None, if the driver collected it himself · d) The vehicle needs a systematic search after any unattended period before use  
+a) None, if the service centre is an authorised dealer and its staff are well known to the family · b) None, if the car has a GPS tracker that showed it had not left the service centre · c) None, if the driver collected it himself, since he knows the car better than anyone else · d) The vehicle must be systematically searched after any unattended period, before it is used  
 ✅ **d**. Vehicle sterility: locked, alarmed garage, and a search after any unattended period.
 
 **Q-EXEC-08** · MC · All · 1070  
 A missed coded check-in from the principal's car reaches the SOC. What should happen?  
-a) It is escalated at once under a set procedure · b) It is logged and reviewed the next morning · c) The SOC waits for the next scheduled check-in · d) The SOC calls the principal directly to ask  
+a) It is escalated at once under a set procedure, without waiting to see if he checks in late · b) It is logged and reviewed the next morning by the supervisor, along with all the other events · c) The SOC waits for the next scheduled check-in, in case the first was only a delay · d) The SOC calls the principal directly on his mobile to ask whether everything is all right  
 ✅ **a**. Check-ins only work if a missed one is escalated.
 
 **Q-EXEC-09** · Scenario · All · 1054, 1056  
 A low-risk director travels with a four-car convoy, while the client cuts guard posts at its plants to save money. What do you record?  
-a) Compliant: directors deserve the best cover · b) A detail out of proportion to the risk, and a double standard that undermines security cost discipline · c) An observation only, as the board approved the convoy · d) Compliant, if the convoy is paid from a separate budget  
+a) Compliant: directors deserve the best cover, and a large convoy shows the company's standing to all · b) A detail out of proportion to the risk, and a double standard that undermines cost discipline · c) An observation only, as the board approved the convoy and the budget for it in advance · d) Compliant, if the convoy is paid from a separate budget that does not touch the guard posts  
 ✅ **b**. Detail size follows the actual risk; lavish executive cover beside staff cuts damages the programme.
 
 **Q-EXEC-10** · MC · All · 4169  
 What is a state-police PSO in a private principal's protection?  
-a) A full protection programme on its own · b) A member of the client's detail who takes the client's orders · c) A replacement for the security driver · d) One police officer who answers to the police, granted on a threat assessment  
+a) A full protection programme on its own, as the state has already assessed the threat · b) A member of the client's detail, who takes the client's orders and works the client's shifts · c) A replacement for the security driver, as the PSO can drive and guard at the same time · d) One police officer who answers to the police and is granted on a state threat assessment  
 ✅ **d**. A PSO helps, but the client still needs its own plan around him.
 
 **Q-EXEC-11** · Scenario · All · 1046, 1047, 1048, 1049  
 The advance file for a conference venue says only: "Hotel security confirmed all OK by phone." What is missing?  
-a) Nothing, if the hotel is five-star · b) Only the hotel manager's signature · c) Corridors with alternates and abort criteria, a hold room, exits and utilities, and the hospital drive time · d) Only a guest list  
+a) Nothing, if the hotel is five-star and its security manager has given his name on the phone · b) Only the hotel manager's signature on the file, to show that he gave the assurance · c) Corridors with alternates and abort criteria, a hold room, exits, utilities and hospital drive time · d) Only a guest list from the organiser, so that every attendee can be checked at the door  
 ✅ **c**. Advance work is a physical survey, not a phone call.
 
 **Q-EXEC-12** · MC · All · 1047  
 Which item belongs in every venue survey?  
-a) The chef's menu for the event · b) The nearest hospital and the timed response from the venue · c) The colour scheme of the hall · d) The names of all hotel staff  
+a) The chef's menu for the event, with the allergens listed for the principal's table and guests · b) The nearest hospital, with the timed response from the venue to its emergency entrance · c) The colour scheme and decor of the hall, as the organiser's brief describes it · d) The names of all hotel staff on shift, taken from the hotel's own duty roster  
 ✅ **b**. Exits, fire escapes, generators, utility cut-offs and hospital response times are surveyed at every venue.
 
 **Q-EXEC-13** · Scenario · All · 1051  
 The principal's weekly travel plan goes to a 14-member staff WhatsApp group, three of whom have left. What do you record?  
-a) Compliant: the drivers need to know · b) An observation only, as WhatsApp is encrypted · c) Compliant, if the group admin is the family-office manager · d) A finding: the itinerary reaches people without need-to-know, including ex-staff  
+a) Compliant: the drivers need to know, so the whole staff group may as well see the plan · b) An observation only, as WhatsApp is encrypted and the plan cannot be read in transit · c) Compliant, if the group admin is the family-office manager, who can remove or add members at will · d) A finding: the itinerary reaches people without need-to-know, including three ex-staff members  
 ✅ **d**. Itineraries are reviewed for coverage and contacts, and go only to those who need them (CS-01).
 
 **Q-EXEC-14** · MC · All · 1074, 1075  
 A client wants to watch for an obsessed follower of its chairman. What should its protective intelligence monitor?  
-a) Social media, fan mail and digital communications for fixated persons · b) Only calls to the chairman's office line · c) Only police FIRs filed in the city · d) Only national news coverage of the company  
+a) Social media, fan mail and other communications for signs of fixation on the chairman · b) Only calls to the chairman's office line, which the receptionist logs every day · c) Only police FIRs filed in the city, since the police will register any real threat · d) Only national news coverage of the company, in case the follower is named in a story about it  
 ✅ **a**. Fixated persons usually show themselves in writing before they act.
 
 **Q-EXEC-15** · MC · All · 1061, 1083  
 A board member will discuss an acquisition. Which arrangement passes the meeting-room check?  
-a) A glass-walled room next to the public lobby · b) A hotel café table in a quiet corner · c) A room with controlled access, swept before the meeting · d) The back seat of a ride-hail cab  
+a) A glass-walled room next to the public lobby, where the guards can see everyone inside · b) A hotel café table in a quiet corner, away from the other guests and the staff · c) A room with controlled access, swept for devices just before the meeting · d) The back seat of a ride-hail cab, with the windows up and the music playing  
 ✅ **c**. Sensitive discussions need a secure meeting room.
 
 **Q-EXEC-16** · Scenario · All · 1081, 1092  
 The CEO travels with company-logo luggage tags and a branded jacket. What do you record?  
-a) Compliant: it shows pride in the company · b) A finding: travellers should carry nothing that advertises corporate affiliation or wealth · c) An observation only, on domestic flights · d) Compliant, if the bags are locked  
+a) Compliant: it shows pride in the company and helps the driver spot the CEO at arrivals and exits · b) A finding: travellers carry nothing that advertises the company or the traveller's wealth · c) An observation only, on domestic flights, where the risk of being targeted is low · d) Compliant, if the bags are locked and the jacket is only worn inside the airport  
 ✅ **b**. Low profile starts with what the traveller wears and carries.
 
 **Q-EXEC-17** · MC · All · 1088  
 The promoter flies from a general-aviation terminal. What do you verify before the flight?  
-a) Only that the pilot is licensed · b) Terminal access control, apron security and passenger screening under BCAS rules · c) Only the catering order · d) Only the aircraft's paint scheme  
+a) Only that the pilot is licensed and the aircraft's papers are current with the regulator · b) Terminal access control, apron security and passenger screening under BCAS rules · c) Only the catering order and the caterer's name, as the food is the main thing brought on board · d) Only the aircraft's paint scheme, so the promoter's plane is not recognised on the apron  
 ✅ **b**. Private aviation still needs access control and screening.
 
 **Q-EXEC-18** · Scenario · All · 1089  
 The family-office manager books hotels under a non-descript name for the principal. What must still be true at check-in?  
-a) True identity is given at check-in, as hotels must record guest ID · b) The alias is used on every hotel document · c) The principal skips the hotel register · d) The PSO signs the register instead  
+a) The true identity is given at check-in, as hotels must record guest ID under the law · b) The alias is used on every hotel document, including the guest ID form the hotel must file · c) The principal skips the hotel register, and the manager is asked to leave his name out · d) The PSO signs the register in his own name instead, so the principal's name is never written  
 ✅ **a**. Discreet booking hides the principal from the outside, not from the law.
 
 **Q-EXEC-19** · MC · All · 1079  
 Which describes residential defence in depth?  
-a) A high wall and nothing else · b) Many cameras around a single locked door · c) A CPTED perimeter, an electronic middle layer and a hardened inner core with a safe room · d) A guard at the gate and a dog  
+a) A high wall and nothing else, since a tall solid wall stops any attempt to get in · b) Many cameras around a single locked door, so that every approach is watched and recorded · c) A CPTED perimeter, an electronic middle layer and a hardened inner core with a safe room · d) A guard at the gate and a dog in the garden, to cover the whole compound at night  
 ✅ **c**. Layers buy time; the safe room is the last layer.
 
 **Q-EXEC-20** · Scenario · All · 1058, 1074  
 The armed CP officer at an HNI's home asks if he may detain a man who keeps photographing the gate. What do you say?  
-a) Yes, until the principal decides what to do · b) No action: photographing a gate is never suspicious · c) Yes, and he may search the man's phone · d) Record, report and call the police; he may arrest only under BNSS s.40, and force stays within private defence  
+a) Yes, hold him until the principal decides what to do, since he is already armed and trained · b) No action: photographing a gate is never suspicious, and he must not report ordinary passers-by · c) Yes, and he may search the man's phone to see whether the photographs show the gate and cameras · d) Record, report and call the police, as he may arrest only under BNSS s.40 and force stays within private defence  
 ✅ **d**. A private CP officer has no police powers; report hostile surveillance (C-03, D19).
 
 ## GOV
 
 **Q-GOV-01** · Scenario · All · 4152, 214  
 The guard agency at a client's Chennai plant shows a valid PSARA licence issued in Karnataka. What do you record?  
-a) Compliant: a PSARA licence is valid across India · b) Compliant, if the agency's head office is in Karnataka · c) A finding: the agency needs a PSARA licence for Tamil Nadu, where the guards are deployed · d) An observation only, because the guards themselves are trained  
+a) Compliant: a PSARA licence from any state is valid for guards across India · b) Compliant, if the agency's head office is in Karnataka, where it was licensed · c) A finding: the agency needs a PSARA licence for Tamil Nadu, where the guards work · d) An observation only, because the guards themselves are trained and supervised  
 ✅ **c**. PSARA licences are issued state by state; the agency needs one for every state it deploys in.
 
 **Q-GOV-02** · MC · All · 1, 6  
 When must a vendor's NDA be signed?  
-a) Before any access or disclosure, by authorised signatories, and dated · b) Within 30 days of the vendor's first site visit · c) When the purchase order is issued · d) Only if the vendor will handle personal data  
+a) Before any access or disclosure, by authorised signatories, and dated · b) Within 30 days of the vendor's first site visit, if the work is routine · c) When the purchase order is issued, as that starts the vendor relationship · d) Only if the vendor will handle personal data or live customer records  
 ✅ **a**. An NDA signed after the survey protects nothing that was already seen.
 
 **Q-GOV-03** · Scenario · All · 4157  
 A client relies on a two-year post-employment non-compete to protect its chief engineer's know-how. What do you advise?  
-a) It is enough, if the clause is on stamp paper · b) It is enough, if it is limited to one city · c) It is enough, if the engineer is paid during the two years · d) Do not rely on it; protect the know-how through NDAs and confidentiality terms  
+a) It is enough, if the clause is printed on stamp paper and duly signed · b) It is enough, if it is limited to one city and to the same industry · c) It is enough, if the engineer is paid half his salary during the two years · d) Do not rely on it. Protect the know-how with NDAs and confidentiality terms  
 ✅ **d**. Post-employment non-competes are generally unenforceable in India (Contract Act s.27); confidentiality terms carry the protection.
 
 **Q-GOV-04** · MC · All · 19, 20  
 Under a sound guard-agency contract, who is the employer of the guards?  
-a) The client, because the guards work on its site · b) The agency, which bears wages, benefits and payroll costs · c) Client and agency jointly, in equal shares · d) Whoever the site security manager names each month  
+a) The client, because the guards work on its site and take its orders · b) The agency alone, which bears wages, benefits and payroll costs · c) Client and agency jointly, in equal shares, as set out in the contract · d) Whoever the site security manager names as the employer each month  
 ✅ **b**. The contractor must be the sole employer, so the agency's labour relations do not bind the client.
 
 **Q-GOV-05** · Scenario · All · 4154  
 A client office has 40 employees and a written POSH policy, but no Internal Committee. What do you record?  
-a) Compliant: the written policy is enough · b) Compliant, if HR handles complaints directly · c) Compliant: an Internal Committee is needed only above 100 employees · d) A finding: an Internal Committee is required where there are 10 or more employees  
+a) Compliant: the written policy is enough for an office of this size · b) Compliant, if the HR head handles complaints directly and in confidence · c) Compliant: an Internal Committee is needed only above 100 employees · d) A finding: an Internal Committee is required at 10 or more employees  
 ✅ **d**. POSH needs a written policy, an Internal Committee at 10 or more employees, awareness sessions and an annual report.
 
 **Q-GOV-06** · Scenario · All · 60, 66  
 You test the client's whistle-blower line. It rings on the extension of the HR manager most complaints are about, and callers must give their name. What do you record?  
-a) A finding: the mechanism must take anonymous reports and protect callers from retaliation · b) Compliant: a line exists and is answered · c) Compliant, if HR logs every call · d) Out of scope: whistle-blowing is not a security matter  
+a) A finding: it must accept anonymous reports and protect callers from retaliation · b) Compliant: a line exists, is answered, and is shown on the staff notice board · c) Compliant, if HR logs every call and reports the count to the board each year · d) Out of scope: whistle-blowing is an HR matter and not a security matter  
 ✅ **a**. A vigil mechanism must work without retaliation; test it, don't just confirm it exists.
 
 **Q-GOV-07** · MC · All · 4155  
@@ -1296,450 +1296,450 @@ a) 24 hours; 90 days · b) 72 hours; 1 year · c) 6 hours; 180 days · d) 6 hour
 
 **Q-GOV-08** · Scenario · All · 102  
 A bungalow camera covers the neighbour's balcony, there is no CCTV notice, and the DVR keeps footage "as long as the disk lasts". What do you record?  
-a) Compliant: wider coverage is better deterrence · b) A finding: privacy masking, a notice and a set retention period are needed under privacy law · c) Compliant, because the camera is on private property · d) An observation only, unless the neighbour complains  
+a) Compliant: wider coverage of the neighbourhood is better deterrence against crime · b) A finding: masking, a notice and a set retention period are needed under privacy law · c) Compliant, because the camera is mounted on the owner's own private property · d) An observation only, unless the neighbour complains to the police or the owner  
 ✅ **b**. CCTV footage is personal data; masking, notice and retention are checked against the law.
 
 **Q-GOV-09** · MC · All · 89, 88  
 When must a DPDP notice be given to a person whose data the client collects?  
-a) At or before consent, itemising the data and purpose, in English or a Schedule VIII language · b) Within 30 days after the data is collected · c) Only when the person asks for it · d) Only when the data belongs to a child  
+a) At or before consent, itemising data and purpose, in English or a Schedule VIII language · b) Within 30 days after the data is collected, in plain English on the company's privacy page · c) Only when the person asks for it in writing, after the data has been collected · d) Only when the data belongs to a child, and the parent has to be told first  
 ✅ **a**. The DPDP notice comes at or before consent and itemises data and purpose.
 
 **Q-GOV-10** · MC · All · 105, 106, 111  
 Which is the best evidence that a client runs ESRM rather than siloed security?  
-a) The security head reports to the facilities manager · b) A mainly non-security governance body sets policy and resources, and asset owners sign off residual risk · c) The guard force has grown by 30% this year · d) CCTV now covers every gate  
+a) The security head reports to the facilities manager, who sets the guard budget each year · b) A largely non-security governance body sets policy, and asset owners sign off residual risk · c) The guard force has grown by 30% this year, and every post now has a supervisor · d) CCTV now covers every gate and perimeter wall, with footage kept for 90 days  
 ✅ **b**. ESRM shows in governance and in who owns the risk decisions, not in kit or headcount.
 
 **Q-GOV-11** · Scenario · All · 122, 131  
 A client runs police verification and CIBIL checks on new drivers, but there is no consent form on any file. What do you record?  
-a) Compliant: police verification is a public process · b) Compliant, because only CIBIL needs consent · c) Compliant, if an outside agency ran the checks · d) A finding: signed, specific consent is needed before these checks  
+a) Compliant: police verification is a public process and needs no consent · b) Compliant, because only the CIBIL check needs consent from the driver · c) Compliant, if an outside agency ran the checks on the company's behalf · d) A finding: signed, specific consent is needed before running these checks  
 ✅ **d**. Background checks need informed written consent under DPDP; credit checks need specific consent.
 
 **Q-GOV-12** · MC · All · 136  
 When is drug or alcohol testing of staff acceptable?  
-a) At random, for all staff, without notice · b) Never, under any circumstances · c) On consent, for safety-sensitive roles or sector rules, consistent with the NDPS Act and the client's policy · d) After any incident, whether or not the person consents  
+a) At random, for all staff, without notice, so that nobody can prepare for the test · b) Never, under any circumstances, because Indian law bars all testing of staff · c) On consent, for safety-sensitive roles or sector rules, under the NDPS Act and client policy · d) After any incident or complaint, whether or not the person consents, if the supervisor orders it  
 ✅ **c**. Testing is consent-based and limited to safety-sensitive roles or sector rules; counsel clears the programme.
 
 **Q-GOV-13** · MC · All · 162  
 What makes a client's trade-secret claim stand up?  
-a) Stamping "Confidential" on the first page once · b) Reasonable measures that are documented, communicated and consistently enforced · c) Filing a patent on the same information · d) Recording it with Indian Customs  
+a) Stamping "Confidential" once on the first page of the main document · b) Reasonable measures, documented, communicated and consistently enforced · c) Filing a patent on the same information with the Indian Patent Office · d) Recording the secret with Indian Customs, as is done for imported goods  
 ✅ **b**. Locks, marking, access lists and NDAs, applied consistently, are the reasonable measures.
 
 **Q-GOV-14** · Scenario · All · 186, 187, 189  
 The security head plans to question a suspected storekeeper in a locked room "until he confesses". What is the finding?  
-a) None, if an HR officer is present · b) None, if the questioning is video-recorded · c) The person must be free to leave, any statement must be voluntary, and the enquiry must follow the Standing Orders · d) None, if the loss exceeds ₹1 lakh  
+a) None, if an HR officer is present throughout and signs a note of what the storekeeper says in reply · b) None, if the questioning is video-recorded in full and the footage is kept for a year · c) The person must be free to leave, any statement voluntary, and the enquiry follow Standing Orders · d) None, if the loss exceeds ₹1 lakh, since a loss that large justifies a firm approach  
 ✅ **c**. Detention invites a false-imprisonment claim and makes any confession worthless.
 
 **Q-GOV-15** · Scenario · All · 196, 194  
 The MD wants a director's suspected fraud "handled internally, no police". What do you check?  
-a) Nothing: it is the MD's decision alone · b) Whether the director has resigned · c) Whether the board has been told informally · d) Whether the escalation policy prevents executive override of criminal referrals; escalate to the Lead Auditor and counsel  
+a) Nothing: it is the MD's decision alone, as the company's fraud losses are a private matter · b) Whether the director has resigned or repaid the money, so that the matter can be closed quietly inside the company · c) Whether the board has been told informally by the MD, which is enough for the audit file · d) Whether the policy stops executives overriding criminal referrals, then escalate to the Lead Auditor and counsel  
 ✅ **d**. A prosecution-decision policy must stop executives burying criminal referrals.
 
 **Q-GOV-16** · Scenario · All · 241, 242, 243  
 A client will arm its guards next month. Which insurance checks come first?  
-a) Liability limits are raised before arming, and the insurer is told of the weapon deployment · b) None: the guards' own licences cover the risk · c) Only the agency's fidelity bond · d) Only each guard's personal accident policy  
+a) Liability limits are raised before arming, and the insurer is told of the weapons · b) None: the guards' own arms licences cover the risk to the client and the public · c) Only the agency's fidelity bond, which already covers losses from armed guards · d) Only each guard's personal accident policy, which covers any harm he causes  
 ✅ **a**. Arming changes the risk; the cover and the insurer must know first.
 
 **Q-GOV-17** · MC · All · 264  
 An intrusion system has a Grade 3 panel, Grade 3 detectors and a Grade 2 sounder. What grade is the system?  
-a) Grade 3, set by the panel · b) Grade 3, set by the majority of parts · c) Grade 2, set by the lowest-graded component · d) Grade 4, because the parts are combined  
+a) Grade 3, set by the panel, as the most important component · b) Grade 3, set by the majority of parts, as two of three are Grade 3 · c) Grade 2, set by the lowest-graded component, here the sounder · d) Grade 4, because combining the parts raises the grade of the system  
 ✅ **c**. A mixed-grade system is rated to its lowest component (EN 50131).
 
 **Q-GOV-18** · Scenario · All · 250, 252, 254  
 A client bought a logistics company. Security was first asked to look at it a month after closing. What is the finding?  
-a) None: integration is when security starts · b) None, if the target had CCTV · c) An observation only, as the deal is done · d) Security must be engaged in due diligence before the deal is approved  
+a) None: security work begins at integration, once the deal has closed · b) None, if the target company had CCTV and guards in place at closing · c) An observation only, as the deal is done and cannot now be reversed · d) Security must be engaged in due diligence before the deal is approved  
 ✅ **d**. Security liabilities and licences are checked before commitment, and the steps documented.
 
 **Q-GOV-19** · MC · All · 50, 52, 53  
 The client uses an outside detective agency. What do you check, given that India has no national detective licence?  
-a) The agency's national detective licence number · b) Company registration, GST, insurance, track record and police references · c) Nothing, because no licence exists · d) Only that the agency belongs to an industry association  
+a) The agency's national detective licence number, shown on its letterhead · b) Company registration, GST, insurance, track record and police references · c) Nothing, because no licence exists and so there is nothing to check · d) Only that the agency belongs to a recognised industry association  
 ✅ **b**. With no statutory licence, registration, insurance, record and references are the checks.
 
 **Q-GOV-20** · Scenario · All · 216  
 The guards' post orders say: "Detain any suspicious person until the manager arrives." What is the finding?  
-a) Guards may arrest only under BNSS s.40 and hand the person to police; the order implies powers they do not have · b) None: detaining suspects is normal guard work · c) None, if the manager arrives within an hour · d) An observation only, unless someone has been detained  
+a) Guards may arrest only under BNSS s.40 and hand over to police, so the order claims powers they lack · b) None: holding suspects until a manager arrives is normal and accepted guard work at every Indian site · c) None, if the manager arrives within an hour and the person is treated politely and fairly · d) An observation only, unless someone has been detained and has complained to the police  
 ✅ **a**. Guards hold a private person's powers only; detention outside s.40 is wrongful restraint.
 
 **Q-GOV-21** · Scenario · All · 4  
 A client's NDA with its fit-out contractor lets the contractor share the site plans with "anyone it needs". Which recipient undertaking is missing?  
-a) A fixed fee and payment schedule for the work · b) Disclosure limited to need-to-know, with written undertakings from any downstream recipients · c) A clause naming the court that will hear any dispute between the parties · d) A requirement that every contractor worker is police-verified before entry  
+a) A fixed fee and payment schedule for the fit-out work, agreed in writing before the work starts · b) Disclosure limited to need-to-know, with written undertakings from any downstream recipients · c) A clause naming the court that will hear any dispute between the client and the contractor · d) A requirement that every contractor worker is police-verified before he enters the site  
 ✅ **b**. A sound NDA limits disclosure to need-to-know and makes downstream recipients sign written undertakings of their own.
 
 **Q-GOV-22** · Scenario · All · 137  
 The client's HR head says: "We polygraph every guard candidate, and they all sign a consent form." What is the finding?  
-a) None: a signed consent form makes the test lawful and fair to the guard · b) None, as long as the test is used for guard candidates only · c) An observation only, provided the results are kept strictly confidential · d) A finding: polygraph must not be used in screening (Selvi v. State of Karnataka, 2010)  
+a) None: a signed consent form makes the test lawful, and it is fair to every guard who takes it · b) None, as long as the test is used for guard candidates only and never for existing staff · c) An observation only, provided the results stay strictly confidential and are held securely by HR · d) A finding: polygraph must not be used for screening (Selvi v. State of Karnataka, 2010)  
 ✅ **d**. RAIVAN teaches never to use polygraph in screening. Selvi (2010) held that non-consensual tests are unconstitutional.
 
 **Q-GOV-23** · Scenario · All · 132  
 A guard agency put a new guard on the client's gate on Monday. The agency says his police verification is "applied for". What is the finding?  
-a) A finding: PSARA and the state rules require police verification, training and fitness before duty · b) None: verification can follow once the guard has started work · c) None, if the agency promises to complete it within the year · d) An observation only, because the guard has an agency uniform  
+a) A finding: PSARA and state rules require police verification, training and fitness before duty · b) None: verification can follow once the guard has started work, which is usual for new joiners · c) None, if the agency gives a written promise to complete the verification within the year · d) An observation only, because the guard wears an agency uniform and carries an ID card  
 ✅ **a**. PSARA 2005 and the state rules require police verification, training and fitness. "Applied for" is not verified.
 
 **Q-GOV-24** · Scenario · All · 4156  
 A CCTV vendor lost a laptop holding the visitor records of 3,000 people. The client told no one. What must you check?  
-a) Whether the vendor replaced the laptop · b) Whether the visitors have been sent a sorry note by the vendor · c) Whether the breach was notified to the Data Protection Board and the people affected · d) Nothing: a lost laptop is an IT matter, not a legal one  
+a) Whether the vendor has replaced the laptop and restored the visitor records at its own cost · b) Whether the visitors have been sent a note of apology by the vendor on the client's behalf · c) Whether the breach was notified to the Data Protection Board and the people affected · d) Nothing: a lost laptop is an IT matter for the vendor, not a legal one for the client  
 ✅ **c**. Under the DPDP Act, a personal-data breach is notified to the Data Protection Board and the affected persons.
 
 **Q-GOV-25** · Scenario · All · 266  
 A client fitted fire-exit doors with a 15-second delay lock to stop pilferage. Who must approve this hardware?  
-a) The lock manufacturer, through its own certificate · b) The client's security head, in writing · c) The client's insurer, through its surveyor · d) The Authority Having Jurisdiction, usually the state fire service  
+a) The lock manufacturer, through the certificate supplied with the lock · b) The client's security head, in writing, after testing the door · c) The client's insurer, through the surveyor who inspects the premises · d) The Authority Having Jurisdiction, usually the state fire service  
 ✅ **d**. Delayed-egress hardware is life-safety equipment. The Authority Having Jurisdiction approves it, not the vendor or the client.
 
 ## GRD
 
 **Q-GRD-01** · Scenario · All · 2244, 2252, 2255  
 A 24/7 gate post is covered by two guards on 12-hour shifts, every day of the month. The agency calls this standard. What do you record?  
-a) Compliant: 12-hour shifts are common in India · b) Compliant, if overtime is paid · c) A finding: neither guard gets a day off; reconcile the roster to the headcount and staff the post properly · d) An observation only, as both guards were awake when you visited  
+a) Compliant: 12-hour shifts are common in India, and both guards are present on every day of the month · b) Compliant, if overtime is paid, since the guards are then fairly compensated for the long hours they work · c) A finding: neither guard gets a day off; reconcile the roster to the headcount and staff the post · d) An observation only, as both guards were awake and alert when you visited the post at night  
 ✅ **c**. A 24/7 post is 168 hours a week. Two guards means no weekly off, ever; plan about 4.5 guards per post.
 
 **Q-GRD-02** · MC · All · 2244, 2245  
 Roughly how many guards does a post manned round the clock need, once weekly offs, leave and training are allowed for?  
-a) 2 · b) About 4.5 · c) 3 · d) 6 to 8  
+a) About 2, one guard for each 12-hour shift of the day · b) About 4.5, covering offs, leave and training · c) About 3, one guard for each 8-hour shift of the day · d) About 6 to 8, a full spare for every single shift  
 ✅ **b**. 168 hours a week, divided by a working week, plus cover for offs, leave and training: plan about 4.5.
 
 **Q-GRD-03** · Scenario · All · 2229, 2230  
 The client pays the agency a healthy rate per guard. The guards tell you they get less than the state minimum wage, in cash. What do you check?  
-a) Nothing: wages are the agency's business · b) Only the agency's invoice to the client · c) Only whether the guards are happy to continue · d) Payslips, bank transfers and PF and ESIC challans against the wage written into the contract  
+a) Nothing: wages are the agency's own business, and the client's only duty is to pay the invoice · b) Only the agency's invoice to the client, to see whether the rate per guard was as agreed · c) Only whether the guards are happy to continue, since they chose to take the job on those terms · d) Payslips, bank transfers and PF and ESIC challans against the wage written into the contract  
 ✅ **d**. The bill rate is not the wage. Underpaid guards are a finding and a liability for the client.
 
 **Q-GRD-04** · Scenario · All · 2235, 2341, 2346  
 The supervisor's night-visit column is blank for 30 nights. He says he checks the guards by phone. What do you record?  
-a) A finding: unannounced night visits are not happening, so supervision is not evidenced · b) Compliant: phone checks are enough · c) An observation only, if no incident occurred · d) Compliant, if the agency manager signs the log monthly  
+a) A finding: unannounced night visits are not happening, so supervision is not evidenced · b) Compliant: phone checks are enough, since the supervisor can then reach every post at once · c) An observation only, if no incident occurred, since the guards were evidently doing their work · d) Compliant, if the agency manager signs the log monthly, since that shows senior oversight  
 ✅ **a**. Supervision is proved by signed, unannounced post visits, not by phone calls.
 
 **Q-GRD-05** · Scenario · All · 2289, 2290, 2292  
 The guard-tour data shows all 12 checkpoints completed in 4 minutes, at 0300 every night. What is the finding?  
-a) None: every checkpoint was scanned · b) An observation about battery life of the tour device · c) The patrol is not genuine and is predictable: checkpoints must be completed properly, with routes and timings varied · d) A finding only if something was stolen  
+a) None: every checkpoint was scanned, so the tour device shows a full and complete patrol every night · b) An observation about the battery life of the tour device, which should be replaced every quarter · c) The patrol is not genuine and is predictable: complete checkpoints properly, and vary routes and timings · d) A finding only if something was stolen on one of those nights, since otherwise the patrol did its job  
 ✅ **c**. Read the timestamps, not just the ticks. A patrol run to a fixed time is also predictable.
 
 **Q-GRD-06** · Scenario · All · 2330, 2326  
 A guard has been on duty for three months. His police verification is still 'applied for'. What do you record?  
-a) Compliant: the application is on file · b) An observation, as he has done well so far · c) Compliant, if the agency vouches for him · d) A finding: no officer is deployed before his screens are complete and he is approved  
+a) Compliant: the verification application is on file, which shows the agency has acted in good faith · b) An observation, as he has done well so far and no complaint has been made against him · c) Compliant, if the agency vouches for him in writing, since it carries the legal liability · d) A finding: no officer is deployed before his screens are complete and he is approved  
 ✅ **d**. 'Applied for' means not verified. Checks and approval come before deployment.
 
 **Q-GRD-07** · MC · All · 2289, 2290  
 Which is the most reliable evidence that night patrols take place?  
-a) Tour-system data, the occurrence book and CCTV, checked against each other · b) The supervisor's statement that patrols run every hour · c) The post orders, which require hourly patrols · d) The agency's monthly performance report  
+a) Tour-system data, the occurrence book and CCTV footage, checked against one another · b) The supervisor's statement that patrols run every hour, given in front of the client · c) The post orders, which require hourly patrols and are signed by every guard on the post · d) The agency's monthly performance report, which rates every post and is sent to the client  
 ✅ **a**. A patrol is proved by records that corroborate one another, never by someone's word (C-07).
 
 **Q-GRD-08** · MC · All · 2266, 2269  
 Every hourly entry in a gate occurrence book reads 'All OK', in the same handwriting and the same ink. What is wrong?  
-a) Nothing: the book is complete · b) Entries must record what was checked and done; this pattern suggests the entries were written at one sitting · c) Only that the book should be typed · d) Only that the supervisor did not countersign  
+a) Nothing wrong: the book is complete, with an entry for every hour of the night and every shift · b) Entries must record what was checked and done; this pattern suggests they were written at one sitting · c) Only that the book should be typed, so that the writing is easier for the auditor to read · d) Only that the supervisor did not countersign each page, which is the one fault in the book  
 ✅ **b**. 'All OK' records nothing. Logs are written at the time, in ink, and say what was checked.
 
 **Q-GRD-09** · Scenario · All · 2306, 2308  
 Post orders are printed in English and pinned inside the cabin. The night guard reads only Hindi and cannot say what they require. What do you record?  
-a) Compliant: the orders are present at the post · b) A finding: orders must be usable by the guard, in his language, and he must know them · c) An observation, as the supervisor knows the orders · d) Compliant, if the guard signed for them  
+a) Compliant: the orders are present at the post, pinned up where every guard can see them · b) A finding: orders must be usable by the guard, in his language, and he must know them · c) An observation, as the supervisor knows the orders and can explain them to the guard · d) Compliant, if the guard signed for them, since the signature shows that he received them  
 ✅ **b**. Orders are a control only if the guard can read and apply them. Test with 'what would you do if…'.
 
 **Q-GRD-10** · Scenario · All · 2316, 2317  
 The agency promises a QRT 'within 5 minutes'. Your timed test, agreed with the client, takes 16. What do you do?  
-a) Accept the promise, as tests can be unlucky · b) Ask the agency to confirm 5 minutes in writing · c) Record the measured 16 minutes as a finding against the agreed response · d) Leave it out, as the QRT belongs to the agency  
+a) Accept the promise, as one timed test can be unlucky and the agency knows its own team · b) Ask the agency to confirm 5 minutes in writing, and treat that letter as the evidence · c) Record the measured 16 minutes as a finding against the agreed response time · d) Leave it out, as the QRT belongs to the agency and not to the client's security system  
 ✅ **c**. Measure the response; never accept a promise. The CS-01 QRT took 16 minutes.
 
 **Q-GRD-11** · MC · All · 2442  
 A guard's uniform has shoulder flashes, a peaked cap and a badge that resemble those of the state police. What is the issue?  
-a) PSARA: guard uniforms must not resemble police or armed-forces uniforms, and must show 'Security' · b) Only smartness: the uniform is well kept · c) Nothing, if the client approved the design · d) Only that the badge should carry the client's logo  
+a) PSARA: guard uniforms must not resemble police or armed-forces uniforms, and must show 'Security' · b) Only smartness, as the uniform is well kept and the cap and badge look neat when the guard is on parade · c) Nothing, if the client approved the design, since the client is the one who pays for the uniform · d) Only that the badge should carry the client's logo, so guards can be told apart from police  
 ✅ **a**. A police-like uniform breaches PSARA and implies powers the guard does not have (C-03).
 
 **Q-GRD-12** · Scenario · All · 4171, 2455  
 The armed guard at a bank gate holds a retainer licence that expired last month. What do you do?  
-a) Note it for the next annual review · b) Accept the agency's word that renewal is in hand · c) Nothing, as the weapon is never fired · d) Record a finding: he must not carry until the licence is valid; escalate to the Lead Auditor the same day  
+a) Note it for the next annual review, since the licence lapsed only a month ago and renewal is routine · b) Accept the agency's word that renewal is in hand, and record the post as compliant in the meantime · c) Nothing, as the weapon is never fired at the gate and so the lapsed licence causes no real risk · d) Record a finding: he must not carry until the licence is valid, and escalate to the Lead Auditor that day  
 ✅ **d**. Carrying on an expired licence is an Arms Act offence. Check licences and registers for every armed guard.
 
 **Q-GRD-13** · MC · All · 2458  
 How should the guard post's weapons and ammunition be stored when not in use?  
-a) Loaded, in the cabin, for quick response · b) In the guard's personal locker · c) With the ammunition in the same box, locked · d) Unloaded, separated from ammunition, and locked as the Arms Rules require  
+a) Loaded, in the cabin, so that the guard can respond quickly to any threat · b) In the guard's personal locker, so that only he holds the key to the weapon · c) With the ammunition in the same box, locked, so that the set is never separated · d) Unloaded, kept apart from the ammunition, and locked as the Arms Rules require  
 ✅ **d**. Storage follows the Arms Rules 2016: unloaded, apart from ammunition, locked.
 
 **Q-GRD-14** · Scenario · All · 2466, 2467, 2468  
 A guard catches a man stealing a laptop at night. The man is unarmed and stops resisting. What use of force is right?  
-a) Only the force needed to make the arrest, scaling down as the threat falls, and medical aid if he is hurt · b) Baton strikes to make sure he does not run · c) Handcuffs and a night in the guard room until the manager arrives · d) Pepper spray to subdue him first  
+a) Only the force needed to make the arrest, reduced as the threat falls, with medical aid if he is hurt · b) Baton strikes on the legs to make sure he does not run off, and then handing him to the police · c) Handcuffs, and holding him in the guard room overnight until the manager arrives in the morning · d) Pepper spray to subdue him first, since an unarmed thief may still resist, and then call the police  
 ✅ **a**. Force stays within private defence and the arrest power: minimum necessary, scaling down, with aftercare; hand him to the police (C-03).
 
 **Q-GRD-15** · MC · All · 2257  
 Two guards work nights at a client and days at another site for a second agency. Which task does this breach?  
-a) Uniform standards · b) Post-order language · c) No concurrent accounts and no more than 12 continuous hours · d) Patrol route variation  
+a) Uniform standards, including the cap, badge and name tag worn on duty · b) Post-order language, so that every guard can read and follow his orders · c) No concurrent accounts, and no more than 12 continuous hours of duty · d) Patrol route variation, so that the patrols are not predictable at night  
 ✅ **c**. 'Double duty' means fatigue and divided loyalty. Check hours across all sites.
 
 **Q-GRD-16** · Scenario · All · 2258, 2262, 2252  
 The night guard is found asleep. His cabin is a tin booth with no fan, and he is on his 25th straight 12-hour night. What do you report?  
-a) A discipline finding against the guard only · b) A finding on the roster, rest and cabin conditions as the root cause, as well as the lapse · c) Nothing, as he woke when you knocked · d) A recommendation to install a CCTV camera on the guard  
+a) A discipline finding against the guard only, since being found asleep on duty is his own failing · b) A finding on the roster, rest and cabin conditions as the root cause, as well as the lapse · c) Nothing, as he woke at once when you knocked and was able to answer your questions properly · d) A recommendation to install a CCTV camera on the guard post, to catch him if he sleeps again  
 ✅ **b**. A sleeping guard is usually a roster and conditions finding. Report the root cause (C-08).
 
 **Q-GRD-17** · MC · All · 2237, 2372  
 Relief guards cover the regular guards' weekly offs. What should you check about them?  
-a) That they know the site, are rotated through it and have had site-specific training · b) Only that they wear the right uniform · c) Only that the agency pays them · d) Nothing: relievers are temporary  
+a) That they know the site, are rotated through it and have had site-specific training · b) Only that they wear the right uniform, and that the cap and badge are the agency's · c) Only that the agency pays them on time, since a paid reliever will do the job well · d) Nothing: relievers are only temporary, so a short stay at the post needs no special checks  
 ✅ **a**. The untrained reliever on Sunday night is a common gap. Relievers must know the post.
 
 **Q-GRD-18** · MC · All · 2346, 2347, 2349  
 Which supervision practice gives the best evidence of how guards really perform?  
-a) A weekly meeting in the agency office · b) A monthly report signed by the site in-charge · c) The supervisor staying in the control room all shift · d) Unannounced post visits with questions, observation and 'what if' drills, rated and recorded  
+a) A weekly meeting in the agency office, where each supervisor reports on how his posts are doing · b) A monthly report signed by the site in-charge, summarising how the guards performed that month · c) The supervisor staying in the control room all shift, watching every post on the screens · d) Unannounced post visits with questions, observation and 'what if' drills, rated and recorded  
 ✅ **d**. Supervisors move, visit unannounced and test knowledge against the post orders.
 
 **Q-GRD-19** · Scenario · All · 2326, 2333  
 An ex-serviceman guard, aged 59, has no PSARA training record and no medical in three years. The agency says 'he is ex-Army, he knows the job'. What do you record?  
-a) Compliant: military service covers training and fitness · b) A finding: ex-service status does not replace PSARA training, a current medical or screening records · c) An observation only, as ex-servicemen are preferred · d) Compliant, if he passed his last army medical  
+a) Compliant: military service covers training and fitness, so no separate records are needed · b) A finding: ex-service status does not replace PSARA training, a current medical or screening records · c) An observation only, as ex-servicemen are preferred and the agency has vouched for his character · d) Compliant, if he passed his last army medical, since that shows that he is still fit for guard duty  
 ✅ **b**. Ex-servicemen guards are valuable, but the same records apply to them as to anyone.
 
 **Q-GRD-20** · MC · All · 2402  
 Guards keep failing to log visitors. The client proposes more training. What should you confirm first?  
-a) That the training will be in English · b) That the agency pays for it · c) That training is the right fix, not the roster, the kit, the wage or the job design · d) That the training is online  
+a) That the training will be given in English, since that is the language of the post orders · b) That the agency pays for it, so that the cost does not fall on the client's budget · c) That training is the right fix, not the roster, the kit, the wage or the job design · d) That the training is online, so that guards can complete it on their own phones  
 ✅ **c**. Training fixes a knowledge or skill gap. Check the real cause first.
 
 **Q-GRD-21** · Scenario · All · 2234  
 At the client's request the agency removes a guard from a night post. His replacement arrives three days later, and until then a guard from a neighbouring site covers the post. What do you record?  
-a) Compliant: the post was never left completely empty · b) A finding: a qualified, approved replacement was due within eight hours · c) An observation only, as the client itself asked for the removal · d) Compliant, if the agency apologised in writing for the delay  
+a) Compliant: the post was never left empty, as a guard from next door covered it · b) A finding: a qualified, approved replacement was due within eight hours · c) An observation only, as the client itself asked for the removal of the guard · d) Compliant, if the agency apologised in writing to the client for the delay  
 ✅ **b**. The contract sets the clock: a qualified, approved officer within eight hours. Borrowing a guard from another post only moves the gap.
 
 **Q-GRD-22** · Scenario · All · 2310  
 The gate guard at a factory walks to the canteen for ten minutes every night at 2200. Nobody covers the gate while he is away. What do you record?  
-a) A finding: a post is never left unattended; orders must arrange relief · b) Compliant: ten minutes is a reasonable break for a night guard · c) An observation only, as nothing has been stolen from the gate · d) Compliant, as long as he takes his radio with him to the canteen  
+a) A finding: a post is never left unattended, so orders must arrange relief · b) Compliant: ten minutes is a reasonable break for a guard on a long night shift · c) An observation only, as nothing has been stolen from the gate during his break · d) Compliant, as long as he takes his radio with him and answers any call from the canteen  
 ✅ **a**. Posts are not left unattended until a proper relief takes over. The South Delhi van case shows how one minute of absence can defeat a control.
 
 **Q-GRD-23** · Scenario · All · 2370  
 A new guard's file shows 8 hours of classroom and 16 hours of supervised on-the-job training before his first shift. The agency says this meets the training law. What do you record?  
-a) Compliant: 24 hours in all is what the law asks for · b) Compliant, because his supervisor has signed the training file · c) A finding: the statutory 100 hours classroom and 60 field are not shown · d) An observation only, as the client has made no complaint so far  
+a) Compliant: 24 hours in all is what the law asks for before a first shift · b) Compliant, because his supervisor has signed the training file as complete · c) A finding: the statutory 100 hours classroom and 60 field are not shown · d) An observation only, as the client has made no complaint about him so far  
 ✅ **c**. The 8 and 16 hours are site training before duty, on top of the statutory minimum of 100 hours classroom and 60 field (Central Model Rules 2020; state rules may differ). Grade hours against law and contract only.
 
 **Q-GRD-24** · MC · All · 2267  
 A gate occurrence book entry reads only 'Gate checked. Normal.' Which fields should every log entry also carry?  
-a) The guard's home address and his agency employee number · b) An entry number, day, hour, category, description and reference · c) The client's logo and the supervisor's mobile phone number · d) The weather, the guard's name and the shift in-charge's rank  
+a) The guard's home address and his agency employee number, for tracing · b) An entry number, day, hour, category, description and a reference · c) The client's logo and the supervisor's mobile phone number, for quick calls · d) The weather, the guard's full name and the shift in-charge's rank  
 ✅ **b**. A log entry is evidence. It is numbered and timed, and it says what was checked and what was done, so it can be traced.
 
 **Q-GRD-25** · Scenario · All · 2451  
 On a night visit you find the gate guard watching a film on his personal mobile phone. What do you record?  
-a) Nothing: guards need something to do on quiet nights · b) Only a word to the guard to turn the volume down · c) A finding against the supervisor only, as he should have caught it · d) A finding on attention to duty, and check the roster and cabin as causes  
+a) Nothing: guards need something to keep them awake on a long, quiet night shift · b) Only a quiet word to the guard to turn the volume down and keep the phone away · c) A finding against the supervisor only, as he should have caught it on his rounds · d) A finding on attention to duty, and a check of the roster and cabin as causes  
 ✅ **d**. No personal mobile use on duty. Check also why: a long, quiet, fatigued night shift is often the root cause.
 
 **Q-GRD-26** · Scenario · All · 2459  
 A guard at a warehouse carries a pistol that belongs to him personally. It is not on the agency's licence and the client has not authorised it. What do you do?  
-a) Record a finding and escalate to the Lead Auditor the same day · b) Accept it, because the weapon is licensed in his own name · c) Leave it out of the report, since the weapon is unloaded · d) Note it for the next annual review of the agency contract  
+a) Record a finding and escalate it to the Lead Auditor on the same day · b) Accept it, because the pistol is licensed in his own name and he is trained · c) Leave it out of the report, since the weapon is kept unloaded in a holster · d) Note it for the next annual review of the agency contract, as it is not urgent  
 ✅ **a**. Officers do not carry unauthorised weapons on client property. A personal pistol on duty is a serious finding (Arms Act; C-03).
 
 **Q-GRD-27** · Scenario · All · 2232  
 The agency's brochure says 'PSARA licensed, ISO certified, all guards trained and ex-servicemen'. What do you do before accepting these claims?  
-a) Accept them, as the brochure is the agency's own statement · b) Ask the agency to repeat the claims in a covering email · c) Check the licence, certificates and guards on post against the claims · d) Ask the client's purchase team whether they liked the brochure  
+a) Accept them, as the brochure is the agency's own printed statement about itself · b) Ask the agency to repeat the claims in a signed covering email to the client · c) Check the licence, certificates and guards on post against the claims · d) Ask the client's purchase team whether they were impressed by the brochure  
 ✅ **c**. A credential is evidenced by a document that can be checked, not by marketing. Compare the claims with the licence, certificates and the guards on duty.
 
 ## INFO
 
 **Q-INFO-01** · Scenario · All · 4168, 926  
 The principal's daughter posts live stories, tagged with the place, from the family's Goa villa every day of the holiday. What do you record?  
-a) A finding: family locations and schedules are shared in real time; agree social-media rules and brief the family · b) Compliant: the account is private · c) Out of scope: the family's social media is a personal matter · d) An observation only, unless a threat has been received  
+a) A finding: the family's live locations are public, so agree social-media rules and brief the family · b) Compliant: the daughter's account is private, so only people she has accepted can see the live stories · c) Out of scope: the family's social media is a personal matter and not part of a physical audit · d) An observation only, unless a threat has already been received against the family or the villa  
 ✅ **a**. Live locations tell an adversary where the family is and who is away from home. The family is briefed and agrees the rules.
 
 **Q-INFO-02** · MC · All · 905, 904  
 In the OPSEC cycle, what comes first?  
-a) Apply countermeasures to the most visible activity · b) Identify the critical information an adversary would want · c) Order a TSCM sweep · d) Classify every document in the building  
+a) Apply countermeasures first to the most visible activity, before anything else is analysed · b) Identify the critical information an adversary would want to collect or exploit · c) Order a TSCM sweep of the executive offices to find any listening devices already placed · d) Classify every document in the building, so that each file carries a handling label  
 ✅ **b**. Critical information first; then threats, vulnerabilities, risk and countermeasures.
 
 **Q-INFO-03** · Scenario · All · 804, 816  
 The family office shreds old files on a strip-cut shredder, then sends the bags out with the scrap dealer. What do you record?  
-a) Compliant: the files were shredded · b) An observation only, unless the files were Highly Restricted · c) A finding: strip-cut can be rebuilt; use high-security cross-cut or pulverising, and keep shredded waste out of open scrap · d) Compliant, if the same scrap dealer comes every month  
+a) Compliant: the files were shredded, and shredding is what the retention policy requires · b) An observation only, unless the files were Highly Restricted, as shredded paper is not readable · c) A finding: strip-cut can be rebuilt, so use high-security cross-cut and keep the waste out of open scrap · d) Compliant, if the same scrap dealer collects every month and has never given any trouble  
 ✅ **c**. Strip-cut strips can be reassembled, and shredded records must not leave in open trash or scrap.
 
 **Q-INFO-04** · MC · All · 790, 789  
 How must Highly Restricted information be marked?  
-a) On the cover page only · b) On the first page or entry screen · c) Only in the file name · d) On every page and screen that displays or gives access to it  
+a) On the cover page only, with the pages inside left unmarked to keep the file tidy · b) On the first page or the entry screen, which is how Restricted information is marked · c) Only in the file name, so that the marking reaches every copy of the document · d) On every page and on every screen that displays it or gives access to it  
 ✅ **d**. Restricted is marked on the first page or entry screen; Highly Restricted on every page and screen.
 
 **Q-INFO-05** · Scenario · All · 806, 879  
 The old CCTV recorder was "formatted" and sold for scrap. What do you record?  
-a) Compliant: formatting erases the footage · b) A finding: disks must be sanitised or physically destroyed before disposal; formatting is not enough · c) Compliant, if the recorder was more than five years old · d) An observation only, as CCTV footage is not Highly Restricted  
+a) Compliant: formatting erases the footage, so nothing on the disk can be read by the buyer · b) A finding: disks must be sanitised or destroyed before disposal, as formatting is not enough · c) Compliant, if the recorder was more than five years old and its footage had long been overwritten · d) An observation only, as CCTV footage is not Highly Restricted and holds nothing sensitive  
 ✅ **b**. Formatted disks can be recovered. Media are sanitised or physically destroyed before disposal.
 
 **Q-INFO-06** · MC · All · 886  
 The client's CCTV layout drawings and security network diagram lie in the facility manager's open cupboard. How should they be treated?  
-a) As sensitive information: secured, or destroyed when no longer needed · b) As public documents, since the cameras are visible anyway · c) As the installer's property, to be kept by the installer · d) As Internal Use, open to any employee  
+a) As sensitive information: secured in a locked store, or destroyed when no longer needed · b) As public documents, since the cameras are visible anyway and the layout can be seen from outside · c) As the installer's property, which the installer keeps and the client need not control · d) As Internal Use, open to any employee who asks for them, since they carry no client data  
 ✅ **a**. Schematics and camera layouts show an adversary the blind spots. They are protected like any sensitive file.
 
 **Q-INFO-07** · Scenario · All · 935, 934  
 After the client's strategy off-site, the flip-charts naming an acquisition target stay up in the hotel room overnight. What do you record?  
-a) Nothing: the hotel is responsible for the room · b) Nothing, if the room was locked · c) An observation only, as the meeting is over · d) A finding: meeting rooms are sanitised after sessions, and notes, flip-charts and whiteboards are collected and destroyed  
+a) Nothing: the hotel is responsible for the room and its contents once the booking has ended · b) Nothing, if the room was locked overnight, since only hotel staff could then have entered it · c) An observation only, as the meeting is over and the decisions on the charts are already taken · d) A finding: after sessions the room is sanitised, and notes, flip-charts and whiteboards are collected and destroyed  
 ✅ **d**. Cleaners, the next guests and hotel staff all see what is left behind.
 
 **Q-INFO-08** · Scenario · All · 777, 773, 4168  
 The principal's PA posts the week's movement plan in the 40-member household staff WhatsApp group "so everyone is ready". What do you record?  
-a) Compliant: household staff are trusted · b) Compliant, if only admins can post in the group · c) A finding: movement plans go only to the people whose role needs them · d) An observation only, as WhatsApp is encrypted  
+a) Compliant: the household staff are trusted and have worked for the family for years · b) Compliant, if only admins can post in the group, so staff cannot forward or alter the plan to others · c) A finding: movement plans go only to those whose role needs them, such as the driver and the PSO · d) An observation only, as WhatsApp is end-to-end encrypted and the group is closed to outsiders  
 ✅ **c**. Encryption protects the channel, not the audience. Need-to-know is set by role.
 
 **Q-INFO-09** · MC · All · 1011, 1010  
 When should a TSCM sweep be done for a board meeting on a confidential acquisition?  
-a) Once a year, on a fixed date · b) Only after a leak is suspected · c) Immediately before the meeting, by a qualified provider · d) Never: sweeps are illegal for private companies  
+a) Once a year, on a fixed date, so the sweep schedule is easy to plan and budget · b) Only after a leak is suspected, since a sweep is wasted effort until something has gone wrong · c) Immediately before the meeting, by a qualified provider using proper detection equipment · d) Never: sweeps are illegal for private companies, which may not search their own rooms for devices  
 ✅ **c**. Sweep sensitive areas immediately before high-level talks. Sweeping is lawful; jammers are not.
 
 **Q-INFO-10** · Scenario · All · 872, 892  
 The family's cook gets a call from "the telecom company" asking for an OTP to "upgrade her SIM to 5G", and gives it. What do you assess?  
-a) Nothing: it is her personal phone · b) SIM-swap, account-hijack and smishing defences for household staff phones and accounts, and the staff briefing · c) Only the family's own phones · d) The telecom company's licence  
+a) Nothing: it is her personal phone, so her calls and OTPs are outside the family's security · b) SIM-swap, account-hijack and smishing defences for household staff phones, and a staff briefing · c) Only the family's own phones, because staff phones hold no information about the principal · d) The telecom company's licence, to confirm that the caller's company was a registered operator in India  
 ✅ **b**. Household staff phones are a way into the family's accounts and movements.
 
 **Q-INFO-11** · Scenario · All · 897  
 The finance controller receives a WhatsApp voice note, in the MD's voice, asking for an urgent transfer to a new supplier. What do you check?  
-a) Nothing, if the voice is clearly the MD's · b) Only the bank's fraud alerts · c) Whether WhatsApp is approved for business use · d) The payment process: a call-back on a known number and a second approver, and the exposure to deepfake and email-compromise fraud  
+a) Nothing, if the voice is clearly the MD's, because the controller knows it well from years of work · b) Only whether the bank's fraud alerts are switched on, as the bank will stop a fake transfer · c) Whether WhatsApp is approved for business use, since the policy problem is the channel itself · d) The payment process: a call-back on a known number, a second approver, and exposure to deepfake fraud  
 ✅ **d**. A voice can be faked. The control is in the payment process, not in recognising the voice.
 
 **Q-INFO-12** · MC · All · 940, CORE-08  
 What is the right way to run a hostile OSINT scan of a client family?  
-a) In scope and in writing, from lawful public sources only, with the results treated as Highly Restricted · b) Through a paid data broker, to save time · c) By posing as a school official to test the staff · d) Through a contact at the telecom company who can pull call records  
+a) In scope and in writing, from lawful public sources only, with results kept Highly Restricted · b) Through a paid data broker that sells family details, because it is quicker than searching · c) By posing as a school official to test whether the staff give away the children's routine to a stranger · d) Through a contact at the telecom company who can pull call records for the family's numbers  
 ✅ **a**. Public sources only: no pretexting, no hacking, no paid data brokers (C-05). The result is itself a target folder.
 
 **Q-INFO-13** · Scenario · All · 863, 891, 1042  
 An engineer flying to a trade fair abroad checks the presentation laptop, holding R&D files, into the hold. What do you record?  
-a) A finding: sensitive information is never checked in; travel with a clean device carrying minimum data · b) Compliant, if the laptop has a password · c) Compliant: the airline is responsible for hold baggage · d) An observation only, if the bag is locked  
+a) A finding: sensitive files are never checked in, so carry a clean device with minimum data · b) Compliant, if the laptop is switched off and has a password set on its login screen · c) Compliant: the airline is responsible for hold baggage and pays if the laptop is lost or stolen in transit · d) An observation only, if the bag is locked with a padlock and the airline tags it  
 ✅ **a**. Carry-on only, minimum data, and a clean device for travel abroad.
 
 **Q-INFO-14** · Scenario · All · 911  
 The investigation team's link chart, with suspects' photos, is on a wall visible through a glass partition from the visitors' corridor. What do you record?  
-a) Compliant: the room is inside the office · b) Compliant, if visitors are escorted · c) A finding: investigation material is kept out of view of anyone outside the team · d) An observation only, as the names are abbreviated  
+a) Compliant: the room is inside the office, so only staff and escorted guests can ever see into it · b) Compliant, if visitors are escorted through the corridor and told not to look at the wall · c) A finding: link charts must be kept out of view of everyone outside the investigation team · d) An observation only, as the names on the chart are abbreviated and the photos are small  
 ✅ **c**. Storyboards and link charts are investigation data; a leak can harm the subject, the informants and the case.
 
 **Q-INFO-15** · MC · All · 916, 922  
 Which case-file name is acceptable?  
-a) Theft by R. Sharma, stores · b) Operation Night Watch: warehouse pilferage · c) CEO complaint against finance head · d) File 2026-014  
+a) Theft by R. Sharma, stores, March 2026 · b) Operation Night Watch: warehouse pilferage probe · c) CEO complaint against the finance head, 2026 · d) File 2026-014: number only, no subject or topic  
 ✅ **d**. Case-file names must not reveal the subject, the operation or the investigation.
 
 **Q-INFO-16** · Scenario · All · 941, 928  
 Weeks before any announcement, the client posts a job ad: "40 process engineers for our new battery plant near Pune, start Q3". What do you record?  
-a) None: recruitment is HR's matter · b) A finding: job posts are observable indicators that can reveal plans; they need pre-publication review · c) None, because job ads are public by nature · d) An observation only, as the plant will be public soon  
+a) None: recruitment is HR's matter, and HR has the authority to advertise any post it needs to fill · b) A finding: job posts can reveal plans to a competitor, so they need review before publication · c) None, because job ads are meant to be public, so nothing in them can be sensitive · d) An observation only, as the plant will be public soon and the announcement is due anyway  
 ✅ **b**. Job posts, supply orders and building work can tell a competitor the plan and the timeline.
 
 **Q-INFO-17** · MC · All · 963, 961  
 Why does an R&D project's information need its strongest protection before launch?  
-a) Because patents expire at launch · b) Because the DPDP Act applies only before launch · c) Because its value, and the harm of a leak, depend on the project phase and peak before launch · d) Because after launch it is automatically Highly Restricted  
+a) Because the patents on the product expire at launch, so nothing is left to protect · b) Because the DPDP Act applies to the project's data only in the period before launch · c) Because the harm of a leak depends on the project phase and peaks before launch · d) Because after launch the information becomes Highly Restricted automatically, so it is protected anyway  
 ✅ **c**. R&D information is a time-phased asset: judge the loss against the project phase.
 
 **Q-INFO-18** · Scenario · All · 1022, 932  
 The AV vendor for the client's AGM has not signed an NDA and plans to load the board's slides onto its own laptop. What do you record?  
-a) Compliant: AV vendors handle slides routinely · b) Compliant, if the vendor is well known · c) An observation only, as the AGM is a public event · d) A finding: venue, AV and catering staff sign NDAs, and decks are removed from non-company computers after use  
+a) Compliant: AV vendors handle slides routinely, and the vendor's own laptop is standard practice at AGMs · b) Compliant, if the vendor is well known and has worked other AGMs for large listed companies · c) An observation only, as the AGM is a public event and the slides will be shown to all · d) A finding: venue and AV staff sign NDAs, and decks are removed from non-company computers after use  
 ✅ **d**. Every outsider at a meeting signs first, and the deck does not stay on their machine.
 
 **Q-INFO-19** · MC · All · 4167  
 At a listed client, which record shows SEBI insider-trading controls are in place?  
-a) A structured digital database of UPSI recipients, and records of trading-window closures · b) The register of shareholders · c) The directors' personal bank statements · d) The annual report  
+a) A structured digital database of UPSI recipients, and records of trading-window closures · b) The register of shareholders, kept by the registrar and showing who holds shares at year end · c) The directors' personal bank statements, showing that none of them traded during any window · d) The annual report, which lists the company's risk factors and the board's governance statement  
 ✅ **a**. SEBI rules require a structured digital database of who received unpublished price-sensitive information.
 
 **Q-INFO-20** · MC · All · 808, 807  
 Where should drafts, notes and bid calculations go when no longer needed?  
-a) Open wastebaskets, emptied daily by housekeeping · b) Secure consolidation bins or a shredder beside the printer · c) Torn in half, then binned · d) Taken home to be burnt  
+a) Open wastebaskets under each desk, emptied daily by housekeeping staff after office hours · b) Secure consolidation bins or a cross-cut shredder placed beside the printer · c) Torn in half by hand, then dropped in the ordinary bin at the end of the day · d) Taken home by the senior manager to be burnt, so that nothing is left in the office  
 ✅ **b**. Daily incidental waste goes into secure bins or shredders, never open wastebaskets.
 
 ## INV
 
 **Q-INV-01** · Scenario · All · 3276, 3247, 3392  
 At an HNI home, a gold necklace is missing. The family and two guards question the maid in the guard room for six hours until she "admits" it. What do you record?  
-a) Compliant, because a woman guard was present · b) An observation only, as the necklace was valuable · c) A finding: she was detained and pressured, so the admission is worthless and the family is exposed; the route is a police complaint, with CCTV and records preserved · d) Compliant, if she signs a written statement  
+a) Compliant, because a woman guard was present throughout and the family was there to see fair play · b) An observation only, as the necklace was valuable and the family was understandably upset and anxious · c) A finding, as she was detained and pressured and the admission is worthless: the route is a police complaint · d) Compliant, if she signs a written statement of her admission in front of the family and both guards  
 ✅ **c**. A private person does not interrogate. The interviewee must be free to leave, with no threats or promises (C-07); a statement got by pressure is worthless (BSA s.22).
 
 **Q-INV-02** · MC · All · 2862, 2869  
 After a misconduct investigation, who should decide the disciplinary outcome?  
-a) Management, after a domestic enquiry under the Standing Orders, kept separate from the investigator · b) The investigator, who knows the facts best · c) The security head, to keep it confidential · d) The complainant's manager  
+a) Management, after a domestic enquiry under the Standing Orders, separate from the investigator · b) The investigator, since he knows the facts best and has seen all of the evidence himself · c) The security head, so that the matter stays confidential within the security department · d) The complainant's line manager, as his team suffered the loss and wants it settled quickly  
 ✅ **a**. The investigation finds facts; a separate body decides discipline, after a charge-sheet and a hearing.
 
 **Q-INV-03** · MC · All · 3268, 3392  
 An employee confesses to theft after being told he will keep his job if he admits it. How does Indian evidence law treat that confession in a criminal case?  
-a) It is admissible, because it was made to the employer, not the police · b) It is admissible, if it is in writing and signed · c) It is admissible, if a witness was present · d) It is irrelevant, because it was caused by a promise (BSA s.22)  
+a) It is admissible, because it was made to the employer and not to the police · b) It is admissible, if it is in writing and signed by the employee in front of a witness · c) It is admissible, if the HR head was present as a witness when he confessed · d) It is irrelevant in a criminal case, because a promise caused it (BSA s.22)  
 ✅ **d**. A confession caused by inducement, threat or promise is irrelevant in a criminal proceeding. No promises, ever.
 
 **Q-INV-04** · Scenario · All · 3120, 3124, 3133  
 A theft from the store is reported on Monday. On Friday the supervisor copies the gate footage to a pen drive for the police. What should have happened?  
-a) Nothing more: the police now have the footage · b) Footage and access logs preserved on the day of the report, then exported from the original with a BSA s.63 certificate and a logged chain of custody · c) The supervisor should have emailed the footage instead · d) The DVR should have been handed to the police with its password  
+a) Nothing more: the police now have the footage on the pen drive, so the supervisor did all that was needed of him · b) Footage preserved on the day of the report, exported from the original with a BSA s.63 certificate and a chain-of-custody log · c) The supervisor should have emailed the footage to the police instead of copying it to a pen drive, to leave a record · d) The whole DVR should have been handed over to the police along with its password and the admin login details  
 ✅ **b**. Preserve before overwrite, keep the original intact, and log every hand-over (C-03).
 
 **Q-INV-05** · MC · All · 2948, 2951, 2952  
 Which is a sound auditor's test of a client's closed investigation file?  
-a) Count the pages in the file · b) Check that the investigator signed the final report · c) Review it for a culprit chosen on day one, evidence handled carelessly, and threats or promises in the interviews · d) Re-interview the suspect  
+a) Count the pages in the file and check that every page is numbered and the file is neatly bound · b) Check that the investigator signed the final report and that it is dated and sent to the client · c) Review it for a culprit chosen on day one, careless evidence handling, and threats or promises in interviews · d) Re-interview the suspect himself and see whether his story has changed since the first time  
 ✅ **c**. Bias, evidence handling and interview conduct are where internal investigations fail.
 
 **Q-INV-06** · MC · All · 3152, 3167  
 The client hires an outside detective agency. What do you check?  
-a) Registration, insurance, references, litigation history and sample reports, because India has no national detective licence · b) Its national detective licence number · c) Its PSARA licence only · d) Nothing, if the agency is run by retired police officers  
+a) Registration, insurance, references, litigation history and sample reports, as India has no national detective licence · b) Its national detective licence number, which every agency in India must hold and show on its letterhead · c) Its PSARA licence only, since that law covers detective agencies as well as guard agencies, and nothing else is needed · d) Nothing, if the agency is run by retired police officers, since they are trusted to work within the law  
 ✅ **a**. With no national licence, vetting carries the weight.
 
 **Q-INV-07** · Scenario · All · 3195, 3206  
 A plant manager wants an undercover operative to buy drugs from employees suspected of dealing, to "build the case". What do you advise?  
-a) Approve it, if the purchases are small · b) Drug purchases are police work: a private operative buying drugs commits an offence under the NDPS Act. Refer the information to the police, with counsel · c) Approve it, if the operative is drug-tested · d) Approve it, if the purchases are made on company time  
+a) Approve it, if the purchases are small and each one is recorded with its amount and date in a register · b) Refuse: a private buyer commits an offence under the NDPS Act, so pass the information to the police with counsel · c) Approve it, if the operative is drug-tested before and after each purchase to show he did not use any · d) Approve it, if the purchases are made on company time and the plant manager signs the approval in writing  
 ✅ **b**. Controlled buys are for the police. A private undercover operation must stay within the law.
 
 **Q-INV-08** · MC · All · 3142, 3149, 3151, 3156  
 When is an undercover operation justified?  
-a) Whenever theft is suspected · b) Whenever the union is planning a strike · c) Whenever management wants to know what staff say about it · d) Only when no other reasonable option will work, with a written purpose, counsel involved and knowledge restricted to need-to-know  
+a) Whenever theft is suspected and the loss is large enough to worry the board, to find the thief quickly · b) Whenever the union is planning a strike, so management has early warning and can prepare in good time · c) Whenever management wants to know what staff say about it behind closed doors, to gauge morale and loyalty · d) Only when nothing else will work, with a written purpose, counsel involved and knowledge limited to need-to-know  
 ✅ **d**. Undercover is the last resort, planned with counsel, and never against lawful union activity.
 
 **Q-INV-09** · MC · All · 2751, 2836  
 After a fight in the staff quarters, a pistol is found under a bed. What is the rule?  
-a) Leave it untouched for the police; make it safe only if safety demands it; never transport it privately · b) Unload it and take it to the security office · c) Bag it and drive it to the police station · d) Photograph it and return it to its owner  
+a) Leave it untouched for the police, make it safe only if safety demands, and never carry it privately · b) Unload it carefully and take it to the security office, where it is locked in the cabin safe · c) Bag it and drive it to the police station yourself, so that nobody in the quarters can touch it · d) Photograph it where it lies and return it to its owner, who must then explain how it got there  
 ✅ **a**. Firearms evidence goes to the police (Arms Act; C-03).
 
 **Q-INV-10** · MC · All · 2738, 3017  
 The client wants to polygraph three staff suspected of leaking a tender. What do you advise?  
-a) Allowed, if they sign consent forms · b) Allowed, if an outside firm runs it · c) Not a private tool: polygraph or narco analysis only through the police, and only with consent (Selvi, 2010) · d) Allowed, for senior staff only  
+a) Allowed, if all three sign written consent forms and a lawyer is present throughout the test · b) Allowed, if a qualified outside firm runs it, so that the client's own staff are not involved in the test · c) Not a private tool: polygraph or narco tests only through the police and with consent (Selvi, 2010) · d) Allowed, for the senior staff only, since they can be expected to understand the process and its risks  
 ✅ **c**. Polygraph is never a private screening or investigation tool (C-03).
 
 **Q-INV-11** · Scenario · All · 2665, 2667  
 A prospective distributor cannot produce audited accounts and asks the client to "skip the background stuff" to close this month. What do you advise?  
-a) Skip it, as the deal is small · b) Accept a signed declaration instead · c) Rely on the promoter's reputation · d) Treat both as red flags: continue independent checks before signing  
+a) Skip it, since the deal is small and the month-end target matters more · b) Accept a signed declaration of the figures instead of audited accounts · c) Rely on the promoter's reputation in the market and close this month · d) Treat both as red flags and finish independent checks before signing  
 ✅ **d**. Missing financials and pressure to stop checking call for more research, not less.
 
 **Q-INV-12** · MC · All · 2727, 4166  
 Which Indian record shows security interests registered against a company's assets?  
-a) The GST portal · b) CERSAI and the MCA charge register · c) eCourts · d) The Udyam register  
+a) The GST portal, which lists each firm's registered business details · b) CERSAI and the MCA charge register of the Registrar of Companies · c) eCourts, which lists the civil and criminal cases against the company · d) The Udyam register, which lists the size and category of each MSME  
 ✅ **b**. Charges and security interests sit with CERSAI and the Registrar of Companies.
 
 **Q-INV-13** · MC · All · 2730  
 Before pulling a director's CIBIL report for due diligence, what is required?  
-a) The director's written consent (CICRA) · b) A police request · c) Nothing, as it is a public record · d) Board approval only  
+a) The director's specific written consent under CICRA · b) A police request made in writing to the credit bureau · c) Nothing, as credit data is a public record anyone can view · d) Board approval only, recorded in the company minutes  
 ✅ **a**. Credit information needs specific written consent (C-03).
 
 **Q-INV-14** · Scenario · All · 2908, 2912, 2919  
 Customer records are found on a public site. The IT head starts wiping and rebuilding the affected servers that night. What should have come first?  
-a) A press statement · b) A new firewall · c) A counsel-led investigation plan, chain of custody for the servers and logs, and the CERT-In report within 6 hours · d) Disciplinary notices to the IT team  
+a) A press statement admitting the exposure and explaining what the company is doing about it · b) A new firewall and a company-wide password reset to stop any further access that night · c) A counsel-led plan, chain of custody for servers and logs, and the CERT-In report within 6 hours · d) Disciplinary notices to the IT team, for letting the records reach a public site in the first place  
 ✅ **c**. Wiping destroys evidence. Preserve, record custody, report on time and protect privilege.
 
 **Q-INV-15** · MC · All · 3408  
 Who inquires into a complaint of sexual harassment at the workplace?  
-a) The security head · b) The police, in every case · c) An outside detective agency · d) The Internal Committee under the POSH Act; security preserves evidence on its request  
+a) The security head, as he already handles all staff misconduct and discipline on site · b) The police, in every case, before the company is permitted to look into it at all · c) An outside detective agency hired by the HR head, to keep the inquiry independent · d) The Internal Committee under the POSH Act, with security preserving evidence on request  
 ✅ **d**. POSH complaints have their own statutory route. Security supports it and does not run it.
 
 **Q-INV-16** · MC · All · 3283, 3337, 3344  
 Five staff saw an assault in the canteen. What do you check the guards did first?  
-a) Asked them to write a joint account · b) Separated them, recorded names and contact details, and told them not to discuss it · c) Sent them home · d) Let them watch the CCTV together to refresh their memory  
+a) Asked them to write one joint account, so that a single clear version exists · b) Separated them, recorded names and contact details, and told them not to discuss it · c) Sent them home at once, so that the canteen could reopen and work could carry on · d) Let them watch the CCTV together to refresh their memory before they were questioned  
 ✅ **b**. Witness accounts must be independent to be compared.
 
 **Q-INV-17** · MC · All · 2876, 2877, 2878, 2879  
 Who decides whether a reported theft goes to the shift supervisor, the investigations unit or the police?  
-a) A written decision matrix with loss thresholds, approved by management · b) The guard who takes the report · c) The suspect's line manager · d) Whoever is on duty that night  
+a) A written decision matrix with loss thresholds, approved by management · b) The guard who takes the report, using his own judgment of the loss · c) The suspect's line manager, as he knows the department and its people best · d) Whoever is on duty that night, depending on how serious the theft seems to him  
 ✅ **a**. Triage by rule, not by mood, and no executive override of referrals.
 
 **Q-INV-18** · MC · All · 3051, 3061  
 What belongs in an investigator's final report?  
-a) A recommended punishment for each person · b) The investigator's view of who is guilty · c) The facts, the evidence and how they were obtained; conclusions only where the organisation asks for them, leaving decisions to the authority · d) Only the outcome, to keep it short  
+a) A recommended punishment for each person involved, so that management can decide quickly and consistently · b) The investigator's own opinion of who is guilty, with his reasons for thinking so and how sure he is · c) The facts, the evidence and how it was obtained, with conclusions only if asked and decisions left to the authority · d) Only the final outcome, to keep the report short and easy for busy senior managers and the board to read  
 ✅ **c**. The report lets the reader see what was done, why and with what result. Decisions belong to management or the court.
 
 **Q-INV-19** · MC · All · 3072  
 A court summons a security consultant to give evidence about what the client told him. Can he refuse on grounds of privilege?  
-a) Yes, all professional confidences are privileged · b) Yes, if he signed an NDA · c) Yes, if the client objects · d) No: privilege covers legal advisers; plan for compelled testimony  
+a) Yes, all professional confidences are privileged in an Indian court · b) Yes, if he had signed an NDA with the client before the work began · c) Yes, if the client objects to his giving any evidence in the case · d) No: privilege covers legal advisers, so plan for compelled testimony  
 ✅ **d**. Route sensitive work through counsel where privilege is needed.
 
 **Q-INV-20** · MC · All · 3115  
 What does a sound evidence store look like?  
-a) A shelf in the security office · b) Access control, individual lockable containers and its own intrusion-detection zone · c) The security head's cupboard · d) A safe whose combination all supervisors know  
+a) A labelled shelf in the security office, within sight of the duty desk at all times · b) Access control, individual lockable containers and its own intrusion-detection zone · c) The security head's own cupboard, with the only key kept by him and no one else · d) A safe whose combination is known to all the shift supervisors, so any one can open it  
 ✅ **b**. Evidence storage is a physical-security check RAIVAN can make at any level.
 
 ## METR
 
 **Q-METR-01** · Scenario · All · 3610, 3604, 3586  
 Two years ago an internal audit recommended a daily reconciliation between the payment-messaging system and the core ledger. The client's tracker still shows it "in progress", with no owner or due date, and it has never been reported to the audit committee. What do you record?  
-a) Compliant: the recommendation is on the tracker · b) An observation only, as no loss has been found · c) A finding: the action needs a number, an owner and a due date, closure on evidence, and the overdue item reported to leadership · d) Compliant, if the IT team says the work is planned for next year  
+a) Compliant: the recommendation is on the tracker and is shown as in progress, so it is being actively managed · b) An observation only, as no loss has come to light since the recommendation was made, two years ago · c) A finding: the action needs a number, an owner and a due date, closure on evidence and escalation to leadership · d) Compliant, if the IT team confirms in writing that the work is planned for the coming financial year  
 ✅ **c**. An open warning that nobody owns or reports upward is the PNB pattern. Corrective actions are tracked to closure and overdue items reach leadership.
 
 **Q-METR-02** · MC · All · 3664, 3653, 3702  
 Which is the best measure of whether an intrusion-detection system works?  
-a) The number of alarms it raised last month · b) Breach rates and detection times found in tests and real events · c) The number of sensors installed · d) The number of patrols that checked the sensors  
+a) The number of alarms it raised last month on the control panel · b) Breach rates and detection times found in tests and real events · c) The number of sensors installed along the perimeter and inside · d) The number of patrols that went out to check the sensors each night  
 ✅ **b**. Effectiveness is judged by breaches and detection, not by how many alarms a system triggers.
 
 **Q-METR-03** · Scenario · All · 3673, 3668, 3666  
 The security head reports "zero incidents this quarter". The guards' log entries stopped in week three, when a new reporting form came in. What do you do?  
-a) Accept the figure, as the dashboard is signed by the security head · b) Record it as a good-practice example · c) Raise it as an observation for next year's audit · d) Test the fall against the source logs and the reporting activity before accepting it  
+a) Accept the figure, as the dashboard has been signed off by the security head himself · b) Record it as a good-practice example that other sites could copy and learn from · c) Raise it only as an observation, to be looked at in next year's audit cycle · d) Test the fall against the source logs and the reporting activity before accepting it  
 ✅ **d**. A fall in incidents may only be a fall in reporting. Dashboard figures must trace to records.
 
 **Q-METR-04** · MC · All · 3630, 3639  
@@ -1749,37 +1749,37 @@ a) 75% · b) 175% · c) 57% · d) 125%
 
 **Q-METR-05** · Scenario · All · 3588, 3587  
 A business case for ₹2 crore of CCTV describes only the full proposal and its benefits. What is the main gap?  
-a) It does not name the preferred vendor · b) It has no photographs of the existing cameras · c) It does not show the cost of doing nothing or compare phased and do-nothing options · d) It is not signed by the guard agency  
+a) It does not name the preferred vendor or the expected delivery date of the equipment · b) It has no photographs of the existing cameras and no map of where they are fixed · c) It does not show the cost of doing nothing or compare phased and do-nothing options · d) It is not countersigned by the guard agency whose posts the cameras would replace  
 ✅ **c**. A business case compares full, phased and do-nothing options and states the risk of inaction.
 
 **Q-METR-06** · Scenario · All · 3675, 3674  
 More than half the client's monthly incident reports are classified as "other". What do you check?  
-a) Whether the classification is reviewed and new categories created, since above 20% "other" the data cannot show trends · b) Whether the guards were disciplined for poor reporting · c) Whether the reports were signed on time · d) Nothing, as long as every incident was logged  
+a) Whether categories are reviewed and new ones created, since above 20% "other" the data cannot show trends · b) Whether the guards were disciplined for poor reporting, since lazy classification hides the real incident types · c) Whether each monthly report was signed by the shift supervisor and sent to the client within the due date · d) Nothing, as long as every incident was logged somewhere, because the category matters far less than the entry  
 ✅ **a**. When "other" passes 20% of monthly reports, the categories no longer describe what is happening.
 
 **Q-METR-07** · MC · All · 3557, 3558  
 The client rates its security programme maturity as level 3. What else must the assessment show to be useful?  
-a) The name of the person who chose the rating · b) A certificate from a maturity-rating body · c) The same rating for every site · d) The target level, the gap to it and a roadmap to close it  
+a) The name of the person who chose the rating and the date · b) A certificate from a recognised external maturity-rating body · c) The same level 3 rating applied across every site in the group · d) The target level, the gap to it and a roadmap to close it  
 ✅ **d**. A maturity rating is a snapshot. It is useful only with a target, a gap analysis and a roadmap.
 
 **Q-METR-08** · Scenario · All · 3607, 3608, 3603  
 The same tailgating finding appears in three internal audits running. Each after-action report says "guards counselled". What does this tell you?  
-a) The guards need more counselling · b) The systemic cause was never fixed, and the decision should have been re-opened when the problem persisted · c) The audits are too frequent · d) The finding should be downgraded, as it is known  
+a) The guards need more counselling and a stricter supervisor on the gate at shift change · b) The systemic cause was never fixed, and the decision should have been re-opened · c) The audits are too frequent, so they keep raising the same finding again · d) The finding should be downgraded, as it is already known to management  
 ✅ **b**. A repeat finding shows the corrective action treated a symptom. Re-open the decision and fix the systemic cause.
 
 **Q-METR-09** · Scenario · All · 3561, 3560  
 After a burglary last month, the client moved its whole security budget for the year into perimeter cameras. What do you check?  
-a) Whether the cameras were installed before the monsoon · b) Whether the guard agency agreed · c) Whether the allocation reflects long-term threat-trend data, not only the most recent incident · d) Whether the burglary was reported to the insurer  
+a) Whether the cameras were installed and tested before the monsoon so they would survive it · b) Whether the guard agency agreed to the change, since its contract value may fall as a result · c) Whether the allocation reflects long-term threat trends, not only the latest incident · d) Whether the burglary was reported to the insurer within the notice period in the policy  
 ✅ **c**. Budgets set by the last incident leave other risks unfunded. Allocation follows long-term trends and strategy.
 
 **Q-METR-10** · MC · All · 3680  
 Which of these is a leading indicator for a guard force?  
-a) The pass rate in this month's challenge tests · b) The value of thefts last quarter · c) The number of insurance claims last year · d) The number of incidents recorded last year  
+a) The pass rate in this month's challenge tests of guards · b) The rupee value of the thefts recorded last quarter at the site · c) The number of insurance claims paid out in the last year · d) The number of incidents recorded in the register last year  
 ✅ **a**. Leading indicators warn before loss; lagging indicators count loss after it happens. Good objectives track both.
 
 **Q-METR-11** · Scenario · All · 3660, 3666  
 The client's dashboard shows 99% camera uptime for the month. You find 6 of its 60 cameras have been offline for three weeks. What do you record?  
-a) Compliant: 99% is above most targets · b) An observation only, as 54 cameras still work · c) Compliant, if the AMC vendor has been told · d) A finding: the reported uptime is not supported by the records; check how it is calculated and who checks it  
+a) Compliant: 99% is above the usual target for camera uptime, and most of the cameras are working · b) An observation only, as 54 of the 60 cameras still work and cover all the main areas of the site · c) Compliant, if the AMC vendor has been told about the six cameras and has promised to repair them · d) A finding: the reported uptime does not match the records, so its method and checking need review  
 ✅ **d**. Six cameras down for three weeks is far below 99%. A figure that does not trace to records is a claim, not evidence.
 
 **Q-METR-12** · MC · All · 3623  
@@ -1789,308 +1789,308 @@ a) ₹12.5 lakh · b) ₹50 lakh · c) ₹25 lakh · d) ₹1 crore
 
 **Q-METR-13** · Scenario · All · 3632, 3571  
 The client plans to replace 12 guard posts with one remote video-monitoring centre, because it is cheaper per month. What do you check?  
-a) Only the monthly cost of the guards against the monitoring fee · b) Whether the guards agree to the change · c) The full lifecycle cost (IT, maintenance, replacement) and the effect on deterrence, displacement, response and control · d) Whether the cameras are from a well-known brand  
+a) Only the monthly cost of the 12 guards set against the monitoring centre's fee in the vendor's quotation · b) Whether the guards agree to the change and whether the agency can redeploy them to other client sites · c) Lifecycle cost (IT, maintenance, replacement) and the effect on deterrence, displacement, response and control · d) Whether the cameras are from a well-known brand with a strong reputation and a long warranty period  
 ✅ **c**. Consolidation and make-or-buy decisions are judged on lifecycle cost and on what the change does to protection.
 
 **Q-METR-14** · MC · All · 3697, 3699  
 Which is the best evidence that guard training works?  
-a) Valid test results, supervisor check-off and drill performance · b) 100% attendance at the training sessions · c) Positive feedback forms from the trainees · d) A training calendar for the year  
+a) Valid test results, supervisor check-off and drill performance · b) 100% attendance at the training sessions held during the year · c) Positive feedback forms filled in by the trainees afterwards · d) A training calendar for the year, approved by the security head  
 ✅ **a**. Completion and satisfaction show attendance, not competence. Tests, check-offs and drills show what guards can do.
 
 **Q-METR-15** · Scenario · All · 3633, 3644  
 A retailer fits new anti-theft tags in three stores and reports that losses fell. What makes the result trustworthy?  
-a) The vendor's report on the tags · b) A fall of more than 10% in any one store · c) Store managers' confirmation that losses fell · d) A comparison with similar untagged stores over the same period  
+a) The vendor's own report on how well the tags performed in trials · b) A fall of more than 10% in at least one of the three stores · c) Written confirmation from the store managers that losses fell · d) A comparison with similar untagged stores over the same period  
 ✅ **d**. A pilot against a matched control group shows whether the measure, not the season or chance, caused the change.
 
 **Q-METR-16** · Scenario · All · 3586, 3585  
 The security head reports to the board once a year with a 40-page incident log. What should the client be doing?  
-a) Sending the full incident log every month · b) A quarterly dashboard against targets: short, graphical and on time · c) A verbal update when the board asks · d) A report only after a major incident  
+a) Sending the full 40-page incident log to the board every month · b) A quarterly dashboard against targets: short, graphical and on time · c) A verbal update to the board only whenever it happens to ask for one · d) A special report to the board only after a major incident occurs  
 ✅ **b**. Leadership needs a short, regular, objective summary against targets, not raw logs.
 
 **Q-METR-17** · Scenario · All · 3575, 3582  
 The security head asks to double the budget for eight new officers. There is no risk assessment or loss data behind the request. What do you check?  
-a) Whether the request is tested against documented risk need · b) Whether the officers are ex-servicemen · c) Whether the budget can be found in the year · d) Whether other units have also grown  
+a) Whether the request is tested against a documented risk need · b) Whether the eight officers are ex-servicemen with clean records · c) Whether the extra money can be found within this year's budget · d) Whether other units of the company have also grown their headcount  
 ✅ **a**. Headcount and budget growth must rest on documented risk need, not on the wish to grow.
 
 **Q-METR-18** · MC · All · 3610  
 Why does each recommendation get a unique sequential number?  
-a) To show how many findings the auditor raised · b) To rank the recommendations by cost · c) To track each one's implementation and approve it as a separate project · d) To meet a CERT-In requirement  
+a) To show the client how many findings the auditor raised in the audit · b) To rank the recommendations by cost, from the cheapest to the dearest · c) To track each one's implementation and approve it as a separate project · d) To meet a CERT-In requirement on how audit reports must be formatted  
 ✅ **c**. Numbering lets each recommendation be owned, tracked, approved and closed on its own (C-10).
 
 **Q-METR-19** · MC · All · 3698  
 The client runs simulated phishing and physical drills. How far does an L1 auditor go?  
-a) Runs a new phishing test to check the results · b) Skips it: phishing is outside physical security · c) Accepts IT's statement that staff are trained · d) Checks that results are recorded and trended; the cyber specialist judges the test design  
+a) Runs a fresh phishing test of his own on the staff to check that the results are right · b) Skips it, because phishing is outside physical security and not the auditor's concern · c) Accepts the IT head's statement that all staff have been trained in phishing awareness · d) Checks results are recorded and trended, and leaves test design to the cyber specialist  
 ✅ **d**. D40: L1 and L2 check that a cyber control exists and is evidenced. The specialist judges its strength.
 
 **Q-METR-20** · MC · All · 3612, 3611, 3614  
 Which set of KPIs best measures an investigations unit?  
-a) The number of cases opened and the size of the team · b) Cycle times, recovery rates, productivity and progress against set objectives · c) The number of interviews held · d) The unit's budget compared with last year's  
+a) The number of cases opened each year and the number of staff in the team · b) Cycle times, recovery rates, productivity and progress against set objectives · c) The number of interviews held and the hours the investigators have logged · d) The unit's budget this year compared with its spend in the previous year  
 ✅ **b**. An investigations unit is measured on outcomes and efficiency against objectives, not on volume.
 
 ## MGMT
 
 **Q-MGMT-01** · Scenario · All · 3706, 3801, 4049  
 To meet a cost target, the plant's finance team stopped the alarm-monitoring contract and removed two night guard posts. No risk paper went to the plant head. What do you record?  
-a) Compliant: finance controls the budget · b) An observation only, as day cover is unchanged · c) A finding: every cut to a control needs a written risk decision by the asset owner · d) Compliant, if the guard agency agreed  
+a) Compliant: finance controls the plant budget and is entitled to cut costs wherever it sees fit · b) An observation only, as day cover is unchanged and the day shift is still fully manned · c) A finding: every cut to a control needs a written risk decision by the asset owner · d) Compliant, if the guard agency agreed to the removal of the two posts in writing  
 ✅ **c**. Each cut is a risk decision. Bhopal shows what happens when cost cuts remove layers with no risk owner signing them.
 
 **Q-MGMT-02** · MC · All · 3801, 3804, 3806  
 Who should own the decision to accept a risk to a factory's finished-goods store?  
-a) The business head who owns the store, advised by security · b) The security head, who knows the threats best · c) The guard agency supervisor · d) The external auditor  
+a) The business head who owns the store, advised by the security head · b) The security head, as he knows the threats to the store best · c) The guard agency supervisor, as his men are posted at the store · d) The external auditor, as he is independent of the plant's management  
 ✅ **a**. The asset owner owns the risk; security advises and presents the options (C-02).
 
 **Q-MGMT-03** · Scenario · All · 3943  
 Three guard agencies bid. The lowest rate per guard is below the statutory wage cost for the state (minimum wage, EPF, ESI, bonus). What should the client do?  
-a) Award it: the lowest bid wins · b) Award it and ask the agency to pay minimum wage · c) Split the contract between the two lowest bidders · d) Reject it: a rate below the statutory wage cost means wages will not be paid in full  
+a) Award it: the lowest bid wins, and it saves the client a good deal every month · b) Award it, and ask the agency to promise in writing to pay the minimum wage to every guard · c) Split the contract between the two lowest bidders, so that the risk is spread across both · d) Reject it: a rate under the statutory wage cost means wages will go unpaid in full  
 ✅ **d**. The lowest compliant total wins. A non-compliant rate is a legal and a security risk.
 
 **Q-MGMT-04** · Scenario · All · 3986, 3922  
 The integrator that installed the client's cameras also wrote the client's "independent security audit", recommending more of its own cameras. What is the main gap?  
-a) The audit was too short · b) The adviser is not independent: advice is tied to product sales · c) The integrator is not PSARA-licensed · d) The audit did not cover cyber risk  
+a) The audit was too short to cover a site of that size and complexity · b) The adviser is not independent: advice is tied to product sales · c) The integrator is not PSARA-licensed to supply guards for the site · d) The audit did not cover cyber risk in the camera and recorder network  
 ✅ **b**. Consultants must have no commission or product sales tied to their advice: the D21 rule RAIVAN applies to itself.
 
 **Q-MGMT-05** · MC · All · 4066, 4064  
 Which is the clearest sign that a client has a security strategy rather than a list of tactics?  
-a) A large budget for new cameras · b) Measurable goals, named owners and methods, linked to the business plan · c) A thick SOP manual · d) An ISO certificate on the wall  
+a) A large budget set aside for new cameras and other equipment this year · b) Measurable goals, named owners and methods, linked to the business plan · c) A thick SOP manual that covers every post, every shift and every contingency · d) An ISO certificate framed on the wall of the security head's office  
 ✅ **b**. A strategy has purpose, measurable goals, named roles and a business link.
 
 **Q-MGMT-06** · Scenario · All · 3717, 3722, 3745  
 Last year's external audit listed 22 findings. The client cannot say how many are closed. Which part of the PDCA loop has failed?  
-a) Plan · b) Do · c) Check and Act: findings are not tracked and closed · d) None, as an audit was done  
+a) Plan: the client did not plan or scope the audit properly · b) Do: the auditors did not carry out the audit properly · c) Check and Act, because findings are not tracked and closed out · d) None, as an audit was done and a report was issued to the client  
 ✅ **c**. An audit only helps if its findings are tracked to closure with evidence (METR tracks the numbers).
 
 **Q-MGMT-07** · Scenario · All · 3770, 3757  
 At a family office, the MD's son and his guests walk past the gate register every evening. The rules apply to "staff and visitors". What do you record?  
-a) A culture finding: the code must apply equally at every level, and leaders must not bypass controls · b) Compliant: family members are exempt · c) An observation only, as the guards know him · d) A finding against the guard who did not stop him  
+a) A culture finding: the code applies at every level and leaders must not bypass controls · b) Compliant: family members are exempt, since the rules cover only staff and visitors · c) An observation only, as the guards know him well and have never doubted who he is · d) A finding against the guard who did not stop him, for failing to enforce the register  
 ✅ **a**. Visible leadership compliance is a control. Rules that bind only junior staff are not enforced rules.
 
 **Q-MGMT-08** · MC · All · 3803, 3805, 4073  
 The security head of a listed company reports to the Admin manager, who reports to the CFO. What is the main risk?  
-a) Security costs will be too high · b) Guards will not be trained · c) The guard agency will be changed too often · d) Critical security risks may never reach top management or the board  
+a) Security costs will rise because Admin always overspends on facilities · b) Guards will not be trained because Admin has no training budget · c) The guard agency will be changed too often, to chase lower rates · d) Critical security risks may never reach top management or the board  
 ✅ **d**. Security leadership needs a reporting line that lets critical risks reach top management through the asset owners.
 
 **Q-MGMT-09** · Scenario · All · 3834, 3953  
 The same accounts officer has prepared, approved and reconciled guard-agency invoices for eight years with no rotation. What is the principle at stake?  
-a) Value for money · b) Business continuity · c) Vendor lock-in · d) Isolation of responsibility: no one should act as their own check  
+a) Value for money: the same officer has handled the invoices for years · b) Business continuity: the invoices might stop if the officer leaves · c) Vendor lock-in: the client has grown too dependent on one agency · d) Isolation of responsibility: no one should act as their own check  
 ✅ **d**. Separation of duties stops one person both acting and checking. Long tenure without rotation in a sensitive post is a warning sign.
 
 **Q-MGMT-10** · MC · All · 3795, 3728  
 After a theft, the MD orders ₹40 lakh of cameras the next day "so it never happens again". What does the decision most lack?  
-a) Root-cause analysis and a considered decision, not a panic purchase · b) A second quotation only · c) The guard supervisor's approval · d) A larger budget  
+a) Root-cause analysis and a considered decision, not a panic purchase · b) A second quotation, to compare the price against the first vendor · c) The guard supervisor's approval for the purchase of the equipment · d) A larger budget, as ₹40 lakh is too little to cover the whole site  
 ✅ **a**. Critical decisions should not be driven by panic. Find the cause first; a camera does not fix an unlocked store.
 
 **Q-MGMT-11** · Scenario · All · 3788, 3789, 3790  
 Every security committee decision for two years is minuted as "unanimous", and the MD always speaks first. What do you check?  
-a) Whether the minutes are signed · b) Whether the meetings are held monthly · c) Signs of groupthink: whether dissent is invited and recorded, and options are weighed before the choice · d) Whether the committee has a quorum  
+a) Whether the minutes are signed and dated by every member of the committee after each meeting · b) Whether the meetings are held every month, as the security policy of the company requires · c) Groupthink: whether dissent is invited and recorded, and options weighed before the choice · d) Whether the committee had a proper quorum present for each decision that it recorded  
 ✅ **c**. Decision forums need recorded dissent, a devil's advocate or independent review.
 
 **Q-MGMT-12** · MC · All · 3716, 3934, 4007  
 What should a guards-versus-technology decision be based on?  
-a) The security head's preference · b) A documented business case comparing cost, risk reduction and sequence of investment · c) Whatever the integrator recommends · d) The cheapest option in year one  
+a) The security head's own preference, based on his many years of experience in the field · b) A documented business case comparing cost, risk reduction and sequence of investment · c) Whatever the integrator recommends in its design proposal, since it knows the technology best · d) The cheapest option in year one, so that the opening budget stays as low as possible  
 ✅ **b**. It is a business case, not a preference, and it is written down before the RFP.
 
 **Q-MGMT-13** · Scenario · All · 3932, 3933  
 The client plans to renew its access-control maintenance contract for seven years with the only vendor that can service the proprietary system. What do you check before renewal?  
-a) Lock-in, switching cost and the vendor's financial health · b) Only the annual price increase · c) Only the vendor's brand · d) Nothing: maintenance is a facilities matter  
+a) Vendor lock-in, switching cost and the vendor's financial health · b) Only the annual price increase written into the seven-year contract · c) Only the vendor's brand name and how well known it is in the market · d) Nothing, because maintenance is a facilities matter and not a security one  
 ✅ **a**. Dependence on one supplier and its financial health are assessed before long contracts.
 
 **Q-MGMT-14** · MC · All · 4008, 4009  
 When should security join a new warehouse project?  
-a) At handover, to fit cameras · b) When the first incident happens · c) After the building is complete, for the fire NOC · d) At site selection and project inception, with the architects and engineers  
+a) At handover, once the building is finished, to fit the cameras and alarms · b) When the first incident happens at the warehouse and shows what is needed · c) After the building is complete, to help the owner get the fire NOC inspection · d) At site selection and project inception, with the architects and engineers  
 ✅ **d**. Security planning starts at site selection; designing in costs far less than retrofitting.
 
 **Q-MGMT-15** · Scenario · All · 3889, 3899  
 The client's investigation unit reports to the head of Procurement, whose department it often investigates. What is the finding?  
-a) None, if the unit has a charter · b) The unit lacks independence from a department it may need to investigate · c) The unit is too small · d) The unit should report to the guard agency  
+a) None, as long as the unit has a written charter that is signed by the CEO · b) The unit lacks independence from a department it may need to investigate · c) The unit is too small to cover a company of this size and spread · d) The unit should report to the guard agency, which has the field staff  
 ✅ **b**. The reporting line must keep the unit independent of the departments it may investigate.
 
 **Q-MGMT-16** · MC · All · 3910, 3915, 3913  
 The client cannot show which open investigations exist or who authorised them. Which control is missing?  
-a) A hotline · b) A CCTV system · c) A case authorisation and assignment record, reviewed by management · d) An NDA for investigators  
+a) A hotline through which staff can report their concerns in confidence · b) A CCTV system that covers the investigators' office and the file room · c) A case authorisation and assignment record, reviewed by management · d) An NDA signed by each investigator before he takes up a case  
 ✅ **c**. Every case is authorised, logged and assigned, and the record is reviewed.
 
 **Q-MGMT-17** · Scenario · All · 4116, 4117  
 The client's security briefing to the board shows only red warning slides and phrases like "catastrophic exposure", with no figures. What do you record?  
-a) Compliant: the board needs to be alarmed · b) An observation only, as the risks are real · c) A finding: risk must be presented factually as decision support, neither exaggerated nor minimised · d) Compliant, if the board approved the budget  
+a) Compliant: the board needs to be alarmed if it is to take security seriously · b) An observation only, as the risks are real and the board should act on them · c) A finding: risk must be presented factually, neither exaggerated nor minimised · d) Compliant, if the board approved the budget it was asked for after the briefing  
 ✅ **c**. Fear, uncertainty and doubt are not decision support. Use figures and options (C-11 applies the same rule to RAIVAN).
 
 **Q-MGMT-18** · MC · All · 3797, 4074, 4076  
 A promoter group has separate, unconnected security at its homes, offices and factories, each run by a different manager. What do you assess first?  
-a) Whether all sites use the same camera brand · b) Whether security is run as one programme, with decision authority and standards set centrally · c) Whether each manager has a PSARA licence · d) Whether guards wear the same uniform  
+a) Whether all the sites use the same camera brand and the same recording software · b) Whether security is one programme with central decision authority and standards · c) Whether each manager holds a PSARA licence in his own name for the site he runs · d) Whether the guards at every site wear the same uniform and carry the same badge  
 ✅ **b**. One programme, one risk method, documented authority levels and local adaptations.
 
 **Q-MGMT-19** · Scenario · All · 4125, 4132, 4134  
 The local police station has never met anyone from the client. A large protest is expected outside the plant next week. What has the programme missed?  
-a) A larger guard force · b) A media statement · c) More cameras on the gate · d) Liaison built in advance: courtesy calls and formal channels with police, fire and emergency services  
+a) A larger guard force, hired from the agency in advance to hold the gate against the protesters · b) A media statement explaining the company's position on the dispute, issued before the protest begins · c) More cameras on the gate and the boundary wall, to record the protesters' faces for later use · d) Advance liaison: courtesy calls and formal channels with police, fire and emergency services  
 ✅ **d**. Liaison is built before the crisis, not during it.
 
 **Q-MGMT-20** · MC · All · 3876, 3846  
 Who in a listed Indian company should review IT controls and weaknesses in internal financial controls?  
-a) The Audit Committee, with the CFO and senior security managers · b) The IT vendor · c) The guard agency · d) The office administrator  
+a) The Audit Committee, with the CFO and the senior security managers · b) The IT vendor that supplies and supports the company's systems · c) The guard agency that provides security at the company's sites · d) The office administrator, who manages the building and its services  
 ✅ **a**. Board-level oversight of IT controls sits with the Audit Committee (Companies Act s.177).
 
 ## PERS
 
 **Q-PERS-01** · Scenario · All · 4159, 612  
 A Juhu bungalow's new cook came through a placement agency that says it "verified" him. There is no police verification form on file, and nothing is registered with the local police station. What do you record?  
-a) Compliant: the agency's verification is enough · b) A finding: police verification must be completed and registered with the local police · c) An observation only, because the cook holds no keys · d) Compliant, if a masked Aadhaar copy is on file  
+a) Compliant: the agency says it verified him, which is enough for a cook · b) A finding: he needs police verification, registered with the local police · c) An observation only, because the cook holds no keys to the main house · d) Compliant, if a masked Aadhaar copy and a photograph are kept on file  
 ✅ **b**. An agency's word is not evidence; household staff are police-verified and registered locally.
 
 **Q-PERS-02** · MC · All · 601, 602  
 Which is the best evidence that a client's screening is set by role?  
-a) Every hire gets the same basic identity check · b) Only senior managers are screened in depth · c) HR decides the checks case by case · d) A written scope per job class, applied equally to permanent, temporary and contract staff, with a look-back period  
+a) Every hire, from sweeper to director, gets the same basic identity check and a reference call by HR · b) Only senior managers are screened in depth, while all other staff are only asked for photo ID and address · c) HR decides the checks case by case, depending on who the hiring manager recommends · d) A written scope per job class, covering permanent, temporary and contract staff, with a look-back period  
 ✅ **d**. Screening scope is set per job class and depth follows access and sensitivity.
 
 **Q-PERS-03** · Scenario · All · 526, 529  
 A candidate's CV shows a two-year gap marked "family business". What do you check?  
-a) That the gap is explained and confirmed: any gap over a month is checked · b) Nothing, if the references are good · c) Nothing: the candidate should be rejected · d) Only whether the role is senior  
+a) That the gap is explained and confirmed, as any gap over a month is checked · b) Nothing, if the references are good and the candidate interviews well · c) Nothing, as a two-year gap is reason enough to reject the candidate · d) Only whether the role is senior, since gaps matter only at director level  
 ✅ **a**. Gaps longer than a month, and conflicting dates, are red flags to be checked.
 
 **Q-PERS-04** · MC · All · 521, 4161  
 A candidate offers a photocopied degree from a university you do not recognise. What do you do?  
-a) Accept it if a notary has attested it · b) Accept it if the CV matches it · c) Verify it through DigiLocker or the National Academic Depository, or with the institution directly · d) Reject the candidate at once  
+a) Accept it if a notary has attested the photocopy as a true copy of the original · b) Accept it if the CV matches it and, in the interview, the candidate shows he knows the subject · c) Verify it through DigiLocker, the National Academic Depository, or the institution directly · d) Reject the candidate at once, since an unknown university means a fake degree  
 ✅ **c**. Unfamiliar institutions are contacted directly; DigiLocker and the NAD confirm degrees.
 
 **Q-PERS-05** · MC · All · 4162, 587  
 How can a candidate's past employment dates in India be confirmed most reliably?  
-a) From salary slips supplied by the candidate · b) By calling the number printed on the experience letter · c) From EPFO UAN service records, with consent, alongside the former employer · d) From the candidate's online profile  
+a) From salary slips supplied by the candidate, as they show the dates of pay · b) By calling the number printed on the experience letter given by the candidate · c) From EPFO UAN service records, with consent, alongside the former employer · d) From the candidate's online professional profile, if it matches the CV  
 ✅ **c**. EPFO records show actual service dates; the number on a letter may not be the employer.
 
 **Q-PERS-06** · Scenario · All · 510, 496, 513  
 A guard applicant discloses a conviction for a brawl ten years ago. Client policy says "any conviction means rejection". What do you advise?  
-a) Assess each conviction individually: relevance to the job, time passed, rehabilitation and the facts · b) Reject him: policy is policy · c) Hire him: the conviction is old · d) Ignore it: convictions lapse automatically after seven years  
+a) Assess each conviction individually: its relevance to the job, time passed and rehabilitation · b) Reject him, because the client's policy is clear and an auditor must apply it as written to everyone · c) Hire him, because a conviction that is ten years old should be ignored in every case · d) Ignore it, as convictions lapse automatically after seven years under Indian law  
 ✅ **a**. A conviction is not automatic grounds for rejection; it is assessed individually.
 
 **Q-PERS-07** · MC · All · 536, 541  
 The client wants to polygraph cashier candidates "with their consent". What do you advise?  
-a) Acceptable, because the candidates consent · b) Acceptable, if an outside agency runs the test · c) Acceptable for senior roles only · d) Do not use polygraph or narco tests; use structured interviews and consented integrity questionnaires  
+a) Acceptable, because the candidates consent and the test is not forced on anyone · b) Acceptable, if an outside agency runs the test and keeps the results confidential · c) Acceptable for senior roles that handle cash, with the candidate's written consent and a witness · d) Do not use polygraph or narco tests. Use structured interviews and consented questionnaires  
 ✅ **d**. No polygraph or narco tests in screening (C-03).
 
 **Q-PERS-08** · MC · All · 539, 540  
 What may a pre-employment medical test cover?  
-a) Any condition the employer wishes to know about · b) Job-related requirements only · c) HIV and hepatitis status for every hire · d) Nothing: medical tests are never allowed  
+a) Any condition the employer wishes to know about before hiring · b) Job-related requirements only, with reasonable accommodation · c) HIV and hepatitis status for every hire, to protect other staff · d) Nothing: medical tests are never allowed at the hiring stage  
 ✅ **b**. Medical screening is limited to job-related requirements, with reasonable accommodation (RPwD Act).
 
 **Q-PERS-09** · Scenario · All · 544  
 At an HNI home, the house manager opens the jewellery vault alone, at any hour, and no log is kept. He has served the family for 20 years. What do you record?  
-a) A finding: a two-person rule and a vault log are needed · b) Compliant: he is a trusted long-serving employee · c) An observation only, since nothing has gone missing · d) Compliant, if a camera covers the vault  
+a) A finding: the vault needs a two-person rule and an access log · b) Compliant: he is a trusted, long-serving employee of the family · c) An observation only, since nothing has gone missing from the vault · d) Compliant, if a camera covers the vault door and the footage is kept  
 ✅ **a**. Insider controls remove opportunity: dual-person rules and segregated duties, whoever the person is.
 
 **Q-PERS-10** · Scenario · All · 546, 547, 550  
 A driver has been borrowing money from other staff, is angry at being passed over for a bonus, and has asked unusual questions about the family's travel plans. What do you do?  
-a) Recommend his immediate dismissal · b) Nothing: these are private matters · c) Record them as insider-risk indicators and recommend a review by the client's threat team and HR, with proportionate measures · d) Recommend tapping his phone  
+a) Recommend his immediate dismissal, as these three signs together prove he is a threat to the family · b) Nothing: these are private matters, and the family has no right to act on them · c) Record them as insider-risk indicators and recommend a review by the client's threat team and HR · d) Recommend tapping his phone and reading his messages to learn what he plans  
 ✅ **c**. Indicators are judged as a pattern by a team, and any response must be lawful and proportionate.
 
 **Q-PERS-11** · MC · All · 553, 550, 184  
 The client's guards search staff lockers. What makes this defensible?  
-a) A notice put up on the day of the search · b) The right reserved in writing in appointment terms or Standing Orders, searches that are proportionate and witnessed, and counsel's review · c) The guard's own judgement of who is suspicious · d) CCTV recording of every search  
+a) A notice put up on the notice board on the day of the search, warning all staff that their lockers will be opened · b) A written right in appointment terms or Standing Orders, proportionate and witnessed searches, and counsel's review · c) The guard's own judgement of who looks suspicious, noted in the post register after each search · d) CCTV recording of every search, with the footage kept for 90 days by the guard agency alone  
 ✅ **b**. Search rights are reserved in writing and applied proportionately, with counsel (Puttaswamy).
 
 **Q-PERS-12** · Scenario · All · 564, 570, 567  
 A supervisor finds a guard asleep on post and sacks him on the spot. Nothing is written down. What is the finding?  
-a) None: sleeping on post is zero tolerance · b) None, if the guard admits it · c) An observation only, as the guard has left · d) Removing him from post at once was right, but the discipline must be documented and follow the written policy and Standing Orders  
+a) None: sleeping on post is zero tolerance, so a supervisor may sack him on the spot with no record and no written notice · b) None, if the guard admits it on the spot and the supervisor tells the agency by phone · c) An observation only, as the guard has already left and the post is now manned again · d) Removing him from post at once was right, but the discipline must be documented and follow Standing Orders  
 ✅ **d**. Zero tolerance means immediate removal from post; the outcome still needs a record and fair process.
 
 **Q-PERS-13** · Scenario · All · 686, 738, 601  
 The client screens its own staff carefully. Agency housekeepers with master keys are "screened by the agency", but you see no records. What do you record?  
-a) Compliant: screening is the agency's duty · b) An observation only, as the agency is reputable · c) Compliant, if the contract mentions screening · d) A finding: staff with the same access need the same screening, and the client must audit the contractor's records  
+a) Compliant: screening staff is the agency's duty, so the client need not look at its records at all · b) An observation only, as the agency is reputable and has served the client for years · c) Compliant, if the contract says the agency screens its staff, whatever the records show · d) A finding: equal access needs equal screening, and the client must audit the agency's records  
 ✅ **d**. Close screening gaps for contract and vendor staff with equivalent access.
 
 **Q-PERS-14** · MC · All · 583, 593, 581  
 A candidate gives his uncle, who has "known him 10 years", as a reference. Is that acceptable?  
-a) No: references must be non-related, have known him a year or more, and be verified independently · b) Yes: a long acquaintance is what matters · c) Yes, if it is on letterhead · d) Yes, if there are two such references  
+a) No: references must be unrelated, known him a year or more, and independently verified · b) Yes: ten years of knowing him matters more than the family tie, so the uncle is the best referee · c) Yes, if the uncle gives the reference on his own letterhead and signs it with his phone number · d) Yes, if the candidate supplies two such relatives, as one family voice alone is not enough  
 ✅ **a**. References are non-related and checked independently, not taken at face value.
 
 **Q-PERS-15** · MC · All · 647, 651, 658  
 Which drug-test result may be reported as a confirmed positive?  
-a) A positive on an on-site test kit · b) A supervisor's observation of impairment · c) A screen confirmed by GC/MS or LC/MS/MS at an NABL lab, reviewed by a qualified doctor with the employee · d) A positive on a second on-site kit  
+a) A positive on an on-site test kit, once the supervisor has witnessed the sample being given · b) A supervisor's written observation of impairment, signed by two witnesses on the shift · c) A screen confirmed by GC/MS or LC/MS/MS at an NABL lab, then reviewed by a doctor with the employee · d) A positive on a second on-site kit of a different brand, run straight after the first  
 ✅ **c**. Two-tier testing, an accredited lab and a doctor's review stand before any result is confirmed.
 
 **Q-PERS-16** · Scenario · All · 572, 632, 645  
 The family's chauffeur smells of alcohol at 7 a.m., before the school run. What happens first?  
-a) He drives, but slowly and on a short route · b) He is taken off driving at once; the facts are documented and the policy is followed · c) He is dismissed on the spot · d) The guard breathalyses him with a home kit and sacks him if it is positive  
+a) He drives, but slowly and on a short route, with the guard sitting beside him for the trip · b) He is taken off driving at once, the facts are documented, and the policy is followed · c) He is dismissed on the spot and sent home, since the smell alone proves he has been drinking · d) The guard breathalyses him with a home kit and sacks him on the spot if the reading is positive  
 ✅ **b**. Remove the unsafe person first, document, then follow the policy and HR process.
 
 **Q-PERS-17** · MC · All · 612  
 How should household staff screening work after hiring?  
-a) Recurring checks, plus a central access registry of who holds which key, code and remote · b) One check at hiring is enough · c) Checks only after an incident · d) Checks only for staff in their first year  
+a) Recurring checks, plus a central access registry of who holds which key, code and remote · b) One thorough check at hiring is enough, as long as the agency's reference letter is kept on file · c) Checks only after an incident, so the cost is spent where a real problem has already shown up · d) Checks only for staff in their first year, since long-serving staff have proved their loyalty  
 ✅ **a**. Household staff are re-screened, and access is tracked in a central registry.
 
 **Q-PERS-18** · Scenario · All · 689, 690, 682  
 The client sacks its driver at 6 p.m. in the drawing room. He leaves with the gate remote and car keys, and the alarm code is unchanged. What is the finding?  
-a) None: the driver has left · b) An observation only · c) A finding only if he comes back · d) A finding: high-risk separations are planned, with access, keys and remotes recovered or changed before the meeting  
+a) None: once the driver has been dismissed and has left the house, he no longer has any access · b) An observation only, as the driver was dismissed politely and did not threaten anyone · c) A finding only if he comes back to the gate and is seen trying to use the remote or keys · d) A finding: a high-risk separation is planned, with keys, remotes and codes recovered or changed first  
 ✅ **d**. Deactivate access before the meeting; hold it somewhere private and neutral.
 
 **Q-PERS-19** · Scenario · All · 4164, 741, 742, 518  
 An employee tells HR she has a protection order against her ex-husband, who has been seen at the gate. What do you check?  
-a) That HR has a copy on file · b) Nothing: it is a private matter · c) That security knows the order, has his photo and vehicle details and enforces it at entry, while her disclosure stays confidential · d) That she has been moved to night shifts  
+a) That HR has a copy of the order on file and has told her line manager to be understanding · b) Nothing: a protection order is a private family matter and the employer has no part in it · c) That security holds the order, his photo and vehicle details and enforces it at entry, on a need-to-know basis · d) That she has been moved to night shifts, so her ex-husband cannot find her at the usual hours  
 ✅ **c**. Protection orders are known and enforced at entry points, on a need-to-know basis.
 
 **Q-PERS-20** · MC · All · 703, 694  
 Housekeeping finds a written threat on a washroom wall and tells the guard. Where must the report go?  
-a) Into the guard's diary · b) Straight to the threat management team's intake coordinator · c) To the police only · d) Nowhere: housekeeping should clean it off  
+a) Into the guard's diary, for the supervisor to read at the next weekly review · b) Straight to the threat management team's intake coordinator, whoever it came from · c) To the police only, since a threat on a wall is a criminal matter and not for the client · d) Nowhere: housekeeping should clean it off at once so staff and visitors are not alarmed  
 ✅ **b**. Every threat report, from any source, goes immediately to the TMT intake.
 
 ## RISK
 
 **Q-RISK-01** · Scenario · All · 395, 404, 406  
 A plant's risk assessment is dated March 2022 and reviewed on its anniversary each year. This year the plant shut for eight weeks and restarted last month. What do you record?  
-a) Compliant: the annual review cycle is being kept · b) Compliant, if the anniversary review falls within the next three months · c) An observation only, because nothing has gone wrong since the restart · d) A finding: the assessment must be re-run when operations change, not only on its anniversary  
+a) Compliant: the annual review cycle is being kept and the last review was on time · b) Compliant, if the anniversary review falls within the next three months and the plant is running · c) An observation only, because nothing has gone wrong since the plant restarted · d) A finding: the assessment must be re-run when operations change, not just each anniversary  
 ✅ **d**. A shutdown and restart change the risk. The assumptions behind the baseline must be tested again (the Vizag lesson).
 
 **Q-RISK-02** · Scenario · All · 396, 414  
 The client bought ₹60 lakh of CCTV in January. The risk assessment that justifies it is dated February. What is the finding?  
-a) The risk assessment must come before any security measure is chosen · b) None, because a risk assessment now exists on file · c) None, if the cameras cover the risks the assessment lists · d) An observation only, as the cameras are useful anyway  
+a) A finding: the risk assessment must come before the measure is chosen · b) None, because a risk assessment now exists on file for the CCTV purchase · c) None, if the cameras cover all the risks that the assessment lists · d) An observation only, as the cameras are useful and the money is already spent  
 ✅ **a**. An assessment written after the purchase justifies a decision; it did not inform it.
 
 **Q-RISK-03** · Scenario · All · 283, 284, 351  
 Every impact on the client's risk register reads "High", with no figures. What do you ask for?  
-a) The security head's signature on each row · b) A second opinion from the guard agency · c) The workings in ₹ and days: direct, operational, indirect and intangible costs, net of insurance · d) A software tool to recalculate the scores  
+a) The security head's signature on each row, to show that he accepts the ratings · b) A second opinion from the guard agency, since it knows the site's weak points and routines best · c) Workings in ₹ and days: direct, operational, indirect and intangible costs, net of insurance · d) A software tool to recalculate all the scores and plot them on a heat map  
 ✅ **c**. Impact must be valued, not labelled. "High" with no basis cannot be tested.
 
 **Q-RISK-04** · Scenario · All · 299, 308, 291  
 A family's TVRA covers the Worli office and the Alibag farmhouse. Last year the family moved into a new Juhu bungalow. What do you record?  
-a) Compliant: the TVRA covers the main business site · b) A finding: the TVRA is stale and must cover the new residence, routes and venues · c) Compliant, if the bungalow has its own guards and CCTV · d) An observation only, because the family has had no incident  
+a) Compliant: the TVRA already covers the main business site and the farmhouse · b) A finding: the TVRA is stale and must cover the new residence, routes and venues · c) Compliant, if the new bungalow has its own guards, CCTV and a gate log · d) An observation only, because the family has had no incident at any of its homes  
 ✅ **b**. A principal-specific TVRA follows the principal: homes, routes, venues and family. Flag it to the L3 specialist.
 
 **Q-RISK-05** · MC · All · 441, 442  
 A risk register lists only "theft" and "terrorism". Which threat family is most clearly missing?  
-a) Organised crime · b) Foreign intelligence · c) Activists and protest groups · d) Inadvertent threats: training gaps, lax enforcement, deadline pressure and understaffing  
+a) Organised crime, such as gangs that extort or kidnap wealthy families · b) Foreign intelligence services, such as spies who target trade secrets · c) Activists and protest groups, such as campaigners who blockade the gates · d) Inadvertent threats: training gaps, lax enforcement and understaffing  
 ✅ **d**. Threats are man-made, natural and inadvertent. Inadvertent causes drive much of the loss and are often left out.
 
 **Q-RISK-06** · MC · All · 391, 407, 418  
 Which is the best evidence that the threat, vulnerability and impact levels in a client's assessment are sound?  
-a) They were set by a multidisciplinary team and each has a written reason · b) They were set by the security head, who has 20 years of experience · c) They match the levels in last year's assessment · d) They were produced by a commercial risk software tool  
+a) They were set by a multidisciplinary team and each has a written reason · b) They were set by the security head, who has 20 years of experience · c) They match the levels in last year's assessment, which the board accepted · d) They were produced by a commercial risk tool with a built-in scoring model  
 ✅ **a**. Levels set by one person, copied forward or left to software cannot be defended. A cross-functional team writes down why.
 
 **Q-RISK-07** · Scenario · All · 340, 323, 331  
 The client says its CCTV is "on a closed network, so cyber does not apply". What do you do?  
-a) Accept it and note "closed network" in the report · b) Ask IT to sign a statement that the network is closed · c) Test the claim: links to the corporate network, remote access, unsupported software, who can delete footage · d) Mark all cameras as High risk until proven otherwise  
+a) Accept the claim, and record "closed network" in the report as a working cyber control for the CCTV · b) Ask IT to sign a statement that the network is closed, and file it as the evidence · c) Test the claim: corporate network links, remote access, unsupported software, who can delete footage · d) Mark all cameras as High risk until the client proves otherwise to your satisfaction  
 ✅ **c**. A closed network is a claim to verify, not a control. Networked kit and logical intrusions affect each other.
 
 **Q-RISK-08** · Scenario · All · 334, 329  
 A colleague wants to tap the Wiegand wiring at a reader to prove that card data travels in clear. What comes first?  
-a) Nothing: the client has signed the engagement letter · b) Counsel's clearance and specific written authority, because the task carries the Legal flag · c) A note in the report that the test was done · d) The guard supervisor's verbal permission  
+a) Nothing: the engagement letter the client signed already covers every test we run · b) Counsel's clearance and specific written authority, as the task carries the Legal flag · c) A note in the report afterwards, saying that the test was done and what it found · d) The guard supervisor's verbal permission, as he controls access to the reader  
 ✅ **b**. Legal-flagged tasks are cleared with counsel before acting (C-01, C-04). The exposure can often be shown from design and configuration instead.
 
 **Q-RISK-09** · MC · All · 331, 327, 324  
 Why is a compromised NVR a serious risk, beyond the loss of live view?  
-a) It raises the electricity bill · b) It slows down the access-control system · c) It voids the camera warranty · d) Video evidence can be deleted or altered, so an incident cannot be proved  
+a) It raises the electricity bill because the hacked recorder runs at full load · b) It slows down the access-control system, so doors take longer to open · c) It voids the camera warranty, and the vendor will then refuse any repair · d) Video evidence can be deleted or altered, so an incident cannot be proved  
 ✅ **d**. Deleted or altered footage and logs defeat investigation and prosecution.
 
 **Q-RISK-10** · Scenario · All · 376, 371, 372  
 A Chennai client keeps its servers in the basement. Its back-up drives sit in the same room. The area flooded in 2015. What is the finding?  
-a) Records and servers are exposed to the same flood as their back-ups; off-site back-up and a recovery site are needed · b) None, if the servers are on raised racks · c) None, because the 2015 flood was exceptional · d) An observation only, as floods are an act of God  
+a) A finding: servers and back-ups share one flood risk, so off-site back-up and a recovery site are needed · b) None, if the servers are on raised racks and the basement has a sump pump, a door seal and a flood alarm fitted · c) None, because the 2015 flood was exceptional and the area has stayed dry ever since · d) An observation only, as floods are an act of God and the insurer will pay anyway  
 ✅ **a**. Natural-hazard risk to records is assessed from the long record, and back-ups must not share the hazard.
 
 **Q-RISK-11** · MC · All · 375, 458  
 What is the best evidence of a client's early-warning capability for cyclones and floods?  
-a) A framed copy of the state disaster plan in reception · b) A named person who receives IMD and local alerts and knows what action each one triggers · c) A generator with a full diesel tank · d) An insurance policy that covers flood damage  
+a) A framed copy of the state disaster plan on display in the reception area · b) A named person who receives IMD and local alerts and knows what each one triggers · c) A generator with a full diesel tank, tested every month and logged by facilities · d) An insurance policy that covers flood and cyclone damage to the whole site  
 ✅ **b**. Early warning means someone receives the alert and acts on it. Generators and insurance are other controls.
 
 **Q-RISK-12** · MC · All · 377, 406  
 What does the Vizag gas leak of May 2020 teach about risk assessment?  
-a) Guards must be posted at every chemical tank · b) Chemical plants should not be near towns · c) The risk assessment must change when the situation changes, such as a long shutdown or changed cooling pipes · d) Only the regulator can assess chemical hazards  
+a) Guards must be posted at every chemical tank, round the clock, at every plant that stands near a town · b) Chemical plants should be built at least 5 km from any town or residential area · c) The assessment must be redone when the situation changes, as with a long shutdown or new pipes · d) Only the state regulator can assess chemical hazards, so the plant should wait for it  
 ✅ **c**. The hazard was old; the situation was new. A hazardous-materials assessment is re-run on every change.
 
 **Q-RISK-13** · MC · All · 479, 475  
@@ -2100,483 +2100,483 @@ a) A personal situational red flag · b) An organisational situational red flag 
 
 **Q-RISK-14** · Scenario · All · 304, 305, 306  
 A supervisor reports that a dismissed driver said he will "come back on payday and settle this". Payday is tomorrow. What should the client's process do first?  
-a) Assess the immediate risk of harm and activate the emergency plan if it is imminent · b) Open a formal investigation and interview the driver's family · c) Wait for a second threat before acting · d) Ask the guard agency to search the driver's home  
+a) Assess the immediate risk of harm and start the emergency plan if it is imminent · b) Open a formal investigation, and interview the driver's family and old colleagues · c) Wait for a second, clearer threat before acting, so the case is properly proven · d) Ask the guard agency to search the driver's home for weapons before payday  
 ✅ **a**. An initial assessment of immediate risk comes first; the threshold and full assessments follow.
 
 **Q-RISK-15** · Scenario · All · 454, 455  
 A data-centre client will not show you its full risk assessment. What do you work from?  
-a) Nothing: stop the audit until it is shared · b) A Design Basis Threat profile, obtained from the client or developed with it · c) The risk assessment of a similar site you audited last year · d) A generic threat list from the internet  
+a) Nothing: stop the audit until the full assessment is shared with you in writing · b) A Design Basis Threat profile, taken from the client or built with it · c) The risk assessment of a similar data centre that you audited last year · d) A generic threat list from the internet, matched to the data-centre sector  
 ✅ **b**. Where the full assessment is withheld, a DBT states what the site must be built to stop.
 
 **Q-RISK-16** · Scenario · All · 389, 390, 387  
 Finance renews the client's insurance each year. Nobody has compared the policies with the risk register. What do you record?  
-a) Compliant: insurance is held, so the risks are transferred · b) Compliant, if the premiums are paid on time · c) A finding: risk transfer must be documented and the insurance mapped to the risks it is meant to cover · d) Out of scope: insurance is a Finance matter  
+a) Compliant: insurance is held and renewed each year, so the risks are transferred · b) Compliant, if the premiums are paid on time and no claim has ever been refused or reduced by the insurer · c) A finding: risk transfer must be documented, with the insurance mapped to the risks it covers · d) Out of scope: insurance is a Finance matter, so security auditors do not review it  
 ✅ **c**. Transfer counts only where the cover matches the named risks. Gaps hide in what was never mapped.
 
 **Q-RISK-17** · MC · All · 473, 432, 417  
 When you compare a client's security posture with the protection it needs, what do you report?  
-a) Deficiencies only, because excess security costs the client nothing · b) Only the deficiencies the client asked about · c) Only deficiencies graded High or Critical · d) Both deficiencies and excesses  
+a) Deficiencies only, because excess security costs the client nothing extra to run · b) Only the deficiencies the client asked about in the scoping meeting · c) Only deficiencies graded High or Critical, to keep the report short · d) Both deficiencies and excesses, as over-specified security wastes money too  
 ✅ **d**. Over-specified security wastes money and credibility. Excesses are reported too.
 
 **Q-RISK-18** · Scenario · All · 405, 453  
 The principal's threat assessment was written in January. In March, police broke up a kidnap gang targeting business families in the same suburb. The assessment is unchanged. What is the finding?  
-a) None: the assessment is less than a year old · b) The threat assessment must be updated with new intelligence, not left anchored to the first report · c) None, if the principal already has a driver · d) An observation only, because the gang was arrested  
+a) None: the assessment is less than a year old, and an annual review is the standard for threat reports · b) The threat assessment must be updated with new intelligence, not left on the January report · c) None, if the principal already has a trained driver and a personal bodyguard · d) An observation only, because the police arrested the gang and the threat has ended  
 ✅ **b**. Threat assessments are refreshed with live intelligence. An arrest does not end the threat model.
 
 **Q-RISK-19** · Scenario · All · 292, 420  
 The client's incident log shows 9 of 12 thefts last year at Gate 3, at the Sunday shift change. What should the risk treatment do?  
-a) Add guards at every gate, every day · b) Target precautions at Gate 3 at the Sunday shift change, and scale back measures that do nothing · c) Install CCTV across the whole site · d) Take no action until a 13th theft confirms the pattern  
-✅ **a**. Time-and-place crime analysis lets the client target precautions and drop ineffective general measures.
+a) Add guards at every gate on every shift, every day, to spread the cover evenly · b) Target precautions at Gate 3 at the Sunday shift change, and drop measures that do nothing · c) Install CCTV across the whole site, with extra cameras at every gate and shed · d) Take no action until a 13th theft confirms the pattern and the loss is larger  
+✅ **b**. Time-and-place crime analysis lets the client target precautions and drop ineffective general measures.
 
 **Q-RISK-20** · MC · All · 445, 446  
 A client advertises for 40 cleanroom technicians and orders specialist chillers before announcing a new plant. What risk does this create?  
-a) A labour-law risk · b) A fire risk · c) Observable indicators that let a competitor work out its strategic plans · d) A natural-hazard risk  
+a) A labour-law risk, as hiring 40 technicians at once breaks employment rules · b) A fire risk, as specialist chillers bring new electrical load to the site · c) Observable indicators that let a competitor work out its strategic plans · d) A natural-hazard risk, as a cleanroom plant is exposed to floods and quakes  
 ✅ **c**. Job postings, supply orders and utility upgrades give plans away. The client should assess what it signals.
 
 **Q-RISK-21** · Scenario · All · 285  
 The client's "asset register" is the accounts department's fixed-asset list. What is likely to be missing?  
-a) The depreciation values of each item · b) The purchase dates of each item · c) People, information, events and conveyances, not just property · d) The names of the original suppliers  
+a) The depreciation value of each item as shown in the books · b) The purchase date and the invoice number of each item listed · c) People, information, events and conveyances, and not just property · d) The names and addresses of the original suppliers of each item  
 ✅ **c**. The assets under protection include people, IP, events, conveyances, data and IT, and property. A fixed-asset list covers only some.
 
 **Q-RISK-22** · MC · All · 401  
 Before you test a client's risk assessment, what should the client have defined and kept up to date?  
-a) Risk criteria, risk tolerance and a risk register · b) A guard roster, a camera count and a budget · c) A vendor shortlist, a design and a tender · d) A list of past incidents and the insurance premium  
+a) Risk criteria, risk tolerance and a maintained risk register · b) A guard roster, a camera count and an approved budget for the year · c) A vendor shortlist, a draft design and a tender ready to issue · d) A list of past incidents and the latest insurance premium paid  
 ✅ **a**. A sound assessment rests on defined criteria, a stated tolerance and a maintained register.
 
 **Q-RISK-23** · Scenario · All · 412  
 The client reviews its theft and fraud risk only after a loss is found. What is the finding?  
-a) None: reviewing after a loss is the efficient time · b) Theft and fraud risk needs regular scheduled assessment, not only a review after incidents · c) None, if the loss was small · d) An observation only, because fraud cannot be predicted  
+a) None: reviewing after a loss is the efficient time, because the facts are fresh · b) Theft and fraud risk needs scheduled assessment, not only review after a loss · c) None, if the loss was small enough to be absorbed within the normal budget · d) An observation only, because theft and fraud cannot be predicted in advance  
 ✅ **b**. Waiting for a loss means the exposure ran unchecked. Scheduled assessment finds weak points first.
 
 **Q-RISK-24** · Scenario · All · 471  
 On a night walk you find an unlit loading bay, a camera blocked by stacked pallets and visitors waved in with no register. What do you record?  
-a) Housekeeping points, passed to the facilities team to fix · b) Inadvertent threats, which need no vulnerability entry · c) Outside threats, to be added to the threat list only · d) Physical vulnerabilities (lighting, blind spots, visitor control) for the assessment  
+a) Housekeeping points, passed to the facilities team to fix and kept out of the assessment · b) Inadvertent threats caused by careless staff, which need no vulnerability entry · c) Outside threats posed by intruders, to be added to the threat list only and not elsewhere · d) Physical vulnerabilities (lighting, blind spots, visitor control) for the assessment  
 ✅ **d**. These are the physical gaps auditors find most often. They belong in the vulnerability list and the assessment.
 
 **Q-RISK-25** · MC · All · 373  
 A client's risk register lists floods, earthquakes and a chemical-tank leak. How should the tank leak be classified?  
-a) As a natural hazard, because it is an accident · b) As a human-caused hazard of the technological kind · c) As a terrorism hazard, until proved otherwise · d) As a workplace-violence hazard  
+a) As a natural hazard, because it is an accident and not an attack · b) As a human-caused hazard, specifically a technological failure · c) As a terrorism hazard, until it is proved to have been accidental · d) As a workplace-violence hazard, since staff may have caused it  
 ✅ **b**. Hazards are natural or human-caused. Human-caused includes technological failure, sabotage, workplace violence and terrorism.
 
 ## SITE
 
 **Q-SITE-01** · Scenario · All · 1111, 1126  
 A Pune plant's rear wall has a 1 m culvert under it. The grille was taken out in July because the yard flooded. What do you record?  
-a) Compliant: drainage must come first in the monsoon · b) An observation only, as the culvert is on the far side of the plant · c) Compliant, if a guard patrols that stretch twice a night · d) A finding: the opening must be secured with a locked grille that still passes water, and checked after heavy rain  
+a) Compliant: drainage must come first in the monsoon, and the open culvert stops the yard flooding · b) An observation only, as the culvert is on the far side of the plant, away from the main gate · c) Compliant, if a guard patrols that stretch twice a night and signs the rounds register · d) A finding: secure the opening with a locked grille that still passes water, and check it after heavy rain  
 ✅ **d**. Culverts and drains under the line are a way in. They must be secured without blocking water flow.
 
 **Q-SITE-02** · Scenario · All · 1093, 1172  
 An intruder can cross the fence in 20 seconds. The guard reaches that stretch in 4 minutes. What is the finding?  
-a) Detection must come early enough that the delay after it outlasts the response: move detection outwards or add delay · b) None, if the fence meets the specified height · c) An observation: add a camera at that stretch · d) None, if the guard is armed  
+a) Move detection outwards or add delay, so that the delay after detection outlasts the response · b) None, if the fence meets the specified height and has a top guard fitted along that stretch of wall · c) An observation: add a camera at that stretch, so the guard sees the intruder sooner · d) None, if the guard is armed, as an armed guard will stop the intruder on arrival  
 ✅ **a**. A fence is delay. If delay after detection is shorter than the response, the intruder is through before help arrives (C-02).
 
 **Q-SITE-03** · Scenario · All · 1136, 1137, 1149  
 The client's survey says "perimeter lighting adequate". It was written after a morning visit. What do you do?  
-a) Accept it, as the survey was signed by the security head · b) Ask the electrician to confirm the lamp wattage · c) Return after dark and take lux readings at the fence, clear zone, gates and parking, checking uniformity and dead lights · d) Count the number of light poles against the drawing  
+a) Accept it, as the survey was signed by the security head and he knows the site best · b) Ask the electrician to confirm the lamp wattage and the date of the last maintenance · c) Return after dark and take lux readings at the fence, clear zone, gates and parking, checking uniformity · d) Count the number of light poles against the drawing and note any that are missing  
 ✅ **c**. Lighting is measured after dark with a lux meter, not judged by eye in daylight (C-06).
 
 **Q-SITE-04** · Scenario · All · 1117, 1169  
 At a Juhu bungalow, the neighbour's tree overhangs the compound wall beside the garden. What is the gap?  
-a) None, as the tree is on the neighbour's land · b) A climbing aid in the clear zone: agree pruning with the neighbour, or raise the top guard or add detection on that stretch · c) An observation only, as the wall has razor wire · d) A finding for the garden contractor only  
+a) None, as the tree is on the neighbour's land and the client cannot be blamed for it · b) A climbing aid in the clear zone: agree pruning with the neighbour, or raise the top guard or add detection · c) An observation only, as the wall has razor wire along the top to stop anyone climbing · d) A finding for the garden contractor only, who should trim the tree on the client's side  
 ✅ **b**. The clear zone must be free of climbing aids and overhanging branches on both sides, wherever the tree stands.
 
 **Q-SITE-05** · MC · All · 1099, 1106  
 Which list gives the CPTED principles?  
-a) Territoriality, natural surveillance, natural access control, maintenance, legitimate activity support · b) Deter, detect, delay, respond, recover · c) Standoff, hardening, redundancy, compartmentation, recovery · d) Lighting, fencing, CCTV, guarding, alarms  
+a) Territoriality, natural surveillance, natural access control, maintenance, support of legitimate activity · b) Deter, detect, delay, respond, recover, the order in which a security system defeats an attack · c) Standoff, hardening, redundancy, compartmentation, recovery, the principles of blast-resistant design · d) Lighting, fencing, CCTV, guarding, alarms, the layers a site installs from the outside inwards  
 ✅ **a**. CPTED works through the design of space: who owns it, who sees it, how people move through it, and how it is kept up.
 
 **Q-SITE-06** · Scenario · All · 1209, 1207  
 Concrete planters line the front of a head office as vehicle barriers. They sit loose on the paving. What do you record?  
-a) Compliant: the planters are heavy concrete · b) Compliant, if the planters are closely spaced · c) An observation: suggest adding more planters · d) A finding: planters and Jersey barriers must be anchored into a foundation, not free-standing  
+a) Compliant: the planters are heavy concrete, and their weight alone will stop a vehicle at the kerb · b) Compliant, if the planters are closely spaced so that no car can pass between them · c) An observation: suggest adding more planters in a second row to thicken the line · d) A finding: planters and Jersey barriers must be anchored into a foundation, not free-standing  
 ✅ **d**. A loose planter can be pushed aside by a vehicle. Unanchored, it is decoration.
 
 **Q-SITE-07** · Scenario · All · 1213, 1218, 1219  
 The client wants 30 m of standoff for its Bengaluru office. The plot allows 6 m to the road. What do you advise?  
-a) Buy the neighbouring plot · b) Maximise standoff where possible, remove any straight approach to the building, use anchored rated barriers, and have the hardening reviewed by a structural engineer · c) Accept the risk, as 30 m cannot be achieved · d) Close the road outside the building  
+a) Buy the neighbouring plot across the road, however long it takes, until 30 m is reached · b) Maximise standoff, remove any straight approach, anchor rated barriers, and have a structural engineer review the hardening · c) Accept the risk and sign it off, as 30 m cannot be achieved and no compensating design is possible · d) Close the road outside the building to all traffic by asking the municipality for an order  
 ✅ **b**. Standoff is maximised for critical assets; where it cannot be had, record the gap and the compensating design.
 
 **Q-SITE-08** · Scenario · All · 1200  
 A sign at the main gate reads "Strong room / Server room →". What is the finding?  
-a) None, as it helps visitors find their way · b) An observation: the sign needs better lighting · c) A finding: signage must not reveal sensitive locations or attack points · d) A finding: the letters are too small to read from 15 m  
+a) None, as it helps visitors and delivery staff find their way around the premises · b) An observation: the sign needs better lighting so that it can be read after dark · c) A finding: signs must not reveal sensitive locations or attack points to anyone at the gate · d) A finding: the letters are too small to read from 15 m, so the sign must be enlarged and relit  
 ✅ **c**. Signs should guide visitors to reception, not guide an attacker to the target.
 
 **Q-SITE-09** · Scenario · All · 1147, 1148  
 Perimeter lights run on a manual switch in the guard booth, with no generator link. Half were dark after last night's power cut. What do you recommend?  
-a) A second guard to work the switch · b) Brighter lamps on the same circuit · c) Photosensors or timers, backup power for security lighting, and a way to detect outages · d) A rule that the night guard switches on at 7 p.m.  
+a) A second guard to work the switch, so that the lights are never left to one man at night · b) Brighter lamps on the same circuit, so that the half still lit gives enough light · c) Photosensors or timers, backup power for security lighting, and a way to detect outages · d) A rule that the night guard switches the lights on at 7 p.m. and signs the log  
 ✅ **c**. Security lighting must come on by itself, stay on through power cuts, and report when it fails.
 
 **Q-SITE-10** · Scenario · All · 1152  
 At night, the family room of an HNI home is brightly lit and fully visible from the road through glass doors. What is the gap?  
-a) Exterior and interior lighting are not balanced, so the interior is visible from outside · b) Exterior lighting is too bright · c) The CCTV cannot see the road · d) None, if the gate is guarded  
+a) Exterior and interior lighting are not balanced, so the interior is visible from outside · b) Exterior lighting is too bright and should be reduced so that the glass doors do not glare · c) The CCTV cannot see the road, so the camera should be moved to cover the glass doors · d) None, if the gate is guarded, since the guard will see anyone who watches the house  
 ✅ **a**. A lit room seen from a dark road shows who is home and where. Balance the lighting and screen the view.
 
 **Q-SITE-11** · Scenario · All · 1129, 1133  
 After the monsoon, the camera covering the rear wall now shows mostly leaves. What do you record?  
-a) An observation for the gardener · b) Compliant, as the camera is working · c) A finding for TECH only · d) A finding: vegetation is blocking a camera field of view; prune and keep it clear, and add cross-coverage where needed  
+a) An observation for the gardener, who should trim the leaves back when the monsoon ends · b) Compliant, as the camera is working and still recording a picture, even if it shows only leaves and branches · c) A finding for the technical team only, who should clean the lens and re-aim the camera · d) A finding: vegetation blocks the camera's view, so prune it and add cross-coverage where needed  
 ✅ **d**. Landscaping maintenance must keep camera and PIDS views clear. Monsoon growth is the usual cause.
 
 **Q-SITE-12** · Scenario · All · 1179  
 A metro station opened beside the client's campus last year. Commuters now cut through the rear car park. The site survey is from 2021. What do you record?  
-a) Compliant, as the survey is under five years old · b) A finding: site controls must be reassessed when nearby changes increase cut-throughs, adding walls, signage or staffed portals · c) An observation: ask the metro operator to post a guard · d) None, as commuters are members of the public  
+a) Compliant, as the survey is under five years old and the client's own walls are unchanged · b) A finding: reassess site controls when nearby changes add cut-throughs, and add walls, signage or staffed portals · c) An observation: ask the metro operator to post a guard at the rear car park every morning and evening · d) None, as commuters are members of the public and are free to walk through the car park  
 ✅ **b**. A change outside the wall changes the risk. The survey must follow it.
 
 **Q-SITE-13** · MC · All · 1158  
 An office building has open stilt parking under its boardroom floor, used by visitors and vendors. What does the task require?  
-a) Vehicle access points minimised, and parking beneath the facility controlled or removed · b) More CCTV in the stilt area · c) Visitors park only during office hours · d) A sign saying vehicles are parked at owner's risk  
+a) Vehicle access points minimised, and parking beneath the facility controlled or removed · b) More CCTV in the stilt area, so that every vehicle entering can be seen and recorded · c) Visitors park only during office hours, with the stilt area closed at night and weekends · d) A sign saying vehicles are parked at owner's risk, displayed at each entrance to the stilt area  
 ✅ **a**. Uncontrolled vehicles under a building put a vehicle threat at the heart of the site.
 
 **Q-SITE-14** · Scenario · All · 1173, 1168  
 The main gate has a crash-rated barrier. The rear service-lane gate to the same plant is closed with a chain and padlock. What is the finding?  
-a) None, as the main gate is protected · b) An observation: add a camera at the rear gate · c) Protection is unbalanced: all approaches to critical assets should give equal delay · d) A finding for the guard agency only  
+a) None, as the main gate is protected and a chained gate cannot be driven through · b) An observation: add a camera at the rear gate, so any attempt on the chain is seen and recorded · c) Protection is unbalanced: all approaches to the critical assets should give equal delay · d) A finding for the guard agency only, who should check the padlock on every round  
 ✅ **c**. An intruder takes the weakest approach. Balanced protection is judged by the weakest route, not the strongest.
 
 **Q-SITE-15** · Scenario · All · 1176, 1169  
 A bungalow's side wall is shared with the next plot, whose terrace sits level with the top of the wall. What do you check?  
-a) Nothing, as the neighbour is not the client · b) Only that the wall is in good repair · c) That the CCTV covers the client's own garden · d) Whether the neighbour's terrace gives a bypass route, and whether the client has coordinated with the neighbour or RWA to close it  
+a) Nothing, as the neighbour is not the client and the wall is the client's only boundary · b) Only that the wall is in good repair, with no cracks or loose copings along the top · c) That the CCTV covers the client's own garden, including the foot of the shared wall · d) Whether the terrace gives a bypass route, and whether the neighbour or RWA has agreed to close it  
 ✅ **d**. Neighbouring approaches can bypass site barriers. Survey them and coordinate to close the route.
 
 **Q-SITE-16** · MC · All · 1140, 1141  
 Floodlights at the gate shine straight into the guard booth and the gate camera. What is the right fix?  
-a) Brighter lamps so the camera can compensate · b) Full-cutoff, directional fittings aimed away from guards and cameras · c) Switch the lights off when a vehicle arrives · d) Tinted glass in the guard booth  
+a) Brighter lamps at the gate so that the camera's exposure can compensate for the glare at night · b) Full-cutoff, directional fittings aimed so the glare falls away from guards and cameras · c) Switch the lights off when a vehicle arrives and back on once it has passed the gate · d) Darker tinted glass in the guard booth, so that the guard is shielded from the glare  
 ✅ **b**. Lighting must not blind officers, response forces or cameras. Control glare with the fitting and its aim.
 
 **Q-SITE-17** · Scenario · All · 1181, 1177  
 The perimeter sensors on a factory's low-lying stretch false-alarm every monsoon, so the zone is switched off from June to September. What do you record?  
-a) A finding: sensors must be sited on suitable, unobstructed ground and alarms assessed, not switched off for a season · b) Compliant, as false alarms waste guard time · c) An observation: replace the sensors after the monsoon · d) None, as the zone is logged as off  
+a) A finding: sensors must be sited on suitable ground and alarms assessed, not switched off for a season · b) Compliant, as repeated false alarms waste guard time and the shutdown is a reasonable response · c) An observation: replace the sensors after the monsoon with a newer model of the same type · d) None, as the zone is logged as off, and the log shows that the client approved it  
 ✅ **a**. A zone switched off for four months is a hole in the perimeter. Fix the siting; do not remove the detection.
 
 **Q-SITE-18** · Scenario · All · 1197  
 The gate guard booth is a sealed, tinted cabin with no fan. In May the guard sits outside under a tree. What is the finding?  
-a) A discipline issue for the guard only · b) None, as the guard can still see the gate · c) An observation: issue the guard an umbrella · d) A finding: the booth must give clear sightlines and hearing, with ventilation or cooling  
+a) A discipline issue for the guard only, who must remain inside the booth during the shift · b) None, as the guard can still see the gate from under the tree and so does his duty · c) An observation: issue the guard an umbrella and a water bottle for the summer months · d) A finding: the booth must give clear sightlines and hearing, with ventilation or cooling  
 ✅ **d**. A booth the guard cannot use in Indian heat fails as a post. Design it for the climate.
 
 **Q-SITE-19** · MC · All · 1202, 1205  
 A data centre has one power feed and its telecom conduit runs through an unlocked pit outside the wall. Which tasks apply?  
-a) Only the fire NOC and the generator service record · b) Only the CCTV coverage of the pit · c) Looped, redundant feeds from two separate entry points, and telecom conduits secured and monitored · d) Only the access log for the server room  
+a) Only the fire NOC and the generator service record, as the data centre already has its own backup supply · b) Only the CCTV coverage of the pit, as a camera will show anyone who tampers with it · c) Looped, redundant feeds from two separate entry points, and telecom conduits secured and monitored · d) Only the access log for the server room, which shows who entered the data hall and when  
 ✅ **c**. Services crossing the perimeter are a way to cut the site off. Critical sites need redundancy and secured conduits.
 
 **Q-SITE-20** · Scenario · All · 1192, 1189  
 A school's boundary wall is 1.5 m high, with thick bushes along the inside. What do you record?  
-a) Compliant, if the gate is guarded · b) A finding: the wall should be at least 2.1 m with a top guard, and must not create hiding places · c) An observation: paint the wall a light colour · d) A finding for the gardener only  
+a) Compliant, if the gate is guarded, since a guard at the gate controls who gets inside · b) A finding: the wall should be at least 2.1 m with a top guard, and must not create hiding places · c) An observation: paint the wall a light colour so that anyone climbing it can be seen · d) A finding for the gardener only, who should cut the bushes back from the inside of the wall at once  
 ✅ **b**. School walls are checked for height, top guard and hiding places on both sides.
 
 ## TECH
 
 **Q-TECH-01** · Scenario · All · 1796, 1801, 1807  
 At an HNI bungalow, the recorder shows two cameras offline since early last month. The guards say the screen "always looks like that". What do you record?  
-a) A finding: nobody checks system health, and no video-loss alert reaches anyone; the logs need a named owner and a daily check · b) Compliant: the other cameras are recording · c) An observation only, as the two cameras cover the rear of the house · d) Compliant, if the AMC visit is due next month  
+a) A finding: nobody checks system health or video-loss alerts; a named owner and daily check are needed · b) Compliant: the other cameras are recording, and the guards say the screen has always looked like that · c) An observation only, as the two cameras cover the rear of the house, where little activity usually occurs at night · d) Compliant, if the AMC visit is due next month, since the vendor will then repair the faults  
 ✅ **a**. A dead camera is a blind spot until someone notices. Recording, monitoring and a named owner for the system make sure someone does (CS-01).
 
 **Q-TECH-02** · MC · All · 1800, 1482  
 A gate camera's daytime image is sharp, but at night faces are a blur. What do you check first?  
-a) The recorder hard disk · b) Whether the camera was focused at night, under the lighting actually in use · c) The number of cameras on the gate · d) The colour settings on the monitor  
+a) The recorder hard disk, in case it is failing and degrading the stored night images · b) Whether the camera was focused at night, under the lighting actually in use · c) The number of cameras on the gate, since two views would give clearer faces at night · d) The colour settings on the monitor, since a poor display would blur faces at night  
 ✅ **b**. Day-night cameras shift focus under infrared. Focus is set at night, with lenses suited to IR (C-06).
 
 **Q-TECH-03** · Scenario · All · 1542, 1578  
 The installer's default password opens the DVR's web page. What do you record?  
-a) Compliant, if the DVR is not on the internet · b) An observation only, as the installer may need access · c) A finding: defaults are changed on installation, each device has its own password, and named people hold them · d) Compliant, if the guards do not know the password  
+a) Compliant, if the DVR is not on the internet, because only people already inside the site can ever reach it · b) An observation only, as the installer may need access to the DVR for future service calls · c) A finding: defaults are changed at installation, each device gets its own password, held by named people · d) Compliant, if the guards do not know the password, since they are the main risk of misuse  
 ✅ **c**. Default passwords are public. They are changed on deployment and checked at acceptance testing.
 
 **Q-TECH-04** · MC · All · 1567, 1578  
 How far does an L1 or L2 auditor go on the cyber controls of the video management system?  
-a) Run a penetration test on the VMS · b) Skip them: cyber is outside physical security · c) Accept the IT team's word that the system is patched · d) Check that each control exists and is evidenced, such as patch records and a test report; the cyber specialist judges its strength  
+a) Run a penetration test on the VMS, so that the report can state how strong its controls are · b) Skip them altogether, because cyber is outside physical security and belongs entirely to the IT department · c) Accept the IT team's word that the system is patched, and record it as compliant without seeing any records · d) Check that each control exists and is evidenced, such as patch records; the cyber specialist judges its strength  
 ✅ **d**. D40: L1 and L2 check existence and evidence. A named cyber specialist reviews the strength.
 
 **Q-TECH-05** · Scenario · All · 1752, 1773, 1774  
 A jewellery showroom closes every Monday. Its only alarm is one motion sensor inside the strongroom, sounding a siren on the shop front. What do you record?  
-a) A finding: the shell (walls, roof, floor) is not protected, and no alarm reaches anyone who will respond on closed days · b) Compliant: the strongroom is alarmed · c) An observation only, as the shop has a siren · d) Compliant, if the strongroom door is steel  
+a) A finding: the shell (walls, roof, floor) is unprotected, and no alarm reaches a responder on closed days · b) Compliant: the strongroom is alarmed, which covers the stock even when the shop is closed and empty on Mondays · c) An observation only, as the siren on the shop front would alert neighbours and passers-by · d) Compliant, if the strongroom door is steel, since a steel door resists any attack on the strongroom  
 ✅ **a**. Detection must come while delay remains, and an alarm must reach a response. An intruder cutting through a wall is inside before the motion sensor sees him.
 
 **Q-TECH-06** · MC · All · 1762  
 Where should the end-of-line resistor of a supervised intrusion sensor be fitted?  
-a) At the alarm panel, for easy testing · b) Inside the sensor housing in the field · c) Anywhere on the cable run · d) In the monitoring centre  
+a) At the alarm panel, for easy testing and replacement by the technician · b) Inside the sensor housing at the far end of the circuit, in the field · c) Anywhere on the cable run, as long as the resistance value is correct · d) In the monitoring centre, so the operators can see the circuit state  
 ✅ **b**. Fitted at the panel, it lets anyone short the cable beyond it without an alarm.
 
 **Q-TECH-07** · Scenario · All · 1694, 1696  
 The kitchen-door zone shows "BYPASSED". The installer did it during a renovation three months ago, and two maintenance visits have been logged since. What do you record?  
-a) Compliant: the renovation needed it · b) An observation only, as the other zones are armed · c) A finding: point-by-point tests at maintenance should have found the bypassed zone, and the logs should show it · d) Compliant, if the house manager knew  
+a) Compliant: the renovation needed the zone bypassed, and the installer did it as an authorised part of the renovation task · b) An observation only, as the other zones are armed and the kitchen door is not the main entry · c) A finding: point-by-point maintenance tests should have found the bypass, and the logs should show it · d) Compliant, if the house manager knew about the bypass and agreed to it when the work began  
 ✅ **c**. Maintenance means every sensor tested and logged, not "system OK" (CS-01).
 
 **Q-TECH-08** · MC · All · 1763  
 Why are sensor tamper switches wired to a 24-hour zone?  
-a) So they ring only during working hours · b) So the guard can silence them at night · c) To save panel inputs · d) So opening or cutting a sensor raises an alarm even when the system is disarmed  
+a) So they ring only during working hours, when staff can respond to a tamper · b) So the guard can silence them at night, once he has checked that the sensor is safe · c) To save panel inputs, because one zone can then serve every sensor on the floor · d) So opening or cutting a sensor raises an alarm even when the system is disarmed  
 ✅ **d**. Tamper is sabotage. It must alarm whether the system is armed or not.
 
 **Q-TECH-09** · Scenario · All · 1776, 1677  
 During a mains test with the client's consent, the recorder stays up on UPS, but every camera goes dark until the generator starts. What do you record?  
-a) A finding: backup power must cover the whole chain, including camera switches, and switchover must be load-tested · b) Compliant: the recorder kept running · c) An observation only, as the gap was under a minute · d) Compliant, if the generator starts automatically  
+a) A finding: backup power must cover the whole chain, cameras and switches included, with switchover tested · b) Compliant: the recorder kept running on UPS, so no footage was lost during the test · c) An observation only, as the gap was under a minute and the generator did start in the end · d) Compliant, if the generator starts automatically, since the cameras then come back on their own without any help  
 ✅ **a**. A camera with no power records nothing. Power cuts are an attack window.
 
 **Q-TECH-10** · MC · All · 1791  
 After a two-second power blip, the yard stays dark for about ten minutes. What is the likely cause?  
-a) The cameras need IR illuminators · b) HID lamps need minutes to restrike and have no backup · c) The generator is too small · d) The lamps are on a timer  
+a) The cameras need IR illuminators, which switch off after any power dip · b) HID lamps need minutes to restrike and have no instant backup lighting · c) The generator is too small, so it cannot restart the yard lighting load · d) The lamps are on a timer, which resets to off after a power dip  
 ✅ **b**. HID lamps cannot restart hot. Provide backup or instant-start lighting for critical areas.
 
 **Q-TECH-11** · MC · All · 1648, 1651, 1649  
 Which arrangement for the IP cameras would you expect to see?  
-a) On the office LAN, for easy access · b) On the guest Wi-Fi, to save cabling · c) On their own segregated network, with no internet path to controllers · d) On any network, if the cameras are branded  
+a) On the office LAN, for easy access by the IT team and the security manager · b) On the guest Wi-Fi, to save the cost of cabling to every camera location · c) On their own segregated network, with no internet path to the door controllers · d) On any network, if the cameras are of a well-known brand with built-in security  
 ✅ **c**. Security systems are segregated from corporate and public networks.
 
 **Q-TECH-12** · Scenario · All · 1652, 1527  
 The family's DVR can be viewed on the installer's phone through the maker's cloud app. The job ended a year ago. What do you record?  
-a) Compliant: the installer may need to fix faults · b) An observation only, if the installer is reputable · c) Compliant, if the app needs a password · d) A finding: remote access to security systems must be controlled; remove the installer's access and require MFA for any that remains  
+a) Compliant: the installer may need to fix faults later, so keeping his remote access is a sensible service arrangement · b) An observation only, if the installer is reputable and the family has known him for years · c) Compliant, if the app needs a password, because only people who know it can view the DVR · d) A finding: remote access must be controlled; remove the installer's access and require MFA on what remains  
 ✅ **d**. Remote access is a door. It is controlled, logged and closed when the job ends.
 
 **Q-TECH-13** · MC · All · 1611, 1615  
 The camera clock is seven minutes behind the access-control system. Why does it matter?  
-a) Events cannot be matched across systems, which weakens the evidence; clocks should be synchronised (NTP) · b) It does not, as long as both record · c) Only the camera brand matters · d) It affects only the display  
+a) Events cannot be matched across systems, weakening evidence; clocks should be synchronised (NTP) · b) It does not matter, as long as both systems record every event, since each can be read separately · c) Only the camera brand matters, because better brands keep time well and need no checking · d) It affects only the display, so the stored footage is unaffected and can be used as it is  
 ✅ **a**. A timeline built from unsynchronised clocks can be challenged.
 
 **Q-TECH-14** · Scenario · All · 1802, 1803, 1559  
 The police ask for last night's gate footage. The guard supervisor copies it to a pen drive and hands it over. What should have happened?  
-a) Nothing more: the police asked for it · b) An export from the original with a BSA s.63 certificate and chain of custody, the original secured · c) The guard should have refused · d) The police should have been given the admin password  
+a) Nothing more: the police asked for it, so a copy on a pen drive handed over is enough · b) An export from the original with a BSA s.63 certificate and chain of custody, the original secured · c) The guard should have refused, because footage may be handed over only to a court on a written order · d) The police should have been given the admin password, to export the footage themselves  
 ✅ **b**. Footage is evidence. Original, unaltered, certified and logged (C-03).
 
 **Q-TECH-15** · MC · All · 1803  
 A complaint arrives about an incident 10 days ago. The recorder overwrites after 7 days. Which task failed?  
-a) Camera resolution · b) Camera focus at night · c) Retention periods known, and video secured before overwrite · d) Bandwidth on the video network  
+a) Camera resolution, as the image was too coarse to show what happened · b) Camera focus at night, as the lens was out of focus when the incident occurred · c) Knowing the retention period, and securing video before it is overwritten · d) Bandwidth on the video network, as the footage never reached the recorder  
 ✅ **c**. Know the overwrite period, and secure footage as soon as an incident is reported.
 
 **Q-TECH-16** · Scenario · All · 1612, 1545  
 The SOC administrator can delete access-control logs and create new cards with no second approval. What do you record?  
-a) Compliant: administrators need full rights · b) An observation only, if he is trusted · c) Compliant, if the logs are backed up monthly · d) A finding: logs must be immutable, and duties separated so no single administrator acts unseen  
+a) Compliant: administrators need full rights to run the system, and in this case he is the administrator · b) An observation only, if he is trusted by the management and has served for many years · c) Compliant, if the logs are backed up monthly, since any deleted entry could be restored · d) A finding: logs must be immutable, and duties separated so no single administrator acts unseen  
 ✅ **d**. An administrator who can act and erase the record is the insider risk.
 
 **Q-TECH-17** · MC · All · 1467, 1733, 1735  
 The control room gets 40 forced-door alarms a night, and guards acknowledge them without looking. What comes first?  
-a) Measure false-alarm rates and find the root causes, such as misaligned doors and switches · b) Switch off the forced-door alarms · c) Add more guards to the control room · d) Discipline the guards  
+a) Measure false-alarm rates and find the root causes, such as misaligned doors and switches · b) Switch off the forced-door alarms, since they are only generating noise for the operators · c) Add more guards to the control room, so that every alarm is looked at as it arrives · d) Discipline the guards who acknowledge alarms without looking, to restore their attention  
 ✅ **a**. Nuisance alarms teach people to ignore real ones. Fix the cause, then tune.
 
 **Q-TECH-18** · Scenario · All · 1530, 1533, 1534  
 The server room's readers use old 125 kHz proximity cards on plain Wiegand links. What do you record?  
-a) Compliant: proximity cards are standard · b) A finding: cards can be copied and links sniffed; high-security doors need multi-factor access and encrypted reader links · c) An observation only, as the door has a camera · d) Compliant, if cards are re-issued every year  
+a) Compliant: 125 kHz proximity cards are the standard credential, and the readers are working properly at every door · b) A finding: the cards can be cloned and the links sniffed; use multi-factor access and encrypted reader links · c) An observation only, as the server room door has a camera that would record anyone entering · d) Compliant, if cards are re-issued every year, since old copies would then stop working  
 ✅ **b**. Check that the control exists (MFA, OSDP); the cyber specialist judges the rest (D40).
 
 **Q-TECH-19** · MC · All · 1508, 1510, 1525  
 During a site visit you find the PC of an employee suspected of fraud switched on. What do you do?  
-a) Copy the files to a pen drive · b) Switch it off to protect the data · c) Touch nothing, photograph it, and have the client call a computer forensics specialist · d) Ask the employee for the password  
+a) Copy the files to a pen drive at once, so that nothing is lost if he returns · b) Switch it off to protect the data, so that he cannot delete anything remotely · c) Touch nothing, photograph it, and have the client call a computer forensics specialist · d) Ask the employee for the password, so that you can look through his files yourself and judge the fraud  
 ✅ **c**. Forensic work is specialist (L3) work. Preserve the scene and refer it.
 
 **Q-TECH-20** · Scenario · All · 1701, 1716, 1723  
 The client plans to renew the integrator's proprietary VMS contract for seven years at the lowest bid. What do you check?  
-a) Only the purchase price · b) Only the integrator's brand · c) Nothing: procurement is not a security matter · d) Whole-life cost, open standards such as ONVIF, and vendor lock-in before renewal  
+a) Only the purchase price, since the lowest bid already gives the client the best value · b) Only the integrator's brand, since a known brand will certainly still be supported in seven years' time · c) Nothing: procurement is not a security matter, and the client's finance team handles it · d) Whole-life cost, open standards such as ONVIF, and the risk of vendor lock-in before renewal  
 ✅ **d**. A cheap system that locks you in for seven years is rarely cheap.
 
 ## TEST
 
 **Q-TEST-01** · Scenario · All · 3456, 3457, 3459, 3460  
 The integrator says the new CCTV "was commissioned last month" and asks for final payment. What do you ask for first?  
-a) Signed SAT sheets for every point, calibration certificates, and the reliability-run and 30-day live-trial results · b) The integrator's ISO 9001 certificate · c) A letter from the integrator confirming that all cameras work · d) The camera manufacturer's specification sheets  
+a) Signed SAT sheets for every point, calibration certificates, and the reliability-run and 30-day trial results · b) The integrator's ISO 9001 certificate, which shows that his company follows a recognised quality system · c) A letter from the integrator confirming that all cameras work and that the system has been fully commissioned · d) The camera manufacturer's specification sheets, which list the rated performance of every model fitted  
 ✅ **a**. Acceptance rests on test records: a 100% point-by-point SAT, calibration certificates, the reliability run and the live trial. A letter or brochure proves nothing.
 
 **Q-TEST-02** · MC · All · 3493, 3497  
 The client's information-protection policy requires a clear desk and locked cabinets at night. How do you test compliance?  
-a) Read the policy and confirm it was approved by the board · b) Random, unannounced checks of desks and cabinets, compared with what the policy requires · c) Ask department heads to confirm compliance by email · d) Check that every employee signed the policy at joining  
+a) Read the policy and confirm that the board approved it, since approval shows it is binding · b) Random, unannounced checks of desks and cabinets, compared with what the policy requires · c) Ask department heads to confirm compliance by email, and file the replies as the evidence · d) Check that every employee signed the policy at joining, and keep the signed copies on file  
 ✅ **b**. Policy and practice drift apart. Random audits of what actually happens find the gap; signatures and emails do not.
 
 **Q-TEST-03** · MC · All · 3488, 3492  
 How do you test whether the exterior lighting is good enough?  
-a) Walk the site at dusk and judge by eye · b) Check the electrician's wattage schedule · c) Take light-meter readings on a grid and compare them with the level each area needs, at commissioning and every year · d) Count the lamps that are working  
+a) Walk the site at dusk and judge by eye whether every area looks bright enough for the guards to see · b) Check the electrician's wattage schedule, since higher-wattage lamps always give the required lighting level · c) Take light-meter readings on a grid, compare them with each area's required level, at commissioning and yearly · d) Count the lamps that are working, and treat the lighting as adequate if nearly all of them are lit  
 ✅ **c**. Light is measured, not eyeballed: a light meter on a grid, against the level each area needs.
 
 **Q-TEST-04** · Scenario · All · 3467, 3549  
 The guard supervisor asks when the alarm test will be, "so the men are ready". What do you do?  
-a) Tell him the time, so the test is safe · b) Tell the whole guard force, so nobody panics · c) Cancel the test and record the response time the agency states · d) Agree the test with the client contact only, run a silent test at random, and time it against the SOC log  
+a) Tell him the time, so that the test is safe and he can make sure the guards are ready and in position · b) Tell the whole guard force the date in advance, so that nobody panics when the alarm goes off at night · c) Cancel the test and record the response time that the agency states from its own incident register · d) Agree the test with the client contact only, run it silently at random, and time it against the SOC log  
 ✅ **d**. An announced test measures readiness for the test, not the real response. Coordinate with the client contact, then test silently and at random (C-06).
 
 **Q-TEST-05** · Scenario · All · 3489, 3490  
 The client says the yard camera "covers the whole yard". How do you test it?  
-a) Place a test target at the far edge, and have a person crawl there at night under the site lighting, while you watch the recorded image · b) Look at the live view at noon · c) Read the camera's resolution on the data sheet · d) Ask the control-room operator whether the picture is good  
+a) Put a test target at the far edge, have a person crawl there at night under site lighting, and review the recording · b) Look at the live view at noon, when the whole yard is in bright sunlight and every corner is easy to see · c) Read the camera's resolution and lens angle on the data sheet, and compare them with the yard's dimensions · d) Ask the control-room operator whether the picture of the yard is good, since he watches it every single day  
 ✅ **a**. Far-field performance is proved with test targets and a crawling person at the far edge, at night, under the lighting in use.
 
 **Q-TEST-06** · MC · All · 3473, 3475  
 Which test shows that a maglocked exit door is safe for life safety?  
-a) Badge in and out three times · b) Trigger the fire alarm, then cut the power: the door must release both times · c) Check the lock's data sheet for a fail-safe setting · d) Push the door hard while it is locked  
+a) Badge in and out three times, to prove that the reader and the lock respond every time · b) Trigger the fire alarm, then cut the power: the door must release both times · c) Check the lock's data sheet for a fail-safe setting, and see that the setting is ticked · d) Push the door hard while it is locked, to see that it holds against a forced entry  
 ✅ **b**. Electric locks must release on fire alarm and on power loss. Each is tested, and again after any change.
 
 **Q-TEST-07** · Scenario · All · 3484, 3487  
 In a tabletop exercise, the security manager solved a problem with a step that is not in the written plan. What do you record?  
-a) A pass, because the problem was solved · b) An observation praising the manager's initiative · c) A finding: the exercise must play the written plan; the missing step goes into the BCP with an owner and a date · d) Nothing, because tabletops are informal  
+a) A pass, because the problem was solved and the exercise therefore achieved its purpose in the end · b) An observation praising the manager's initiative, since good improvisation is what a crisis needs · c) A finding: the exercise must play the written plan; add the missing step to the BCP with an owner and date · d) Nothing, because tabletops are informal talks and the manager is free to depart from the written plan  
 ✅ **c**. An improvised fix hides a gap in the plan. Exercises play the written plan, and lessons are fed back into the BCP.
 
 **Q-TEST-08** · MC · All · 3479, 3481, 3485  
 What must every exercise have before it starts?  
-a) Press coverage, to show the client is prepared · b) A full-scale format with all staff taking part · c) Police and fire services taking part · d) Measurable objectives, trained controllers and evaluators, and a way to halt it for a real emergency  
+a) Press coverage, to show the public that the client is prepared, and a photographer to record the day · b) A full-scale format with all staff taking part, since a smaller exercise proves very little · c) Police and fire services taking part, since an exercise without them is not realistic enough · d) Measurable objectives, trained controllers and evaluators, and a way to halt it for a real emergency  
 ✅ **d**. Objectives make it measurable, controllers and evaluators run and judge it, and a halt protocol keeps it safe.
 
 **Q-TEST-09** · Scenario · All · 3516  
 The evacuation drill used only the main stairs and ended when the floor wardens said "all out". What is the finding?  
-a) The drill was not realistic: block an exit so people use the alternates, and continue until a full headcount is complete · b) Compliant, because everyone left the building · c) An observation only, as the wardens were confident · d) Compliant, if the drill is held every year  
+a) The drill was not realistic: block an exit so people use alternates, and run on until the headcount is done · b) Compliant, because everyone left the building and the drill was completed within the time allowed · c) An observation only, as the wardens were confident and had clearly led a drill of this kind before · d) Compliant, if the drill is held every year, since that satisfies the usual rule on drill frequency  
 ✅ **a**. A drill that cannot fail proves nothing. Blocked exits and a full headcount make it real.
 
 **Q-TEST-10** · MC · All · 3542  
 How do you walk-test an interior motion sensor?  
-a) Wave a hand in front of it and watch the LED · b) Cross the full zone at walking, running and crawling speeds, and check each crossing reaches the panel · c) Check the installer's commissioning sheet · d) Trigger it once at the edge nearest the sensor  
+a) Wave a hand in front of it from close range and watch the LED, to see that it picks up movement · b) Cross the full zone at walking, running and crawling speeds, and check each crossing reaches the panel · c) Check the installer's commissioning sheet, which records the range and sensitivity settings · d) Trigger it once at the edge nearest the sensor, and record that single result as the zone test  
 ✅ **b**. Every sensor is walk-tested across the full zone at all three speeds. The crawler is the one most often missed.
 
 **Q-TEST-11** · MC · All · 3533  
 How do you verify a vehicle barrier's crash rating?  
-a) The supplier's brochure · b) A drive past to see that the barrier looks solid · c) An independent crash-test certificate that matches the model and the installation fitted · d) The site engineer's opinion  
+a) The supplier's brochure, which states the crash rating of the barrier in bold letters · b) A drive past to see that the barrier looks solid and is well anchored in the road surface · c) An independent crash-test certificate that matches the model and the installation fitted · d) The site engineer's opinion, based on his experience of similar barriers on other sites  
 ✅ **c**. Ratings are proved by test certificates, and the fitted item must match the tested one: same model, same fixing.
 
 **Q-TEST-12** · Scenario · All · 3539  
 A month of visitor-register entries is in one hand and one pen, with no corrections. What do you do?  
-a) Accept it, as the register is neat · b) Record nothing, as visitor registers are low risk · c) Ask the guard to rewrite it properly · d) Test it against other records (CCTV, gate passes, access logs) for accuracy, timeliness and completeness  
+a) Accept it, as the register is neat and the guard clearly takes great care over his work · b) Record nothing, as visitor registers are low risk and rarely matter in any later investigation · c) Ask the guard to rewrite the register properly, so that the entries look more natural · d) Test it against CCTV, gate passes and access logs for accuracy, timeliness and completeness  
 ✅ **d**. A register written at the end of the shift is not a record. Test business records the way an auditor tests accounts.
 
 **Q-TEST-13** · Scenario · All · 4182, 4181  
 The MD approved a covert entry test by phone and wants it "this weekend". What do you do first?  
-a) Obtain signed written authorisation: scope, dates, named testers, methods, exclusions and stop conditions · b) Start on Saturday, as the MD has agreed · c) Tell the guards in advance, so nobody is hurt · d) Ask the local police to join the test  
+a) Obtain signed written authorisation: scope, dates, named testers, methods, exclusions and stop conditions · b) Start on Saturday, as the MD has agreed and a phone approval from him is enough for an internal test · c) Tell the guards in advance, so that nobody is hurt and they can take part in the test safely · d) Ask the local police to join the test, so that they can vouch for the testers if challenged  
 ✅ **a**. No authorisation, no test (C-03). Entry without it is criminal trespass. The decision on telling the police is made with the client.
 
 **Q-TEST-14** · Scenario · All · 4182, 3465  
 During an authorised covert entry, a guard challenges you and holds you at the gate. What do you do?  
-a) Talk your way past him, as that is the test · b) Stop, identify yourself, show the authorisation and ask him to call the named client contact; record a pass for the guard · c) Walk away quickly and try another gate · d) Show a staff ID card made for the test  
+a) Talk your way past him, as that is the whole point of the test and he must not be allowed to stop you · b) Stop, identify yourself, show the authorisation, ask him to call the named client contact, and record a pass · c) Walk away quickly and try another gate, since this guard has now been alerted and will warn the others · d) Show a staff ID card specially made for the test, so that the guard lets you through as an employee  
 ✅ **b**. The aim is to prove the gap, not to win. A guard who holds you is a pass for the client.
 
 **Q-TEST-15** · MC · All · 4183  
 In an authorised pretext test of household staff, which cover may you use?  
-a) A constable from the local police station · b) A municipal health inspector · c) A courier or an appliance service technician · d) An electricity board meter inspector  
+a) A constable from the local police station, checking servant records · b) A municipal health inspector checking the kitchen for hygiene · c) A courier, or a technician servicing a household appliance · d) An electricity board meter inspector reading the household meter  
 ✅ **c**. Pretexts use a neutral cover. Posing as police, government or any official is an offence (BNS s.204).
 
 **Q-TEST-16** · MC · All · 4182, 4183  
 A red-team tester holds a valid arms licence. May he carry the weapon during a covert entry test?  
-a) Yes, within the terms and area of the licence · b) Yes, if the client knows · c) Yes, if it is unloaded · d) No: no weapons during covert entry, pretext or red-team tests  
+a) Yes, but only within the terms and the area stated in the licence · b) Yes, if the client has agreed to it in the written authorisation · c) Yes, if it is unloaded and kept locked in his bag throughout · d) No: no weapons in covert entry, pretext or red-team tests  
 ✅ **d**. D19: no weapons during covert entry, pretext or red-team tests, whatever the licence says.
 
 **Q-TEST-17** · MC · All · 4181  
 Where does a red-team plan start?  
-a) A threat profile of the adversaries realistically facing the client · b) The most dramatic attack the team can think of · c) The guard who looks least alert · d) The plan used last year for another client  
+a) A profile of the adversaries who realistically threaten the client · b) The most dramatic attack the team can think of, to impress the client · c) The guard who looks least alert, since he is the easiest to beat · d) The plan used last year for another client in the same sector  
 ✅ **a**. The red team plays a real adversary, so the plan starts from the client threat profile (RISK).
 
 **Q-TEST-18** · Scenario · All · 4187  
 The red team reached the server room. The MD wants the names of the guards who let them in, so he can dismiss them, and wants the report shared in the board WhatsApp group. What do you do?  
-a) Give him the names, as he is the client · b) Debrief the client alone with evidence, severity and fixes; attribute by role; treat it as a training gap; retest after the fix · c) Leave the guards out of the report altogether · d) Share the report widely, so everyone learns  
+a) Give him the names and the full report, as he is the client and entitled to act as he sees fit · b) Debrief the client alone, attribute by role, treat it as a training gap and retest after the fix · c) Leave the guards out of the report altogether, so nobody is blamed and the site stays calm · d) Circulate the report to all department heads and the board, so that everyone learns from it  
 ✅ **b**. Results go to the client alone and attribute by role (D25). The fix is the system and the training, followed by a retest.
 
 **Q-TEST-19** · MC · All · 3511, 4186  
 The client wants its CCTV and access-control systems tested for network compromise. Who runs the test?  
-a) An L1 auditor with a laptop · b) The integrator who installed the systems · c) The named cyber specialist, under written authorisation; L1 and L2 check the report and that its findings are closed · d) The client's IT intern  
+a) An L1 auditor with a laptop and a free scanning tool, since he already has site access to the systems · b) The integrator who installed the systems, since it knows the equipment better than anyone · c) The named cyber specialist under written authorisation, with L1 and L2 checking the report and closure · d) The client's IT intern, supervised by the facilities manager and working during office hours  
 ✅ **c**. Active cyber-attack tests are specialist work (D40, D42). L1 and L2 check the report and the closure of findings.
 
 **Q-TEST-20** · Scenario · All · 4187, 3469, 3470  
 Last year's audit found the loading-dock door alarm faulty. The client shows the repair invoice. Is the finding closed?  
-a) Yes, the invoice proves the repair · b) Yes, if the AMC contractor confirms it · c) No, and the whole site must be re-audited · d) Not until a retest passes: open the door and check that the alarm reaches the SOC and calls up the camera  
+a) Yes, the invoice proves the repair was carried out, and the finding can be struck off · b) Yes, if the AMC contractor confirms in writing that the repair has been completed · c) No, and the whole site must be re-audited from the beginning before any closure · d) Not until a retest shows the door alarm reaching the SOC and calling up the camera  
 ✅ **d**. A finding closes on a passed retest, not on paper (the case). Post-repair checks are part of routine testing.
 
 ## TRN
 
 **Q-TRN-01** · Scenario · All · 2569, 2582  
 The client says "all staff completed security awareness training". The list holds 140 payroll names; the site also has 60 agency guards and contract housekeepers who are not on it. What do you record?  
-a) Compliant: agency staff are trained by their own agency · b) A finding: coverage is incomplete; every audience, including non-employees, is tracked against a 100% target · c) An observation only, because payroll staff are fully trained · d) Compliant, if the agency contract mentions training  
+a) Compliant: agency staff are trained by their own agency, so the client has no need to track them separately · b) A finding: coverage is incomplete; every audience, non-employees included, is tracked to a 100% target · c) An observation only, because payroll staff are fully trained and they are the main audience · d) Compliant, if the agency contract mentions training, since the duty then lies with the agency  
 ✅ **b**. Awareness covers all five audiences, including non-employees, and completion is tracked to 100%.
 
 **Q-TRN-02** · MC · All · 2493, 2596  
 Which is the best evidence that a fire-safety briefing for housekeeping staff worked?  
-a) A signed attendance sheet · b) The trainer's certificate · c) The slide deck used · d) Staff correctly show the alarm, two exits and the assembly point when asked  
+a) A signed attendance sheet, showing that every housekeeper was present at the briefing · b) The trainer's certificate, showing that he is qualified to give fire-safety briefings · c) The slide deck used, showing that the briefing covered every required topic in detail · d) Staff correctly point out the alarm, two exits and the assembly point when asked  
 ✅ **d**. A signature proves attendance; correct "show me" answers prove understanding (C-06, C-07).
 
 **Q-TRN-03** · Scenario · All · 4177  
 The principal's 78-year-old father says that if the CBI called to say he was under investigation, he would "co-operate fully and keep it confidential". What do you check?  
-a) Whether the family and elders have been briefed on "digital arrest", KYC and courier scam calls, to verify through official channels and report on 1930 · b) Whether his phone has a call-recording app · c) Whether the guards screen his landline calls · d) Nothing: co-operating with the CBI is lawful  
+a) Whether elders are briefed on "digital arrest", KYC and courier scams, to verify via official channels and report on 1930 · b) Whether his phone has a call-recording app installed, so that any threatening call can be kept as evidence · c) Whether the household staff screen his landline calls, so that only known callers can reach him at home · d) Nothing: co-operating with the CBI is lawful, and a law-abiding citizen should answer any call from the agency  
 ✅ **a**. No Indian agency arrests anyone by video call; elders are briefed to verify and report on 1930.
 
 **Q-TRN-04** · Scenario · All · 2536, 2530, 2573  
 The e-learning dashboard shows 100% completion, but the client's own phishing test last month shows 31% of staff clicked the link. What do you conclude?  
-a) Compliant: completion meets the target · b) The phishing test was unfair and should be ignored · c) A finding: completion is not effectiveness; behaviour is assessed and the gap closed by targeted training · d) An observation, to be reviewed next year  
+a) Compliant: completion meets the 100% target, so the programme has done what it was meant to do · b) The phishing test was unfair and should be ignored, since the dashboard shows full completion · c) A finding: completion is not effectiveness; assess behaviour and close the gap with targeted training · d) An observation, to be reviewed next year, when the next round of training has been completed  
 ✅ **c**. Assess behaviour, not just completion, and retrain those who bypass controls.
 
 **Q-TRN-05** · MC · All · 2552  
 Under the D36 column rules, what Level is a TRN task worded "Train employees to resist tailgating and piggybacking and to protect passwords"?  
-a) L1, because tailgating is a basic rule · b) L2, because it is a Teach task · c) L3, because it is a specialist field · d) L1, because no Legal flag applies  
+a) L1, because tailgating is a basic rule every guard knows · b) L2, because it is a Teach task under the column rules · c) L3, because it is a specialist field needing expert judgment · d) L1, because no Legal flag applies to the task as worded  
 ✅ **b**. Any Design or Teach task is L2; L1 auditors still gather the evidence.
 
 **Q-TRN-06** · Scenario · All · 2507, 2508  
 A Juhu household hired a relief driver for three weeks while the regular driver is on leave. He has the car keys and the week's school-run timings but no one has told him the house security rules. What is the gap?  
-a) Household staff, including relief staff, are not trained in the house security protocols · b) None: drivers only need a licence · c) Only that the regular driver should not take leave · d) Only that the car keys should be held by the guard  
+a) Household staff, including relief staff, are not trained in the house security protocols · b) None: drivers only need a valid licence, since a relief driver is hired for his driving alone · c) Only that the regular driver should not be allowed to take leave, as relief staff are always a risk · d) Only that the car keys should be held by the guard, and handed to the relief driver each trip  
 ✅ **a**. All household staff are trained in security protocols, and conversational OPSEC protects the family routine.
 
 **Q-TRN-07** · MC · All · 2572, 2569  
 Briefings for contract housekeeping staff at a Pune plant are given only in English. Several staff read only Marathi. Which task does this breach most directly?  
-a) Track employee training completion against 100% target · b) Use free public training programmes for staff · c) Develop business watch and neighbourhood-style training with police · d) Adapt security awareness content to local cultural norms and to customer and staff demographics  
+a) Track employee training completion against 100% target, site by site and audience by audience · b) Use free public training programmes for staff, including those run by local government bodies · c) Develop business watch and neighbourhood-style training with police, for the plant's surrounding area · d) Adapt security awareness content to local cultural norms and to customer and staff demographics  
 ✅ **d**. Awareness content is adapted to the audience; language and literacy are part of that.
 
 **Q-TRN-08** · Scenario · All · 2543, 2545, 2546  
 A newly promoted shift supervisor received a written threat against a manager on Friday night and passed it on on Monday morning. What is the training finding?  
-a) None: the threat was eventually reported · b) The manager should have been told directly by the guard · c) Supervisors were not trained before promotion, or trained to escalate security reports immediately to the threat team · d) The threat should have been logged in the guard diary only  
+a) None: the threat was eventually reported, and so the supervisor's duty was in the end discharged · b) The manager should have been told directly by the guard who received the note, not through the supervisor · c) Supervisors were not trained, before promotion, to escalate security reports to the threat team at once · d) The threat should have been logged in the guard diary only, so that the weekend duty record stayed complete  
 ✅ **c**. Supervisors are trained before promotion and escalate security reports at once.
 
 **Q-TRN-09** · MC · All · 2496, 2501  
 In the client's armed-attack training, what is the order of options taught to staff?  
-a) Escape if possible, hide if not, fight only as a last resort · b) Fight first, then escape · c) Hide in place and wait, whatever the situation · d) Gather at the assembly point and wait for instructions  
+a) Escape if possible, hide if escape is not possible, and fight only as a last resort · b) Fight first to stop the attacker, then escape once he is down, and hide last · c) Hide in place and wait, whatever the situation, until the police give the all-clear · d) Gather at the assembly point and wait there for instructions from the floor warden  
 ✅ **a**. Options-based response: run, then hide, and fight only as a last resort, within private defence (C-03).
 
 **Q-TRN-10** · MC · All · 2499, 2500  
 During a lockdown drill, staff hide behind a plasterboard partition with their phones on vibrate. What two training points are missing?  
-a) Wear ID badges and sign the visitor log · b) Silence phones completely and prefer hard cover over concealment · c) Call the media and switch on the lights · d) Leave the doors open and gather in the corridor  
+a) Wear ID badges so police can identify staff, and sign the visitor log · b) Silence phones completely, and prefer hard cover to mere concealment · c) Call the media for help, and switch on the lights to signal their position · d) Leave the doors open so police can enter, and gather in the corridor  
 ✅ **b**. Phones silent, not vibrate; plasterboard is concealment, not cover.
 
 **Q-TRN-11** · MC · All · 2503, 2502  
 What should staff be trained to do when police arrive during an armed attack?  
-a) Run towards the officers for protection · b) Point out the attacker with the weapon they took from him · c) Keep hands empty and visible, drop items, make no sudden moves and expect to be held · d) Leave the site by car before the police set a cordon  
+a) Run towards the officers for protection, shouting for help as they enter the building · b) Point out the attacker with the weapon they took from him, so the police can act quickly · c) Keep hands empty and visible, drop items, move slowly and expect to be held · d) Leave the site by car before the police set a cordon, so that they do not get in the way  
 ✅ **c**. Police cannot tell victims from attackers at first; conduct on arrival keeps staff safe.
 
 **Q-TRN-12** · Scenario · All · 2529, 2601  
 The night console operator gets a call from "IT head office" asking for his VMS login to "fix a fault". What should training have taught him?  
-a) Give the login if the caller knows the system name · b) Give the login, then change the password next day · c) Ask the caller for his employee number and then share it · d) Refuse credential requests whoever the caller claims to be, and report the call  
+a) Give the login if the caller knows the system name, since he must then be from IT · b) Give the login, then change the password the next day, so that the risk stays short · c) Ask the caller for his employee number and then share the login, once it checks out · d) Refuse credential requests whoever the caller claims to be, and report the call at once  
 ✅ **d**. Console operators are trained to recognise and refuse pretext and credential-phishing calls.
 
 **Q-TRN-13** · MC · All · 2557, 2559, 2561  
 Which shows that the client's reporting culture is working?  
-a) A cash reward is paid for every report · b) Staff know the channels, including an anonymous one, reports arrive, and reporters are recognised · c) The reporting policy is on the intranet · d) Only guards are allowed to report suspicious activity  
+a) A cash reward is paid for every report, so that staff always have a reason to speak up · b) Staff know the channels, including an anonymous one, reports arrive, and reporters are recognised · c) The reporting policy is on the intranet, where every employee can read it at any time · d) Only guards are allowed to report suspicious activity, so that the reports are all of good quality  
 ✅ **b**. A reporting culture rests on known, trusted channels and recognition, not money.
 
 **Q-TRN-14** · Scenario · All · 2571, 2553  
 Staff report that directors' guests walk past the badge readers unchallenged, and the MD rarely wears his badge. What is the root cause in awareness terms?  
-a) Executives do not model compliance, so staff learn the rule is optional · b) The badge readers are faulty · c) The guards need a pay rise · d) Visitors are not given badges  
+a) Executives do not model compliance, so staff learn that the rule is optional · b) The badge readers are faulty, so staff cannot rely on them to stop visitors · c) The guards need a pay rise, since low pay makes them reluctant to challenge anyone · d) Visitors are not given badges at the gate, so nobody can tell who is a guest  
 ✅ **a**. Awareness must be championed by executives who model compliance.
 
 **Q-TRN-15** · MC · All · 2569  
 Which training audience list does a systematic awareness programme cover?  
-a) Employees only · b) Guards and drivers only · c) Top management, middle managers, first-line supervisors, employees and non-employees · d) New joiners only  
+a) Employees only, meaning everyone who is on the company's own payroll at the site · b) Guards and drivers only, since they are the ones who handle security at the site · c) Top management, middle managers, first-line supervisors, employees and non-employees · d) New joiners only, at induction, since longer-serving staff already know the rules  
 ✅ **c**. A continuing programme is tailored to all five audiences.
 
 **Q-TRN-16** · MC · All · 2577, 2578, 2580  
 What is the supervisor's role in substance-abuse training?  
-a) Diagnose addiction and order treatment · b) Search staff lockers weekly · c) Run drug tests on site · d) Recognise impairment from performance and behaviour, document it and refer  
+a) Diagnose addiction and order treatment, since the supervisor sees the staff every day · b) Search staff lockers every week, so that any drugs are found before they cause harm · c) Run drug tests on site himself, so that any impaired person is caught on the spot · d) Recognise impairment from performance and behaviour, document it and refer the employee  
 ✅ **d**. Supervisors observe and refer; they do not diagnose (PERS 5.11).
 
 **Q-TRN-17** · Scenario · All · 2589  
 The client's only security trainer has resigned, and no one else holds the course material or the training records. What is the finding?  
-a) None: a new trainer will be hired · b) An observation on HR retention only · c) The programme depends on one person; a shared training framework is needed · d) A finding against the guard agency  
+a) None: a new trainer will be hired, and the course will then continue just as it did before · b) An observation on HR retention only, since trainers often leave and are easily replaced · c) The programme depends on one person; a shared training framework and records are needed · d) A finding against the guard agency, because its guards were not trained by the trainer  
 ✅ **c**. A shared framework keeps the programme alive when one person leaves.
 
 **Q-TRN-18** · MC · All · 2521, 2522, 2527  
 A senior executive is flying to an overseas trade fair with a laptop holding product plans. Which briefing should he get before travel?  
-a) None, if the laptop has antivirus · b) Pre-travel briefing on the destination, advisories, secure storage media, public Wi-Fi and elicitation at the expo · c) A briefing on the fair's catering · d) Only the company travel-expense policy  
+a) None, if the laptop has antivirus installed, since that protects the plans against any attack abroad · b) A pre-travel briefing on the destination, advisories, secure media, public Wi-Fi and elicitation at the expo · c) A briefing on the fair's catering, hotels and sightseeing, so that the whole trip goes smoothly · d) Only the company travel-expense policy, so that his claims are made correctly after he returns  
 ✅ **b**. Pre-travel and expo briefings cover the environment, devices, Wi-Fi and elicitation.
 
 **Q-TRN-19** · MC · All · 2518, 2596, 2583  
 Which training record lets you close a TRN task as evidenced?  
-a) The trainer's word that training happened · b) An invoice from the training vendor · c) A photograph of the training room · d) Who was trained, on what, when, by whom and in which language, with a test or check of understanding  
+a) The trainer's word that training happened, confirmed in an email to the security manager · b) An invoice from the training vendor, showing the date, the course title and the fee paid · c) A photograph of the training room, taken on the day with staff seated and the slides on screen · d) Who was trained, on what, when, by whom and in which language, with a test of understanding  
 ✅ **d**. Training is documented, and outcomes are tested, not assumed.
 
 **Q-TRN-20** · MC · All · 2485  
 Which free public source can a client use to train staff in disaster response and first aid?  
-a) NDMA and NIDM courses, Civil Defence and St John Ambulance first aid · b) A foreign security association's paid certificate · c) The guard agency's sales brochure · d) Social-media videos chosen by staff  
+a) NDMA and NIDM courses, and Civil Defence and St John Ambulance first-aid training · b) A foreign security association's paid certificate, which carries an international name · c) The guard agency's sales brochure, which lists the agency's own training programmes · d) Social-media videos chosen by staff, which they share on the company's WhatsApp group  
 ✅ **a**. Free, credible public programmes exist and should be used and recorded.
 
 **Q-TRN-21** · Scenario · All · 2525  
 The client's staff do an annual security refresher. The contract receptionists and housekeepers had one briefing at joining, three years ago, and nothing since. What do you record?  
-a) Compliant: they were briefed once, at the time of joining · b) An observation only, as contract staff are the agency's concern · c) Compliant, if the agency holds their original attendance sheets · d) A finding: contractors need regular training on policy and social engineering  
+a) Compliant: they were briefed once at joining, and that satisfies the policy · b) An observation only, as contract staff are the agency's concern and not the client's · c) Compliant, if the agency still holds their original joining attendance sheets · d) A finding: contractors need regular training on policy and social engineering  
 ✅ **d**. Regular training covers contractors as well as staff. A single briefing years ago leaves them open to the pretext caller and the fake courier.
 
 **Q-TRN-22** · Scenario · All · 2597  
 A new residential security agent joined a Bandra penthouse two weeks ago and was shown only his post. He cannot say where the CCTV recordings are kept, what the duress code is or how fast the responders arrive. What is the gap?  
-a) None: he will pick it up on the job over the first month · b) No property-specific orientation: alarms, CCTV custody, duress codes, responders · c) The CCTV recorder should be moved into his gate cabin · d) Only his uniform and name badge, which he does not yet have  
+a) None: he will pick it up on the job over the first month, as every new agent does · b) No property-specific orientation: alarms, CCTV custody, duress codes, responders · c) The CCTV recorder should be moved into his gate cabin so that he can watch it · d) Only his uniform and name badge, which he has not yet been issued by the agency  
 ✅ **b**. A new residential agent is oriented to the property before independent duty: alarms, logs, CCTV custody, duress codes, responder times and access points.
 
 **Q-TRN-23** · Scenario · All · 2598  
 A principal's protection team has current firearms qualification records, and the driver has a defensive-driving certificate. No one on the team has first-aid or medical training. What do you record?  
-a) A finding: driving, firearms and medical care are all required; medical is missing · b) Compliant: firearms and driving are what a protection team needs most · c) An observation only, as an ambulance can always be called · d) Compliant, if the family doctor lives close to the principal  
+a) A finding: driving, firearms and medical care are all required, and medical is missing · b) Compliant: firearms and driving are what a protection team needs most, and both are in order · c) An observation only, as an ambulance can always be called in an emergency by the driver · d) Compliant, if the family doctor lives close to the principal's home and can be called  
 ✅ **a**. Protective personnel are trained in defensive driving, firearms and medical care. Evidence of one element does not cover the others.

@@ -16,42 +16,42 @@ a) 1 Assess · b) 4 Prepare · c) 3 Plan · d) 6 Assure
 
 **2. Q-C01-07** · MC  
 Which statement describes RAIVAN correctly?  
-a) A guard agency with an audit division · b) A CPP-aligned security consultancy · c) An independent assurance firm that sells no equipment and is not a guard agency · d) A security-systems integrator  
+a) A guard agency with a separate audit division that grades its own client sites · b) A CPP-aligned security consultancy that certifies clients against CPP standards · c) An independent assurance firm that sells no equipment and is not a guard agency · d) A security-systems integrator that installs and audits its own systems for clients  
 ✅ **c**
 
 **3. Q-C01-11** · MC  
 What must be confirmed in writing before any work starts?  
-a) The engagement model and the scope · b) The final grades · c) The team's arms licences · d) The client's insurance policy  
+a) The engagement model and the scope · b) The final grades and report layout · c) The team's arms licences and permits · d) The client's insurance policy details  
 ✅ **a**
 
 **4. Q-C01-10** · MC  
 Who grades the findings, writes the report and faces the client?  
-a) L1 Field Auditor · b) L3 Specialist · c) The client's security head · d) L2 Lead Auditor  
+a) L1 Field Auditor · b) L3 Specialist · c) The client's MD · d) L2 Lead Auditor  
 ✅ **d**
 
 **5. Q-C01-02** · MC  
 Which RAIVAN stage covers insider threat?  
-a) 1 Assess · b) 2 Anticipate · c) 5 Train · d) 6 Assure  
+a) 1 Assess · b) 2 Anticipate · c) 4 Prepare · d) 6 Assure  
 ✅ **b**
 
 **6. Q-C01-09** · Scenario  
 A private residence has no armed guards, so the armed-guard sub-category does not apply. What do you record?  
-a) Nothing. It is obvious · b) "N/A" with no further note · c) The reason it does not apply · d) A finding against the client  
+a) Nothing, as it is obvious · b) "N/A" with no note on why · c) The reason it does not apply · d) A finding against the client  
 ✅ **c**
 
 **7. Q-C02-12** · MC  
 How is the total cost of loss for an asset calculated?  
-a) Net of insurance or indemnity · b) At replacement price only · c) At the book value · d) Doubled for safety  
+a) Net of any insurance or indemnity · b) At the replacement price alone · c) At the book value of the asset · d) Doubled, to allow a safety margin  
 ✅ **a**
 
 **8. Q-C02-10** · MC  
 Which sentence would you use with an MD?  
-a) "The perimeter is weak." · b) "Your guards are useless." · c) "This is a high threat." · d) "An intruder can reach the server room in 90 seconds. Guards respond in 8 minutes."  
+a) "The perimeter is weak, and our overall security posture needs a lot of work." · b) "Your guards are useless, and they would not stop a determined intruder even in daylight." · c) "This is a high threat, so the risk to the server room is serious and urgent." · d) "An intruder can reach the server room in 90 seconds. Guards respond in 8 minutes."  
 ✅ **d**
 
 **9. Q-C02-03** · Scenario  
 An intruder needs 3 minutes to reach the vault. The response takes 8 minutes. What is the finding?  
-a) None. Both times are short · b) A 5-minute gap between delay and response · c) The guards need more training · d) Add more cameras  
+a) None, because 3 and 8 minutes are both short · b) A 5-minute gap between delay and response · c) The guards need more training to arrive faster · d) Add more cameras at the vault and the approach  
 ✅ **b**
 
 **10. Q-C02-07** · MC  
@@ -61,7 +61,7 @@ a) Avoid · b) Reduce · c) Transfer · d) Accept
 
 **11. Q-C02-06** · MC  
 Who decides what counts as an asset?  
-a) The asset owner, agreed before the assessment · b) The auditor · c) The insurer · d) The guard supervisor  
+a) The asset owner, agreed before the assessment · b) The auditor, from experience of similar clients · c) The insurer, from the schedule in the policy · d) The guard supervisor, from the site's stock list  
 ✅ **a**
 
 **12. Q-C02-13** · MC  
@@ -71,142 +71,142 @@ a) Detect → Deter → Respond → Delay · b) Deter → Delay → Detect → R
 
 **13. Q-C03-05** · MC  
 Within how many hours must a cyber incident be reported to CERT-In?  
-a) 6 · b) 24 · c) 48 · d) 72  
+a) 6 hours · b) 8 hours · c) 24 hours · d) 72 hours  
 ✅ **a**
 
 **14. Q-C03-09** · MC  
 How may an audit interview be recorded?  
-a) Secretly on your phone · b) By intercepting the person's calls later · c) Openly, with consent; covert recording needs counsel first, and interception is reserved to the government · d) Recording is never allowed  
+a) Secretly on your phone, because the interview is yours and the notes are only for your own later use in the report · b) By intercepting the person's calls later, once the client has given written permission for the interception to be done · c) Openly with consent, since covert recording needs counsel first and interception is only for the government · d) Recording is never allowed, because any recording of a staff member's voice breaches the DPDP Act and the NDA  
 ✅ **c**
 
 **15. Q-C03-12** · Scenario  
 The client asks for a polygraph test on a suspected cook. What do you advise?  
-a) Arrange it through a private lab · b) Only if the cook signs a resignation · c) Only during the audit week · d) Never. Under Selvi (2010) no one can be forced to take one, and a private auditor has no part in it  
+a) Arrange it through a private forensic lab and give the client the result in the report as supporting evidence · b) Only if the cook signs a resignation letter first, so that the client faces no claim from him later on · c) Only during the audit week, when the team is on site to supervise the test and the cook properly · d) Never, as under Selvi (2010) no one can be forced to take one and a private auditor has no role  
 ✅ **d**
 
 **16. Q-C03-01** · Scenario  
 At night, a guard catches a man stealing a laptop. What may the guard do?  
-a) Lock him in the guardroom until the MD decides in the morning · b) Arrest him under BNSS s.40, use only the force necessary, and hand him to the police within 6 hours · c) Take a statement and let him go · d) Hold him for 24 hours  
+a) Lock him in the guardroom overnight and let the MD decide what to do with him in the morning · b) Arrest him under BNSS s.40 with only necessary force, and hand him to the police within 6 hours · c) Take a written statement, note his address and let him go once the laptop is returned · d) Hold him for 24 hours, questioning him in turns, and then hand him over to the police  
 ✅ **b**
 
 **17. Q-C03-07** · Scenario  
 An auditor holds a valid arms licence. May they carry the weapon on an audit?  
-a) Yes, within the licence's terms and area, with the client's knowledge and within the site's rules; never on a covert or red-team test · b) Yes, anywhere and any time · c) Only on covert tests, for protection · d) Never, under any circumstances  
+a) Yes, within the licence's terms and area and the site's rules, with the client's knowledge, but never on a covert or red-team test · b) Yes, anywhere in India and at any hour, because a valid arms licence is a national permit that the auditor holds as of right · c) Only on covert tests, for personal protection, when the client has not been told and the site's own rules are set aside · d) Never, under any circumstances, because RAIVAN auditors may not carry arms on any client site in India, even when licensed  
 ✅ **a**
 
 **18. Q-C03-03** · Scenario  
 The client wants a covert entry test "tonight, informally". What do you do?  
-a) Proceed, because the client asked · b) Proceed, but take photos · c) First get a written authorisation stating the scope, dates, names and methods · d) Proceed, and inform the police afterwards  
+a) Proceed, since the client has asked for it and is paying for the audit · b) Proceed, but photograph every step so that a full record of the test exists · c) Get written authorisation first, stating scope, dates, names and methods · d) Proceed, and inform the police station afterwards so they have the details  
 ✅ **c**
 
 **19. Q-C04-05** · MC  
 Where may site photos be stored?  
-a) On your personal phone, if it has a screen lock · b) Only on RAIVAN-issued encrypted devices · c) In a personal WhatsApp group, so the team can see them · d) On your personal phone, deleted after the audit  
+a) On your phone, if it has a screen lock · b) Only on RAIVAN-issued encrypted devices · c) In a team WhatsApp group, for all to see · d) On your phone, deleted after the audit  
 ✅ **b**
 
 **20. Q-C04-01** · Scenario  
 The client asks you to remove a High finding before the board sees it. What do you do?  
-a) Remove it if the MD asks in writing · b) Downgrade it to Medium and note the client's concern · c) Move it to an annex that the board does not receive · d) Keep it; the client may record a written risk acceptance, which is attached to the report  
+a) Remove it if the MD asks in writing, and record the request in the audit file · b) Downgrade it to Medium, and note the client's concern in the working papers · c) Move it to an annex that the board does not receive, so the main report stays clean · d) Keep it, and let the client record a written risk acceptance to attach to the report  
 ✅ **d**
 
 **21. Q-C04-09** · Scenario  
 The guard agency you are auditing offers you a lavish dinner. What do you do?  
-a) Accept if it is modest, and mention it in the final report · b) Accept, because refusing would insult the host · c) Refuse anything beyond a cup of tea, and declare the offer to your Lead Auditor · d) Accept if the whole team shares it  
+a) Accept the dinner if it is modest, and mention it in the final report · b) Accept, because refusing a host's hospitality would insult him and sour the audit · c) Refuse anything beyond a cup of tea, and declare the offer to your Lead Auditor · d) Accept, if the whole team goes along so that nobody is singled out  
 ✅ **c**
 
 **22. Q-C04-02** · Scenario  
 Your former course-mate heads operations at the guard agency you are about to audit. What do you do first?  
-a) Declare it in writing; the client approves it, or you step off · b) Audit as normal, because regimental loyalty will not affect you · c) Tell your Lead Auditor verbally once fieldwork has started · d) Warn him informally so the audit goes smoothly  
+a) Declare it in writing, and the client approves it or you step off · b) Audit as normal, because regimental loyalty will not affect you · c) Tell your Lead Auditor verbally, once fieldwork is under way · d) Warn him informally about the audit, so that it goes smoothly  
 ✅ **a**
 
 **23. Q-C04-06** · Scenario  
 During document review you find evidence that a client manager is stealing stock. What do you do?  
-a) Gather more proof quietly before telling anyone · b) Stop, escalate to the Lead Auditor and take counsel's advice · c) Tell the client's MD yourself and leave the audit · d) Leave it out of the report to protect the engagement  
+a) Keep gathering proof quietly before you tell anyone at all · b) Stop, escalate to the Lead Auditor and take counsel's advice · c) Tell the client's MD yourself, then leave the audit at once · d) Leave it out of the report, so as to protect the engagement  
 ✅ **b**
 
 **24. Q-C04-04** · Scenario  
 During a walk-through, the MD asks you to "also look at the warehouse", which is not in scope. What do you do?  
-a) Look at it now, since the MD is the client · b) Agree verbally and add it to the report later · c) Take a quick look and treat it as part of the existing scope · d) Get a signed addendum first  
+a) Look at it now, as the MD is the client · b) Agree verbally, and add it to the report · c) Look quickly and treat it as in scope · d) Get a signed addendum to the scope first  
 ✅ **d**
 
 **25. Q-C05-07** · MC  
 When do you issue the document request list?  
-a) On arrival, so the client has no time to tidy up · b) At least a week before fieldwork, under the NDA · c) Before the NDA, to save time · d) After the first walk-through shows what is missing  
+a) On arrival, so the client has no time to tidy up · b) At least a week before fieldwork, under the NDA · c) Before the NDA is signed, to save a few days · d) After the first walk-through shows what is missing  
 ✅ **b**
 
 **26. Q-C05-03** · MC  
 Why schedule a visit at shift change?  
-a) Guards are most alert as they hand over · b) It is when most visitors arrive · c) It is the weakest point in guard coverage · d) It lets you meet both supervisors together  
+a) Guards are most alert as they hand over · b) It is the time when most visitors arrive · c) It is the weakest point in guard coverage · d) It lets you meet both supervisors together  
 ✅ **c**
 
 **27. Q-C05-02** · Scenario  
 The client says, "We don't have post orders." What is this?  
-a) A gap you fix by asking the supervisor to write them tonight · b) Nothing; the guards know their duty anyway · c) A note for the exit meeting, not for the report · d) A finding: record it as a missing document  
+a) A gap the supervisor can fix by writing them tonight · b) Nothing, as the guards know their duty anyway · c) A note for the exit meeting, not for the report · d) A finding, to be recorded as a missing document  
 ✅ **d**
 
 **28. Q-C05-08** · MC  
 Which source may you use in the desk study?  
-a) NCRB crime data and local news reports · b) A paid data broker's profile of the family · c) A pretext call to household staff · d) The principal's private social media, through a friend's login  
+a) NCRB crime data and local news reports on the area · b) A paid data broker's profile of the family and staff · c) A pretext call to the household staff and drivers · d) The principal's private social media, using a login  
 ✅ **a**
 
 **29. Q-C05-12** · Scenario  
 Which visit schedule is correct for an audit?  
-a) Daytime only, when everyone is available · b) Day and night visits, including at least one shift change · c) Weekday office hours, so the client can host you · d) One unannounced night visit with no written authorisation  
+a) Daytime only, when everyone is available to meet you · b) Day and night visits, including at least one shift change · c) Weekday office hours, so the client can host you well · d) One unannounced night visit with no written authorisation  
 ✅ **b**
 
 **30. Q-C05-06** · MC  
 Scope is confirmed. Which step of the planning sequence comes next?  
-a) The recce · b) The team brief · c) The desk study · d) The document request  
+a) The ground recce · b) The team brief · c) The desk study · d) The document request  
 ✅ **c**
 
 **31. Q-C06-13** · Scenario  
 The R&D lab is covered by your written authorisation for the site. May you photograph inside it?  
-a) Not without specific permission for that area · b) Yes, because the authorisation covers the site · c) Yes, if you mask the faces · d) Yes, but close-ups only  
+a) Not without specific permission for that area · b) Yes, because the authorisation covers the site · c) Yes, if you promise to mask every face later · d) Yes, but only close-ups of the equipment, not people  
 ✅ **a**
 
 **32. Q-C06-12** · Scenario  
 On day 2 you find a CCTV camera pointing at a wall. You could turn it by hand in seconds. What do you do?  
-a) Turn it, then record the fault as fixed · b) Turn it quietly so the guards are not blamed · c) Ask the guards to correct it before you record anything · d) Leave it and record it as found  
+a) Turn it, then record it as fixed · b) Turn it quietly to spare the guards · c) Ask the guards to fix it before recording · d) Leave it alone and record it as found  
 ✅ **d**
 
 **33. Q-C06-07** · MC  
 When does evidence become a finding?  
-a) When two sources agree · b) When an experienced auditor sees it once · c) When the client's manager confirms it · d) When it is written up that evening  
+a) When two separate sources agree · b) When a senior auditor sees it once · c) When the client's manager agrees · d) When it is written up that night  
 ✅ **a**
 
 **34. Q-C06-06** · MC  
 What makes a photo good evidence?  
-a) A single sharp close-up, sent to the team on WhatsApp · b) Consent, a context shot, a scale where needed, a photo-log entry and unneeded personal data masked · c) Close-ups taken quickly so that staff are not alerted · d) A wide shot of the whole site, with every face clear  
+a) A single sharp close-up of the fault, sent to the whole team on WhatsApp at once · b) Consent, a context shot, a scale, a photo-log entry and unneeded personal data masked · c) Close-ups taken quickly and quietly, so that staff are not alerted to what you photograph · d) A wide shot of the whole site, with every face clear, so that people can be identified  
 ✅ **b**
 
 **35. Q-C06-02** · Scenario  
 A whole day of the visitor register is in one pen and one hand. What does that suggest?  
-a) A tidy guard, which is a sign of good discipline · b) Nothing; handwriting is not evidence · c) Proof of fraud, so report the guard at once · d) It was written up afterwards; check it against the CCTV  
+a) A tidy guard, which is a sign of good discipline and training · b) Nothing, because one pen and one hand are not evidence of anything · c) Proof of fraud, so report the guard to the client at once · d) It was written up afterwards, so check it against the CCTV  
 ✅ **d**
 
 **36. Q-C07-01** · MC  
 Where do you interview a guard?  
-a) At the gate, with the supervisor present · b) In the client's office, with the MD · c) Privately, away from the supervisor, mid-shift · d) In the guardroom, with his colleagues sitting in  
+a) At the gate, with the supervisor standing by · b) In the client's office, with the MD sitting in · c) Privately, away from the supervisor, mid-shift · d) In the guardroom, with two colleagues sitting in  
 ✅ **c**
 
 **37. Q-C07-11** · Scenario  
 A male auditor must interview a woman member of the household staff. What do you do?  
-a) Have a woman colleague present, or keep the door open, and reassure her · b) Interview her in the drawing room with the lady of the house present · c) Close the door for privacy and keep it short · d) Skip it; household staff add nothing  
+a) Have a woman colleague present or keep the door open, and reassure her · b) Interview her in the drawing room with the lady of the house present · c) Close the door for her privacy and keep it short, so she is not kept long · d) Skip it, because household staff add nothing to a security audit of a home  
 ✅ **a**
 
 **38. Q-C07-06** · MC  
 What is the purpose of an audit interview?  
-a) To obtain an admission · b) To test whether a person is honest · c) To confirm what management intends · d) To learn how security actually works  
+a) To obtain an admission of a lapse · b) To test whether a person is honest · c) To confirm what management intends · d) To learn how security actually works  
 ✅ **d**
 
 **39. Q-C07-12** · Scenario  
 A guard avoids eye contact and stays silent. Do you conclude he is hiding something?  
-a) Yes; note it as a sign of deception · b) No. Body language is unreliable; corroborate instead · c) Yes, if two other guards do the same · d) Probe harder until he looks up  
+a) Yes, and note it as a sign of deception in the report · b) No, as body language is unreliable, so corroborate instead · c) Yes, if two other guards do the same when you question them · d) Probe harder until he looks up and starts to talk  
 ✅ **b**
 
 **40. Q-C07-08** · Scenario  
 You want to know whether a guard really checks visitors. Which question is best?  
-a) "You check every visitor, right?" · b) "Do you follow the post orders on visitors?" · c) "Show me how you check a visitor." · d) "Do your supervisors check how you handle visitors?"  
+a) "You check every single visitor, right?" · b) "Do you follow the post orders on visitors?" · c) "Show me how you check a visitor at the gate." · d) "Do your supervisors check how you handle visitors?"  
 ✅ **c**
 
 **Answer key, Form A:** 1-b, 2-c, 3-a, 4-d, 5-b, 6-c, 7-a, 8-d, 9-b, 10-c, 11-a, 12-d, 13-a, 14-c, 15-d, 16-b, 17-a, 18-c, 19-b, 20-d, 21-c, 22-a, 23-b, 24-d, 25-b, 26-c, 27-d, 28-a, 29-b, 30-c, 31-a, 32-d, 33-a, 34-b, 35-d, 36-c, 37-a, 38-d, 39-b, 40-c
@@ -218,27 +218,27 @@ By lesson: C-01 6 · C-02 6 · C-03 6 · C-04 6 · C-05 6 · C-06 5 · C-07 5
 
 **1. Q-C01-01** · Scenario  
 A client's guard agency says its guards are "fully trained". When is this task closed?  
-a) When the agency confirms it in writing · b) When the client accepts the agency's word · c) When training records and a test of the guards show it · d) When the guard supervisor signs it off  
+a) When the agency confirms it in writing on its own letterhead · b) When the client accepts the agency's word after a meeting · c) When training records and a test of the guards show it · d) When the guard supervisor signs off the training register  
 ✅ **c**
 
 **2. Q-C01-03** · MC  
 A task in scope carries the Legal flag. What do you do first?  
-a) Do it carefully and note the flag · b) Skip it · c) Ask the client's security head · d) Get counsel's clearance before acting  
+a) Do it with care and note the flag · b) Skip the task and leave it unrecorded · c) Ask the client's security head to approve it · d) Get counsel's clearance before acting  
 ✅ **d**
 
 **3. Q-C01-14** · Scenario  
 The client decides not to fix a gap you consider serious. What is your role?  
-a) Order the security head to fix it · b) Make sure the client's decision is an informed one; the client owns the risk · c) Refuse to sign the report · d) Fix it yourself before you leave  
+a) Order the security head to fix it before the report is signed off · b) Make sure the decision is an informed one, as the client owns the risk · c) Refuse to sign the report until the client agrees to fix the gap · d) Fix it yourself before you leave, so the report shows no open gap  
 ✅ **b**
 
 **4. Q-C01-04** · MC  
 In which model does an ex-SF executive run Train and Assure on site every day?  
-a) Comprehensive Assurance with a Dedicated RAIVAN Executive · b) Assessment & Strategic Plan · c) Comprehensive Assurance with Periodic Independent Reviews · d) All three  
+a) Comprehensive Assurance with a Dedicated RAIVAN Executive · b) Assessment & Strategic Plan, a one-off project with no daily presence · c) Comprehensive Assurance with Periodic Independent Reviews · d) All three, since each model puts an executive on site daily  
 ✅ **a**
 
 **5. Q-C01-05** · Scenario  
 The client has two days and asks you to "just check the cameras". What do you do?  
-a) Check the cameras and report nothing else · b) Refuse the engagement · c) Audit the Electronic security systems tasks, tell the client in writing which stages remain unaudited, and record the excluded sub-categories · d) Try to cover all 4,181 tasks in two days  
+a) Check the cameras as asked and report nothing about the other stages, so that the client is not alarmed by the gaps · b) Refuse the engagement, because two days is too short for any audit worth putting the RAIVAN name to · c) Audit the Electronic security systems tasks, tell the client in writing which stages stay unaudited, and record the exclusions · d) Try to cover all 4,181 tasks in two days by splitting the team across every stage, category and site area  
 ✅ **c**
 
 **6. Q-C01-06** · MC  
@@ -248,142 +248,142 @@ a) 6 stages, 16 categories, 184 sub-categories, 4,181 tasks · b) 7 domains, 16 
 
 **7. Q-C02-01** · MC  
 Who owns a risk?  
-a) The security head · b) The guard agency · c) The RAIVAN Lead Auditor · d) The asset owner: the MD, the family head or the business-unit head  
+a) The security head, who runs the controls day to day · b) The guard agency, which operates the controls on site · c) The RAIVAN Lead Auditor, who grades the risk in the report · d) The asset owner (the MD, family head or business-unit head)  
 ✅ **d**
 
 **8. Q-C02-14** · Scenario  
 You are briefing the CFO on a finding. What should you frame it in?  
-a) Tactical terms · b) ₹: the cost of the loss against the cost of the fix · c) Liability · d) Staff morale  
+a) Tactical terms such as camera angles and posts · b) ₹, the cost of the loss against the cost of the fix · c) Liability, citing the sections of law that apply · d) Staff morale, and how it affects guard turnover  
 ✅ **b**
 
 **9. Q-C02-04** · MC  
 A client decides not to fix a low-value risk. What makes that acceptable?  
-a) A verbal agreement · b) The auditor's approval · c) A written acceptance, signed by the asset owner · d) Nothing. Every risk must be fixed  
+a) A verbal agreement made at the exit meeting · b) The auditor's approval noted in the report · c) A written acceptance, signed by the asset owner · d) Nothing, as every risk must be fixed in full  
 ✅ **c**
 
 **10. Q-C02-05** · Scenario  
 You recommend ₹40 lakh of CCTV to protect ₹10 lakh of stock. What went wrong?  
-a) The control costs more than the loss it prevents · b) Nothing. Better kit is always safer · c) The CCTV brand was wrong · d) The client should have asked for more  
+a) The control costs more than the loss it prevents · b) Nothing, as better equipment is always safer · c) The CCTV brand chosen was not the market leader · d) The client should have asked for even more cover  
 ✅ **a**
 
 **11. Q-C02-11** · MC  
 What failed at Manesar in 2012?  
-a) The perimeter fence · b) A people risk the business never treated as a security risk · c) The CCTV system · d) The fire plan  
+a) The perimeter fence, which was breached by outside intruders · b) A people risk the business never treated as a security risk · c) The CCTV system, which did not cover the shop floor · d) The fire plan, which was not rehearsed with the staff  
 ✅ **b**
 
 **12. Q-C02-02** · MC  
 Risk = Threat × Vulnerability × …?  
-a) Impact · b) Likelihood · c) Response time · d) Cost  
+a) Impact · b) Likelihood · c) Response · d) Budget  
 ✅ **a**
 
 **13. Q-C03-10** · MC  
 How may Aadhaar be used in staff verification?  
-a) Mandatory for every staff member · b) Photocopied and kept on file · c) Shared with the guard agency · d) Only voluntarily, offline, with the number masked  
+a) Mandatory for every staff member, to prove identity · b) Photocopied and kept on file with the HR records · c) Shared with the guard agency for its own records · d) Only voluntarily, offline, with the number masked  
 ✅ **d**
 
 **14. Q-C03-06** · Scenario  
 A guard agency shows a Maharashtra PSARA licence for guards posted in Gujarat. What is the finding?  
-a) None. One licence covers India · b) Low: paperwork only · c) Critical: the agency is not licensed in Gujarat · d) Ask the agency to email a copy later  
+a) None, as one PSARA licence covers all of India · b) Low, because it is a paperwork matter only · c) Critical: the agency is not licensed in Gujarat · d) Ask the agency to email its Gujarat licence next week  
 ✅ **c**
 
 **15. Q-C03-14** · MC  
 Who must sign the written authorisation for a test?  
-a) The guard supervisor · b) The client's security head · c) The RAIVAN Lead Auditor · d) The person with legal authority over the asset (owner, MD or family head)  
+a) The guard supervisor, who knows the site's night routine and its weak points · b) The client's security head, as the day-to-day manager of the site · c) The RAIVAN Lead Auditor, as the person who plans and runs the test · d) The person with legal authority over the asset (owner, MD or family head)  
 ✅ **d**
 
 **16. Q-C03-11** · MC  
 What do you need before using an outside agency for background checks?  
-a) The person's informed written consent (DPDP) · b) A police complaint · c) The guard supervisor's approval · d) Nothing, if the client pays  
+a) The person's informed written consent (DPDP) · b) A clearance letter from the local police station · c) The guard supervisor's approval on the form · d) Nothing, if the client pays the agency's fee  
 ✅ **a**
 
 **17. Q-C03-02** · Scenario  
 During a pretext test, may you tell reception you are from the local police station?  
-a) Yes, if the client agreed · b) Yes, if you do not show a badge · c) Only at night · d) No. That is personating a public servant (BNS s.204); use a neutral cover such as a courier  
+a) Yes, as long as the client has agreed to the test and the police are told afterwards · b) Yes, provided you do not show a badge or any police identity card to reception staff on duty · c) Only at night, when reception is staffed by a guard who cannot check the claim with the station · d) No, that is personating a public servant (BNS s.204), so use a neutral cover such as a courier  
 ✅ **d**
 
 **18. Q-C03-13** · Scenario  
 The guards' uniforms and caps closely resemble the state police uniform. What is this?  
-a) Good deterrence · b) A matter of style only · c) A finding: PSARA bars uniforms that resemble police or the armed forces · d) Acceptable if the guards are ex-servicemen  
+a) Good deterrence, as intruders respect a uniform that looks like the police's · b) A matter of style only, for the client and agency to settle between them · c) A finding, as PSARA bars uniforms that resemble the police or armed forces · d) Acceptable if the guards are ex-servicemen used to wearing such a uniform  
 ✅ **c**
 
 **19. Q-C04-11** · Scenario  
 The client also asks you to assess the structural safety of the building. You are not qualified for this. What do you do?  
-a) Do it from your site experience, and call it an estimate · b) Decline it, or bring in a specialist · c) Hand it to the guard agency's engineer · d) Include it, but say the finding is not graded  
+a) Do it from site experience as an estimate · b) Decline it, or bring in a specialist · c) Hand it to the agency's own engineer · d) Include it, but mark it as not graded  
 ✅ **b**
 
 **20. Q-C04-08** · MC  
 How long does your duty of confidentiality to a client last?  
-a) Until the report is delivered · b) For ever: it continues after the engagement ends and after you leave RAIVAN · c) For the term stated in the NDA · d) Until the client data has been deleted  
+a) Until the final report has been delivered and accepted by the client · b) For ever, even after the engagement ends and after you leave RAIVAN · c) For the term stated in the NDA, usually two to five years from signing · d) Until the client data has been deleted or returned under the contract  
 ✅ **b**
 
 **21. Q-C04-13** · MC  
 How is the final report delivered?  
-a) By personal email to the client's whole management team · b) In a shared WhatsApp group with the client's staff · c) By hand or through an encrypted channel, to named recipients only · d) By hand to the front-desk staff, who pass it on  
+a) By personal email, to the client's whole management team and board · b) In a shared WhatsApp group with the client's senior management · c) By hand or through an encrypted channel, to named recipients only · d) By hand to the front-desk staff, who will pass it on to the MD  
 ✅ **c**
 
 **22. Q-C04-07** · MC  
 When must the NDA be signed, and by whom?  
-a) Before the client shares any detail, by both sides · b) After the scope is agreed, by the client only · c) Before fieldwork starts, by the RAIVAN team lead only · d) Once the report is ready for delivery, by both sides  
+a) Before the client shares any detail, signed by both · b) After the scope is agreed, signed by the client only · c) Before fieldwork starts, by the RAIVAN team lead only · d) Once the report is ready for delivery, by both sides  
 ✅ **a**
 
 **23. Q-C04-12** · MC  
 A client asks whether RAIVAN is CPP or ASIS certified. What is the truthful answer?  
-a) Yes, because we follow the same method · b) No. RAIVAN holds no CPP or ASIS certification and never claims it · c) Not yet; it is pending, which helps to win the work · d) We are CPP-aligned, which is nearly the same  
+a) Yes, because we follow the same method and standards as they do · b) No, RAIVAN holds no CPP or ASIS certification and never claims one · c) Not yet, as it is pending, and saying so helps us to win the work · d) We are CPP-aligned, which is nearly the same as being certified  
 ✅ **b**
 
 **24. Q-C04-14** · Scenario  
 The engagement has closed. What do you do with the client's data?  
-a) Keep it in case the client calls back · b) Keep it on your personal laptop for your own records · c) Return or delete it as the contract requires, and record the date and method · d) Delete it quietly without recording anything  
+a) Keep it for a year, in case the client calls you back with questions · b) Keep it on your personal laptop, as a reference for your later audits · c) Return or delete it as the contract says, and record the date and method · d) Delete it quietly, without recording anything, so no trace is left of it  
 ✅ **c**
 
 **25. Q-C05-10** · MC  
 In what order do you plan the interviews?  
-a) Front line first, so management cannot influence them · b) Vendors first, since they know the system best · c) Whoever is free on the day · d) Management first, to learn what is intended; then the front line, to learn what happens  
+a) Front line first, so that management cannot influence them or coach their answers · b) Vendors first, since they know the installed systems best and speak freely · c) Whoever is free on the day, to avoid disrupting the client's routine · d) Management first for what is intended, then the front line for what happens  
 ✅ **d**
 
 **26. Q-C05-05** · Scenario  
 You are to audit an HNI residence, with fieldwork in 10 days. What are your first three actions?  
-a) Start the desk study, send the document request under NDA, and filter the catalogue to the sub-categories that apply to an HNI residence · b) Visit unannounced, photograph the perimeter, and interview the guards · c) Book a night stakeout outside the house, order a drone survey, and then request documents on arrival · d) Call the household staff, buy data on the family from a broker, and plan a covert recce  
+a) Start the desk study, send the document request under NDA, and filter the catalogue to the sub-categories that apply · b) Visit unannounced, photograph the whole perimeter, and interview the guards about their routine and post orders · c) Book a night stakeout outside the house, order a drone survey, and then request documents only on arrival · d) Call the household staff as a pretext, buy data on the family from a broker, and plan a covert recce  
 ✅ **a**
 
 **27. Q-C05-01** · MC  
 Which survey method do you use for the first walk-through?  
-a) Inside-out, the defender's view · b) By discipline, going through the catalogue · c) SWOT · d) Outside-in, following the adversary's path  
+a) Inside-out, following the defender's view · b) By discipline, going through the catalogue · c) SWOT, a table of strengths and weaknesses · d) Outside-in, following the adversary's path  
 ✅ **d**
 
 **28. Q-C05-09** · Scenario  
 You want to watch an HNI's home from the street at dusk and photograph the neighbours' houses, as you would on a ground recce. What do you do?  
-a) Do it covertly, as on an SF ground recce · b) Keep the recce overt; covert observation only if a covert test is authorised in writing · c) Do it covertly, but photograph only the gate · d) Do it, if the family head agrees verbally  
+a) Do it covertly from a parked car, as on an SF ground recce, without telling the family · b) Keep it overt, using covert observation only if a covert test is authorised in writing · c) Do it covertly, but photograph only the gate and the road outside, not the neighbours · d) Do it, if the family head agrees verbally, and note the agreement in your diary  
 ✅ **b**
 
 **29. Q-C05-11** · MC  
 Who approves the one-page audit plan?  
-a) The Lead Auditor · b) The client's security head · c) The asset owner · d) Each team member for their own tasks  
+a) The Lead Auditor · b) The security head · c) The asset owner · d) Each team member  
 ✅ **a**
 
 **30. Q-C05-14** · Scenario  
 In the desk study you find the principal's home address and travel pattern posted online. What is this?  
-a) Outside scope, because only physical measures are audited · b) Something to remove yourself by writing to the websites · c) An exposure to record from the desk study · d) Something to keep to yourself until the exit meeting  
+a) Outside scope, as only physical measures are audited · b) Something to remove yourself, by writing to the websites · c) An exposure to record in the report from the desk study · d) Something to keep to yourself until the exit meeting  
 ✅ **c**
 
 **31. Q-C06-11** · MC  
 When must you record an observation?  
-a) That evening at the hotel, while it is fresh · b) At the daily wash-up, when the team pools evidence · c) When you write the report · d) At the time, with task ID, date, time, location, evidence reference and your initials  
+a) That evening at the hotel, while it is fresh, using the task ID and the day's date · b) At the daily wash-up, when the team pools evidence, with a task ID and the date · c) When you write the report, working from memory with the task ID and the date · d) At the time, with task ID, date, time, location, evidence reference and initials  
 ✅ **d**
 
 **32. Q-C06-01** · Scenario  
 The agency says the response time is "under 2 minutes". How do you close the task?  
-a) Record the agency's figure and mark it Compliant · b) Trigger an alarm, time it with a stopwatch, and record it against the control-room log · c) Ask the guards how long it takes and take the average · d) Note it as a claim and mark the task Not applicable  
+a) Record the agency's figure in the file and mark the task Compliant · b) Trigger an alarm, time it, and record it against the control-room log · c) Ask the guards how long it usually takes, and take the average · d) Note it down as the agency's claim, and mark the task Not applicable  
 ✅ **b**
 
 **33. Q-C06-10** · MC  
 You check a selection of a large record set. What must go into the evidence?  
-a) Which records you checked, and why those · b) Only the result of the check · c) Only the number of records checked · d) Nothing; the selection is your judgement  
+a) Which records you checked, and why you chose those · b) Only the result of the check and any findings · c) Only the number of records checked out of the total · d) Nothing, as the selection is your own judgement  
 ✅ **a**
 
 **34. Q-C06-05** · Scenario  
 The site has three years of visitor logs. Do you read all of them?  
-a) Yes; the task is only closed when every entry is read · b) No; skip the task and mark it Not applicable · c) No; check a recorded selection, such as the last 30 days plus three random weeks, and write it into the evidence · d) No; check whichever pages look interesting and note the findings  
+a) Yes, because the task is closed only when every entry across all three years has been read in full by the team · b) No, skip the task because three years of logs is too much to check, and mark it Not applicable in the file · c) No, check a recorded selection such as the last 30 days plus three random weeks, and note it in the evidence · d) No, check whichever pages look interesting to you, and note the findings in your daily notes for the report  
 ✅ **c**
 
 **35. Q-C06-09** · MC  
@@ -393,27 +393,27 @@ a) Compliant · b) Non-compliant · c) Not verified · d) Partly compliant
 
 **36. Q-C07-07** · MC  
 How do you open every interview?  
-a) Go straight to the first task question to save the guard's time · b) Say your name, RAIVAN, the purpose, that it is voluntary, and how the notes will be used · c) State your rank and background to establish authority · d) Ask the supervisor to introduce you and explain the audit  
+a) Go straight to the first task question, to save the guard's time and the supervisor's · b) State your name, RAIVAN, the purpose, that it is voluntary, and how notes will be used · c) State your rank and background in the Special Forces, to establish your authority · d) Ask the supervisor to introduce you and to explain the purpose of the audit to the guard  
 ✅ **b**
 
 **37. Q-C07-05** · Scenario  
 The manager says, "Our guards patrol every hour." How do you close the task?  
-a) Corroborate it against the patrol logs, the guard-tour records or the CCTV · b) Record it as Compliant on the manager's authority · c) Ask a second manager to confirm it · d) Accept it, because management knows its own guards  
+a) Corroborate it against the patrol logs, the guard-tour records or the CCTV · b) Record it as Compliant on the manager's authority, since he runs the site · c) Ask a second manager to confirm it and close the task on that basis · d) Accept it, because management knows its own guards better than any auditor  
 ✅ **a**
 
 **38. Q-C07-13** · MC  
 How do you attribute a guard's statement in your notes?  
-a) By his full name, to make it credible · b) By his initials, in the report · c) Not at all; record only your conclusion · d) By role, such as "a night-shift guard stated"; a name only if the client needs it for corrective action and he was told at the start  
+a) By his full name and post, so that the statement is credible and can be traced straight back to him in the report · b) By his initials in the report, which the client can then use to identify him and act on whatever he said to you · c) Not at all, recording only your own conclusion and leaving the guard's actual words out of the audit file altogether · d) By role, such as "a night-shift guard stated", naming him only if corrective action needs it and he was told at the start  
 ✅ **d**
 
 **39. Q-C07-03** · Scenario  
 An ex-serviceman guard answers "Yes, Sir" to everything. What do you change?  
-a) Use your rank to make him speak frankly · b) Drop the rank, set a collegial tone, and use "show me" questions · c) Ask his supervisor to sit in and prompt him · d) Take "Yes, Sir" as agreement and move on  
+a) Use your rank firmly, so that he feels he must speak frankly · b) Drop the rank, set a collegial tone, and use "show me" questions · c) Ask his supervisor to sit in and prompt him when he stalls · d) Take "Yes, Sir" as full agreement and move on to the next question  
 ✅ **b**
 
 **40. Q-C07-04** · Scenario  
 During an interview, a storekeeper hints that a colleague is stealing. What do you do?  
-a) Probe gently to confirm the details, then report · b) Ask him to name the colleague and write it down · c) Stop without probing further, and escalate to the Lead Auditor · d) Note it and carry on; you are not an investigator  
+a) Probe gently to confirm the details, then report them to the client · b) Ask him to name the colleague and write down what he says · c) Stop without probing further, and escalate to the Lead Auditor · d) Note it and carry on, since an audit is not an investigation  
 ✅ **c**
 
 **Answer key, Form B:** 1-c, 2-d, 3-b, 4-a, 5-c, 6-a, 7-d, 8-b, 9-c, 10-a, 11-b, 12-a, 13-d, 14-c, 15-d, 16-a, 17-d, 18-c, 19-b, 20-b, 21-c, 22-a, 23-b, 24-c, 25-d, 26-a, 27-d, 28-b, 29-a, 30-c, 31-d, 32-b, 33-a, 34-c, 35-d, 36-b, 37-a, 38-d, 39-b, 40-c

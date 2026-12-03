@@ -11,77 +11,77 @@ By lesson: CRIS 15
 
 **1. Q-CRIS-05** · Scenario  
 A guard finds an unattended bag by the loading dock and carries it to the open ground outside. What do you record?  
-a) Good practice: he moved the risk away from the building · b) An observation only, as nothing happened · c) A finding: a suspicious object is not touched; set a 100 m cordon and call the police and the bomb disposal squad · d) Compliant, if he wore gloves  
+a) Good practice: he moved the possible bomb away from the building, so the staff inside were kept safe from harm · b) An observation only, as nothing happened and the guard acted in good faith to protect the staff · c) A finding: a suspicious object is not touched; set a 100 m cordon and call police and the bomb disposal squad · d) Compliant, if he wore gloves, since that avoids spoiling any fingerprints on the bag he moved  
 ✅ **c**
 
 **2. Q-CRIS-30** · MC  
 A plant's security team uses its own two-way radios, and the local fire station cannot talk to them. What does the catalogue expect?  
-a) No action: responders carry their own radios and will manage on the day · b) Radio interoperability with police, fire and EMS responders, tested before the emergency · c) Guards' radios swapped for their personal mobile phones, with a shared group chat · d) Responders told to relay every message through the plant switchboard operator  
+a) No action: responders carry their own radios and will manage on the day without help · b) Radio interoperability with police, fire and EMS responders, tested before the emergency · c) Guards' radios swapped for their personal mobile phones, with a shared group chat · d) Responders told to relay every message through the plant switchboard operator on duty  
 ✅ **b**
 
 **3. Q-CRIS-34** · MC  
 A generator fails at night and the diesel supplier needs a ₹3 lakh advance. Nobody present can approve it. What should have been in place?  
-a) A rule that suppliers are paid only during office hours, by cheque or bank transfer · b) A standing instruction to wait for the finance head to return in the morning · c) A personal loan from a staff member, to be repaid by the company later · d) Named crisis team members with pre-authorised emergency spending authority  
+a) A rule that suppliers are paid only in office hours, by cheque or bank transfer · b) A standing instruction to wait for the finance head to return in the morning · c) A personal loan from a staff member, to be repaid by the company later · d) Named crisis team members with pre-authorised emergency spending authority  
 ✅ **d**
 
 **4. Q-CRIS-32** · MC  
 When a staff member collapses at work, which steps should the plan set out?  
-a) Call 108 or 112, give dispatch details, stay on the call, send someone to meet the ambulance, do not move the victim, and use first aid or the AED · b) Carry the person to a car at once and drive to the nearest hospital · c) Wait for the company doctor, who visits the office once a week on Mondays · d) Move the person to the lobby and ask HR to call the family before anyone else  
+a) Call 108 or 112 and stay on the line, meet the ambulance, leave the victim unmoved, and use first aid or the AED · b) Carry the person to a car at once and drive to the nearest hospital, since waiting for an ambulance wastes time · c) Wait for the company doctor, who visits the office once a week on Mondays, and keep the person comfortable meanwhile · d) Move the person to the lobby, ask HR to call the family before anyone else, and let the person rest there quietly  
 ✅ **a**
 
 **5. Q-CRIS-23** · Scenario  
 The crisis team's contact list, site maps and spare access cards exist only on the office server. Power and network are down. What is the gap?  
-a) None, if the server has a backup · b) None, because staff carry mobile phones · c) Hard-copy contact lists, local maps, cash and backup keys or access cards must be held for when systems fail · d) Only the cash is missing  
+a) None, if the server is backed up every night to a cloud account that the crisis team can open · b) None, because every crisis team member carries a mobile phone with the contacts saved in it · c) Hard-copy contact lists, local maps, cash and backup keys or cards held for when systems fail · d) Only the cash is missing, as maps and contact lists can be printed when the need arises  
 ✅ **c**
 
 **6. Q-CRIS-07** · Scenario  
 The CMT list names six executives, with no alternates. The MD is abroad and two members left last year. What do you record?  
-a) Compliant: the MD can join by phone · b) A finding: roles are held by position, with at least two trained alternates for each critical role · c) An observation only, if the list is updated next year · d) Compliant, if HR keeps a copy  
+a) Compliant: the MD can join by phone, and the remaining executives can run the response without him · b) A finding: roles go by position, with at least two trained alternates for each critical role · c) An observation only, if the list is updated next year, once the new executives have joined · d) Compliant, if HR keeps a copy of the list, so that the names can be found when needed  
 ✅ **b**
 
 **7. Q-CRIS-18** · MC  
 Task 4173, an India addition, applies to hazardous-chemical sites. What does it require?  
-a) A chemical engineer on site at all times · b) Quarterly evacuation of the neighbouring villages · c) Annual third-party audit of chemical stocks · d) On-site emergency plans and six-monthly mock drills  
+a) A chemical engineer on site at all times, covering every shift and every holiday · b) Quarterly evacuation of the neighbouring villages, as a rehearsal of the plan · c) An annual third-party audit of chemical stocks, filed with the regulator · d) On-site emergency plans, with mock drills held every six months at the site  
 ✅ **d**
 
 **8. Q-CRIS-21** · Scenario  
 On a site walk you find the alternate fire exit on the third floor blocked by stacked chairs. The primary exit is clear. What do you record?  
-a) A finding: primary and alternate exits must both be marked, unobstructed and inspected · b) Compliant, because the primary exit is clear · c) An observation only, as the chairs can be moved in an emergency · d) Nothing, if the floor has fewer than 50 staff  
+a) A finding: primary and alternate exits must both be marked, clear and inspected · b) Compliant, because the primary exit is clear and is the one staff normally use · c) An observation only, as the chairs can easily be moved aside in an emergency · d) Nothing to record, if the floor holds fewer than 50 staff and the fire alarm works  
 ✅ **a**
 
 **9. Q-CRIS-09** · Scenario  
 A Chennai office's generator, diesel tank and main electrical panel are all in the basement, in a known flood area. What do you record?  
-a) Compliant, if the generator is load-tested every month · b) An observation only, as floods are an act of God · c) A finding: back-up power must survive the flood that cuts the mains; raise or protect the equipment · d) Compliant, if the landlord owns the generator  
+a) Compliant, if the generator is load-tested every month, since it would then start whenever it is needed · b) An observation only, as floods are an act of God and no client can reasonably plan against them · c) A finding: back-up power must survive the flood that cuts the mains; raise or protect the equipment · d) Compliant, if the landlord owns the generator, since the building owner is then responsible for it  
 ✅ **c**
 
 **10. Q-CRIS-03** · Scenario  
 A receptionist takes a call saying a bomb is in the building. What should she have been trained to do first?  
-a) Hang up at once and evacuate the building · b) Keep the caller talking, fill in the bomb-threat checklist and report it internally · c) Call the media to warn the public · d) Ignore it unless the caller names a time  
+a) Hang up at once and evacuate the building, so that nobody is hurt if the threat is real · b) Keep the caller talking, fill in the bomb-threat checklist and report it internally · c) Call the media at once to warn the public, so that people nearby can keep away · d) Ignore it unless the caller names a time, because most such calls are hoaxes  
 ✅ **b**
 
 **11. Q-CRIS-11** · Scenario  
 During a drill, the headcount is taken from the staff attendance system. Contractors and visitors are not counted. What do you record?  
-a) Compliant: staff were all counted · b) An observation only, as visitors are escorted · c) Compliant, if the visitor book is kept at reception · d) A finding: accountability must cover employees, contractors, vendors and visitors, with a rapid central headcount  
+a) Compliant: every member of staff was counted from the attendance system, and the totals matched · b) An observation only, as visitors are escorted and contractors are the agency's own responsibility · c) Compliant, if the visitor book is kept at reception, since it lists every visitor who came in that day · d) A finding: accountability must cover employees, contractors, vendors and visitors, with a rapid headcount  
 ✅ **d**
 
 **12. Q-CRIS-10** · MC  
 The evacuation plan names a muster point "Chairman's assembly area". Why is that a finding?  
-a) Muster point names should be coded and neutral, so they do not reveal where protected people will be · b) Muster points must be named after the floor · c) The chairman must use the general muster point · d) Muster points need no names  
+a) Muster point names should be coded and neutral, so they do not reveal where protected people gather · b) Muster points must be named after the floor they serve, so that staff can find the right one quickly in an emergency · c) The chairman must use the general muster point, since a separate one splits the headcount and wastes time · d) Muster points need no names at all, because staff learn the assembly places during their induction  
 ✅ **a**
 
 **13. Q-CRIS-13** · Scenario  
 After a boiler explosion at the plant, the PR team wants to publish the names of the dead within the hour to show transparency. What should the plan say?  
-a) Publish at once: transparency comes first · b) Publish only the names of contractors · c) Withhold names until next of kin have been told, and give each family one point of contact · d) Let the media find the names themselves  
+a) Publish at once, since transparency comes first and the public has a right to know the facts · b) Publish only the names of contractors, since their families are the agency's concern, not the plant's · c) Withhold names until next of kin have been told, and give each family one point of contact · d) Let the media find the names themselves, so that the company is never blamed for the leak  
 ✅ **c**
 
 **14. Q-CRIS-26** · MC  
 A client's active-assailant plan says only "staff should stay calm and wait for security". What is missing?  
-a) A written promise from the guard force to reach any floor within five minutes · b) A ban on staff using mobile phones, so that rumours do not spread in the building · c) A rule that all staff must lock the doors and stay at their desks until told otherwise · d) A documented, trained options-based flowchart: run, hide, fight as a last resort, and police arrival  
+a) A written promise from the guard force to reach any floor within five minutes of the alarm · b) A ban on staff using mobile phones, so that rumours do not spread in the building · c) A rule that all staff must lock the doors and stay at their desks until told otherwise · d) A trained options flowchart: run, hide, fight as a last resort, and police arrival  
 ✅ **d**
 
 **15. Q-CRIS-22** · MC  
 The emergency store holds 2 litres of water per person for one day and no food. What does the catalogue expect?  
-a) 1 litre per person for one day · b) About 4 litres per person per day, purification tablets and a 3-day food supply · c) Water only; food is not needed · d) Whatever the facility manager thinks is enough  
+a) 1 litre per person for one day, and food only if the emergency lasts longer than a day · b) About 4 litres per person per day, purification tablets and a 3-day food supply · c) Water only, since food is not needed in the first 72 hours of any emergency · d) Whatever the facility manager thinks is enough, as stock levels are a local matter  
 ✅ **b**
 
 **Answer key, Form A:** 1-c, 2-b, 3-d, 4-a, 5-c, 6-b, 7-d, 8-a, 9-c, 10-b, 11-d, 12-a, 13-c, 14-d, 15-b
@@ -93,77 +93,77 @@ By lesson: CRIS 15
 
 **1. Q-CRIS-33** · Scenario  
 After a fire, the site manager says the guards "remember what happened". There is no written record of actions, calls to the fire brigade or police liaison. What do you record?  
-a) Compliant: the guards were present throughout and can recall what happened · b) An observation only, as the fire was small and no one was hurt · c) A finding: there is no chronological incident log of actions, notifications and police liaison, and no post-incident review · d) Compliant, if the fire brigade filed its own report on the incident  
+a) Compliant: the guards were present throughout the fire and can recall in detail what happened and who did what · b) An observation only, as the fire was small, no one was hurt and the damage was covered by insurance · c) A finding: no timed incident log of actions, notifications and police liaison, and no post-incident review · d) Compliant, if the fire brigade filed its own report on the incident and gave the client a copy of it  
 ✅ **c**
 
 **2. Q-CRIS-20** · Scenario  
 During your audit the fire alarm sounds and smoke is reported on the floor below. What do you do?  
-a) Evacuate with the occupants under the client's wardens, observe how the plan works, and report what you saw · b) Take command of the evacuation, as you have the most experience · c) Stay at your desk to finish the document review · d) Go to the floor below to find the source of the smoke  
+a) Evacuate with the occupants under the client's wardens, observe how the plan works and report it · b) Take command of the evacuation, as you have the most experience of emergency control in the room · c) Stay at your desk to finish the document review, as the alarm may be only a drill and the audit has a deadline · d) Go to the floor below to find the source of the smoke, so that you can report it to the warden at once  
 ✅ **a**
 
 **3. Q-CRIS-14** · MC  
 Where should the alternate emergency operations centre (EOC) be?  
-a) In the same room as the primary, with a spare laptop · b) At the CEO's home · c) On the floor above the primary EOC · d) In a separate building or zone, with its own communications, power, water and supplies for several days  
+a) In the same room as the primary, with a spare laptop, a second phone line and a separate power socket · b) At the CEO's home, which is private, quiet and already has broadband and a landline telephone · c) On the floor above the primary EOC, with its own door, so that staff can move up within minutes · d) In a separate building or zone, with its own communications, power, water and several days' supplies  
 ✅ **d**
 
 **4. Q-CRIS-27** · Scenario  
 A data centre's access-control and billing systems are down for a day in a test. Staff say they simply waited for IT. What do you record?  
-a) Compliant: IT restored the systems in the end and no data was lost · b) A finding: there are no manual workarounds or alternate recovery site for a system outage · c) An observation only, as the outage was a test and not a real event · d) Compliant, if the vendor has a four-hour support contract in place  
+a) Compliant: IT restored the systems in the end and no data was lost during the outage · b) A finding: there are no manual workarounds or alternate recovery site for a system outage · c) An observation only, as the outage was a test and not a real event with real losses · d) Compliant, if the vendor has a four-hour support contract in place with penalties  
 ✅ **b**
 
 **5. Q-CRIS-24** · MC  
 The crisis plan says only the MD may activate the crisis team. The MD is often abroad. What do you check?  
-a) Nothing; one authority is clearer · b) That the MD's phone is always on · c) That the security head activates it informally when needed · d) That activation authority is held by named positions with designated alternates  
+a) Nothing, because a single authority is clearer and faster to follow in a crisis · b) That the MD's phone is always on and he answers it wherever he is abroad · c) That the security head quietly activates it informally whenever the need arises · d) That activation authority is held by named positions with designated alternates  
 ✅ **d**
 
 **6. Q-CRIS-29** · Scenario  
 The crisis plan says the team will meet "when something serious happens". It names no events that start it. What do you record?  
-a) Compliant: senior leaders can judge for themselves when something is serious · b) An observation only, as the MD will always know when to call the team · c) A finding: written activation triggers are missing, such as severe weather, physical failure, cyber breach and reputational incident · d) Compliant, if the plan has a call tree and a list of team phone numbers  
+a) Compliant: senior leaders can be trusted to judge for themselves when something is serious enough to call the team · b) An observation only, as the MD will always know when something serious has happened and call the team · c) A finding: no written triggers, such as severe weather, physical failure, cyber breach or reputational incident · d) Compliant, if the plan has a call tree and an up-to-date list of phone numbers for every team member  
 ✅ **c**
 
 **7. Q-CRIS-16** · MC  
 Ransomware disables the access-control servers of a plant. Which arrangement should already exist?  
-a) A promise from the vendor to fix it within a week · b) A cyber-physical crisis plan, with doors, HVAC and power able to switch to manual or local control · c) Doors left locked until IT restores the server · d) Guards told to prop all doors open  
+a) A promise from the vendor to fix the servers within a week, backed by a call-out clause in the contract · b) A cyber-physical crisis plan, with doors, HVAC and power able to switch to manual or local control · c) Doors left locked until IT restores the server, so that the building stays secure during the outage · d) Guards told to prop all doors open, so that staff can move freely and work can continue until the system returns  
 ✅ **b**
 
 **8. Q-CRIS-28** · MC  
 The CISO and the head of physical security have never met, and each has a separate plan for a cyber attack on building systems. What do you record?  
-a) A finding: no working partnership between the two for cyber-physical resilience · b) Compliant: separate plans give each head clear ownership of their own area · c) Compliant, if both heads report to the same director or board member · d) An observation only, as the two roles seldom overlap in daily work  
+a) A finding: no working partnership between the two for cyber-physical resilience · b) Compliant: separate plans give each head clear ownership of their own area of risk · c) Compliant, if both heads report to the same director or board member of the company · d) An observation only, as the two roles seldom overlap in the daily work of either head  
 ✅ **a**
 
 **9. Q-CRIS-35** · Scenario  
 A coastal warehouse's security desk learns of cyclone warnings only when a guard sees them on the news. What should the audit check?  
-a) Nothing: television news channels give enough warning for a warehouse · b) That the guards carry umbrellas, torches and raincoats during the cyclone season · c) That official IMD and NDMA alert channels, such as Sachet and cell broadcast, are monitored, with radios and satellite phones as back-up · d) That the owner checks his phone each morning and tells the guards  
+a) Nothing: television news channels give enough warning for a warehouse, since they report every cyclone early · b) That the guards carry umbrellas, torches and raincoats during the cyclone season, and the cabin has a spare set · c) That official IMD and NDMA alerts (Sachet, cell broadcast) are monitored, with radios and satellite phones as back-up · d) That the owner checks the weather app on his phone every morning and passes any warning on to the guards  
 ✅ **c**
 
 **10. Q-CRIS-25** · Scenario  
 After an earthquake, the facility manager wants staff back at their desks within the hour. Cracks are visible in a stairwell. What must happen first?  
-a) Staff return, but avoid the stairwell · b) A structural safety sweep, damaged zones roped off, and no re-entry until a certified engineer has inspected · c) The facility manager inspects and signs off · d) Staff return if the lifts are working  
+a) Staff return to their desks, but are told to avoid the cracked stairwell and use the other one · b) A safety sweep, damaged zones roped off, and no re-entry until a certified engineer inspects · c) The facility manager inspects the building himself and signs a certificate allowing re-entry · d) Staff return once the lifts are working and the main power has been restored in the building  
 ✅ **b**
 
 **11. Q-CRIS-31** · Scenario  
 A wheelchair user works on the fourth floor. The evacuation plan covers only the stairs, and no one is named to help her. What do you record?  
-a) Compliant: the lift is available to her whenever there is a fire alarm · b) An observation only, as she can always ask a colleague nearby for help · c) Compliant, if she has a mobile phone and can call for help herself · d) A finding: there is no assisted-evacuation procedure, equipment or designated buddy for people with disabilities  
+a) Compliant: the lift is available to her whenever there is a fire alarm, so she can leave on her own · b) An observation only, as she can always ask a friendly colleague sitting nearby to help her down · c) Compliant, if she has a mobile phone and can call the security desk or the fire service herself · d) A finding: no assisted-evacuation procedure, equipment or named buddy for people with disabilities  
 ✅ **d**
 
 **12. Q-CRIS-17** · Scenario  
 The company's original title deeds, board minutes and licences are kept only in a steel cupboard at head office. What do you record?  
-a) Compliant: the cupboard is locked · b) An observation only, as copies can be obtained later · c) A finding: vital records must be identified and held in fire-rated vaults, off-site storage or secure digital copies · d) Compliant, if the office has sprinklers  
+a) Compliant: the steel cupboard is locked at head office, so the originals are safe from theft or misuse · b) An observation only, as copies can be obtained later from the registrar or the issuing authority · c) A finding: vital records must be identified and held in fire-rated vaults, off-site or as secure digital copies · d) Compliant, if the office has sprinklers, since water would put out any fire before it reached the cupboard  
 ✅ **c**
 
 **13. Q-CRIS-19** · Scenario  
 The client's BCP is dated 2019. There have been a pandemic and a flood since, but no after-action review and no revision. What do you record?  
-a) Compliant: the plan is signed · b) A finding: plans must be living documents, revised from exercises and incidents through after-action reviews · c) An observation only, as nothing went badly wrong · d) Compliant, if the plan meets ISO 22301  
+a) Compliant: the plan is signed and dated, and the signature shows that the management has approved it · b) A finding: plans must be living documents, revised from exercises and incidents through after-action reviews · c) An observation only, as nothing went badly wrong during the pandemic or the flood, so the plan evidently held · d) Compliant, if the plan meets ISO 22301, since the standard approves a plan once it has been written  
 ✅ **b**
 
 **14. Q-CRIS-21** · Scenario  
 On a site walk you find the alternate fire exit on the third floor blocked by stacked chairs. The primary exit is clear. What do you record?  
-a) A finding: primary and alternate exits must both be marked, unobstructed and inspected · b) Compliant, because the primary exit is clear · c) An observation only, as the chairs can be moved in an emergency · d) Nothing, if the floor has fewer than 50 staff  
+a) A finding: primary and alternate exits must both be marked, clear and inspected · b) Compliant, because the primary exit is clear and is the one staff normally use · c) An observation only, as the chairs can easily be moved aside in an emergency · d) Nothing to record, if the floor holds fewer than 50 staff and the fire alarm works  
 ✅ **a**
 
 **15. Q-CRIS-26** · MC  
 A client's active-assailant plan says only "staff should stay calm and wait for security". What is missing?  
-a) A written promise from the guard force to reach any floor within five minutes · b) A ban on staff using mobile phones, so that rumours do not spread in the building · c) A rule that all staff must lock the doors and stay at their desks until told otherwise · d) A documented, trained options-based flowchart: run, hide, fight as a last resort, and police arrival  
+a) A written promise from the guard force to reach any floor within five minutes of the alarm · b) A ban on staff using mobile phones, so that rumours do not spread in the building · c) A rule that all staff must lock the doors and stay at their desks until told otherwise · d) A trained options flowchart: run, hide, fight as a last resort, and police arrival  
 ✅ **d**
 
 **Answer key, Form B:** 1-c, 2-a, 3-d, 4-b, 5-d, 6-c, 7-b, 8-a, 9-c, 10-b, 11-d, 12-c, 13-b, 14-a, 15-d
