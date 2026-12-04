@@ -2,7 +2,7 @@
 
 **Read this before any curriculum work.** It records what has been decided, so work in a new chat does not drift. Change a locked decision only when Sunil asks, and log the change at the bottom.
 
-Last updated: 3 Dec 2026
+Last updated: 4 Dec 2026
 
 ---
 
@@ -91,7 +91,7 @@ All paths are inside the SecureMax repo. `~/Downloads/Raivan Docs` holds only fi
 | D45 | **Investigations service model.** L1 and L2 audit how the client investigates. RAIVAN's L3 investigators may run cases for clients as a separate specialist service, within the law and D41. INV's L3 tasks are reference in the INV lesson and taught in depth in the L3 investigations track (D34). |
 | D46 | **No RAIVAN guard-hours benchmark.** Guard hours, rest and overtime are graded against the law and the contract only. |
 | D47 | **L3 specialist case studies.** Four cases, each with a Trainee Pack and an Assessor Pack in `curriculum/case-study/`: CS-02 Red team (pharma R&D campus, Pune), CS-03 Investigations (family office, Gurugram), CS-04 Close protection (Mumbai–Delhi–Jaipur trip), CS-05 Crisis (cyclone tabletop, Chennai IT campus). **5 hours**, open book, 100 marks, pass mark 70. The cap at 60 applies to **case-specific critical triggers** listed in each Assessor Pack (Critical findings, the team's own breaches, unlawful methods, life-safety and extortion decisions). Every Trainee Pack, CS-01 included, states that a cap exists but not what triggers it. Released only after the legal review (D18). |
-| D48 | **Exam papers, drawn by code.** Core L1: 40 questions from C-01 to C-07. Core L2/L3: 60 from all 11. Each stage: an L2/L3 paper of 20 from the stage bank, and an L1 paper of 15 from questions linked to an L1 task. Two forms (A, B) per paper, with Form B taking unused questions first. Quotas in proportion to each lesson; answer letters balanced; fixed seeds, so the same bank always gives the same papers. 1.5 minutes per question; pass mark 80%. Built by `source/exam_papers.py` into the assessor-only "Exam papers" sheet and `curriculum/exams/` (D29). |
+| D48 | **Exam papers, drawn by code.** Core L1: 40 questions from C-01 to C-07. Core L2/L3: 60 from all 11. Each stage: an L2/L3 paper of 20 from the stage bank, and an L1 paper of 15 from questions linked to an L1 task. Two forms (A, B) per paper, with Form B taking unused questions first. Questions copied from a lesson's practice quiz are never examined (the lessons print their answers). Quotas in proportion to each lesson; answer letters balanced; fixed seeds, so the same bank always gives the same papers. 1.5 minutes per question; pass mark 80%. Built by `source/exam_papers.py` into the assessor-only "Exam papers" sheet and `curriculum/exams/` (D29). |
 
 ### Standing rules from earlier work (still apply)
 
@@ -278,3 +278,5 @@ Core Module (all levels; must be passed first)
 | 2 Dec 2026 | Exam papers built (D48): 14 papers × 2 forms, drawn by code from the bank. 5 L1 CRIS questions added for the Stage 4 L1 paper (bank 475). "Exam papers" sheet (assessor-only) and `curriculum/exams/` review files added. |
 | 2 Dec 2026 | Small question pools grown: 30 L1-linked questions added (GOV 5, RISK 5, CRIS 10, GRD 7, TRN 3); bank 505. Forms A and B now share 0–5 questions on every paper. Answer-length cue found across the bank (correct option longest in about 85%); logged as a release blocker (open question 0h). |
 | 3 Dec 2026 | Answer-length cue fixed: option texts rewritten for 493 of 505 questions (questions, keys, explanations unchanged; C-02 and C-06 status terms kept exact). Correct option longest in 23% (was 85%). Answer keys reviewed against explanations; Q-RISK-19 key corrected from a to b. Exam papers redrawn. |
+| 4 Dec 2026 | Google Classroom pack added: `python3 source/classroom/build.py` writes `docs/raivan/classroom/` (generated, not committed): trainee/ (27 lessons as .docx without status lines or reviewer notes, 5 Trainee Packs on hold, trainee catalogue) and assessor/ (Apps Script `Code.gs` + `Data.gs` creating the 28 exam forms). |
+| 4 Dec 2026 | D48 amended: the 43 lesson practice-quiz questions are excluded from exam papers. Core papers redrawn; core Forms A and B now share 4 (L1) and 13 (L2/L3). |

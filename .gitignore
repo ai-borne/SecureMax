@@ -63,3 +63,6 @@ src/test-auto-format.ts
 
 # Office lock files
 ~$*
+
+# Generated Google Classroom upload pack
+docs/raivan/classroom/

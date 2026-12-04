@@ -7,6 +7,7 @@ Rules (D48):
 - Core L1: 40 questions from C-01 to C-07. Core L2/L3: 60 from C-01 to C-11.
 - Each stage: L2/L3 paper of 20 from the whole stage bank; L1 paper of 15 from questions
   whose linked catalogue tasks include an L1 task.
+- Questions copied from a lesson's practice quiz are never examined: the lessons print their answers.
 - Quotas are proportional to each lesson's share of the pool (largest remainder).
 - Two forms per paper (A, B). Form B takes questions not in Form A first.
 - Within a lesson, the draw prefers the answer letter used least so far, so letters balance.
@@ -66,6 +67,7 @@ def _draw(pool, lessons, n, seed, avoid=frozenset()):
 
 def build_papers(Q, source_dir):
     lv = _levels(source_dir)
+    Q = [q for q in Q if not q[10].startswith("(Lesson quiz)")]   # answers are printed in the lessons
 
     def l1_linked(q):
         return any(lv.get(int(x)) == "L1" for x in re.findall(r"\b\d{1,4}\b", q[11]))
