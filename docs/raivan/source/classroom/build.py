@@ -95,11 +95,24 @@ def exam_title(pid, form):
     return f"RAIVAN · {what} ({level}) · Form {form}"
 
 
+def exam_intro(pid, minutes):
+    """Instructions shown on the form and on the Classroom assignment (D49: closed book)."""
+    if pid.startswith("CORE"):
+        study = f"Study lessons C-01 to {'C-07' if pid.endswith('-L1') else 'C-11'} first."
+    else:
+        names = [f.stem.replace("_", " ") for f in sorted((CUR / f"stage-{pid[5]}").glob("*.md"))]
+        assert names, pid
+        study = f"Study these Stage {pid[5]} lessons first: {'; '.join(names)}."
+    return (f"Closed book. {study}\n"
+            f"Time allowed: {minutes} minutes. Pass mark: 80%. One answer per question. Do not share these questions.\n"
+            "After you press Submit on the form, open the assignment in Classroom and press Mark as done.")
+
+
 def build_assessor():
     forms = []
     for pid, _level, n, _pool, a, b in build_papers(Q, SRC):
         for form, qs in (("A", a), ("B", b)):
-            forms.append({"title": exam_title(pid, form), "minutes": int(n * 1.5), "passMark": 80,
+            forms.append({"title": exam_title(pid, form), "minutes": int(n * 1.5), "passMark": 80, "intro": exam_intro(pid, int(n * 1.5)),
                           "items": [{"q": q[4], "options": list(q[5:9]), "answer": "abcd".index(q[9])} for q in qs]})
     dest = OUT / "assessor"
     dest.mkdir(parents=True, exist_ok=True)

@@ -96,7 +96,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 
 ### Insider threat indicators, access & search rights
 - **Insiders need motive and opportunity.** Remove opportunity first.
-- **Opportunity controls:** two-person rule for vaults, cash and jewellery; segregated duties; tamper alarms on unsupervised zones; no tail-gating, even for "old colleagues".
+- **Opportunity controls:** two-person rule and an access log for vaults, cash and jewellery; segregated duties; tamper alarms on unsupervised zones; no tail-gating, even for "old colleagues".
 - **Motive signs:** money stress (loans, betting apps), grievance, sudden lifestyle change, unusual questions about the family's travel or valuables.
 - **Pattern, not one sign.** Indicators go to a team, not to a guard's suspicion.
 - **Monitoring is proportionate and lawful** (Puttaswamy). Assess privacy risk before any biometric or wearable surveillance.

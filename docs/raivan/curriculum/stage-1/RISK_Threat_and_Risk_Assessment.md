@@ -62,6 +62,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 
 ### Crime, personal-protection & workplace-violence threats
 - **The crime picture comes from records:** past breaches by time, day, place and frequency; local crime and police patrol patterns; NCRB *Crime in India*.
+- **Aim the money at the pattern:** use incident data to target precautions at the time and place of loss, and scale back general measures that do not work (420).
 - **The principal (HNI) needs a principal-specific TVRA** across four vectors: physical, technical and cyber (SIM swap, account hijack), reputational, health and welfare. It covers lifestyle, routes, family, homes and venues.
 - **Response times:** police, fire and ambulance for each principal location. Over about 8 minutes, more must be done in-house.
 - **Workplace violence:** five actor types. A reported threat goes through three steps: immediate risk (emergency plan if imminent), threshold, then a full assessment.

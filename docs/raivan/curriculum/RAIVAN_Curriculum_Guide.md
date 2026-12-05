@@ -92,6 +92,7 @@ All paths are inside the SecureMax repo. `~/Downloads/Raivan Docs` holds only fi
 | D46 | **No RAIVAN guard-hours benchmark.** Guard hours, rest and overtime are graded against the law and the contract only. |
 | D47 | **L3 specialist case studies.** Four cases, each with a Trainee Pack and an Assessor Pack in `curriculum/case-study/`: CS-02 Red team (pharma R&D campus, Pune), CS-03 Investigations (family office, Gurugram), CS-04 Close protection (Mumbai–Delhi–Jaipur trip), CS-05 Crisis (cyclone tabletop, Chennai IT campus). **5 hours**, open book, 100 marks, pass mark 70. The cap at 60 applies to **case-specific critical triggers** listed in each Assessor Pack (Critical findings, the team's own breaches, unlawful methods, life-safety and extortion decisions). Every Trainee Pack, CS-01 included, states that a cap exists but not what triggers it. Released only after the legal review (D18). |
 | D48 | **Exam papers, drawn by code.** Core L1: 40 questions from C-01 to C-07. Core L2/L3: 60 from all 11. Each stage: an L2/L3 paper of 20 from the stage bank, and an L1 paper of 15 from questions linked to an L1 task. Two forms (A, B) per paper, with Form B taking unused questions first. Questions copied from a lesson's practice quiz are never examined (the lessons print their answers). Quotas in proportion to each lesson; answer letters balanced; fixed seeds, so the same bank always gives the same papers. 1.5 minutes per question; pass mark 80%. Built by `source/exam_papers.py` into the assessor-only "Exam papers" sheet and `curriculum/exams/` (D29). |
+| D49 | **Quizzes are closed book.** Core and stage exams at all levels are taken without lessons, catalogue or other help. Google Forms cannot enforce this, so it rests on the trainee's honour unless supervised. Case studies stay open book (D28, D47). |
 
 ### Standing rules from earlier work (still apply)
 
@@ -164,7 +165,7 @@ Core Module (all levels; must be passed first)
 
 | Level | Quiz | Case study |
 |---|---|---|
-| L1 | Required. Single-answer questions, 4 options (D33), pass mark 80%. Core exam 40 questions (D34); stage papers 15 (D48) | No |
+| L1 | Required. Single-answer questions, 4 options (D33), closed book (D49), pass mark 80%. Core exam 40 questions (D34); stage papers 15 (D48) | No |
 | L2 | Required | Required. A written audit of a fictional site, marked against a rubric. 4 hours, open book, pass mark 70 (D28) |
 | L3 | Required | Required: one specialist case, CS-02 to CS-05, by track. 5 hours, open book, pass mark 70 (D47) |
 
@@ -281,3 +282,5 @@ Core Module (all levels; must be passed first)
 | 4 Dec 2026 | Google Classroom pack added: `python3 source/classroom/build.py` writes `docs/raivan/classroom/` (generated, not committed): trainee/ (27 lessons as .docx without status lines or reviewer notes, 5 Trainee Packs on hold, trainee catalogue) and assessor/ (Apps Script `Code.gs` + `Data.gs` creating the 28 exam forms). |
 | 4 Dec 2026 | D48 amended: the 43 lesson practice-quiz questions are excluded from exam papers. Core papers redrawn; core Forms A and B now share 4 (L1) and 13 (L2/L3). |
 | 5 Dec 2026 | Google set up under founder@ai-borne.in: lessons in Drive, 28 quizzes (closed, marks released after review), classes RAIVAN L1/L2/L3 filled with drafts (`source/classroom/Setup.gs`; exam Form A only, no case studies, nobody invited). Trainee files no longer show internal decision codes. |
+| 5 Dec 2026 | D49 locked: core and stage quizzes are closed book. |
+| 5 Dec 2026 | First trainee test passed (L1 Core exam; quiz closed again). New instructions on all 28 quizzes; the 20 draft exam assignments remade with the exam link in the instructions. Stage questions checked against lesson text: 3 small gaps (RISK-19, GRD-26, PERS-09) fixed by one line each in the RISK, GRD and PERS lessons and their Google Docs. The posted L1 Core exam replaced by a new draft. |

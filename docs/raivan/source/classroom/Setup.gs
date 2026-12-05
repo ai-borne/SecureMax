@@ -60,7 +60,8 @@ function buildClass_(level, source) {
       Classroom.Courses.CourseWork.create({
         title: title, topicId: topicId, state: 'DRAFT', workType: 'ASSIGNMENT',
         maxPoints: form.getItems().length,
-        materials: [{ link: { url: form.getPublishedUrl() } }],
+        // No link attachment: Classroom titles it "Google Forms: Sign-in" for restricted forms.
+        description: form.getDescription() + '\n\nOpen the exam: ' + form.getPublishedUrl(),
       }, course.id);
       added++;
     }

@@ -45,8 +45,7 @@ function buildExams() {
 
 function fillForm_(form, spec) {
   form.setIsQuiz(true)
-    .setDescription('Time allowed: ' + spec.minutes + ' minutes. Pass mark: ' + spec.passMark + '%. ' +
-      'One answer per question. Do not share these questions.')
+    .setDescription(spec.intro)
     .setShuffleQuestions(true)
     .setCollectEmail(true)
     .setLimitOneResponsePerUser(true)

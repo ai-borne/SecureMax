@@ -165,7 +165,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 - **Arming is a decision, not a default** (2453): a threat assessment, a clear danger to life, an Arms Act licence, all documented. C-03 teaches the law; GOV teaches the insurance.
 - **Licences and registers** (4171, 2455): personal or retainer licence, valid for the area, and the ammunition register.
 - **Storage under the Arms Rules 2016** (2458): unloaded, apart from ammunition, locked.
-- **Qualification records complete** (2457). No private or unauthorised weapons (2459).
+- **Qualification records complete** (2457). No private or unauthorised weapons (2459). If you find one, record a finding and escalate it to the Lead Auditor the same day.
 - **Force stays within private defence:** minimum necessary, scaling down as the threat falls (2466, 2467). Deadly force only against imminent grave harm (2470).
 - **Less-lethal:** self-defence only (2460). Stun guns and handcuffs for private guards need legal review (2465, Legal flag; 2469).
 - **Aftercare:** medical attention for anyone subjected to force (2468).
