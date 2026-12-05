@@ -24,6 +24,33 @@ MODULES = {"00 Core Module": "core/C-*.md"} | {
     for n, name in enumerate(["Assess", "Anticipate", "Plan", "Prepare", "Train", "Assure"], 1)}
 
 
+CODE = re.compile(r"\bD\d{1,2}\b")
+# Sentences where the decision code carries the grammar, so dropping it is not enough.
+REWORD = {"Grade by D26.": "Grade by the RAIVAN matrix.",
+          "Use the D26 fix times": "Use the RAIVAN fix times",
+          "This is the D21 rule": "This is the rule",
+          "your own reports included: D27 follow-up": "your own reports included, at the follow-up",
+          "(D25: attribute by role)": "(attribute by role)",
+          "(D36: Teach)": "(Teach)",
+          "D26 override": "override rule",
+          "D19 for RAIVAN's own staff": "D19"}
+
+
+def strip_codes(md):
+    """Remove internal decision codes (D1, D2, ...) from text a trainee will read."""
+    for old, new in REWORD.items():
+        md = md.replace(old, new)
+
+    def tidy(m):
+        parts = re.split(r"([,;] )", m[2])               # keep the separators
+        kept = [(sep, part) for sep, part in zip([""] + parts[1::2], parts[::2]) if not CODE.fullmatch(part)]
+        if not kept:
+            return ""
+        return m[1] + "(" + kept[0][1] + "".join(sep + part for sep, part in kept[1:]) + ")"
+
+    return re.sub(r"( ?)\(([^()\n]*\bD\d{1,2}\b[^()\n]*)\)", tidy, md)
+
+
 def trainee_text(md):
     """Drop internal material: the status line and the trailing reviewer notes."""
     md = re.sub(r"^Status: .*\n", "", md, flags=re.M)
@@ -33,12 +60,13 @@ def trainee_text(md):
     md = md.rstrip()
     while md.endswith("---"):
         md = md[:-3].rstrip()
-    return md + "\n"
+    return strip_codes(md + "\n")
 
 
 def check(md, name):
     for bad in ("Status:", "legal review (D18):", "Assessor Pack", "Assessors only", "Model grade"):
         assert bad not in md, f"{name}: internal text '{bad}' would reach trainees"
+    assert not CODE.search(md), f"{name}: decision code {CODE.search(md)[0]} would reach trainees"
 
 
 def build_trainee():
@@ -52,7 +80,8 @@ def build_trainee():
     assert n == 27, f"expected 27 lessons, built {n}"
     packs = [CUR / "core/case-study/CS-01_Trainee_Pack.md", *sorted((CUR / "case-study").glob("CS-0*_Trainee_Pack.md"))]
     for f in packs:
-        md = re.sub(r"^Status: .*\n", "", f.read_text(), flags=re.M)
+        md = strip_codes(re.sub(r"^Status: .*\n", "", f.read_text(), flags=re.M))
+        assert not CODE.search(md), f"{f.name}: decision code {CODE.search(md)[0]}"
         for bad in ("Assessors only", "Model grade"):
             assert bad not in md, f"{f.name}: {bad}"
         write_docx(md, OUT / "trainee" / "Case studies (HOLD until legal review)" / f"{f.stem.replace('_', ' ')}.docx")
