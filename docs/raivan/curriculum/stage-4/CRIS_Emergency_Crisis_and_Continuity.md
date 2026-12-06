@@ -2,7 +2,7 @@
 
 **Stage 4 Prepare · All levels · 150 min**
 *Why 150: this is where the client's plan meets a real day of flood, fire, bomb threat, unrest or breach, and people live or die by decisions taken in the first hour. Indian sites face that day every monsoon and every heatwave, and HNI families face extortion calls. Not 180, because C-08 already grades life-safety findings, BLDG and GOV 5.12 cover egress and the fire NOC, RISK covers the hazard picture and asset values, and running a live crisis is L3 work.*
-Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). No CRIS task carries the Legal flag; 17 are tagged IT/cyber (D40).*
+Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). No CRIS task carries the Legal flag; 25 are tagged IT/cyber (D40).*
 
 ---
 
@@ -51,7 +51,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 - **L1** checks that plans, rosters, kits, stocks and drill records exist, are current and match the site.
 - **L2** judges adequacy: BIA and recovery objectives, triggers, multi-site governance, legal duties, and every Design or Teach task (D36).
 - **L3 (crisis specialist, D1, D36)** judges live-response craft: bomb-threat credibility, search and standoff (1850, 1854, 1856); unrest posture and protest liaison (1878, 1880, 1888); the extortion protocol (4175); communications with victims' families (1977); cyber root cause with forensic experts (1913).
-- **Cyber tasks** (17 tagged IT/cyber): L1 and L2 check that the control exists and is evidenced; the cyber specialist judges it (D40).
+- **Cyber tasks** (25 tagged IT/cyber): L1 and L2 check that the control exists and is evidenced; the cyber specialist judges it (D40).
 
 | # | Sub-category | Tasks | Key tasks |
 |---|---|---|---|
@@ -278,7 +278,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1904 | Verify a CISO and Director of Physical Security operational partnership exists for cyber-physical resilience | L1 |  |
 | 1907 | Convene the CIRT and CMT immediately when a cyber breach is detected | L2 |  |
 | 1909 | Switch compromised HVAC, power and access control to local manual control modes | L2 |  |
-| 1912 | Notify affected clients, employees and regulators within legal windows under breach-notification laws | L2 |  |
+| 1912 | Notify within the legal windows: CERT-In within 6 hours of noticing a reportable incident (CERT-In Directions 2022); the Data Protection Board and affected persons without delay, with a detailed report to the Board within 72 hours, once the DPDP Rules 2025 breach provisions apply; sector regulators (RBI, SEBI, IRDAI) as their rules require | L2 |  |
 
 ### 5.4 Continuity plans, recovery & vital records (15 of 41)
 
@@ -357,7 +357,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2220 | Coordinate joint physical and logical incident response teams (CSIRT) | L2 |  |
 | 2221 | Establish a CSIRT following CERT-In guidance and a structured set-up process: stakeholders, sponsorship, plan, constituency, mission, funding, services, reporting, roles, workflows, phased rollout, metrics | L2 |  |
 | 2224 | Verify incident response policy includes management commitment, purpose, scope, incident definitions and severity classes | L1 |  |
-| 2227 | Define incident reporting protocols to internal functions, regulators and law enforcement | L2 |  |
+| 2227 | Define incident reporting protocols to internal functions, CERT-In (within 6 hours), sector regulators and law enforcement | L2 |  |
 | 2228 | Maintain an incident response capability to detect incidents, minimise loss, mitigate exploited weaknesses and restore services | L2 |  |
 
 ### 5.8 Emergency operations, incident command & liaison (15 of 32)

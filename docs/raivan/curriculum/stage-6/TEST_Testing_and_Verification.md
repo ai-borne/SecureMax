@@ -2,7 +2,7 @@
 
 **Stage 6 Assure · All levels · 150 min**
 *Why 150: testing turns a RAIVAN finding from opinion into proof, and red-team work is a premium service clients buy on its own. Not 180, because C-06 already teaches on-site testing and TECH the system checks; red-team depth goes to the L3 specialist case study (D34).*
-Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). 2 TEST tasks carry the Legal flag; 4 are tagged IT/cyber (cyber specialist review, D40).*
+Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). 2 TEST tasks carry the Legal flag; 5 are tagged IT/cyber (cyber specialist review, D40).*
 
 ---
 
@@ -281,7 +281,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3518 | Test mass notification systems periodically when the facility is occupied to confirm employees recognise signals | L1 |  |
 | 3520 | Control and monitor simulated use of force by armed personnel or role-players under non-hazardous conditions | L2 |  |
 | 3521 | Notify the local police station, fire station and 108 ambulance service of drill date, time and scope even if they do not participate, and tell 112 (ERSS) not to dispatch for a drill | L1 |  |
-| 3522 | Run simulated phishing exercises and physical egress drills | L3 |  |
+| 3522 | Run simulated phishing exercises (with the cyber specialist, under written client authorisation) and physical egress drills | L3 |  |
 | 3523 | Run safe, realistic scenario drills during shifts to test individual and team response | L1 |  |
 | 3524 | Conduct after-action reviews of real and drilled responses and adjust training to correct deficiencies | L2 |  |
 | 3525 | Conduct joint armed-attack drills with police, fire and ambulance services | L2 |  |
@@ -368,6 +368,6 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 
 *Notes for the reviews:*
 - *Legal review (D18): tasks 4183 (pretext tests on staff) and 4185 (hostile-surveillance exercise on the principal) carry the Legal flag. Both are L3 (D43). The review list proposes the flag for the other covert-entry, insider and cyber tests.*
-- *Cyber review (D40): the 4 IT/cyber-tagged tasks (3464, 3511, 3512, 3522), plus the untagged tasks with cyber content listed in section E of the Catalogue Review List.*
+- *Cyber review (D40): the 5 IT/cyber-tagged tasks (3511, 3512, 3513, 3515, 3522), plus the untagged tasks with cyber content listed in section E of the Catalogue Review List.*
 - *Red-team methods stay in the product (D17). The risk is managed by vetting buyers (§8).*
 - *Wording, Legal-flag, placement and new-task items found while drafting are on the Catalogue Review List (D41). The xlsx wording is quoted unchanged here.*

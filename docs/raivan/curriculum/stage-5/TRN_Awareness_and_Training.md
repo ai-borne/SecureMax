@@ -2,7 +2,7 @@
 
 **Stage 5 Train · All levels · 120 min**
 *Why 120: every control in the catalogue runs on people knowing their part, and the cheapest attacks on an Indian HNI family today (the "digital arrest" call, the fake courier, the fake official at the gate) go round the guards and straight to an untrained person. Not more, because C-06 and C-07 already teach how to test knowledge, INFO owns family OPSEC, CRIS owns drills and GRD owns guard training.*
-Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). 1 TRN task carries the Legal flag; 12 are tagged IT/cyber (cyber specialist review, D40).*
+Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). 1 TRN task carries the Legal flag; 11 are tagged IT/cyber (cyber specialist review, D40).*
 
 ---
 
@@ -271,7 +271,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2525 | Verify employees and contractors receive regular training on security policies and social-engineering threats | L1 |  |
 | 2527 | Educate travellers on public Wi-Fi hotspot risks and verify laptops disable auto-connection to unsecured access points | L2 |  |
 | 2529 | Train console operators to recognise and refuse credential-phishing and pretext-based technician calls | L2 | Legal |
-| 2530 | Provide training to counter insider and phishing risks and run phishing tests | L2 |  |
+| 2530 | Provide training to counter insider and phishing risks; phishing tests are run by the client's IT or the cyber specialist under written authorisation, and RAIVAN checks the results | L2 |  |
 | 2531 | Deliver continuous cyber hygiene training on social engineering, spear-phishing, ransomware lures, with a suspicious-email reporting mechanism | L2 |  |
 | 2532 | Train employees in information security: social engineering, phishing and clean-desk practice | L2 |  |
 | 2533 | Adapt awareness to remote work: home-office cyber hardening, VPN and remote device hygiene | L2 |  |

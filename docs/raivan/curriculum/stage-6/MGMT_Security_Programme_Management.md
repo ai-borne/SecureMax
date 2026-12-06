@@ -2,7 +2,7 @@
 
 **Stage 6 Assure · All levels · 150 min**
 *Why 150: this is the verdict a board or family head actually buys: is security run as a managed programme, with an owner, a budget tied to risk and a loop that closes its own gaps? Not 180, because C-02 and GOV 5.5 already teach ESRM and governance, RISK the risk register, and METR the metrics and corrective-action tracking.*
-Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). No MGMT task carries the Legal flag; 10 are tagged IT/cyber (cyber specialist review, D40).*
+Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). No MGMT task carries the Legal flag; 6 are tagged IT/cyber (cyber specialist review, D40).*
 
 ---
 

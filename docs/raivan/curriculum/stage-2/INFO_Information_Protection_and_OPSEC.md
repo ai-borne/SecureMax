@@ -2,7 +2,7 @@
 
 **Stage 2 Anticipate · All levels · 150 min**
 *Why 150: for an HNI family this is the biggest exposure. Schedules, homes and children are shown online, and staff phones carry the week's movements. For an enterprise it guards trade secrets and deal papers. Not 180, because C-03, C-04 and GOV already teach the law, NDAs and privacy, and the deep cyber tasks need a specialist.*
-Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35). Legal content: stage legal review (D18). 2 INFO tasks carry the Legal flag; 28 are tagged IT/cyber (specialist review, guide §4).*
+Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35). Legal content: stage legal review (D18). 2 INFO tasks carry the Legal flag; 34 are tagged IT/cyber (specialist review, guide §4).*
 
 ---
 
@@ -284,7 +284,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 |---|---|---|---|
 | 873 | Verify PACS and alarm networks are covered by ISO/IEC 27001 controls and audited by a CERT-In empanelled auditor (NCIIPC guidelines for CII) | L2 |  |
 | 875 | Review public disclosures and footprints (press releases, filings, investor calls, website, executive social media, partner sites) for security-sensitive leakage | L2 |  |
-| 877 | Preserve memory dumps, logs and network traffic for forensics; do not shut down devices where volatile data would be lost | L1 |  |
+| 877 | Verify the incident plan preserves memory, logs and network traffic for forensics: a trained examiner captures volatile data before any shutdown; others isolate the device from the network and leave it powered | L1 |  |
 | 879 | Verify removable and physical media (CDs, DVDs, USB, backup tapes, SSDs) are physically destroyed before disposal | L1 |  |
 | 881 | Verify on-premises Internal Use workstations use password screensavers with inactivity timeouts under 15 minutes | L1 |  |
 | 884 | Verify Highly Restricted external email is always encrypted; validate recipient identity and need before transfer | L2 |  |
@@ -445,5 +445,5 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 
 *Notes for the reviews:*
 - *Legal review (D18): task 843 (encryption of voice and cellular calls) and task 918 (withholding information from complainants) carry the Legal flag.*
-- *Cyber review (guide §4): besides the 28 IT/cyber-tagged tasks, these untagged tasks carry cyber content: 771, 806, 821, 823, 836, 841, 844, 846, 848, 871, 872, 979, 998, 1030, 1033, 1034.*
+- *Cyber review (guide §4): besides the 34 IT/cyber-tagged tasks (806, 823, 836, 841, 846 and 872 tagged in the D40 pre-review, 6 Dec 2026), these untagged tasks carry cyber content: 771, 821, 844, 848, 871, 979, 998, 1030, 1033, 1034.*
 - *Wording to review (xlsx quoted unchanged here): 806 "multi-pass overwriting or degaussing" does not fit SSDs and flash media; 949 cites EU ePrivacy rules, which do not apply in India; 1007 "raid, seize" can be done only by police or a court-appointed commissioner, not privately; 1010 "certified TSCM professionals": India has no national TSCM certification; 1039 lists the older ten CISSP domains.*

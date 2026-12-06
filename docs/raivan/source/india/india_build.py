@@ -15,7 +15,7 @@ from core_method import CORE  # noqa: E402
 from case_studies import CASES  # noqa: E402
 from question_bank import Q  # noqa: E402
 from exam_papers import build_papers, review_md, sheet_rows  # noqa: E402
-from india_overrides import ADD, LEGAL, MOVE, O, RAIVAN_ADD, REMOVE, SUB_RENAME  # noqa: E402
+from india_overrides import ADD, IT_TAG, LEGAL, MOVE, O, RAIVAN_ADD, REMOVE, SUB_RENAME  # noqa: E402
 
 NAMES = {"GOV": "Engagement, legal & compliance", "RISK": "Threat & risk assessment",
          "SITE": "Site, perimeter & environmental design", "BLDG": "Building & structural hardening",
@@ -54,6 +54,8 @@ for r in base:
     if i in O:
         task, label, note = O[i]
     fl = [f for f in (flags or "").split("; ") if f and not f.startswith("US law")]
+    if i in IT_TAG:
+        it = "IT/cyber" if IT_TAG[i] else ""
     if i in LEGAL and "India legal review" not in fl:
         fl.append("India legal review")
     rows.append({"id": i, "code": code, "sub": sub, "task": task, "label": label, "source": refs,

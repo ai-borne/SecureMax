@@ -2,7 +2,7 @@
 
 **Stage 3 Plan · All levels · 180 min**
 *Why 180: cameras, alarms and access control are where clients spend most, and where audits find most (CS-01: two cameras offline for six weeks, a zone bypassed for months). Not more, because C-06 already teaches testing on site, and the cyber depth goes to the specialist (D40).*
-Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). 2 TECH tasks carry the Legal flag; 105 are tagged IT/cyber (cyber specialist review, D40).*
+Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). 2 TECH tasks carry the Legal flag; 131 are tagged IT/cyber (cyber specialist review, D40).*
 
 ---
 
@@ -267,7 +267,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1530 | Require multi-factor access (card + PIN + biometric) for high-security points such as server rooms and vaults | L2 |  |
 | 1532 | Test multi-factor and one-time-passcode authentication against real-time credential interception and counterfeit-page attacks | L3 | Legal |
 | 1533 | Verify RFID credential risk is mitigated by shielding or dual-factor authentication | L2 |  |
-| 1534 | Replace Wiegand reader links with encrypted, mutually authenticated protocols (e.g. OSDP AES-128) that resist sniffing, splicing and falsified credentials | L2 |  |
+| 1534 | Replace Wiegand reader links with encrypted, mutually authenticated protocols (e.g. OSDP v2 Secure Channel, AES-128; IEC 60839-11-5) that resist sniffing, splicing and falsified credentials | L2 |  |
 | 1542 | Change default and weak admin passwords and accounts on deployment; prevent reuse across systems; verify privileged device credentials are secured | L1 |  |
 | 1544 | Verify authorisation rights are granted by role and reviewed | L1 |  |
 | 1545 | Restrict administrative privileges and enforce separation of duties so no single administrator can create untraceable credentials or control data systems unchecked | L2 |  |
@@ -303,9 +303,9 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 
 | # | Task | Level | Flag |
 |---|---|---|---|
-| 1611 | Synchronise clocks (NTP) so physical alarm, video, firewall and access logs correlate for forensic use; verify device time stamps are accurate | L1 |  |
+| 1611 | Synchronise clocks to NIC or NPL NTP servers, or sources traceable to them (CERT-In Directions 2022), so physical alarm, video, firewall and access logs correlate for forensic use; verify device time stamps are accurate | L1 |  |
 | 1612 | Keep immutable access-control audit logs and door transaction records that administrators cannot delete or disable, including system changes | L2 |  |
-| 1613 | Aggregate and monitor firewall, IDS, host and access logs in real time (SIEM or PSIM) to detect unauthorised access | L2 |  |
+| 1613 | Aggregate and monitor firewall, IDS, host and access logs in real time (SIEM or PSIM) to detect unauthorised access, and keep ICT logs for at least 180 days in India (CERT-In Directions 2022) | L2 |  |
 | 1615 | Record video and log evidence so forensic examiners can correlate physical and logical events | L2 |  |
 | 1616 | Verify video and log evidence chain of custody is maintained during breach response | L1 |  |
 | 1617 | Verify physical access log monitoring is performed during a logical intrusion | L2 |  |
@@ -472,5 +472,5 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 
 *Notes for the reviews:*
 - *Legal review (D18): task 1516 (extracting data from mobile devices and examining interception devices) and task 1532 (testing MFA and one-time passcodes against interception and fake-page attacks) carry the Legal flag. Both are L3.*
-- *Cyber review (D40): the 105 IT/cyber-tagged tasks, plus the untagged tasks with cyber content listed in section E of the Catalogue Review List.*
+- *Cyber review (D40): the 131 IT/cyber-tagged tasks, plus the untagged tasks with cyber content listed in section E of the Catalogue Review List.*
 - *Wording, Legal-flag, placement and new-task items found while drafting are on the Catalogue Review List (D41). The xlsx wording is quoted unchanged here.*

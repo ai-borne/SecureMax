@@ -2,7 +2,7 @@
 
 **Stage 6 Assure · All levels · 120 min**
 *Why 120: METR decides whether the client's leadership sees its security risk in ₹, funds the fixes and closes them, and the Assure engagement models sell exactly this. Not more, because C-02 (cost-justified controls), C-08 (grading), C-09 (the report) and C-10 (the tracker) already teach RAIVAN's side.*
-Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). No METR task carries the Legal flag; 4 are tagged IT/cyber (D40).*
+Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). No METR task carries the Legal flag; 2 are tagged IT/cyber (D40).*
 
 ---
 
@@ -122,7 +122,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 - **Log the symptoms:** anomalies and variances, systematically, so trends show (3641).
 - **Shrinkage thresholds hide theft** (3642): "within 1.5%" is not "no theft".
 - **After a change, check the losses:** correlate theft with guard staffing changes (3643); compare before and after programme changes (3644).
-- **One enterprise-wide loss database** (3645, IT/cyber tag) feeds ROI reporting.
+- **One enterprise-wide loss database** (3645) feeds ROI reporting.
 
 ### Security KPIs & operational metrics
 - **Measure effect, not activity:** breach rates, not alarm counts (3664).
@@ -243,7 +243,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3594 | Report information-compromise impact objectively to executive leadership and the board, and deliver comprehensive compromise impact reports | L2 |  |
 | 3595 | Issue regular written reports on security progress, staff performance, spend and IAP risk metrics to all management levels | L2 |  |
 | 3596 | Present risk and solution options to executives with balanced probabilities and options, not a single framing | L2 |  |
-| 3598 | Quantify productivity loss and breach cost per compromised record (DPDP intimation to each affected person, Board penalties, CERT-In reporting) to build the ISS business case | L2 |  |
+| 3598 | Quantify productivity loss and breach cost per compromised record (DPDP intimation to each affected person, Board penalties, CERT-In reporting), using current published India breach-cost figures, to build the ISS business case | L2 |  |
 | 3599 | Assess the financial exposure of cyber-fraud and breach liabilities (DPDP penalties; for banks, RBI rules on customer liability in unauthorised electronic transactions) to inform the ISS budget | L2 |  |
 
 ### 5.4 Consultant & project performance tracking (3 of 3)
@@ -398,5 +398,5 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 
 *Notes for the reviews:*
 - *Legal review (D18): no METR task carries the Legal flag. The board-reporting anchors in Key concepts (Companies Act ss.134 and 177; SEBI LODR Reg 21; BRSR) are cited in good faith for counsel. Proposed Legal-flag additions are on the Catalogue Review List.*
-- *Cyber review (D40): the 4 IT/cyber-tagged tasks (3599, 3645, 3692, 3698), plus the untagged tasks with cyber content listed on the Catalogue Review List.*
+- *Cyber review (D40): the 2 IT/cyber-tagged tasks (3599, 3698), plus the untagged tasks with cyber content listed on the Catalogue Review List.*
 - *Wording, Legal-flag, placement and new-task items found while drafting are on the Catalogue Review List (D41). The xlsx wording is quoted unchanged here.*

@@ -435,3 +435,12 @@ for _i, (_task, _label) in {**_P41a, **_P41b}.items():
     _old = O.get(_i)
     O[_i] = (_task, _label, f"{_old[2]}; {_N41}" if _old else _N41)
 LEGAL |= _L41
+
+# ---- D40 pre-review (6 Dec 2026): cyber wording and IT/cyber tags; signed off by the named cyber specialist (D40).
+from india_overrides_d40 import EXTRA_LEGAL as _L40, IT_OFF as _OFF40, IT_ON as _ON40, N as _N40, P as _P40  # noqa: E402
+
+for _i, (_task, _label) in _P40.items():
+    _old = O.get(_i)
+    O[_i] = (_task, _label, f"{_old[2]}; {_N40}" if _old else _N40)
+LEGAL |= _L40
+IT_TAG = {**{_i: False for _i in _OFF40}, **{_i: True for _i in _ON40}}

@@ -2,7 +2,7 @@
 
 **Stage 6 Assure · All levels · 150 min**
 *Why 150: clients lose more to fraud, theft and insiders than to break-ins, and a badly run enquiry turns a loss into a lawsuit. Not 180, because C-03, C-07 and GOV 5.8 already teach evidence, interviewing and the law, and the hands-on technique belongs to the L3 investigator track (D34).*
-Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). 37 INV tasks carry the Legal flag; 7 are tagged IT/cyber (cyber specialist review, D40).*
+Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). 37 INV tasks carry the Legal flag; 6 are tagged IT/cyber (cyber specialist review, D40).*
 
 ---
 
@@ -315,7 +315,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2912 | Maintain chain of custody for seized physical servers, hard drives and network logs with IT during breach response | L1 |  |
 | 2913 | Investigate unauthorised NEFT, RTGS, UPI and card transactions to establish whether bank security procedures were adequate, reporting within RBI timelines | L3 |  |
 | 2914 | Verify the breach-notification procedure notifies affected individuals and the Data Protection Board (and media where appropriate) for large health-data breaches | L1 |  |
-| 2915 | Notify individuals when unencrypted personal information is, or is reasonably believed to be, acquired by unauthorised persons | L1 |  |
+| 2915 | Notify affected individuals of a personal data breach as the DPDP Rules 2025 require once in force (the law gives no exemption for encrypted data), and earlier where a contract or sector rule requires | L1 |  |
 | 2916 | Verify the sensitivity of stolen or compromised personal records is assessed against business and privacy impact | L2 |  |
 | 2919 | Investigate information compromises thoroughly under counsel direction, establishing root cause, data scope and containment | L3 |  |
 | 2921 | Maintain liaison with local police, state cyber cells, CERT-In and international agencies on information compromises | L1 |  |
@@ -336,7 +336,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2980 | Use only legal methods and sources for intelligence collection | L1 |  |
 | 2985 | Access medical, financial and other protected records only through lawful means | L1 |  |
 | 2986 | Gather competitive or threat intelligence only through legal and ethical open-source means | L1 |  |
-| 2987 | Search surface, deep and dark web sources only where lawful and within approved tools | L2 |  |
+| 2987 | Search surface, deep and dark web sources only where lawful, with approved tools on isolated systems, without buying data or engaging sellers, and with counsel's approval | L2 |  |
 | 3007 | Corroborate information from secondary internet sources against the original source | L1 |  |
 | 3013 | Limit social media investigations to violence, unlawful activity, sexually explicit material and criminal or hostile associations, under counsel guidance | L3 |  |
 
@@ -448,7 +448,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3367 | Hand over information to the client representative only, so that confidentiality is protected | L1 |  |
 | 3369 | Ship and receive evidence and high-value material under documented custody controls | L1 |  |
 | 3370 | Verify multiple reporting channels (management, security, anonymous hotline) are available and functioning | L1 |  |
-| 3371 | Verify whether access-control records can be spoofed or used by another card holder, and verify them against card-sharing before relying on them as evidence | L2 |  |
+| 3371 | Verify whether access-control records can be spoofed, cloned or used by another card holder (e.g. 125 kHz proximity cards), and corroborate them with video, biometric or PIN records before relying on them as evidence | L2 |  |
 | 3385 | Assess investigator candidates' education, current training and certifications (e.g. CFE, CFI as examples, not requirements: India has no statutory investigator qualification) | L2 |  |
 | 3390 | Investigate employee misconduct in line with policy and legal limits | L3 |  |
 | 3392 | Avoid coercive interview techniques and unfounded promises of leniency that can produce false confessions | L1 |  |
@@ -477,5 +477,5 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 
 *Notes for the reviews:*
 - *Legal review (D18): 37 INV tasks carry the Legal flag, almost all on undercover work (3142–3220, 3364, 3366, 3444). Five are set to L1 under the core-taught exception (D36), because C-03 already teaches their rule to all levels: 2738 (polygraph and narco analysis only through police, Selvi), 2751 and 2836 (firearms evidence left for the police, Arms Act), 2840 (test-firing left to the FSL) and 3017 (no private polygraph).*
-- *Cyber review (D40): the 7 IT/cyber-tagged tasks, plus the untagged tasks with cyber content listed in section E of the Catalogue Review List.*
+- *Cyber review (D40): the 6 IT/cyber-tagged tasks, plus the untagged tasks with cyber content listed in section E of the Catalogue Review List.*
 - *Wording, Legal-flag, placement and new-task items found while drafting are on the Catalogue Review List (D41). The xlsx wording is quoted unchanged here.*

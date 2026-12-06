@@ -2,7 +2,7 @@
 
 **Stage 5 Train · All levels · 180 min**
 *Why 180: the guard force is the commonest RAIVAN finding and, at most clients, the largest recurring line in the security budget. The fixes (rosters, night checks, post orders, a fair wage that reaches the guard) are cheap, and they change what the client gets every night. Not more, because C-03 teaches the law, GOV 5.2 the agency contract, ACC the gate duties and TRN staff awareness.*
-Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). 3 GRD tasks carry the Legal flag; 4 are tagged IT/cyber.*
+Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). 3 GRD tasks carry the Legal flag; 1 is tagged IT/cyber.*
 
 ---
 

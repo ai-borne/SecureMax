@@ -2,7 +2,7 @@
 
 **Stage 3 Plan · All levels · 120 min**
 *Why 120: the building is the delay that stands between detection and the asset, and the clash between locking and escape is where Indian sites both fail audits and lose lives. Not more, because C-02 already teaches delay against response, C-06 how to test doors and alarms, and GOV 5.12 the NBC 2016, fire NOC and egress law; much of the rest is checked against drawings and certificates.*
-Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). No BLDG task carries the Legal flag; 3 are tagged IT/cyber (D40).*
+Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). No BLDG task carries the Legal flag; 2 are tagged IT/cyber (D40).*
 
 ---
 
