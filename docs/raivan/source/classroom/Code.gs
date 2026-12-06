@@ -47,7 +47,7 @@ function fillForm_(form, spec) {
   form.setIsQuiz(true)
     .setDescription(spec.intro)
     .setShuffleQuestions(true)
-    .setCollectEmail(true)
+    .setEmailCollectionType(FormApp.EmailCollectionType.VERIFIED) // the signed-in account, not typed
     .setLimitOneResponsePerUser(true)
     .setPublishingSummary(false)
     .setShowLinkToRespondAgain(false);
