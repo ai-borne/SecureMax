@@ -97,11 +97,6 @@ async function handleVerify(request: Request, userId: string) {
 
   const { razorpay_order_id, razorpay_payment_id, razorpay_signature } = parsed.data;
 
-  const alreadyProcessed = await isWebhookProcessed(razorpay_order_id);
-  if (alreadyProcessed) {
-    return apiSuccess({ verified: true, report_unlocked: true, idempotent: true });
-  }
-
   const isValid = verifySignature({ razorpay_order_id, razorpay_payment_id, razorpay_signature });
   if (!isValid) {
     await logPaymentVerification(
@@ -114,7 +109,12 @@ async function handleVerify(request: Request, userId: string) {
     return apiError('Invalid payment signature', 400);
   }
 
+  // Signature is valid, so the order id is genuine. The unlock is scoped to the caller's own
+  // session (RLS) and idempotent, so a repeat call or a non-owner never reports a false unlock.
   const { unlocked } = await persistPaymentUnlock(razorpay_order_id, userId);
+  if (await isWebhookProcessed(razorpay_order_id)) {
+    return apiSuccess({ verified: true, report_unlocked: unlocked, idempotent: true });
+  }
   await logPaymentVerification(
     razorpay_order_id,
     razorpay_payment_id,

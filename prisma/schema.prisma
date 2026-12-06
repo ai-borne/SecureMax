@@ -445,7 +445,9 @@ model ApiKey {
   rotatedAt       DateTime? @map("rotated_at")
   revokedAt       DateTime? @map("revoked_at")
 
-  @@unique([provider, status]) // Only one active key per provider at a time
+  // One ACTIVE key per provider is enforced by a partial unique index (see migration
+  // 20261206120000_api_keys_active_unique) — Prisma can't express it, and a plain
+  // (provider, status) unique blocked a second rotated/revoked row per provider.
   @@index([provider, status])
   @@map("api_keys")
 }

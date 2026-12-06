@@ -111,6 +111,9 @@ export const env = {
   get RAZORPAY_SECRET(): string {
     return read('RAZORPAY_SECRET');
   },
+  get RAZORPAY_WEBHOOK_SECRET(): string {
+    return read('RAZORPAY_WEBHOOK_SECRET');
+  },
   get RESEND_API_KEY(): string {
     return read('RESEND_API_KEY');
   },

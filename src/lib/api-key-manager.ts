@@ -19,6 +19,25 @@ export interface ApiKeyManagerOptions {
   decryptedKey?: boolean; // Return decrypted key for immediate use
 }
 
+/** Marks the provider's active key (if any) as rotated and audits it. */
+async function retireActiveKey(provider: string, actor: string): Promise<void> {
+  const oldKey = await prisma.apiKey.findFirst({
+    where: { provider, status: 'active' },
+  });
+  if (!oldKey) return;
+
+  await prisma.apiKey.update({
+    where: { id: oldKey.id },
+    data: { status: 'rotated', rotatedAt: new Date() },
+  });
+  await logApiKeyAudit({
+    apiKeyId: oldKey.id,
+    action: 'rotated',
+    actor,
+    status: 'success',
+  });
+}
+
 /**
  * Store a new API key securely
  * Encrypts the key and logs the action
@@ -32,18 +51,16 @@ export async function storeApiKey(
   const encrypted = encrypt(keyValue);
   const encryptedName = encrypt(keyName);
 
-  const apiKey = await prisma.apiKey.upsert({
-    where: { provider_status: { provider, status: 'active' } },
-    create: {
+  // A provider has at most one active key: retire the current one first so the
+  // new value becomes the active key (never drop the new value).
+  await retireActiveKey(provider, actor);
+
+  const apiKey = await prisma.apiKey.create({
+    data: {
       provider,
       keyNameEncrypted: encryptedName,
       keyEncrypted: encrypted,
       status: 'active',
-    },
-    update: {
-      // If updating, mark old as rotated first
-      status: 'rotated',
-      rotatedAt: new Date(),
     },
   });
 
@@ -106,27 +123,7 @@ export async function rotateApiKey(
   newKeyValue: string,
   actor: string = 'admin',
 ): Promise<ApiKey> {
-  // Mark old key as rotated
-  const oldKey = await prisma.apiKey.findFirst({
-    where: { provider, status: 'active' },
-  });
-
-  if (oldKey) {
-    await prisma.apiKey.update({
-      where: { id: oldKey.id },
-      data: {
-        status: 'rotated',
-        rotatedAt: new Date(),
-      },
-    });
-
-    await logApiKeyAudit({
-      apiKeyId: oldKey.id,
-      action: 'rotated',
-      actor,
-      status: 'success',
-    });
-  }
+  await retireActiveKey(provider, actor);
 
   // Create new key
   const encrypted = encrypt(newKeyValue);
