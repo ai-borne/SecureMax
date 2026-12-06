@@ -377,7 +377,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 | 235 | Verify the contract legally transfers premises liability to the contractor | L2 |  |
 | 236 | Verify the contract defines the boundaries of agency so the client is not liable for contractor officers' unauthorised or negligent acts | L2 |  |
 | 237 | Verify contractor non-cancellable insurance with 15-day notice; obtain COIs before commencement and annually | L1 |  |
-| 238 | Verify the contractor covers its staff under ESIC or the Employees' Compensation Act 1923, with employer's liability insurance | L1 |  |
+| 238 | Verify the contractor covers its staff under ESIC or employees' compensation law as in force (Employees' Compensation Act 1923 or its successor under the Code on Social Security 2020), with employer's liability insurance | L1 |  |
 | 239 | Verify contractor and consultant liability insurance (CGL, E&O, auto, umbrella, fidelity bond, indemnity) is in place before engagement | L1 |  |
 | 241 | Verify liability insurance limits are raised before security staff are armed | L1 |  |
 | 242 | Verify the insurance carrier is notified of any weapon deployment | L1 |  |

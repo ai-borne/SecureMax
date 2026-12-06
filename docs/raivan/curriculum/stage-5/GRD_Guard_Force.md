@@ -251,13 +251,13 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2241 | Assess guard-model risks: turnover, loyalty dilution, dependence on agency standards, coordination boundaries | L2 |  |
 | 2242 | Verify the guard force covers access control, patrol, escort, fire inspection, monitoring, emergency response, de-escalation and observe-and-report | L1 |  |
 | 2243 | Determine officer numbers from risk profile, layout, occupancy, operating hours, access points, asset value and escort frequency | L2 |  |
-| 2244 | Calculate post staffing from weekly hours (168/40 = 4.2 FTE), planning 4.5 per 24/7 post and up to 5.0 with leave and training | L2 |  |
+| 2244 | Calculate post staffing from weekly hours for the applicable working week (48 hours under the OSH Code gives 168/48 = 3.5 FTE per 24/7 post before leave, rest days and training) and verify the plan adds cover for leave and training | L2 |  |
 | 2247 | Verify guard staffing and skills match post requirements (static vs SOC dispatch) and surge needs, avoiding mismatches that cause failed response | L2 |  |
-| 2251 | Schedule to avoid overtime at twice the wage rate (Code on Wages / OSH Code); track overtime against fatigue and poor judgement | L2 |  |
+| 2251 | Schedule to keep overtime within OSH Code and state-rule caps and paid at twice the ordinary rate (Code on Wages); track overtime against fatigue and poor judgement | L2 |  |
 | 2252 | Verify rotating shifts give officers at least three consecutive days off | L1 |  |
 | 2254 | Verify planned shift overlaps at peak periods and log meal periods to confirm officer location | L1 |  |
 | 2255 | Verify contract post schedule and weekly hours reconcile to staffing counts | L1 |  |
-| 2257 | Verify officers do not work concurrent contractor accounts, exceed 12 continuous hours, 48 weekly hours (Sat-Fri) or two shifts per week | L1 |  |
+| 2257 | Verify officers do not work concurrent contractor accounts or exceed 12 continuous hours, the weekly hours and overtime caps in the OSH Code and state rules, or two double shifts per week | L1 |  |
 | 2258 | Verify night-shift fatigue controls: at least two full nights' sleep between rotations and limited consecutive workdays | L1 |  |
 | 2259 | Apply vigilance countermeasures: scheduled rest or naps, duty rotation, status check-ins, environmental control of control rooms | L2 |  |
 | 2262 | Assess work-area conditions (seating, ergonomics, climate) and their effect on officer vigilance | L2 |  |
@@ -352,14 +352,14 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 |---|---|---|---|
 | 2326 | Verify guard screening, licensing, initial training and recurring emergency exercises meet PSARA and state rules | L1 |  |
 | 2327 | Verify officer pre-employment background checks: employment, military, education and references | L1 |  |
-| 2328 | Verify criminal records and fingerprint checks for officers | L1 |  |
-| 2329 | Verify officer pre-employment and randomised ongoing drug testing | L1 |  |
+| 2328 | Verify police verification of officers under PSARA and state rules (private employers cannot run fingerprint checks) | L1 |  |
+| 2329 | Verify officer pre-employment and ongoing drug testing is consent-based and limited to safety-sensitive roles, as for GOV 136 (NDPS Act) | L1 |  |
 | 2330 | Verify each officer passes criminal, licence and drug screens and is interviewed and approved by the security manager before deployment | L1 |  |
 | 2331 | Verify armed and high-risk officers undergo psychological evaluation or profiling | L1 |  |
-| 2332 | Verify officers meet physical standards for patrol and evacuation: height-weight, corrected vision, colour, hearing, stamina, 23 kg lift | L1 |  |
-| 2333 | Verify medical examination within 90 days before deployment and annual re-certification within 30 days of anniversary | L1 |  |
+| 2332 | Verify officers meet the physical standards in the state PSAR Rules, read with the RPwD Act 2016, for patrol and evacuation: vision, hearing, stamina and lifting ability | L1 |  |
+| 2333 | Verify the medical examination before deployment and the annual re-certification follow the state PSAR Rules and the contract | L1 |  |
 | 2334 | Conduct a standardised physical demands inventory for each post for fair, disability-inclusive screening under the RPwD Act 2016 | L2 |  |
-| 2335 | Verify minimum experience: officers one year of satisfactory security work; supervisors two years of supervisory work | L1 |  |
+| 2335 | Verify minimum experience set by the contract (a contract or RAIVAN benchmark, not law): officers one year of satisfactory security work; supervisors two years of supervisory work | L1 |  |
 | 2336 | Define officer qualifications in written job descriptions (honesty, courage, communication, appearance, coachability) and select against them | L2 |  |
 | 2337 | Screen security staff for required skills, initiative, learning aptitude and cultural fit against each position | L2 |  |
 | 2338 | Match candidate personality and cognitive traits to post demands using structured assessments | L2 |  |
@@ -393,14 +393,14 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2365 | Verify basic training passing score (80%) and cover use-of-force, legal and report-writing content; train security staff on the same | L1 |  |
 | 2366 | Verify officers hold current CPR/AED, first aid and fire extinguisher certifications; train all security personnel in first aid, CPR and AED | L1 |  |
 | 2367 | Verify on-the-job training under a certified field training officer, with supervised task checklists signed and filed | L1 |  |
-| 2370 | Verify pre-assignment training: 8 hours classroom and 16 hours supervised OJT before active duty, at contractor expense | L1 |  |
+| 2370 | Verify pre-assignment training meets the PSARA Central Model Rules and state PSAR Rules (hours differ by state and for ex-servicemen), plus supervised site-specific on-the-job training before active duty, at contractor expense | L1 |  |
 | 2371 | Verify pre-assignment training covers arrest, search, detention and force law; fire and sprinkler operation; incident reporting; appearance and lines of authority | L1 |  |
 | 2372 | Require agency-funded site-specific pre-assignment training hours for replacement officers | L2 |  |
 | 2374 | Verify officers are fully proficient in every item of equipment and procedure they must execute | L1 |  |
 | 2375 | Verify structured site orientation is completed before independent duty | L1 |  |
 | 2376 | Verify officers know location and operation of executive and safety contacts, post phones, call boxes, fire pull boxes, smoke detectors and exits | L1 |  |
 | 2380 | Verify written policy and trained verbal de-escalation and crisis intervention for disruptive or distressed persons; officers know when to call EMS | L1 |  |
-| 2386 | Train guards in civil liability, unlawful detention (BNS), right of private defence, private-person arrest under BNSS s.40, OSH Code and DPDP compliance | L2 |  |
+| 2386 | Train guards in the limits of their powers: unlawful detention and wrongful restraint (BNS), right of private defence, private-person arrest under BNSS s.40, OSH Code and DPDP compliance | L2 |  |
 | 2399 | Run training needs assessment from legal mandates, standards, insurer guidance, incident data and job task analysis; cover licensing, weapons qualification and audit gaps | L2 |  |
 | 2402 | Confirm training is the right fix for a documented knowledge or skill gap, not job design, equipment, wage or morale | L2 |  |
 | 2438 | Engage external specialists for restraint techniques, pepper spray and verbal de-escalation, where lawful | L2 | Legal |
@@ -420,7 +420,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2449 | Verify officer equipment and communications gear are reliable | L1 |  |
 | 2450 | Verify courteous public-relations conduct, with no arguments with employees or visitors and disputes reported to a supervisor | L1 |  |
 | 2451 | Verify attention to duty: no reading, television, personal music or non-official personal mobile use on duty | L1 |  |
-| 2452 | Verify officers report personal criminal convictions to the employer as licensing law requires | L1 |  |
+| 2452 | Verify officers report personal criminal convictions to the employer as the PSARA and state rules or the contract require | L1 |  |
 
 ### 5.13 Use of force, weapons & less-lethal (15 of 19)
 
@@ -436,7 +436,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2462 | Verify stun guns, CEDs and batons are used only where stand-off and risk are assessed, and secondary fall injury is considered | L2 |  |
 | 2465 | Verify non-lethal tools (batons, pepper spray) are lawful and issued only with training; electric-shock weapons and handcuff use by private guards need legal review | L2 | Legal |
 | 2466 | Verify a use-of-force policy defines force boundaries, complies with statute, applies a minimum-necessary continuum and is backed by documented training | L2 |  |
-| 2467 | Verify use-of-force continuum is applied (presence, verbal, control holds, chemical, intermediate weapons, deadly force), scaling down as threat reduces | L2 |  |
+| 2467 | Verify force is applied only within the right of private defence (BNS ss.34-44): presence, verbal, then the minimum physical control needed, scaling down as the threat reduces, with any equipment used only where lawful and trained | L2 |  |
 | 2468 | Verify immediate aftercare and medical attention is provided to any subject subjected to force | L1 |  |
 | 2469 | Verify handcuffs are carried or used only after formal initial and recurring training and applied safely to avoid positional asphyxia | L1 |  |
 | 2470 | Verify officers follow the deadly-force restriction: drawn or discharged only in self-defence or to protect others from imminent grave harm | L1 |  |

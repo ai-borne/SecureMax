@@ -11,6 +11,7 @@ Your trainer: founder@ai-borne.in
 - Open **Classwork**. Lessons appear as we release them. Start with C-01 and go in order.
 - Read each lesson fully and do its practice quiz. The practice answers are printed in the lesson.
 - The lessons are the only study material you need.
+- The Stage lessons (after the Core module) are in final review. Wording may be refined; your trainer will tell you if anything changes that affects an exam.
 
 ## 3. Sit the exam
 - Each exam is a Classroom assignment. The exam link is in the assignment instructions.
@@ -29,6 +30,10 @@ Your trainer: founder@ai-borne.in
 - The form will not show a mark. We mark by hand and return it in Classroom, within 3 working days.
 - If you do not pass, your trainer will tell you the resit date. The resit is a different paper.
 - You get one attempt per paper. The form will not let you submit twice.
+
+## Case studies (L2 and L3 only)
+- A case study is a written audit task in Classroom, open book (the lessons and the catalogue). Your trainer tells you which one to sit and when.
+- Write your answer in one Google Doc, then press **Turn in**. L2 and L3 trainees are marked by an assessor, within 3 working days.
 
 ## Problems?
 Write to founder@ai-borne.in. Do not send exam answers by email.

@@ -134,6 +134,13 @@ wb.save(S / "RAIVAN_Audit_Task_Catalogue.xlsx")
 # Trainee copy (D29): the same workbook without the assessor-only sheets.
 for name in ["Case studies", "Question bank", "Exam papers"]:
     del wb[name]
+# D41 marker is for counsel and the master copy only; trainees see a neutral wording.
+for _ws, _col in ((wb["Catalogue"], 8), (wb["India changes"], 2)):
+    for _row in _ws.iter_rows(min_row=2, min_col=_col + 1, max_col=_col + 1):
+        for _c in _row:
+            if isinstance(_c.value, str) and "D41 India wording (pending counsel)" in _c.value:
+                _c.value = _c.value.replace("; D41 India wording (pending counsel)", "").replace(
+                    "D41 India wording (pending counsel)", "India wording aligned to Indian law")
 wb.save(S / "RAIVAN_Audit_Task_Catalogue_Trainee.xlsx")
 
 # ---- question bank review file (assessors only, D29)

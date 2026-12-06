@@ -203,7 +203,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1098 | Verify CPTED zoning: high-visitor areas near perimeter, restricted facilities isolated | L1 |  |
 | 1099 | Apply CPTED principles to site design: territoriality, natural surveillance, natural access control, maintenance, legitimate activity support | L2 |  |
 | 1100 | Assess CPTED features: lighting, landscaping and natural access-control corridors | L2 |  |
-| 1101 | Verify layered Defense-in-Depth controls are applied rather than isolated measures | L1 |  |
+| 1101 | Verify layered Defence-in-Depth controls are applied rather than isolated measures | L1 |  |
 | 1102 | Assess deterrence measures: warning signs, security lighting, visible cameras, uniformed officers | L2 |  |
 | 1103 | Verify denial measures: physical barriers, locked doors, vaults, access control systems | L1 |  |
 | 1104 | Design all physical security measures around Deter, Detect, Delay and Deny | L2 |  |
@@ -257,7 +257,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 |---|---|---|---|
 | 1136 | Verify interior and exterior lighting adequacy, emergency backup and wiring integrity | L2 |  |
 | 1137 | Verify exterior lighting levels by area: perimeter, walkways, roads, entrances, facades, parking, loading docks, gatehouse, control room, bank areas | L1 |  |
-| 1138 | Verify lighting uniformity ratios against IS 3646 and NBC Part 8 (IES as international reference) | L1 |  |
+| 1138 | Verify lighting uniformity ratios against NBC 2016 Part 8 and the relevant IS code for the area lit (IES as international reference) | L1 |  |
 | 1139 | Verify lighting is designed for security objectives, not only energy saving | L2 |  |
 | 1140 | Verify lighting spill, light trespass and glare are controlled with full-cutoff, directional fixtures | L1 |  |
 | 1141 | Verify lighting does not blind officers, response forces or cameras; balance interior and exterior light | L1 |  |
@@ -266,7 +266,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1145 | Verify pole spacing gives lighting overlap (twice mast height) and secondary restraint in vibration areas | L1 |  |
 | 1147 | Verify backup power (batteries, generators, UPS) for security lighting on high-security areas and egress routes | L1 |  |
 | 1148 | Verify lighting is operated by photosensors or timers and that outages are detected | L1 |  |
-| 1149 | Verify perimeter fence lighting meets the regulatory minimum (e.g. 2 lux) at the fence and clear zone | L1 |  |
+| 1149 | Verify perimeter fence lighting meets the lux level set in the site's security design (no Indian rule sets a fence-line minimum; treat it as a RAIVAN benchmark) at the fence and clear zone | L1 |  |
 | 1150 | Verify building exterior and approaches are illuminated and free of hiding places | L1 |  |
 | 1151 | Assess lighting for deterrence, detection and CCTV support, and for public/private space and liability | L2 |  |
 | 1152 | Verify exterior and interior lighting balance so interior is not visible from outside | L1 |  |
@@ -280,8 +280,8 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1157 | Verify pedestrian paths are separated from vehicle paths and pass the attendant station | L1 |  |
 | 1158 | Verify vehicle access points are minimised and parking is controlled or removed beneath facilities | L1 |  |
 | 1159 | Verify parking is placed far from the building within view of occupied rooms | L1 |  |
-| 1160 | Verify parking lighting levels: about 55-65 lux in stairs, lifts and ramps; 55 lux on walkways; 30 lux in open lots | L1 |  |
-| 1161 | Verify parking entrance lighting (100 lux or twice surrounding), fence illumination at least half average on both sides, and pathway lighting (30 lux, max 4:1) | L1 |  |
+| 1160 | Verify parking lighting levels against NBC 2016 Part 8 and the site lighting design (international guidance: about 55-65 lux in stairs, lifts and ramps; 55 lux on walkways; 30 lux in open lots) | L1 |  |
+| 1161 | Verify parking entrance lighting (international guidance: 100 lux or twice surrounding), fence illumination at least half average on both sides, and pathway lighting (30 lux, max 4:1), against NBC 2016 Part 8 | L1 |  |
 | 1162 | Verify pedestrian-level lighting in parking to reduce car-glass reflection and shadows; light-coloured garage interior | L1 |  |
 | 1163 | Verify parking signage is lit with letters at least 200 mm tall and graffiti removed promptly | L1 |  |
 | 1164 | Assess mixed-use parking (retail frontage) to increase territoriality | L2 |  |
@@ -302,7 +302,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1177 | Confirm physical protection system can assess detected events before initiating emergency response | L1 |  |
 | 1179 | Reassess site controls when nearby changes (e.g. new rail station) increase pedestrian cut-throughs; add walls, signage or staffed portals | L2 |  |
 | 1181 | Verify exterior sensors are sited on flat terrain and clear of obstructions (active IR, microwave) | L1 |  |
-| 1185 | Maintain clear physical, symbolic (signage) and verbal indicators of unauthorised boundaries to support civil trespass claims | L2 |  |
+| 1185 | Maintain clear physical, symbolic (signage) and verbal indicators of unauthorised boundaries to support criminal trespass action (BNS) and civil injunctions | L2 |  |
 | 1186 | Verify residential outer perimeter: natural barriers, defensive landscaping, clear zones, warning signage and specialised perimeter lighting | L1 |  |
 | 1187 | Conduct regular physical security surveys and CPTED audits | L1 |  |
 | 1188 | Verify outer perimeter has clear zones, warning signage, fencing, gates and LPR CCTV | L1 |  |
@@ -315,7 +315,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1190 | Verify school parking and traffic calming: few long runs, speed and stop signs maintained | L1 |  |
 | 1191 | Verify school sightlines from classrooms and admin offices to entry roads and parking | L1 |  |
 | 1192 | Verify school walls do not create hiding places and perimeter walls are at least 2.1 m with a barbed top guard | L1 |  |
-| 1193 | Verify ATM sites are not in high-risk locations and have clear sightlines | L2 |  |
+| 1193 | Verify ATM sites are not in high-risk locations and have clear sightlines, in line with RBI and bank ATM security directions | L2 |  |
 
 ### 5.9 Sightlines & natural surveillance (4 of 4)
 
@@ -324,7 +324,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1194 | Verify site entrances and pedestrian entries are visible from the street and direct | L1 |  |
 | 1195 | Verify natural surveillance: unobstructed views, windows, lighting and activity areas | L1 |  |
 | 1196 | Verify natural surveillance and receptionist sightlines across lobbies and suites | L1 |  |
-| 1197 | Verify guard booths and shacks give clear sightlines and hearing, with heating, cooling and ventilation | L1 |  |
+| 1197 | Verify guard booths and shacks give clear sightlines and hearing, with cooling, shade, ventilation and drinking water (heating only at northern and hill sites) | L1 |  |
 
 ### 5.10 Signage & markers (3 of 3)
 
@@ -352,7 +352,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1207 | Verify vehicle barriers (passive or active) at perimeter and entry control points match VBIED or forced-entry threat | L2 |  |
 | 1208 | Verify fixed bollard spacing, foundation and height, with accessible passage under the Harmonised Accessibility Guidelines | L1 |  |
 | 1209 | Verify planters and Jersey barriers are anchored into foundation and not free-standing | L1 |  |
-| 1210 | Verify angled posts and half-buried tire barriers are installed to specification | L1 |  |
+| 1210 | Verify angled posts and half-buried tyre barriers are installed to specification | L1 |  |
 | 1211 | Verify wedge barrier installation depth, operating speed and duty-cycle rating | L1 |  |
 | 1212 | Verify active barriers are monitored, access-controlled and attended | L1 |  |
 | 1213 | Verify standoff distance from vehicles and blast sources is maximised for critical assets | L2 |  |
@@ -360,7 +360,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1215 | Verify concentric blast standoff zones: clear zone, crash-rated fence, serpentine drive, retractable bollards | L2 |  |
 | 1216 | Verify serpentine access routes with planters or bollards force slow vehicle approach | L1 |  |
 | 1217 | Verify hazardous materials are stored away from evacuation routes and key roads | L1 |  |
-| 1218 | Verify bombing standoff distance (e.g. 30 m setback) and eliminate lines of vehicular approach perpendicular to the building | L1 |  |
+| 1218 | Verify bombing standoff distance (e.g. 30 m where achievable) or compensating hardening where standoff cannot be achieved, and eliminate lines of vehicular approach perpendicular to the building | L1 |  |
 | 1219 | Verify the blast, standoff and hardening design is appropriate for the site and reviewed as threats change | L2 |  |
 | 1220 | Deploy rigorous physical barriers and emergency response plans against asymmetric attacks (vehicle ramming, IEDs, active shooter) | L2 |  |
 

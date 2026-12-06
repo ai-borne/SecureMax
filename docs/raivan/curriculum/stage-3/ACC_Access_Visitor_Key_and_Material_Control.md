@@ -205,7 +205,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 |---|---|---|---|
 | 1325 | Verify asset removal controls for sensitive assets | L1 |  |
 | 1326 | Verify officers question persons removing company property and require administrative authorisation | L1 |  |
-| 1327 | Verify no company property, blueprints, photographs or proprietary documents leave without a valid signed property pass | L1 |  |
+| 1327 | Verify no company property, blueprints, photographs or proprietary documents leave without a valid signed material gate pass (returnable or non-returnable) | L1 |  |
 | 1328 | Verify shipping, receiving, ordering and warehousing duties are segregated so no single person both orders and receives goods | L1 |  |
 | 1329 | Verify dual-authorisation limits and physical locks are implemented per loss analysis, without excessive bureaucracy | L2 |  |
 
@@ -213,7 +213,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 
 | # | Task | Level | Flag |
 |---|---|---|---|
-| 1330 | Verify ATM daily cash-withdrawal limits and site selection | L2 |  |
+| 1330 | Verify ATM site selection and cash-handling controls against RBI and bank ATM security directions (daily withdrawal limits are set by the bank, not by site security) | L2 |  |
 | 1331 | Verify ATM vestibule and entrance access controls, including duress alarms with real response | L1 |  |
 | 1332 | Verify ATM and cash-handling access procedures for staff and customers | L1 |  |
 
@@ -252,7 +252,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1346 | Verify suspicious-package procedures, inspection equipment and sterile receiving (scan, audit, sweep) are in place | L1 |  |
 | 1347 | Verify package spot checks and receipt audits are performed | L1 |  |
 | 1348 | Verify parcels, bags and mail entering or leaving the facility are checked | L1 |  |
-| 1349 | Verify shipping and receiving uses physical observation of shipments against bills of lading or inventory | L1 |  |
+| 1349 | Verify shipping and receiving uses physical observation of shipments against the invoice, e-way bill, delivery challan or GRN | L1 |  |
 | 1350 | Verify incoming and outgoing cargo is physically segregated to prevent theft and errors | L1 |  |
 | 1351 | Verify high-value goods are kept in locked cages | L1 |  |
 | 1352 | Verify trash removal and compactor access routes are controlled | L1 |  |
@@ -269,7 +269,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 |---|---|---|---|
 | 1360 | Establish touchless pickup and delivery procedures and alternate supply vendors for pandemic | L2 |  |
 | 1361 | Notify external visitors of access restrictions and strictly restrict visitor access during pandemic | L1 |  |
-| 1362 | Verify officers screen access points for symptoms, body temperature and clothing during public health emergencies where tasked | L1 |  |
+| 1362 | Verify officers screen access points for symptoms, body temperature and clothing during public health emergencies where tasked by Disaster Management Act 2005 or Epidemic Diseases Act 1897 orders | L1 |  |
 
 ### 5.7 Entry screening & contraband control (7 of 7)
 
@@ -309,7 +309,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1386 | Verify obsolete warded locks are phased out | L1 |  |
 | 1387 | Verify dial combination locks are set and used correctly and combination strength is adequate | L2 |  |
 | 1388 | Verify locks, keys and locksmith work are performed by trained, police-verified locksmiths approved by the organisation | L1 |  |
-| 1389 | Verify a fire-service key box exists where the fire authority requires it and is IDS-monitored | L1 |  |
+| 1389 | Verify a fire-service key box exists where state fire-service rules require it and is IDS-monitored | L1 |  |
 | 1390 | Verify safe and container combination and key control | L1 |  |
 | 1391 | Assess lock types, quality, security level, adequacy and maintenance | L2 |  |
 | 1392 | Verify a single master key set is never duplicated or removed, and rekeying costs are recovered after loss or unauthorised copy | L1 |  |
@@ -320,7 +320,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 
 | # | Task | Level | Flag |
 |---|---|---|---|
-| 1395 | Maintain a terminated-employee register (photos, vehicle details) and enforce banishment without written authorisation and escort | L1 |  |
+| 1395 | Maintain a terminated-employee register (photos, vehicle details) with DPDP-compliant notice and retention, and enforce a written no-entry instruction, without written authorisation and escort, backed by criminal trespass (BNS) | L1 |  |
 | 1396 | Recover keys, ID badges, parking permits, corporate cards, laptops and mobile devices during termination | L1 |  |
 | 1397 | Verify terminated-employee access is blocked at gates and entry posts using current rosters | L1 |  |
 | 1398 | Verify notebooks and records are returned on termination or transferred with ongoing research | L1 |  |

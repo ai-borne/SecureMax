@@ -284,7 +284,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3771 | Verify the code of conduct has visible executive and board backing, is tailored to organisational hazards, field-tested and taught through mandatory training | L2 |  |
 | 3772 | Verify an active ethics programme (governance, training, oversight) operates beyond the written code | L2 |  |
 | 3773 | Conduct an ethical-hazards risk assessment that identifies perverse incentives (e.g. short-term pay tied to targets) | L2 |  |
-| 3777 | Maintain an inspector-general-style independent reporting channel where culture or structure requires it | L2 |  |
+| 3777 | Maintain an independent reporting channel (ombudsperson or vigil mechanism, Companies Act s.177(9)-(10), SEBI LODR) where culture or structure requires it | L2 |  |
 
 ### 5.5 Decision-making quality and assurance (15 of 17)
 
@@ -341,7 +341,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3860 | Require disciplinary, administrative, criminal or civil action for policy violations, whether intentional or negligent | L2 |  |
 | 3861 | Verify the organisation complies with its own IAP policy as a policy-enforcement control | L2 |  |
 | 3868 | Verify IAP-related outsourcing decisions transfer accountability but retain risk oversight | L2 |  |
-| 3876 | Ensure the Audit Committee (with CFO and senior security managers) reviews IT controls and remediates weaknesses in internal financial controls (Companies Act s.177) | L2 |  |
+| 3876 | Ensure the Audit Committee (with CFO and senior security managers) reviews IT controls and remediates weaknesses in internal financial controls (Companies Act s.177, s.134(5)(e), s.143(3)(i); CFO certification under SEBI LODR Reg 17(8)) | L2 |  |
 | 3877 | Verify ISS practices are integrated with physical security and that the IAP team works with physical security | L2 |  |
 | 3881 | Verify convergence of physical and IT security is governed through formal, collaborative, strategic integration of resources | L2 |  |
 | 3885 | Build a coordinated protection strategy integrating physical, personnel, technical, access-control, awareness and policy measures | L2 |  |
@@ -353,7 +353,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3886 | Define the investigation unit's strategic goals, objectives, structure, focus and allocation of financial and personnel resources | L2 |  |
 | 3887 | Define the investigation unit's role and focus in line with executive business objectives, and confirm its organisational fit with executive leadership | L2 |  |
 | 3888 | Conduct a needs assessment and cost-benefit analysis to decide the unit's structure and reporting line | L2 |  |
-| 3889 | Choose the unit's reporting line (security director or CSO, risk or assets protection, legal, internal audit or IT, inspector general, or outsourced oversight) | L2 |  |
+| 3889 | Choose the unit's reporting line (security director or CSO, risk or assets protection, legal, internal audit or IT, ombudsperson, or outsourced oversight) | L2 |  |
 | 3894 | Designate a named individual, with a backup, to manage outside investigative resources | L2 |  |
 | 3895 | Identify the final decision maker and establish a formal reporting mechanism with an alternate contingency channel | L2 |  |
 | 3899 | Maintain the investigation function's independence from departments that micromanage it | L2 |  |
@@ -371,7 +371,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | # | Task | Level | Flag |
 |---|---|---|---|
 | 3922 | Verify vendor procurement avoids vendor bias and includes ongoing costs (staffing, licences, maintenance) | L2 |  |
-| 3923 | Select the procurement format (sole source, RFP or IFB) with vendor competition and scope control | L2 |  |
+| 3923 | Select the procurement format (single, limited or open tender, or RFP) with vendor competition and scope control; public bodies follow GFR 2017 and GeM where it applies | L2 |  |
 | 3927 | Specify performance-based criteria rather than feature checklists | L2 |  |
 | 3932 | Assess dependence on single technology or guard suppliers for lock-in, switching cost and market concentration before renewal | L2 |  |
 | 3933 | Assess the financial health and debt exposure of security vendors (liquidity ratios) before awarding long-term contracts | L2 |  |
@@ -379,7 +379,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3939 | Define the scope of work with exact tasks, hours and weekly post schedule | L2 |  |
 | 3943 | Score bids on billing rates, statutory add-ons (EPF, ESI, bonus, gratuity) and supplemental rates, rejecting any below statutory wage cost; lowest compliant total wins, validated by estimated annual labour cost | L2 |  |
 | 3948 | Set enforceable penalties for unmanned posts, unqualified officers, negligence damage and short shifts | L2 |  |
-| 3949 | Mandate a dedicated site supervisor where contract hours exceed 400 per week, routing directives through the agency to limit principal-employer liability (Contract Labour Act / OSH Code) | L2 |  |
+| 3949 | Mandate a dedicated site supervisor where contract hours exceed a threshold set in the contract (RAIVAN benchmark: 400 hours per week), routing directives through the agency to limit principal-employer liability (Contract Labour Act / OSH Code) | L2 |  |
 | 3953 | Verify billing rates are itemised into officer wage, overhead, G&A and profit, and audit invoices regularly | L1 |  |
 | 3978 | Ensure contract terms pass through to subcontractors on evidence handling, information protection, public release, licensing, testimony and liability | L2 |  |
 | 3986 | Verify consultant independence: no commissions or product sales tied to recommendations | L1 |  |
@@ -457,11 +457,11 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 4115 | Verify current and planned security measures, reasons, decision-makers, mitigation options and final decisions are communicated to stakeholders | L2 |  |
 | 4116 | Verify security risk is presented factually and communications are transparent, neither exaggerated nor minimised | L2 |  |
 | 4117 | Verify security guidance is decision-support rather than fear, uncertainty or doubt, using quantitative analysis and metrics | L2 |  |
-| 4118 | Verify media statements are made only by the designated PIO, and route all media inquiries to the External Affairs Director | L1 |  |
+| 4118 | Verify media statements are made only by the designated spokesperson, and route all media inquiries to the head of external affairs | L1 |  |
 | 4121 | Coordinate with community stakeholders on joint environmental and safety risks affecting neighbours | L2 |  |
 | 4125 | Maintain formal liaison with HR, legal, compliance, audit, IT security, facilities, law enforcement and regulators | L1 |  |
 | 4128 | Coordinate early with general counsel and HR on rare cases (large-scale fraud, cyberattacks, workplace violence, executive misconduct) | L2 |  |
-| 4132 | Make courtesy visits to senior officials of police, fire, emergency services, utilities, postal inspection and hospital security | L1 |  |
+| 4132 | Make courtesy visits to senior officials of police, fire, emergency services, utilities, local civic bodies and hospital security | L1 |  |
 | 4134 | Establish formal, communicated channels for information sharing, case briefings, support requests and resource allocation, including crisis situations | L2 |  |
 | 4138 | Keep liaison relationships mutually beneficial, never violate liaison trust, and follow legal and agency limits on gifts | L1 |  |
 | 4142 | Work with industry and government information-sharing groups (CERT-In, NCIIPC, sectoral CSIRTs; MEA and mission advisories for overseas operations) | L2 |  |

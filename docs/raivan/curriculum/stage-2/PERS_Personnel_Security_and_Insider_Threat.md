@@ -201,7 +201,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 | 488 | Collect driving licence, PAN, date of birth and address details for verification; use Aadhaar only voluntarily and masked | L1 |  |
 | 489 | Obtain the applicant's certification of accuracy and acknowledgement of appointment terms on the application | L1 |  |
 | 490 | Record application reviewer name, signature and date | L1 |  |
-| 492 | Record education level, years completed and graduation status for high school and college | L1 |  |
+| 492 | Record education level, years completed and completion status (Class 10, Class 12, graduation) | L1 |  |
 | 493 | Record military branch, service dates and relevant military training | L1 |  |
 | 494 | Check résumé claims, references, criminal records, licences and credentials at final selection | L1 |  |
 | 495 | Confirm applicant's background, education, experience and skills so hiring decisions rest on facts | L1 |  |
@@ -213,14 +213,14 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 |---|---|---|---|
 | 496 | Investigate criminal convictions through court and police records, considering rehabilitation, relevance and underlying facts | L2 |  |
 | 497 | Check criminal and motor-vehicle histories for relevance to the job | L2 |  |
-| 498 | Check job-specific poor credit history where relevant to the role | L2 |  |
+| 498 | Check job-specific poor credit history (e.g. CIBIL) where relevant to the role, with the candidate's specific written consent | L2 |  |
 | 500 | Check professional council and licensing records (e.g. Bar Council, Medical Council, ICAI) for status, complaints and judgments | L1 |  |
 | 501 | Verify the applicant's previous addresses for the periods to be checked | L1 |  |
 | 502 | Verify the applicant's full name and any other names used | L1 |  |
 | 503 | Verify military service record and discharge character via applicant disclosure and the discharge book or service certificate | L1 |  |
 | 505 | Investigate the subject's undisclosed affiliations, conflicts of interest and financial condition in due diligence | L3 |  |
 | 506 | Actively search for information an applicant may hide, such as criminal activity or previous terminations | L2 |  |
-| 508 | Ask about criminal convictions, pending cases and guilty pleas over a defined look-back period | L1 |  |
+| 508 | Ask about criminal convictions over a defined look-back period, and about pending cases only where relevant to the role and approved by counsel (presumption of innocence, DPDP) | L1 |  |
 | 510 | State on the application that a criminal conviction is not automatically grounds for rejection; assess each conviction individually | L2 |  |
 | 511 | Request court documents for disclosed offences showing court, offence code, classification, plea, verdict, sentence and disposition | L1 |  |
 | 513 | Check conviction details and underlying facts, not just the conviction record | L2 |  |
@@ -304,7 +304,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 | 550 | Apply a reasonable-person test: surveillance and investigative actions must be reasonable, proportionate and respectful of privacy (Puttaswamy) | L2 |  |
 | 551 | Investigate inappropriate life-insurance, beneficiary or estate-planning inquiries as possible warning indicators | L3 |  |
 | 552 | Address arrogant-user insider threat by enforcing equitable progressive discipline across all tiers with executive backing | L2 |  |
-| 553 | Reserve the right to inspect offices, desks, lockers, vehicles, toolboxes, packages and lunch containers with or without notice | L2 |  |
+| 553 | Reserve the right to inspect offices, desks, lockers, toolboxes, packages and lunch containers under written policy and employment terms, proportionate and with privacy safeguards (Puttaswamy, 2017); inspect personal vehicles only with consent | L2 |  |
 | 554 | Verify zero tail-gating and no door-holding by any employee, including former colleagues | L1 |  |
 | 555 | Verify executive personnel background records and private medical data are controlled as Highly Restricted | L1 |  |
 | 556 | Require employees to report suspicious behaviour and cooperate in investigations under policy | L2 |  |
@@ -383,11 +383,11 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 | 645 | Verify drug-testing matrix: pre-employment, reasonable suspicion (documented, with senior concurrence), post-accident, return-to-duty, follow-up, and random for safety-sensitive roles only | L2 |  |
 | 647 | Verify two-tier testing: immunoassay screen followed by GC/MS or LC/MS/MS confirmation | L1 |  |
 | 651 | Verify every lab result is reviewed by a qualified physician with the employee before being reported as confirmed positive | L1 |  |
-| 652 | Verify signed testing consent forms before collection; treat refusal as withdrawal or termination | L2 |  |
+| 652 | Verify signed testing consent forms before collection; handle refusal under the written policy and Standing Orders, with due process before any termination | L2 |  |
 | 657 | Verify chain-of-custody documentation has no gaps or unsigned steps that would invalidate results | L1 |  |
 | 658 | Use NABL-accredited laboratories for specimen collection and analysis; never collect specimens in-house | L1 |  |
 | 668 | Verify the drug-free workplace programme goals, written policy, signed acknowledgement and equitable enforcement | L1 |  |
-| 669 | Verify reasonable accommodation obligations before acting on substance-abuse cases in applicable jurisdictions | L2 |  |
+| 669 | Verify reasonable accommodation obligations (Mental Healthcare Act 2017, RPwD Act 2016) are considered before acting on substance-abuse cases | L2 |  |
 
 ### 5.12 Third-party vetting, NDAs & separations (14 of 14)
 

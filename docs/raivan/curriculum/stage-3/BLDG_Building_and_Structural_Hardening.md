@@ -227,7 +227,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1235 | Specify physical hardening: barriers, locking mechanisms and high-security glazing for building openings | L2 |  |
 | 1236 | Integrate vehicle barriers, ballistic glass and secure vestibules into building plans before finalisation | L2 |  |
 | 1237 | Verify residential high-security panic (shelter-in-place) room is provided | L1 |  |
-| 1238 | Provide secure shelter-in-place rooms with emergency communications and life-support where EMS response is slow | L2 |  |
+| 1238 | Provide secure shelter-in-place rooms with emergency communications and life-support where ambulance response is slower than the site's risk assessment allows | L2 |  |
 | 1239 | Verify target hardening/delay measures (reinforced doors, security glass, delay-rated barriers) buy response time | L2 |  |
 | 1240 | Verify exterior building has reinforced doors/locks, glass-break and vibration sensors and outer badge readers | L1 |  |
 
@@ -235,7 +235,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 
 | # | Task | Level | Flag |
 |---|---|---|---|
-| 1241 | Verify stairwell (hightower) locks are energised on stair side and fail-safe on fire or power loss | L1 |  |
+| 1241 | Verify high-rise stairwell locks are energised on stair side and fail-safe on fire or power loss | L1 |  |
 | 1242 | Verify stairwell terminations at lowest level have no hiding spots and roof exits are secured | L1 |  |
 | 1243 | Verify high-rise fire and smoke systems do not conflict with security (smoke control, stairwell pressurisation) | L2 |  |
 | 1244 | Verify stairwell and exit doors allow free egress while preventing re-entry to tenant floors | L1 |  |
@@ -247,13 +247,13 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 
 | # | Task | Level | Flag |
 |---|---|---|---|
-| 1247 | Verify delayed-egress hardware is installed where code permits (15-30 s delay, local alarm, release on fire or power loss) | L1 |  |
+| 1247 | Verify delayed-egress hardware is installed only where NBC 2016 Part 4 and state fire rules permit it (typically 15-30 s delay, local alarm, release on fire or power loss) | L1 |  |
 | 1248 | Verify electrified door locks are fail-safe or fail-secure per egress code and asset need | L2 |  |
 | 1249 | Verify no battery backup on electromagnetic locks along emergency egress paths | L1 |  |
 | 1250 | Verify electric deadbolts are not used on emergency egress doors | L1 |  |
 | 1251 | Verify electric strikes are continuous-duty where physical attack resistance is required | L1 |  |
 | 1252 | Verify electromagnetic locks have bond sensors and shear-lock or multi-magnet holding force | L1 |  |
-| 1253 | Verify structural balance: premium locks are not fitted to flimsy doors, frames, sheetrock or open ceiling tiles over doors | L1 |  |
+| 1253 | Verify structural balance: premium locks are not fitted to flimsy doors, frames, gypsum-board partitions or open ceiling tiles over doors | L1 |  |
 
 ### 5.7 Openings, shafts, HVAC & services (14 of 14)
 
@@ -278,18 +278,18 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 
 | # | Task | Level | Flag |
 |---|---|---|---|
-| 1268 | Commission an engineering inspection of roof panels and flashing before cyclone and monsoon season | L2 |  |
-| 1269 | Anchor tall bookcases, file cabinets and racks to walls before cyclone season or in seismic zones, and move fragile assets to interior rooms | L2 |  |
+| 1268 | Verify an engineering inspection of roof panels and flashing is done before cyclone and monsoon season | L2 |  |
+| 1269 | Verify tall bookcases, file cabinets and racks are anchored to walls before cyclone season or in seismic zones, and fragile assets are kept in interior rooms | L2 |  |
 | 1270 | Verify seismic sway bracing on sprinkler and suppression lines per IS 15105 and NBC Part 4 (NFPA 13 as reference) | L2 |  |
-| 1271 | Bolt heavy bookcases, file cabinets, racks, industrial shelving and chemical cabinets to slabs or wall studs | L2 |  |
-| 1272 | Strap water heaters to structural walls and install flexible gas connections | L2 |  |
+| 1271 | Verify heavy bookcases, file cabinets, racks, industrial shelving and chemical cabinets are bolted to slabs or wall studs | L2 |  |
+| 1272 | Verify water heaters are strapped to structural walls and have flexible gas connections | L2 |  |
 
 ### 5.9 Vaults, safes & sensitive rooms (11 of 11)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
 | 1273 | Verify safe or container type, classification and weight/anchoring suit the stored asset | L2 |  |
-| 1274 | Verify fire-rated safes match media: paper (177 °C), magnetic (66 °C, RH limit), digital (52 °C) | L1 |  |
+| 1274 | Verify fire-rated safes are tested to a recognised standard (EN 1047-1 or EN 15659, or a BIS equivalent) and match the media: paper (177 °C), magnetic (66 °C, RH limit), digital (52 °C) | L1 |  |
 | 1275 | Verify safe grade (EN 1143-1, BIS where applicable; UL TL/TRTL as reference) matches the threat | L2 |  |
 | 1276 | Verify vault location (interior wall, not basement) and balanced delay on all six faces | L2 |  |
 | 1277 | Verify vault wall construction: reinforced concrete thickness, rebar size and spacing | L1 |  |
@@ -313,24 +313,24 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1290 | Verify executive corridors are hardened with masonry or steel-reinforced drywall | L1 |  |
 | 1291 | Verify building envelope blast resistance: reinforced façades, steel frame, standoff | L2 |  |
 | 1292 | Verify building façade geometry is considered for blast reflection and loading | L2 |  |
-| 1293 | Verify progressive-collapse risk for buildings of three or more storeys using IS 4991 and international guidance, with redundant load paths | L2 |  |
+| 1293 | Verify progressive-collapse risk for multi-storey buildings (international guidance starts at three storeys) using NBC 2016 Part 6 and the structural engineer's assessment (IS 4991 for blast loads), with redundant load paths | L2 |  |
 | 1294 | Verify equipment and ceilings are anchored against blast and seismic loads | L1 |  |
 
 ### 5.11 Windows, glazing & storm protection (12 of 12)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
-| 1295 | Install storm shutters or anchor boards over windows and glass doors before a cyclone | L2 |  |
+| 1295 | Verify storm shutters or anchor boards are fitted to windows and glass doors before a cyclone | L2 |  |
 | 1296 | Assess glazing type (annealed, tempered, wired, laminated, polycarbonate, acrylic, composite) against delay and fragment-retention needs | L2 |  |
 | 1297 | Verify windows are engineered as a system: anchored sashes, fixed preferred, locks shielded from outside | L1 |  |
-| 1298 | Verify window bars comply with building and fire egress codes | L1 |  |
+| 1298 | Verify window bars comply with NBC 2016 Part 4 and state fire rules on escape, with an openable grille on at least one window of each sleeping area | L1 |  |
 | 1299 | Verify fragment retention film, blast curtains or shutters on glazing where blast or storm risk exists | L1 |  |
 | 1300 | Verify glass uses laminated or tempered material with fragment retention in blast and storm zones | L1 |  |
 | 1301 | Verify window bite and frame engineering match the glass pressure rating | L2 |  |
 | 1302 | Specify central catch bars for retrofit window projects | L2 |  |
 | 1303 | Verify glazing and window film for blast and storm risk in executive or high-risk areas | L1 |  |
 | 1304 | Assess window accessibility from ground, glazing, locks, frames and protection (bars, screens, grilles) | L1 |  |
-| 1305 | Verify school windows have self-engaging locks and are sized to prevent crawl-through | L1 |  |
+| 1305 | Verify school windows have self-engaging locks and are sized to prevent crawl-through while still allowing escape under NBC 2016 Part 4 and school-safety directions | L1 |  |
 | 1306 | Verify ground-floor doors and windows receive extra protection | L1 |  |
 
 ### 5.12 Zoning, lobby & interior access layering (15 of 16)

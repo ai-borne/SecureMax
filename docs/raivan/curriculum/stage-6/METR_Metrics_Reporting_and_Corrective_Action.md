@@ -234,7 +234,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3583 | Use ROI and quantified metrics to justify the security budget and spend against enterprise goals | L2 |  |
 | 3584 | Present ROI answering "what is the organisation getting for its money", with objective, non-exaggerated forecasts | L2 |  |
 | 3585 | Present security metrics to senior management: aligned to objectives, statistically sound, short graphical summary, regular timely data | L2 |  |
-| 3586 | Present a quarterly security dashboard of systems, personnel and compliance metrics against targets to the CEO and board | L2 |  |
+| 3586 | Present a quarterly security dashboard of systems, personnel and compliance metrics against targets to the CEO and the board (audit committee under Companies Act s.177 and Risk Management Committee under SEBI LODR Reg 21; for HNI clients, the principal or family office) | L2 |  |
 | 3587 | Write a security business case with eight sections: executive summary, project description, business impact, justification, cost-benefit, intangibles, alternatives, approvals and next steps | L2 |  |
 | 3588 | Include the cost of doing nothing and the quantitative risk of inactivity, and compare full adoption, phased and do-nothing alternatives, in business cases | L2 |  |
 | 3589 | Include non-financial benefits (culture, morale, awareness, workflow, productivity, safety) in business cases | L2 |  |
@@ -243,8 +243,8 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3594 | Report information-compromise impact objectively to executive leadership and the board, and deliver comprehensive compromise impact reports | L2 |  |
 | 3595 | Issue regular written reports on security progress, staff performance, spend and IAP risk metrics to all management levels | L2 |  |
 | 3596 | Present risk and solution options to executives with balanced probabilities and options, not a single framing | L2 |  |
-| 3598 | Quantify productivity loss and breach-notification cost per compromised record to build the ISS business case | L2 |  |
-| 3599 | Assess the financial exposure of cyber-fraud and breach liabilities to inform the ISS budget | L2 |  |
+| 3598 | Quantify productivity loss and breach cost per compromised record (DPDP intimation to each affected person, Board penalties, CERT-In reporting) to build the ISS business case | L2 |  |
+| 3599 | Assess the financial exposure of cyber-fraud and breach liabilities (DPDP penalties; for banks, RBI rules on customer liability in unauthorised electronic transactions) to inform the ISS budget | L2 |  |
 
 ### 5.4 Consultant & project performance tracking (3 of 3)
 
@@ -315,7 +315,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 |---|---|---|---|
 | 3638 | Measure total loss including lost sales, downtime and insurance premium impact, not only stolen revenue | L2 |  |
 | 3639 | Quantify theft and fraud impact on profitability to demonstrate ROI of security initiatives | L2 |  |
-| 3640 | Track the 10-element theft/fraud prevention model: prevention programmes, incident tracking, reporting, investigation, action, resolution | L1 |  |
+| 3640 | Track a theft and fraud prevention model with these elements: prevention programmes, incident tracking, reporting, investigation, action and resolution | L1 |  |
 | 3641 | Log and track loss symptoms, operational anomalies and reported variances systematically to establish trends | L1 |  |
 | 3642 | Assess whether theft/fraud losses are hidden inside accepted shrinkage variance thresholds | L2 |  |
 | 3643 | Correlate product theft and diversion losses against changes in guard staffing or service model | L2 |  |
@@ -332,7 +332,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3653 | Measure programme performance on effectiveness, efficiency and strategic improvement | L2 |  |
 | 3654 | Measure response performance to alarms, incidents and customer requests, including alarm response and assessment times and video assessment performance | L1 |  |
 | 3655 | Measure internal compliance with organisational policies and detect broken processes | L2 |  |
-| 3656 | Evaluate each metric against Security MET criteria (cost, manipulation, ROI, communication) | L2 |  |
+| 3656 | Evaluate each metric against four criteria: cost to collect, risk of manipulation, return, and how well it communicates | L2 |  |
 | 3657 | Start the metrics programme with a small controlled core set and refine data collection | L2 |  |
 | 3658 | Track guard performance and cost metrics: overtime, contract burn rate, turnover, response, report accuracy | L1 |  |
 | 3660 | Track alarm or camera uptime and performance degradation | L1 |  |
@@ -352,7 +352,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3682 | Reconcile intended and realised security strategy and document emergent security measures at review intervals | L2 |  |
 | 3683 | Apply fitness, competitiveness and performance tests to the security strategy using loss, liability and market-standing evidence | L2 |  |
 | 3684 | Test whether security meets its performance targets, has a competent strategy and executes it effectively; analyse whether poor results stem from strategy or execution | L2 |  |
-| 3685 | Assess security performance against triple-bottom-line (financial, social, environmental) criteria | L2 |  |
+| 3685 | Assess security performance against triple-bottom-line (financial, social, environmental) criteria, including SEBI BRSR disclosures for top listed companies | L2 |  |
 | 3686 | Demonstrate security creates a comparative advantage by reducing losses or liabilities at lower operating cost | L2 |  |
 | 3687 | Verify security and data-privacy compliance is documented as a client-facing differentiator where premium pricing depends on it | L2 |  |
 | 3688 | Evaluate strategic plans for what to pursue and avoid, with competitive-advantage justification | L2 |  |
@@ -377,7 +377,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3697 | Evaluate training effectiveness at levels beyond satisfaction: valid tests, supervisor check-off, drills and after-action reviews | L2 |  |
 | 3698 | Measure simulated phishing and physical drill performance and collect employee feedback surveys | L1 |  |
 | 3699 | Track training completion, test scores and exercise performance for security staff | L1 |  |
-| 3700 | Track outward-facing training completion against a 100% target | L1 |  |
+| 3700 | Track completion of training for customer-facing staff against a 100% target | L1 |  |
 | 3701 | Evaluate whether recommended training and corrective measures give the highest return on investment | L2 |  |
 
 **Full list: trainee xlsx, filter Lesson ID = METR** (149 tasks; the 31 not shown above are Quiz weight "Supporting").

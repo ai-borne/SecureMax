@@ -203,7 +203,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 
 | # | Task | Level | Flag |
 |---|---|---|---|
-| 3462 | Test shipping and receiving controls by observing shipments against bills of lading | L1 |  |
+| 3462 | Test shipping and receiving controls by observing shipments against invoices, e-way bills, delivery challans or GRNs | L1 |  |
 | 3463 | Test intrusion alarm response: activate alarm and evaluate monitoring, officer and occupant reaction | L1 |  |
 | 3464 | Test server room access by attempting unauthorised entry in working and non-working hours | L3 |  |
 | 3466 | Verify alarm and response drills for guard force response (silent duress trigger) | L1 |  |
@@ -216,7 +216,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3473 | Verify electronic door hardware for failsafe operation on power loss and fire alarm | L1 |  |
 | 3474 | Verify contact (door position) and REX function | L1 |  |
 | 3475 | Verify delayed-egress release on fire alarm and power loss | L1 |  |
-| 3476 | Verify AC&D verified delivery of critical alarms with zero data loss | L1 |  |
+| 3476 | Verify alarm communication and display (AC&D) verified delivery of critical alarms with zero data loss | L1 |  |
 
 ### 5.3 BCM & exercise programme design (11 of 11)
 
@@ -240,7 +240,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 |---|---|---|---|
 | 3488 | Test exterior lighting levels on a grid with a light meter at commissioning and annually | L1 |  |
 | 3489 | Test camera far-field resolution using test targets (30 cm circle, square, triangle; black and white contrast) | L1 |  |
-| 3490 | Verify cameras classify a crawling person at the far edge of the zone (about 20 TV lines per metre) | L1 |  |
+| 3490 | Verify cameras classify a crawling person at the far edge of the zone (analogue: about 20 TV lines per metre; IP: the pixel density in the IEC 62676-4 bands) | L1 |  |
 | 3491 | Test alarm reporting speed (under 1 second), camera switching latency and hard-drive write speed | L1 |  |
 | 3492 | Measure illuminance against recommended levels per area (perimeter, walkways, entrances, parking, loading docks, gatehouse, control room, bank lobby/teller/ATM) | L1 |  |
 
@@ -255,7 +255,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3498 | Verify vendor QA and performance-feedback mechanisms | L1 |  |
 | 3500 | Conduct on-site physical and logical security audits of outsourcing provider facilities before contract signing and periodically | L2 |  |
 | 3501 | Conduct independent comprehensive audits of technical controls and management processes at least annually | L2 |  |
-| 3502 | Engage independent third-party security auditors to assess and certify security programmes biennially for the period required by the regulator or settlement | L2 |  |
+| 3502 | Engage independent third-party security auditors to assess and certify security programmes biennially or as the regulator requires (CERT-In empanelled auditors; RBI, SEBI and IRDAI audit directions) | L2 |  |
 | 3503 | Conduct regular internal audits and independent third-party ISMS assessments | L2 |  |
 | 3504 | Verify ISMS controls are audited for operating effectiveness and results fed back to management | L1 |  |
 | 3505 | Implement continuous monitoring and quarterly testing of IT controls for Companies Act internal financial controls | L2 |  |
@@ -280,15 +280,15 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3517 | Verify bomb threat and HAZMAT drills practise the actual extended standoff distances defined in plans | L1 |  |
 | 3518 | Test mass notification systems periodically when the facility is occupied to confirm employees recognise signals | L1 |  |
 | 3520 | Control and monitor simulated use of force by armed personnel or role-players under non-hazardous conditions | L2 |  |
-| 3521 | Notify local emergency services of drill date, time and scope even if they do not participate | L1 |  |
+| 3521 | Notify the local police station, fire station and 108 ambulance service of drill date, time and scope even if they do not participate, and tell 112 (ERSS) not to dispatch for a drill | L1 |  |
 | 3522 | Run simulated phishing exercises and physical egress drills | L3 |  |
 | 3523 | Run safe, realistic scenario drills during shifts to test individual and team response | L1 |  |
 | 3524 | Conduct after-action reviews of real and drilled responses and adjust training to correct deficiencies | L2 |  |
-| 3525 | Conduct joint active-threat drills with police, fire and EMS | L2 |  |
+| 3525 | Conduct joint armed-attack drills with police, fire and ambulance services | L2 |  |
 | 3526 | Conduct lobby lock-down drills with receptionists and guards | L1 |  |
 | 3527 | Conduct annual evacuation and shelter-in-place drills for residents and household staff | L1 |  |
-| 3528 | Conduct table-top active-shooter exercises with the TMT and security | L2 |  |
-| 3529 | Test emergency speed-dial to local police for operability | L1 |  |
+| 3528 | Conduct table-top armed-attack exercises with the TMT and security | L2 |  |
+| 3529 | Test emergency speed-dial to 112 (ERSS) and the police station's direct number for operability | L1 |  |
 
 ### 5.8 Hardware, barrier & structural rating verification (8 of 8)
 
@@ -297,11 +297,11 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3530 | Test stud walls and metal-deck roofs for hand-tool attack resistance | L2 |  |
 | 3531 | Test concrete wall penetration delay | L2 |  |
 | 3532 | Verify door, lock and frame assemblies against prying, cutting and thermal tests | L1 |  |
-| 3533 | Verify vehicle barrier crash ratings (DoS K4/K8/K12, ASTM F2656 M/H, P-ratings, BSI PAS 68) | L1 |  |
+| 3533 | Verify vehicle barrier crash ratings against IWA 14-1 (international) and, where cited, DoS, ASTM F2656 or PAS 68 ratings (India has no national crash standard) | L1 |  |
 | 3534 | Verify safe and container ratings through EN 1143-1 burglary and EN 1047 / EN 15659 fire testing (UL as reference) | L1 |  |
 | 3535 | Verify window and glazing performance under blast overpressure (ISO 16933 or EN 13541) | L1 |  |
 | 3536 | Verify fence fabric and post rigidity limits by pull tests | L1 |  |
-| 3537 | Verify fire-alarm and smoke alarm inspection and testing per CAN/ULC S536/S552 | L1 |  |
+| 3537 | Verify fire-alarm and smoke alarm inspection and testing to NBC 2016 Part 4, IS 2189 and state fire-service rules | L1 |  |
 
 ### 5.9 Investigation & business-record verification (2 of 2)
 

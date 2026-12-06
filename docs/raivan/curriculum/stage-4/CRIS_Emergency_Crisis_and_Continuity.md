@@ -225,18 +225,18 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | # | Task | Level | Flag |
 |---|---|---|---|
 | 1822 | Verify the active-assailant options-based flowchart (run, hide, fight, police arrival) is documented and trained | L1 |  |
-| 1823 | Respond to Level 3 active danger or assault: evacuate, call 112 and the internal ERT, cooperate with police, apply Run/Hide/Fight | L1 |  |
+| 1823 | Respond to an armed attack or assault: escape, hide, and defend only as a last resort; call 112 and the internal ERT; cooperate with police | L1 |  |
 | 1831 | Verify roles, responsibilities and decision authority are defined for all active-threat response personnel | L1 |  |
 | 1833 | Preserve crime scene and forensic evidence (footage, logs, access card reads) with law enforcement | L1 |  |
 | 1834 | Verify immediate-phase actions: life safety, accounting for personnel, containing hazard, rapid communications and perimeter with first responders | L1 |  |
 | 1843 | Maintain a pre-positioned mobile threat and bomb-threat kit: plans, schematics, contacts, master cards, PIO templates and mobile EOC comms | L1 |  |
 | 1844 | Treat every bomb threat as serious until a formal credibility evaluation is complete | L1 |  |
-| 1846 | Train switchboard, reception and front-line staff to keep callers on the line and use the Telephonic Bomb Threat Checklist | L2 |  |
+| 1846 | Train switchboard, reception and front-line staff to keep callers on the line and use the bomb-threat call checklist issued by the local police or BDDS, or the client's own | L2 |  |
 | 1847 | Train mailroom staff to recognise suspicious packages, isolate the room and notify security; do not touch, shake or open | L2 |  |
-| 1848 | Establish outdoor bomb-threat assembly points at least 90-150 m outside the blast and fragmentation radius, distinct from fire assembly | L2 |  |
+| 1848 | Establish outdoor bomb-threat assembly points at the distance the police or bomb disposal squad advise for the threat (international guidance cites at least 90-150 m), outside the blast and fragmentation radius and distinct from fire assembly | L2 |  |
 | 1850 | Evaluate bomb-threat credibility against the Low/Medium/High matrix and decide between search, partial evacuation and full evacuation | L3 |  |
 | 1853 | High-credibility bomb threat: full evacuation, call 112, police and the bomb disposal squad (BDDS), external command post at standoff, shut HVAC, activate BCP | L2 |  |
-| 1855 | On finding a suspicious object: do not touch, set a 100 m cordon, call police and the bomb disposal squad, vent by opening windows and doors, coordinate evacuation | L1 |  |
+| 1855 | On finding a suspicious object: do not touch, evacuate and cordon at the distance the police and BDDS advise (about 100 m as a default), call police and the bomb disposal squad, do not open windows or doors to vent unless the BDDS instructs, coordinate evacuation | L1 |  |
 | 4175 | Agree an extortion-call protocol: record details, preserve evidence, inform police, no direct negotiation without police advice | L3 |  |
 | 4176 | Coordinate with police after extortion or firing threats: FIR registration and request for police protection | L2 |  |
 
@@ -245,7 +245,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | # | Task | Level | Flag |
 |---|---|---|---|
 | 1859 | Estimate Maximum Tolerable Period of Disruption (MTPD) for each business function | L2 |  |
-| 1860 | Derive RTO and RPO from MTPD, ensuring RTO is strictly below MTD | L2 |  |
+| 1860 | Derive RTO and RPO from MTPD, ensuring RTO is strictly below MTPD | L2 |  |
 | 1861 | Evaluate assets, staff, technology and interdependencies required to resume within RTO | L2 |  |
 | 1862 | Verify a formal, documented BIA methodology exists with executive-confirmed scope | L1 |  |
 | 1864 | Map operational interdependencies and resource requirements from BIA data | L2 |  |
@@ -295,7 +295,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1932 | Verify governance and legal vital records are held in 4-hour fire-rated vaults, off-site storage or secure digital replication | L1 |  |
 | 1938 | Answer key continuity questions: critical functions, restoration resources, relocation triggers and order, primary relocation site, long-term timing | L2 |  |
 | 1941 | Verify alternate facilities are pre-arranged for relocated business units and essential staff | L2 |  |
-| 1942 | Verify redundant telecommunications (cell, satellite, citizens' band, backup internet) are secured for alternate sites | L1 |  |
+| 1942 | Verify redundant telecommunications (cell, satellite, WPC-licensed or licence-exempt two-way radios, backup internet) are secured for alternate sites | L1 |  |
 | 1947 | Verify relocation facility has emergency power generators with adequate fuel storage | L1 |  |
 | 1950 | Establish and maintain a pre-approved salvage priority list for critical-path equipment and unique intellectual property | L2 |  |
 | 1953 | Verify structural inspection, hazmat cleanup and re-occupancy are completed, and operations resume in phases only after formal certification | L1 |  |
@@ -316,7 +316,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1979 | Coordinate the family and victim support plan with police, the Indian Red Cross Society and the district disaster management authority | L2 |  |
 | 1981 | Establish a dedicated family support centre isolated from media briefings and response operations, away from the active scene | L2 |  |
 | 1983 | Deploy trauma counsellors, psychologists, CISD specialists and EAP for employees, responders and families | L2 |  |
-| 1985 | Make structured family notifications and file statutory accident reports under the Factories Act and OSH Code | L2 |  |
+| 1985 | Make structured family notifications and file statutory accident reports under the Factories Act, the OSH Code 2020 or whichever labour law is in force | L2 |  |
 | 1987 | Maintain communication trees and pre-approved messaging templates, with pre-scripted statements for each pathway | L1 |  |
 | 1995 | Provide welfare supplies (cots, blankets, food, water, hygiene kits) to employees stranded at the facility | L2 |  |
 
@@ -372,7 +372,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2041 | Verify the internal incident structure aligns with the NDMA Incident Response System and the district disaster management plan | L2 |  |
 | 2042 | Verify liaison roles, contacts and operational interfaces are documented in emergency operating procedures | L1 |  |
 | 2044 | Establish liaison and mutual-aid agreements with police, fire and EMS, sharing facility maps and blueprints, and exercise them jointly | L2 |  |
-| 2045 | Verify radio interoperability with police, fire and EMS responders | L1 |  |
+| 2045 | Verify an agreed liaison channel with police, fire and ambulance responders (hotline, liaison officer, or a radio handed over on the day); private radios cannot use police frequencies (WPC) | L1 |  |
 | 2048 | Verify a designated EOC or CMC exists, is access-controlled, and is equipped with monitoring, mapping and communication tools | L1 |  |
 | 2050 | Verify primary and alternate EOC and ICC locations are pre-designated in separate buildings or zones | L1 |  |
 | 2051 | Verify the alternate EOC has redundant communications, backup power, independent water, sanitation, feeding and lodging for multi-day operations | L1 |  |
@@ -411,11 +411,11 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2091 | Position sandbags and flood barriers at low-lying areas and exterior entry points | L2 |  |
 | 2102 | Monitor emergency services and evacuate immediately on advisories or rising water | L1 |  |
 | 2103 | Dismiss non-essential personnel before local roads flood | L2 |  |
-| 2104 | Raise elevators to the second floor or higher and lock them out of service during floods | L2 |  |
+| 2104 | Raise elevators to at least one floor above the expected flood level and lock them out of service during floods | L2 |  |
 | 2109 | Verify main electrical and gas shut-offs are mapped and secured, and ground fuel tanks are anchored against flotation | L1 |  |
 | 2115 | Conduct regular risk assessments of all hazardous materials stored or used on site | L2 |  |
 | 2116 | Execute structured HAZMAT response: identify via SDS, contain, assess, notify occupants and community, decontaminate | L2 |  |
-| 2120 | Verify medical emergency steps: call EMS, give dispatch details, maintain the call, escort responders, avoid moving the victim, administer first aid or AED | L1 |  |
+| 2120 | Verify medical emergency steps: call 108 or 112, give dispatch details, maintain the call, escort responders, avoid moving the victim, administer first aid or AED | L1 |  |
 | 2123 | Plan minimum viable operations under up to 40% workforce absenteeism, using flexible staffing and remote-work models | L2 |  |
 | 4172 | Prepare for monsoon flooding, cyclones and heatwaves: drainage, raised critical equipment, cooling and water reserves | L2 |  |
 | 4173 | Verify on-site emergency plans and six-monthly mock drills at hazardous-chemical sites | L1 |  |
@@ -432,7 +432,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2144 | Verify emergency management covers mitigation, preparedness, response and recovery | L1 |  |
 | 2148 | Verify BCP objectives cover human safety, asset protection, process restoration, reputation and customer relations, with life safety ranked above commercial restoration | L1 |  |
 | 2149 | Verify BCM objectives and targets are measurable, senior-management approved and translated from BCM policy | L2 |  |
-| 2153 | Verify BCM programme conformance against ISO 22301:2019 requirements | L2 |  |
+| 2153 | Verify BCM programme conformance against ISO 22301:2019 requirements (with its 2024 amendment) | L2 |  |
 | 2155 | Verify the BCM plan rests on a formal risk assessment that prioritises threats and vulnerabilities and integrates with ESRM | L2 |  |
 | 2157 | Verify the BCP is regularly evaluated, continuously updated and treated as a living process rather than shelved | L1 |  |
 | 2159 | Verify plans are revised from exercise and incident lessons and reflect real operational requirements of business units | L2 |  |
@@ -454,9 +454,9 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2180 | Verify the BCP includes dedicated resource requirements and essential emergency supplies | L1 |  |
 | 2184 | Stage emergency response kits: radios, flashlights, master keys, override cards, floor plans and bleeding-control or trauma supplies | L2 |  |
 | 2185 | Stock the EOC, essential areas and staffed facilities with universal emergency supplies: food, water, medical, communications, tools, cash | L2 |  |
-| 2186 | Verify water stock of about 4 litres per person per day, purification tablets and a 3-day food supply | L1 |  |
+| 2186 | Verify water stock (at least 4 litres per person per day, more in hot weather per NDMA heatwave guidance), purification tablets and a 3-day food supply | L1 |  |
 | 2187 | Verify AED, first-aid kit, trauma dressings and spare medications are stocked | L1 |  |
-| 2188 | Verify IMD and NDMA alert channels (Sachet, cell broadcast), two-way radios, satellite phones and signal flares are available | L1 |  |
+| 2188 | Verify IMD and NDMA alert channels (Sachet, cell broadcast), two-way radios, satellite phones, torches and whistles are available | L1 |  |
 | 2190 | Verify hard-copy contact lists, local maps, cash and backup keys or access cards are held | L1 |  |
 | 2192 | Put emergency backup vendors (fuel, generator rental, HVAC, UPS) on standby | L2 |  |
 

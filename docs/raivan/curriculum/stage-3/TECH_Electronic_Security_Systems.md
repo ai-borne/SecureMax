@@ -297,7 +297,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1603 | Verify PACS maintenance covers panel, communications and database servers | L1 |  |
 | 1604 | Implement a preventive maintenance programme covering scheduled electromechanical checks, software patches, tuning and calibration | L2 |  |
 | 1606 | Verify security devices are hardened against becoming cyber entry points into the corporate network | L2 |  |
-| 1610 | Use the CVE dictionary and NVD to drive systematic vulnerability and patch management | L2 |  |
+| 1610 | Use the CVE dictionary, NVD and CERT-In vulnerability notes and advisories to drive systematic vulnerability and patch management | L2 |  |
 
 ### 5.6 IT/cyber — Logs, audit trails, forensics & cyber due diligence (15 of 37)
 
@@ -347,7 +347,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1694 | Perform periodic point-by-point functional tests of motion, glass-break and door sensors during maintenance | L1 |  |
 | 1696 | Maintain continuous chronological maintenance logs for every device on site | L1 |  |
 | 1698 | Verify camera repairs, cleaning and focus changes are logged | L1 |  |
-| 1699 | Maintain a spare parts inventory of approximately 5% of system capital cost per year, and a 10-20% on-site spare inventory of critical cameras | L2 |  |
+| 1699 | Maintain a spare parts inventory sized to the system and local lead times (as a guide, about 5% of system capital cost per year, and 10-20% on-site spares of critical cameras; imported parts need more) | L2 |  |
 | 1701 | Evaluate life-cycle cost (capital plus maintenance) when comparing vendor bids | L2 |  |
 | 1704 | Verify on-site walk-through matches construction documents, and vet installer device layouts, access controls and sensor locations against drawings before hardware installation | L2 |  |
 | 1708 | Vet local maintenance technician availability; budget for spare parts stockpile and on-site certified technicians if unavailable | L2 |  |
@@ -355,7 +355,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1712 | Verify electronic systems are robust to environmental extremes and humidity at exterior placements | L1 |  |
 | 1716 | Verify system components are ONVIF or open-standard interoperable | L1 |  |
 | 1719 | Verify alarm monitoring agreements and hold-harmless clauses are reviewed | L2 |  |
-| 1720 | Verify intrusion alarm monitoring company certification and access-authorisation protocols | L1 |  |
+| 1720 | Verify the intrusion alarm monitoring company's registration, staffing, response procedures and access-authorisation protocols (India has no national monitoring certification) | L1 |  |
 | 1723 | Assess security vendor lock-in and substitute options for critical electronic security systems before contract renewal | L2 |  |
 | 1730 | Use drones or overhead photography for surveillance and assessment support where lawful | L2 |  |
 
@@ -366,7 +366,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1731 | Verify electronic access control meets objectives: authorised transit, audit logs, contraband, asset protection and alerting | L2 |  |
 | 1732 | Verify PACS event alarms (forced door, held open, card rejects) are configured and triaged | L1 |  |
 | 1733 | Verify forced-door alarm root causes (user error, malicious, malfunction) are investigated | L1 |  |
-| 1734 | Verify held-open alarm delay is set (e.g. 15 min) to focus on significant propped doors | L1 |  |
+| 1734 | Verify held-open alarm delay is set to a documented, site-justified interval, short enough to flag propped doors | L1 |  |
 | 1735 | Verify door position switches, exit devices and alignment are maintained to stop false forced-door alarms | L1 |  |
 | 1736 | Verify electrified lockset and exit device wiring, including REX and four-wire transfer hinge | L2 |  |
 | 1738 | Verify PACS features are configured: instant revocation, time zones, holiday schedules, reader groups, anti-passback, alarm management and CCTV call-up | L1 |  |

@@ -189,7 +189,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | # | Task | Level | Flag |
 |---|---|---|---|
 | 2485 | Use free public training programmes (NDMA and NIDM courses, Civil Defence, St John Ambulance first aid) for staff | L2 |  |
-| 2486 | Develop business watch and neighbourhood-style training with police crime prevention officers | L2 |  |
+| 2486 | Develop business watch and community-security training with beat officers, RWAs and city police community schemes | L2 |  |
 
 ### 5.2 Cross-filed from other categories (13 of 14)
 
@@ -213,7 +213,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 
 | # | Task | Level | Flag |
 |---|---|---|---|
-| 2487 | Train customers and ATM users on discreet cash handling, vestibule checks, companions at night and shoulder surfing | L2 |  |
+| 2487 | Train customers and ATM users on discreet cash handling, kiosk checks, companions at night and shoulder surfing, following RBI and bank ATM security directions | L2 |  |
 | 2488 | Train sales, distributor and customer-service staff to recognise counterfeit products | L2 |  |
 | 2489 | Train sales, logistics and QA staff to recognise counterfeits and suspect supply sources | L2 |  |
 
@@ -221,20 +221,20 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 
 | # | Task | Level | Flag |
 |---|---|---|---|
-| 2490 | Deliver active shooter, evacuation, IT compliance and workplace violence prevention training to employees; track completion against 100% target | L2 |  |
+| 2490 | Deliver armed-attack response, evacuation, IT compliance and workplace violence prevention training to employees; track completion against 100% target | L2 |  |
 | 2491 | Train staff to understand crisis communication, fire safety and active threat response protocols | L2 |  |
 | 2492 | Train responders and general staff so ignorance or panic does not increase hazard exposure | L2 |  |
 | 2493 | Train general employees on plan existence, alarms, evacuation routes and shelter-in-place, reinforced by drills | L2 |  |
 | 2494 | Brief or sign visitors with emergency signage, escape maps or a check-in safety briefing | L2 |  |
-| 2495 | Deliver realistic active-threat training and drills to the workforce | L2 |  |
-| 2496 | Train employees and responders in Run/Hide/Fight options-based response | L2 |  |
+| 2495 | Deliver realistic armed-attack and active-threat training and drills to the workforce | L2 |  |
+| 2496 | Train employees and responders in options-based armed-attack response (escape, hide, last-resort defence) following NDMA and state police guidance | L2 |  |
 | 2498 | Train staff in HIDE response: lock and barricade doors with heavy furniture, move out of sight of doors and windows | L2 |  |
 | 2499 | Train staff to silence all mobile devices (not vibrate) and turn off lights during lockdown | L2 |  |
 | 2500 | Train staff to distinguish cover from concealment and prioritise hard cover | L2 |  |
 | 2501 | Train staff in FIGHT as a last resort: maximum aggression, improvised weapons, swarming, noise | L2 |  |
 | 2502 | Train staff to secure a disarmed attacker's weapon and not point it at arriving police | L2 |  |
 | 2503 | Train staff on conduct when law enforcement arrives: hands visible, drop items, no sudden movement, expect detention | L2 |  |
-| 2504 | Train all staff in active assailant (Run, Hide, Fight) protocols, including physical tactics for evacuation and barricade | L2 |  |
+| 2504 | Train all staff in armed-attack protocols (escape, hide, last-resort defence), including evacuation and barricade tactics | L2 |  |
 | 2505 | Train employees in workplace safety: violence prevention, bullying and emergency response paths | L2 |  |
 
 ### 5.5 Family, household & personal security (8 of 8)
@@ -246,8 +246,8 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2508 | Train personal and household staff in conversational OPSEC | L2 |  |
 | 2509 | Explain to employees how cyber and physical hygiene protects their own finances and families | L2 |  |
 | 2510 | Verify training on family and personal cyber safety for staff families | L1 |  |
-| 2511 | Sponsor family outreach: home security clinics, property marking, family cybersecurity and child ID kits | L2 |  |
-| 2512 | Run family-oriented security engagement programmes: home security clinics, cyber for families, child ID kits | L2 |  |
+| 2511 | Sponsor family outreach: home security clinics and family cybersecurity | L2 |  |
+| 2512 | Run family-oriented security engagement programmes: home security clinics and cyber for families | L2 |  |
 | 4177 | Brief family and elders on 'digital arrest', KYC and courier scam calls; verify through official channels and report on 1930 | L2 |  |
 
 ### 5.6 Fraud, ethics & misconduct awareness (4 of 4)
@@ -309,7 +309,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 
 | # | Task | Level | Flag |
 |---|---|---|---|
-| 2555 | Train employees on workplace violence warning signs, reporting channels and Run/Hide/Fight protocols | L2 |  |
+| 2555 | Train employees on workplace violence warning signs, reporting channels and armed-attack response | L2 |  |
 | 2556 | Train employees, supervisors and intake staff to recognise red-flag clusters: mood change, aggression, performance collapse, conflict, substance abuse, life stressors | L2 |  |
 | 2557 | Run an awareness programme for employee reporting channels, with top-management endorsement | L2 |  |
 | 2558 | Run public and workforce campaigns that enlist people to report suspicious activity | L2 |  |
@@ -319,7 +319,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2562 | Train staff on the consequences and reporting of inappropriate approaches and suspicious activity | L2 |  |
 | 2563 | Build trust through shared corporate training so non-security staff are more likely to report suspicious activity | L2 |  |
 | 2564 | Provide general employee WVPI training: warning signs, immediate reporting, emergency response actions | L2 |  |
-| 2565 | Deliver tiered WVPI training: general employees, managers and supervisors, specialised TMT training from qualified forensic experts | L2 |  |
+| 2565 | Deliver tiered WVPI training: general employees, managers and supervisors, specialised TMT training from qualified experts (e.g. RCI-registered clinical psychologists, where available) | L2 |  |
 | 2566 | Train intake personnel (receptionists, operators, customer service, supervisors) in 24/7 intake procedures | L2 |  |
 
 ### 5.11 Security awareness for all staff (10 of 10)
@@ -331,10 +331,10 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2569 | Establish security awareness as a systematic, continuing programme, tailored to five audiences: C-suite, middle managers, first-line supervisors, employees and non-employees | L2 |  |
 | 2570 | Tailor awareness topics to the threat landscape: physical, information, workplace safety and travel security | L2 |  |
 | 2571 | Deliver awareness championed by executives who model compliance | L2 |  |
-| 2572 | Adapt security awareness content to local cultural norms and to customer and staff demographics in each country | L2 |  |
+| 2572 | Adapt security awareness content to local language and literacy levels, cultural norms, and customer and staff demographics by state and workforce | L2 |  |
 | 2573 | Identify and address employees who bypass controls through lack of understanding, by targeted training | L2 |  |
 | 2574 | Train employees on situational crime prevention | L2 |  |
-| 2575 | Train employees on human trafficking risks and provide awareness | L2 |  |
+| 2575 | Train employees on human trafficking risks (Immoral Traffic (Prevention) Act 1956; BNS s.143) and provide awareness | L2 |  |
 | 2576 | Train personnel on scenario-based refresher training of front-line policies | L2 |  |
 
 ### 5.12 Substance-abuse & wellbeing training (5 of 5)

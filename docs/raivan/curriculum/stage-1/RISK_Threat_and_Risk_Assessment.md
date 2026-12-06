@@ -222,9 +222,9 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 | 301 | Classify workplace violence threat actors into five types (criminal, client, worker-on-worker, personal relationship, ideological) for each threat | L1 |  |
 | 302 | Conduct WVPI security risk and needs assessment: threat landscape, culture vulnerabilities, response preparedness, physical gaps | L2 |  |
 | 304 | Perform initial assessment of immediate risk of harm to a reported subject; activate emergency plan if imminent | L3 |  |
-| 306 | Perform comprehensive threat assessment: criminal history, public social media, coworker and family interviews, pathway-to-violence, stabilisers and destabilisers | L3 |  |
+| 306 | Perform comprehensive threat assessment: criminal history, public social media and coworker and family interviews (with DPDP-compliant consent and notice), pathway-to-violence, stabilisers and destabilisers | L3 |  |
 | 308 | Conduct TVRA on residential and fixed-venue exposure to inform EP protective design | L3 |  |
-| 310 | Audit local police, fire and EMT response times for principal locations; apply enhanced in-house mitigation where response exceeds about 8 minutes | L2 |  |
+| 310 | Audit local police, fire and ambulance (112 and 108) response times for principal locations; apply enhanced in-house mitigation where measured response is longer than the site's risk assessment says it can safely wait | L2 |  |
 
 ### 5.3 Cross-filed from other categories (8 of 8)
 
@@ -263,13 +263,13 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 
 | # | Task | Level | Flag |
 |---|---|---|---|
-| 347 | Assess financial liability exposure (e.g. ATM robbery civil liability) and align security measures to it | L2 |  |
+| 347 | Assess financial liability exposure (e.g. ATM robbery liability under RBI and bank ATM security directions) and align security measures to it | L2 |  |
 | 348 | Assess comparative loss impact (e.g. intellectual property theft) across research programmes or business units | L2 |  |
 | 349 | Assess the impact of unauthorised disclosure, alteration or destruction for each information loss event | L2 |  |
 | 350 | Assess information-systems risk exposure to theft, fraud, incident response cost, legal expense and brand erosion | L2 |  |
 | 351 | Assess the financial cost layers of an incident: cleaning, productivity loss, IP theft, compliance and legal liability | L2 |  |
-| 352 | Estimate probability and loss of incidents to determine prevention spend meeting due-care standard (B < P x L test) | L2 |  |
-| 353 | Assess shareholder derivative and consumer class-action exposure arising from data compromise | L2 |  |
+| 352 | Estimate probability and loss of incidents to determine prevention spend that meets a reasonable duty-of-care standard (cost of prevention weighed against probability times loss) | L2 |  |
+| 353 | Assess legal exposure from data compromise: shareholder and consumer class actions (Companies Act 2013 s.245, Consumer Protection Act 2019) and DPDP penalties | L2 |  |
 | 354 | Quantify business and financial consequences of WPV incidents: liability, disruption, premiums, brand damage | L2 |  |
 | 355 | Articulate business impacts of information loss (reputation, competitive advantage, returns, core processes, IP) at start of assessment | L2 |  |
 
@@ -321,7 +321,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 | 387 | Evaluate each identified risk and select a treatment option: eliminate, reduce, transfer (insurance/outsourcing) or accept, with cost-benefit justification | L2 |  |
 | 388 | Verify risk-acceptance decisions are justified where cost of treatment exceeds potential loss | L2 |  |
 | 389 | Verify risk transfer arrangements (insurance, outsourced contractor) are in place and documented for applicable risks | L1 |  |
-| 390 | Maintain insurance mapped to risk: public liability, employees' compensation, motor, fire and property, business interruption, fidelity, D&O and cyber | L2 |  |
+| 390 | Maintain insurance mapped to risk: public liability, employees' compensation and ESIC cover, motor, fire and property, business interruption, fidelity, D&O and cyber | L2 |  |
 
 ### 5.9 Risk calculation, assessment method & governance (15 of 30)
 

@@ -225,7 +225,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 | 802 | Verify Highly Restricted hard copies are cross-cut shredded under witness, and media are sanitised or physically destroyed | L1 |  |
 | 803 | Verify Internal Use hard copies are shredded or placed in locked recycle bins, and files are deleted | L1 |  |
 | 804 | Verify paper is destroyed by high-security cross-cut shredding or pulverising after retention limits, not strip-cut | L1 |  |
-| 806 | Verify electronic data is sanitised by multi-pass overwriting or degaussing, not simple deletion or formatting | L1 |  |
+| 806 | Verify electronic data is sanitised by a method suited to the media (cryptographic erase, secure erase or physical destruction for SSDs and flash; overwriting or degaussing only for magnetic media), not simple deletion or formatting | L1 |  |
 | 807 | Place shredders or locked bins beside printers, copiers and fax machines, with visible destruction signage | L2 |  |
 | 808 | Place daily incidental waste (messages, drafts, bid calculations, memos) in secure consolidation bins, not open wastebaskets | L1 |  |
 | 809 | Destroy trash, incidental notes, drafts and copies containing sensitive information immediately after use | L1 |  |
@@ -363,7 +363,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 | # | Task | Level | Flag |
 |---|---|---|---|
 | 963 | Assess the impact of a technical information compromise relative to the project phase | L2 |  |
-| 967 | Verify conception is recorded in a dated, signed notebook entry witnessed by two independent people who understand the invention | L1 |  |
+| 967 | Verify conception of an invention is recorded in a dated, signed notebook entry witnessed by two independent people who understand it (evidence of authorship and prior use; India is first-to-file) | L1 |  |
 | 981 | Verify prototypes, models and mock-ups receive the same physical, access, vetting and documentation controls as other information assets | L1 |  |
 | 982 | Destroy obsolete prototypes, models, test items and scrap test parts so they cannot be reverse-engineered | L1 |  |
 | 985 | Prohibit or strictly control photography, video and camera-equipped or unauthorised mobile devices in production, R&D and clean areas | L2 |  |
@@ -383,7 +383,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 | # | Task | Level | Flag |
 |---|---|---|---|
 | 1009 | Conduct regular, random and target-based unannounced TSCM sweeps of sensitive offices, boardrooms, executive suites, meeting rooms and R&D facilities | L3 |  |
-| 1010 | Use qualified, certified TSCM professionals with spectrum analysers, non-linear junction detectors and thermal imaging | L3 |  |
+| 1010 | Use qualified TSCM professionals with documented experience, calibrated spectrum analysers, non-linear junction detectors and thermal imaging, and check whether the equipment needs a licence or import clearance | L3 |  |
 | 1011 | Sweep sensitive areas immediately before high-level confidential discussions, including hotel conference rooms, retreats and boardrooms | L3 |  |
 | 1012 | Schedule regular inspections of telecom equipment, data lines, cabling and terminals for surveillance devices | L3 |  |
 | 1013 | Assess technical espionage and eavesdropping exposure, including vetting of outsourced TSCM providers | L3 |  |
@@ -422,7 +422,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 | 1036 | Set and enforce access permissions for electronic case files (see TECH) | L2 |  |
 | 1037 | Verify the IAP Program Manager determines classification levels and the controls within each level | L1 |  |
 | 1038 | Verify managers and directors train employees on classification levels and handling procedures and ensure local controls support the policy | L1 |  |
-| 1039 | Verify the organisation's IAP and ISS programmes are reviewed against the CISSP domains (access control, application security, BCP/DRP, cryptography, governance and risk, legal and investigations, operations security, physical environment, security architecture, telecom and network) | L2 |  |
+| 1039 | Verify the organisation's IAP and ISS programmes are reviewed against the eight current CISSP domains (security and risk management, asset security, security architecture and engineering, communication and network security, identity and access management, security assessment and testing, security operations, software development security) | L2 |  |
 | 1040 | Require employees to apply caution before releasing any organisation-related information | L2 |  |
 | 1041 | Verify delay, detect and deter layers protect information assets | L2 |  |
 | 1042 | Enforce burner device mandates for high-threat foreign travel | L2 |  |

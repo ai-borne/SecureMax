@@ -350,13 +350,13 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3037 | Avoid discussing cases in public places, with persons other than own counsel, or on social media and news sites | L1 |  |
 | 3051 | Write investigative reports that let the reader understand what was done, why, and the result, and that serve as the basis for administrative action | L3 |  |
 | 3053 | Submit an initial report a few days after opening a case, listing progress and remaining leads | L1 |  |
-| 3054 | Submit progress reports at fixed intervals, normally every 30 days in the private sector | L1 |  |
+| 3054 | Submit progress reports at fixed intervals agreed with the client (RAIVAN benchmark: about every 30 days) | L1 |  |
 | 3056 | Submit a final report when the case is closed, all leads are exhausted, or as directed by the authorising office | L1 |  |
 | 3061 | Provide investigator conclusions and recommendations only where the organisation requests them, leaving judicial or administrative decisions to the authority | L2 |  |
 | 3062 | Enclose the initial complaint, complainant and witness statements, other written statements, evidence and analysis reports, surveillance logs and photographs, audio or video | L1 |  |
 | 3064 | Coordinate release of sensitive investigative information with the investigations unit manager, releasing it only as counsel directs where work product applies | L2 |  |
 | 3066 | Protect informant identity in reports using confidential source designations | L1 |  |
-| 3067 | Verify security logs and incident reports meet evidentiary criteria: regular business record, official duty and direct personal knowledge | L2 |  |
+| 3067 | Verify security logs and incident reports meet evidentiary criteria under the Bharatiya Sakshya Adhiniyam (entries in the ordinary course of business, the s.63 certificate for electronic records, and direct personal knowledge) | L2 |  |
 | 3071 | Obtain legal counsel before publishing incident outcomes to avoid defamation and civil exposure | L2 |  |
 | 3073 | Restrict investigative report distribution to documented need-to-know recipients | L1 |  |
 
@@ -447,14 +447,14 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3362 | Vet crime laboratories and forensic vendors for credibility, reputation and specialty well before any incident, using accrediting professional bodies | L2 |  |
 | 3367 | Hand over information to the client representative only, so that confidentiality is protected | L1 |  |
 | 3369 | Ship and receive evidence and high-value material under documented custody controls | L1 |  |
-| 3370 | Verify multiple reporting channels (management, security, anonymous hotline) are available and functioning (unsure) | L1 |  |
+| 3370 | Verify multiple reporting channels (management, security, anonymous hotline) are available and functioning | L1 |  |
 | 3371 | Verify whether access-control records can be spoofed or used by another card holder, and verify them against card-sharing before relying on them as evidence | L2 |  |
-| 3385 | Assess investigator candidates' education, current training and certifications (CFE, CFI) | L2 |  |
+| 3385 | Assess investigator candidates' education, current training and certifications (e.g. CFE, CFI as examples, not requirements: India has no statutory investigator qualification) | L2 |  |
 | 3390 | Investigate employee misconduct in line with policy and legal limits | L3 |  |
 | 3392 | Avoid coercive interview techniques and unfounded promises of leniency that can produce false confessions | L1 |  |
 | 3393 | Protect personal and confidential information during misconduct investigations | L1 |  |
 | 3396 | Investigate conflict-of-interest allegations, using independent resources where an investigator's conflict is perceived | L3 |  |
-| 3408 | Investigate harassment and sexual harassment allegations | L3 |  |
+| 3408 | Verify harassment and sexual harassment allegations go to the Internal Committee under the POSH Act 2013, with security preserving evidence on request | L3 |  |
 | 3418 | Assess whether managers ignored earlier warnings or failed to take corrective action | L2 |  |
 | 3422 | Initiate workplace violence investigations as soon as warning signs are reported | L2 |  |
 | 3429 | Verify investigator candidates have appropriate education, training and certification for the unit's investigation types | L1 |  |
