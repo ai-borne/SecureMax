@@ -75,3 +75,19 @@ function clearTestResponses() {
     f.deleteAllResponses();
   });
 }
+
+/** publishCatalogue(): publishes the draft trainee catalogue in every class (after the D41 India pass, 6 Dec 2026). */
+function publishCatalogue() {
+  LEVELS.forEach(function (level) {
+    const course = (Classroom.Courses.list({ teacherId: 'me', courseStates: ['ACTIVE'] }).courses || [])
+      .filter(function (c) { return c.name === level.name; })[0];
+    let n = 0;
+    (Classroom.Courses.CourseWorkMaterials.list(course.id, { courseWorkMaterialStates: ['DRAFT'], pageSize: 100 })
+      .courseWorkMaterial || []).filter(function (x) { return x.title.indexOf('Audit Task Catalogue') === 0; })
+      .forEach(function (x) {
+        Classroom.Courses.CourseWorkMaterials.patch({ state: 'PUBLISHED' }, course.id, x.id, { updateMask: 'state' });
+        n++;
+      });
+    Logger.log('%s: %s catalogue published', level.name, n);
+  });
+}
