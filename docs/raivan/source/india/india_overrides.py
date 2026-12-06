@@ -425,3 +425,13 @@ RAIVAN_ADD = [  # (code, sub, task, label, legal_review)
     ("TEST", RT, "Debrief findings to the client alone, with evidence, severity and fixes, and retest after corrective action",
      "Red-team debrief and retest", False),
 ]
+
+
+# ---- D41 pass (6 Dec 2026): India wording fixes and Legal flags from Catalogue_Review_List.md; pending counsel (D18).
+from india_overrides_d41a import N as _N41, P as _P41a  # noqa: E402
+from india_overrides_d41b import EXTRA_LEGAL as _L41, P as _P41b  # noqa: E402
+
+for _i, (_task, _label) in {**_P41a, **_P41b}.items():
+    _old = O.get(_i)
+    O[_i] = (_task, _label, f"{_old[2]}; {_N41}" if _old else _N41)
+LEGAL |= _L41

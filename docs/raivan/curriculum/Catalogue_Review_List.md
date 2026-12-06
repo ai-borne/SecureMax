@@ -4,6 +4,10 @@
 
 Add to this list as each category lesson is approved.
 
+> **Status, 6 Dec 2026 (applied before counsel).** At the founder's request the auditor applied the **India wording fixes (section A, and the matching rows in F and G)** and the **Legal-flag additions (section B)** to the catalogue: 219 tasks reworded (`source/india/india_overrides_d41a.py` and `_d41b.py`, hooked into `india_overrides.py`), and every task named in section B now carries the "India legal review" flag. Levels, task numbers, exam papers and the question bank are unchanged. Each reworded task has "D41 India wording (pending counsel)" in its India-adaptation column, so counsel can find and check them. Where no Indian source could be named, the task was recast as a RAIVAN benchmark or generic (for example 310, 1149, 1734) rather than inventing a figure.
+>
+> **Still held for counsel (D18) and the cyber specialist (D40):** the L1 to L2 level changes (EXEC 1089; SITE 1188, 1192; BLDG 1247, 1305; ACC 1362, 1395; TECH 1447; CRIS 1828; GRD 2257, 2281, 2283, 2329, 2331, 2469; METR 3663; MGMT 4138), section C (misplaced and duplicate rows), section D and the SITE/BLDG/ACC/TECH/... proposed new tasks, and section E cyber items (806 and 1676 are reworded in the text but still need the specialist's check). Rows not reworded because the source text already reads correctly for India: lab-notebook tasks 964-966, 971-978 and 3262.
+
 ---
 
 ## A. India wording (task text that may be wrong or US-only)
