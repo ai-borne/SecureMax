@@ -1,0 +1,483 @@
+1439|Alarm reporting within milliseconds
+1440|Operator interface avoids cognitive overload
+1441|AC&D subsystem design coverage
+1442|AC&D MTBF and data-loss targets
+1443|Monitoring topology and response protocols
+1444|Redundant alarm trunk paths
+1445|TDM sync and FDM allocation
+1446|Transmission media choice and protection
+1447|Microwave licensing and path interruption
+1448|FM radio and antenna coverage
+1449|Emergency radio and cellular communications
+1450|Console and NVR controller links
+1451|Duplicate console tools per operator
+1452|Status colours and audible alerts
+1453|SOC GUI layout limits
+1454|SOC map scale and icons
+1455|SOC seven-colour palette limit
+1456|Single-action critical SOC commands
+1457|Alarms must not override assessment
+1458|Video assessment links to sensors
+1459|Single-operator monitoring of access points
+1460|PSIM aggregates security systems
+1461|Real-time alarm reporting to dispatch
+1462|Redundant alarm notification pathways
+1463|Integrated alarm types in SOC
+1464|Video sequencing and motion alerts
+1465|Rotate staff off video monitoring
+1466|Ergonomic monitoring displays for focus
+1467|Track false alarms, prevent cry-wolf
+1468|Train officers before building monitoring
+1469|Watch tour monitoring configured
+1470|Detection capability across sensors
+1471|Technical surveillance backed by policy
+1472|PACS, VSS and IDS interoperation
+1473|Written VSS purpose, security primacy
+1474|Per-camera purpose and privacy placement
+1475|Document camera mounting and views
+1476|Camera resolution at target plane
+1477|Analog subject ID scene-width ratio
+1478|Lens focal length and refocusing
+1479|Lens format versus sensor format
+1480|C/CS mount compatibility and adapters
+1481|Iris control for lighting
+1482|Megapixel and IR-corrected lens matching
+1483|Camera type matched to purpose
+1484|Minimum illuminance and lux matching
+1485|AGC, WDR and backlight settings
+1486|Privacy masks locked to imager
+1487|Housings for heat and cold
+1488|Camera distance and mounting calculations
+1489|Single camera objective limits
+1490|360-degree coverage camera count
+1491|Video calibration to 1.0 Vpp
+1492|Overlapping views at loading docks
+1493|Avoid redundant cameras per door
+1494|Plate capture at parking entries
+1495|Constant light and vandal-proof domes
+1496|Unhindered views, alarm call-up
+1497|ATM camera coverage and visibility
+1498|IR illuminator spread matching
+1499|Lamp type for parking identification
+1500|Surveillance supports access control
+1501|Video purpose from site risk
+1502|Camera style and infrastructure selection
+1503|Seize computers or examine on-site
+1504|CPUs and storage media only
+1505|Control printouts for sterile examination
+1506|Bit-stream sterile forensic copies
+1507|Document cable connections as found
+1508|Do not disturb powered computers
+1509|Record unusual computer conditions
+1510|Refer networked systems to specialists
+1511|Process storage media as evidence
+1512|Tamper-evident tape on drives
+1513|Seize phones and pagers found
+1514|Package computers to prevent movement
+1515|Transport evidence away from heat
+1516|Extract mobile device data
+1517|Computer seizure policy applied
+1518|Decide mobile device seizure
+1519|Segregate investigation and personal data
+1520|Protect originals from enhancement
+1521|Test investigative equipment conditions
+1522|Pre-set evidence marking and storage
+1523|Evidence devices distinct from personal
+1524|Maintain recording equipment before deployment
+1525|Commission computer forensic examination
+1526|Unannounced TSCM sweeps as deterrent
+1527|MFA for remote, privileged access
+1528|Biometric and card factor matching
+1529|PACS identity factors by risk
+1530|Multi-factor for high-security points
+1531|MFA for confidential data access
+1532|Test MFA against interception
+1533|RFID credential shielding or dual-factor
+1534|Replace Wiegand with OSDP AES
+1535|Encrypt access-control network traffic
+1536|TLS 1.3 and AES-256 encryption
+1537|Encrypt sensitive files on disk
+1538|Mask cardholder data, no clear-text
+1539|Certificates establish trust and sessions
+1540|Digital signatures for email integrity
+1541|Confidentiality controls restrict access
+1542|Change default admin passwords
+1543|AAA for all access
+1544|Role-based authorisation granted and reviewed
+1545|Restrict admin privileges, separate duties
+1546|Lockout after failed recorder logins
+1547|Console admin credentials against malware
+1548|Protect session tokens from breaks
+1549|Logical network access identification
+1550|Wireless lock communications security
+1551|Mutual authentication for IP cameras
+1552|VoIP sniffing and hijacking exposure
+1553|PBX dial-in strong authentication
+1554|IP alarm communicator encryption
+1555|Advanced line security over EOL
+1556|Encrypted radio and cellular voice
+1557|Voice scrambling method selection
+1558|Protect SAN archives from wiping
+1559|Secure guest portals for responders
+1560|Auto-lock mobile devices after inactivity
+1561|Unencrypted sensitive mobile data banned
+1562|Hide last username on screens
+1563|Case-file access permissions and audit
+1564|Deactivate badges before termination meetings
+1565|Encrypted VPN for untrusted networks
+1566|Secure virtual meeting controls
+1567|Automated patch and firmware management
+1568|Antivirus and host firewall coverage
+1569|HIPS and EDR on endpoints
+1570|Scan devices before reuse
+1571|MDM for lost devices
+1572|Mobile devices meet IAP controls
+1573|Printer and MFD drive wiping
+1574|Inventory and assess network hosts
+1575|Sanitise media before reuse
+1576|Change control, no independent upgrades
+1577|Patch scheduling in low-risk windows
+1578|Acceptance-test devices before connection
+1579|Vet acquired security products pre-deployment
+1580|Back-end re-authentication of requests
+1581|Secure SDLC for security software
+1582|OWASP Top 10 interface tests
+1583|Object authorisation and anti-CSRF checks
+1584|WAF against injection and XSS
+1585|Logic, race, overflow bug testing
+1586|Patch access-control admin vulnerabilities
+1587|Logical and physical bypass testing
+1588|DoS testing of physical-security devices
+1589|Video injection, stream tampering tests
+1590|No unsupported OS on controllers
+1591|Review architectures for misconfiguration
+1592|Document firewalls and hardening
+1593|Documented startup sequence for devices
+1594|Server room emergency shutdown plans
+1595|Access-server restart gap planning
+1596|Encrypted automated backups and testing
+1597|Communications and operations procedure hardening
+1598|Integrity hashes for critical files
+1599|CIA of electronic PHI
+1600|PCI DSS 12 requirements check
+1601|Patch, signature and log monitoring
+1602|Protect network devices from hacking
+1603|PACS maintenance covers servers
+1604|Preventive maintenance programme scope
+1605|Restrict and harden AC&D networks
+1606|Harden devices against network entry
+1607|Two-person rule for SCIF changes
+1608|Automated access-control database management
+1609|Replacement platform expansion capacity
+1610|CVE and NVD vulnerability management
+1611|NTP time sync for logs
+1612|Immutable access-control audit logs
+1613|SIEM monitoring of unauthorised access
+1614|IDS sensor signature monitoring
+1615|Video and log forensic correlation
+1616|Evidence custody in breaches
+1617|Physical access logs during intrusion
+1618|Monitor cardholder data access
+1619|Cloud backup and archival review
+1620|Monitor company devices, no privacy
+1621|Acquisition not compromising CIA
+1622|Prioritise MFA when vetting vendors
+1623|Evaluate cloud and SECaaS providers
+1624|Vendor screening data protection
+1625|Vendor video and VoIP controls
+1626|Off-site secure case-file backups
+1627|Forensically sound electronic data handling
+1628|Pre-examination system inventory
+1629|Check encryption on computer evidence
+1630|Unplug standalone computers, remove battery
+1631|Check for written passwords
+1632|Collect electronic misconduct evidence
+1633|Investigate IT misuse incidents
+1634|Shared case management software
+1635|Link-analysis software for connections
+1636|Insider-threat pattern analysis with IT
+1637|Secure systems holding investigative data
+1638|Target IT policy and retention
+1639|Target cyber preparedness assessment
+1640|Target breach history checks
+1641|Cyber due diligence assessments
+1642|Cyber risk profile with auditors
+1643|Early cyber expert involvement
+1644|Target's vulnerable proprietary information
+1645|Key cabinets tracked in database
+1646|Scheduling software role access
+1647|Incident software sequential event numbering
+1648|Segregate security and OT networks
+1649|Access controllers off public networks
+1650|Dedicated VLAN behind firewall
+1651|Segregate IP camera subnet
+1652|Protect devices from remote access
+1653|Router authorisation standards for devices
+1654|IDF and server room controls
+1655|Physical server and cabling access
+1656|Server room separate from console
+1657|PACS egress mode programming
+1658|OSI layer-by-layer controls
+1659|Hardened switches and MAC spoofing
+1660|Secure routing tables and WAN
+1661|NAC and 802.1X device authentication
+1662|IPS tuning without blocking business
+1663|IPS and DLP need assessment
+1664|DLP blocks IP exfiltration
+1665|Email gateway inbound and outbound
+1666|Web proxy filters outbound requests
+1667|WPA3-Enterprise and wardriving protection
+1668|Laptops disable unsecured wireless auto-connect
+1669|Internal firewalls isolate cardholder zone
+1670|Dual-mode wireless alarm signalling
+1671|Video bandwidth at most 45%
+1672|Prevent integrated cascade failures
+1673|Infrastructure designed for outages
+1674|Shared IT infrastructure reliability review
+1675|Integrated alarm and case databases
+1676|Cable distance and fibre limits
+1677|UPS and generators for servers
+1678|Availability controls: backups, failover
+1679|Codified emergency bandwidth SLAs
+1680|Forecast security system capacity
+1681|Scale IT for remote access
+1682|Pre-position remote hardware for staff
+1683|Redundant VoIP servers and QoS
+1684|VoIP policy on redundancy, encryption
+1685|Converged switches 12-hour backup
+1686|Multimodal mass notification accountability
+1687|Smartphone data cannot bypass perimeter
+1688|Review SCADA internet-exposed backbones
+1689|Segregate outsourced personnel workspaces
+1690|Independent network for security systems
+1691|Residential power and network backup
+1692|Preventive maintenance checklist items
+1693|Lock, strike and hinge inspection
+1694|Point-by-point sensor functional tests
+1695|Reader inspection for misreads
+1696|Continuous device maintenance logs
+1697|Approved camera dome cleaning
+1698|Log camera repairs, focus changes
+1699|Spare parts inventory budgets
+1700|Maintenance budget at 11%
+1701|Life-cycle cost in bid comparison
+1702|Failure rates choose maintenance contract
+1703|Single integrator for maintenance
+1704|Walk-through against construction drawings
+1705|Contractor inspection and written approvals
+1706|Install per manufacturer standards
+1707|Maintenance plan from design
+1708|Technician availability and spares stockpile
+1709|Six-stage PPS lifecycle
+1710|Manage security project constraints
+1711|Certified products matching tested configuration
+1712|Electronics robust to environmental extremes
+1713|Patrol system maintenance under lease
+1714|Replacement planning with stakeholders
+1715|Future-proofing for 7-10 year life
+1716|Open-standard component interoperability
+1717|Evaluate emerging technology before adoption
+1718|Intrusion system cost-competitiveness review
+1719|Monitoring agreements and hold-harmless clauses
+1720|Monitoring company certification checks
+1721|Failing tech spend escalation review
+1722|Obsolescence and lower-cost alternatives
+1723|Vendor lock-in before renewal
+1724|Robotic augmentation autonomy liability
+1725|Robots integrated with manned guards
+1726|Vendor submittals and specifications review
+1727|Workplace violence countermeasures
+1728|Armoured vehicle GPS telemetry
+1729|Robots for repetitive hazardous patrols
+1730|Drone overhead surveillance support
+1731|Access control meets objectives
+1732|PACS event alarm triage
+1733|Forced-door alarm root-cause investigation
+1734|Held-open alarm delay setting
+1735|Door switch maintenance, false alarms
+1736|Electrified lockset and REX wiring
+1737|Door wiring per elevation
+1738|PACS feature configuration checklist
+1739|PACS directory and HR integrations
+1740|PACS audit log review
+1741|PACS interfaces with building systems
+1742|High-rise elevator lock call-up
+1743|Mantrap Boolean door-state logic
+1744|Automatic unlock logic end-to-end test
+1745|Immediate verification of access alarms
+1746|Silent duress alarms to police
+1747|IDS fit and false-result testing
+1748|PIDS detection and nuisance envelopes
+1749|Priority tamper and failure alarms
+1750|Field equipment environmental envelopes
+1751|Sensor bypass and spoofing protection
+1752|Detection before critical detection point
+1753|Sensors and video assess penetration
+1754|Avoid patrol-triggered sensor alarms
+1755|Buried leaky-coax zone testing
+1756|Fence sensor rigidity and placement
+1757|Taut-wire and fibre fence supervision
+1758|Active infrared checks for weather
+1759|Microwave isolation zone clearance
+1760|Exterior sensor technology selection
+1761|EN 50131 grade and masking
+1762|PIDS supervision and EOL resistors
+1763|Tamper switches on 24-hour zones
+1764|Random self-tests and EOL verification
+1765|Interior sensor role matching
+1766|Volumetric walk-test detection rate
+1767|Magnetic switch gap sensitivity
+1768|High-security switches for SCIF
+1769|Glass-break dual-technology coverage
+1770|Microwave mounting and room coverage
+1771|PIR suitability for thermal background
+1772|Dual-technology motion sensors reduce nuisance
+1773|Spot sensors for high-value assets
+1774|Secondary exit silent alarms
+1775|Motion sensors for lighting alternative
+1776|Backup power with load test
+1777|Isolated, short-circuit protected buses
+1778|Security circuit wiring integrity
+1779|Grounding tests against video noise
+1780|CAN/ULC fire alarm testing
+1781|High-rise fire and smoke integration
+1782|Fire alarm nuisance reduction
+1783|Door closers and holders standards
+1784|Exit signage ULC-S572
+1785|Emergency mass notification integration
+1786|Audible warnings for exterior grounds
+1787|Strobes above 95 dBA noise
+1788|E911 location and PA messaging
+1789|Security coordinated with building controls
+1790|Conduit planning during design
+1791|HID lamp restrike power-interruption risk
+1792|Integrated protective posture pillars
+1793|Converged physical and technical measures
+1794|Integrated design in construction
+1795|Cable audit without written authorisation
+1796|Real-time video monitoring and archiving
+1797|CCTV layout and storage assessment
+1798|Continuous school CCTV archiving
+1799|Video analytics assessment and configuration
+1800|Night focus and remote calibration
+1801|VSS failure contingency plans
+1802|Video evidence authenticity and admissibility
+1803|Retention periods and pre-overwrite securing
+1804|Audio and video enhancement commissions
+1805|Identify image locations for analysis
+1806|Protected video archive integrity
+1807|Residential CCTV log custody owner
+1808|Body-worn camera filming protocols
+1809|ARC link-failure notification times
+1810|Visit frequency by alarm grade
+1811|SOC noise and operator fatigue
+1812|Lamp decline and relamping cycles
+1813|IT-physical security upgrade coordination
+1814|Certified operator training before SAT
+1815|Operator manuals and admin guides
+1816|VSS and alarm contingency plans
+1817|UPS and generator power continuity
+1818|Failover to secure alternate site
+1819|Restore procedures for video data
+1820|Reuse or dispose removed hardware
+1821|X-ray screening type for threats
+3455|FAT with full system mock-up
+3456|Contractor calibration certification before SAT
+3457|100% point-by-point SAT
+3458|Sun-aim, blooming and tamper tests
+3459|Two 15-day reliability test phases
+3460|30-day live monitoring trial
+3461|Integrated breach simulation acceptance testing
+3462|Shipping and receiving bill checks
+3463|Intrusion alarm response reaction test
+3464|Server room unauthorised entry tests
+3465|Facility unauthorised entry challenge tests
+3466|Guard response to silent duress
+3467|Random silent alarm response timing
+3468|Monthly or quarterly alarm tests
+3469|Post-maintenance operational checks
+3470|Subsystem tests: alarm call-up presets
+3471|Random automated sensor self-tests
+3472|High-rise delayed-egress lock release test
+3473|Failsafe door hardware tests
+3474|Door contact and REX checks
+3475|Delayed-egress release on fire alarm
+3476|AC&D zero-loss critical alarm delivery
+3477|Exercise validation of response policies
+3478|Top-management-approved exercise schedule
+3479|Measurable, non-disruptive exercise objectives
+3480|Post-exercise reviews and lessons learned
+3481|Train controllers and evaluators first
+3482|Worst-case exercise scenario design
+3483|Focused tests of plan components
+3484|Exercises must reflect written EOP
+3485|Halt exercise on real emergency
+3486|Alternate CMT and exit drills
+3487|Lessons from exercises into BCP
+3488|Exterior lighting grid testing
+3489|Far-field camera resolution test targets
+3490|Crawling-person classification at zone edge
+3491|Alarm reporting speed tests
+3492|Illuminance per area against standards
+3493|Random IAP policy compliance audits
+3494|Random trade-secret adherence audits
+3495|Privacy programme implementation audits
+3496|IAP and ISS control audits
+3497|Policy versus actual practice audits
+3498|Vendor QA and performance feedback
+3499|Manufacturing and distributor compliance audits
+3500|Outsourcer site audits before contract
+3501|Annual independent technical control audits
+3502|Biennial third-party security certification audits
+3503|Internal and third-party ISMS audits
+3504|ISMS control effectiveness feedback
+3505|Quarterly SOX IT control testing
+3506|Expense, inventory and security reviews
+3507|Post-incident response audits
+3508|Annual WVPI safeguards audit
+3509|Process debriefings for case handling
+3510|Unannounced contract shift inspections
+3511|Physical systems network compromise tests
+3512|Target cyber resilience penetration testing
+3513|ISS vulnerability scanning and reviews
+3514|Management ISS interviews and audits
+3515|PCI DSS, ISO 27001 assessments
+3516|Evacuation drills until full headcount
+3517|HAZMAT standoff distance drills
+3518|Mass notification recognition tests
+3519|Unannounced readiness drills
+3520|Simulated use-of-force drills
+3521|Notify emergency services of drills
+3522|Phishing and egress drills
+3523|In-shift realistic scenario drills
+3524|After-action reviews of responses
+3525|Joint active-threat drills with agencies
+3526|Lobby lock-down drills with staff
+3527|Residential evacuation and shelter drills
+3528|Tabletop active-shooter exercises
+3529|Emergency speed-dial operability test
+3530|Hand-tool attack resistance tests
+3531|Concrete wall penetration delay test
+3532|Door and frame attack tests
+3533|Vehicle barrier crash rating verification
+3534|Safe and container burglary ratings
+3535|Glazing overpressure test verification
+3536|Fence pull-test rigidity verification
+3537|CAN/ULC fire and smoke testing
+3538|Informant reliability consistency tests
+3539|Frequent business-record verification tests
+3540|Calibrated perimeter detection probability tests
+3541|Sensor bypass and spoofing tests
+3542|Walk-tests at all speeds
+3543|Microwave aluminium sphere tests
+3544|Balanced sensitivity and false positives
+3545|Survey coverage of the 4Ds
+3546|Layered defence sequential defeat test
+3547|Design-level delay and detection balance
+3548|Test controls for easy bypass
+3549|Coordinate survey tests with stakeholders
+3550|Annual independent effectiveness audits
+3551|Periodic repeat of security surveys
+3552|PDCA Check phase testing
+3553|Survey methodology selection options
+3554|Real-world control effectiveness monitoring

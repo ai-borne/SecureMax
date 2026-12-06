@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAIVAN Assurance</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: mission node -> bus -> six stage columns (1→6) -> category nodes -> sub-category tree. Single dark navy/gold look, matching RAIVAN print material. */
+:root {
+  --bg: #0A1322; --panel: #111D33; --panel-2: #16253F; --line: #2B3D5E;
+  --fg: #ECE7DA; --muted: #9DA8BE; --gold: #C9A24A; --gold-dim: rgba(201,162,74,.16);
+  --display: "Cinzel", "Trajan Pro", Georgia, serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  color-scheme: dark;
+}
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 14px; line-height: 1.45; }
+.wrap { padding-block: 32px 48px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); max-width: 1680px; margin: 0 auto; display: grid; gap: 28px; }
+
+/* Mission */
+.mission { justify-self: center; text-align: center; border: 1px solid var(--gold); background: linear-gradient(180deg, var(--panel-2), var(--panel)); padding: 22px 28px 20px; max-width: 640px; position: relative; display: grid; gap: 6px; }
+.eyebrow { font-family: var(--mono); font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: var(--gold); }
+.mission h1 { font-family: var(--display); font-weight: 700; font-size: clamp(22px, 3.2vw, 32px); line-height: 1.2; margin: 4px 0 0; text-wrap: balance; letter-spacing: .02em; }
+.mission .ethos { font-family: var(--display); color: var(--gold); font-size: 14px; letter-spacing: .08em; margin: 0; }
+.stats { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px; margin-top: 10px; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.stats b { color: var(--fg); font-weight: 600; }
+
+.controls { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.controls button { font: 500 13px var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--line); padding: 7px 14px; cursor: pointer; }
+.controls button:hover { border-color: var(--gold); }
+.controls button[aria-pressed="true"] { border-color: var(--gold); background: var(--gold-dim); }
+button:focus-visible, summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+
+/* Stages grid + connectors */
+.flow { position: relative; display: grid; gap: 34px 18px; grid-template-columns: 1fr; padding-top: 26px; }
+.flow::before { content: ""; position: absolute; top: -28px; left: 50%; height: 54px; border-left: 2px solid var(--gold); }
+.stage { position: relative; display: grid; gap: 12px; align-content: start; min-width: 0; }
+.stage-node { position: relative; background: var(--gold); color: #0A1322; padding: 12px 14px; display: grid; gap: 2px; }
+.stage-node .num { font-family: var(--mono); font-size: 11px; letter-spacing: .14em; }
+.stage-node h2 { font-family: var(--display); font-size: 20px; margin: 0; letter-spacing: .06em; }
+.stage-node p { margin: 0; font-size: 12.5px; line-height: 1.35; }
+.stage-node .tot { font-family: var(--mono); font-size: 11.5px; margin-top: 4px; font-variant-numeric: tabular-nums; }
+.next { display: none; }
+
+.cats { display: grid; gap: 10px; padding-left: 14px; border-left: 2px solid var(--line); margin-left: 12px; }
+.cat { position: relative; background: var(--panel); border: 1px solid var(--line); }
+.cat::before { content: ""; position: absolute; left: -16px; top: 20px; width: 15px; border-top: 2px solid var(--line); }
+.cat summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: auto 1fr auto; gap: 8px; align-items: baseline; padding: 10px 12px; }
+.cat summary::-webkit-details-marker { display: none; }
+.code { font-family: var(--mono); font-size: 11px; color: var(--gold); border: 1px solid var(--gold); padding: 1px 5px; letter-spacing: .06em; }
+.cat-name { font-weight: 600; font-size: 13.5px; line-height: 1.3; }
+.count { font-family: var(--mono); font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.cat[open] summary { border-bottom: 1px solid var(--line); }
+.subs { list-style: none; margin: 0; padding: 8px 12px 10px 22px; display: grid; gap: 3px; }
+.subs > li { position: relative; font-size: 12.5px; color: var(--fg); }
+.subs > li::before { content: ""; position: absolute; left: -12px; top: 0; height: 13px; width: 8px; border-left: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.sub summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 12px 1fr auto; gap: 6px; align-items: baseline; padding: 3px 0; }
+.sub summary::-webkit-details-marker { display: none; }
+.sub summary:hover .lbl { color: var(--gold); }
+.chev { width: 6px; height: 6px; border-right: 1.5px solid var(--gold); border-bottom: 1.5px solid var(--gold); transform: rotate(-45deg); align-self: center; justify-self: center; }
+.sub[open] > summary .chev { transform: rotate(45deg); }
+.sub[open] > summary .lbl { color: var(--gold); }
+.subs .n { font-family: var(--mono); color: var(--muted); font-size: 11.5px; font-variant-numeric: tabular-nums; }
+.tasks { list-style: none; margin: 2px 0 8px 18px; padding: 6px 0 6px 10px; border-left: 1px solid var(--gold-dim); display: grid; gap: 3px; }
+.tasks li { font-size: 12px; color: var(--muted); line-height: 1.35; padding-left: 10px; position: relative; }
+.tasks li::before { content: "\2013"; position: absolute; left: 0; color: var(--gold); }
+.tasks .empty { color: var(--muted); font-style: italic; }
+.ttag { font-family: var(--mono); font-size: 9.5px; margin-left: 6px; padding: 0 4px; vertical-align: 1px; border: 1px solid; }
+.ttag.in { color: #7FD1A3; border-color: #2F6B4C; }
+.ttag.legal { color: #F0A877; border-color: #7A4A2A; }
+@media (prefers-reduced-motion: no-preference) { .chev { transition: transform .15s; } }
+.tag { font-family: var(--mono); font-size: 10px; color: #8FB4FF; border: 1px solid #3C5A92; padding: 0 4px; margin-left: 6px; vertical-align: 1px; }
+.subs li.cross { color: var(--muted); font-style: italic; }
+
+
+@media (min-width: 760px) {
+  .flow { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (min-width: 1360px) {
+  .flow { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .flow::after { content: ""; position: absolute; top: 26px; left: calc(100% / 12); right: calc(100% / 12); border-top: 2px solid var(--gold); }
+  .stage::before { content: ""; position: absolute; top: -26px; left: 50%; height: 26px; border-left: 2px solid var(--gold); }
+}
+@media (min-width: 760px) and (max-width: 1359px) {
+  .flow::after { content: ""; position: absolute; top: 26px; left: calc(100% / 6); right: calc(100% / 6); border-top: 2px solid var(--gold); }
+  .stage:nth-child(-n+3)::before { content: ""; position: absolute; top: -26px; left: 50%; height: 26px; border-left: 2px solid var(--gold); }
+}
+@media (prefers-reduced-motion: no-preference) { .controls button { transition: border-color .15s, background .15s; } }
+</style>
+
+<div class="wrap">
+  <header class="mission">
+    <span class="eyebrow">RAIVAN Mission</span>
+    <h1>Security is only complete with assurance.</h1>
+    <p class="ethos">The Special Forces ethos, carried forward.</p>
+    <div class="stats" id="stats"></div>
+  </header>
+
+  <div class="controls" role="group" aria-label="View options">
+    <button type="button" id="expand">Show sub-categories</button>
+    <button type="button" id="collapse">Categories only</button>
+  </div>
+
+  <main class="flow" id="flow" aria-label="RAIVAN mission, six stages, sixteen categories and their sub-categories"></main>
+
+</div>
+
+<script>
+const DATA = __DATA__;
+const STAGES = {
+  "Assess": "Know what you protect, who threatens it, and what the law requires.",
+  "Anticipate": "See your people, information and principals as an adversary would.",
+  "Plan": "Build prevention into the site, the building, access and systems.",
+  "Prepare": "Be ready for the emergency, the crisis and the recovery.",
+  "Train": "Make guards, staff and family the strongest layer.",
+  "Assure": "Test, investigate, measure and keep improving."
+};
+const flow = document.getElementById("flow");
+let tasks = 0, cats = 0, subs = 0;
+const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+DATA.forEach(st => {
+  const [num, name] = [st.stage.split(" ")[0], st.stage.split(" ").slice(1).join(" ")];
+  const stTotal = st.cats.reduce((a, c) => a + c.subs.reduce((b, s) => b + s[1], 0), 0);
+  tasks += stTotal; cats += st.cats.length;
+  const catHtml = st.cats.map(c => {
+    const total = c.subs.reduce((b, s) => b + s[1], 0);
+    subs += c.subs.filter(s => !s[0].startsWith("Cross")).length;
+    const li = c.subs.map(([s, n]) => {
+      const cross = s.startsWith("Cross");
+      const it = /^IT\/cyber|IT, cyber|Cyber & (ISS|network)/.test(s);
+      const label = cross ? "Cross-filed from other categories" : s.replace(/^IT\/cyber\s*[—-]\s*/, "");
+      return `<li class="${cross ? "cross" : ""}${it ? " it" : ""}"><details class="sub" data-key="${esc(c.code + "||" + s)}"><summary><span class="chev" aria-hidden="true"></span><span class="lbl">${esc(label)}${it ? '<span class="tag">IT</span>' : ""}</span><span class="n">${n}</span></summary><ul class="tasks"></ul></details></li>`;
+    }).join("");
+    return `<details class="cat" open><summary><span class="code">${c.code}</span><span class="cat-name">${esc(c.name)}</span><span class="count">${total}</span></summary><ul class="subs">${li}</ul></details>`;
+  }).join("");
+  flow.insertAdjacentHTML("beforeend",
+    `<section class="stage" aria-label="Stage ${+num}: ${name}"><div class="stage-node"><span class="num">STAGE 0${+num}</span><h2>${name}</h2><p>${STAGES[name] || ""}</p><span class="tot">${st.cats.length} categories · ${stTotal.toLocaleString("en-IN")} tasks</span></div><div class="cats">${catHtml}</div></section>`);
+});
+document.getElementById("stats").innerHTML =
+  `<span><b>6</b> stages</span><span><b>${cats}</b> categories</span><span><b>${subs}</b> sub-categories</span><span><b>${tasks.toLocaleString("en-IN")}</b> audit tasks</span>`;
+const TASKS = __TASKS__;
+flow.addEventListener("toggle", e => {
+  const d = e.target;
+  if (!d.classList || !d.classList.contains("sub") || !d.open) return;
+  const ul = d.querySelector(".tasks");
+  if (ul.dataset.done) return;
+  const list = TASKS[d.dataset.key];
+  ul.innerHTML = list && list.length
+    ? list.map(t => Array.isArray(t) ? `<li>${esc(t[0])}<span class="ttag ${t[1] === "IN" ? "in" : "legal"}">${t[1] === "IN" ? "IN" : "Legal"}</span></li>` : `<li>${esc(t)}</li>`).join("")
+    : '<li class="empty">No tasks listed for this sub-category.</li>';
+  if (list) ul.dataset.done = "1";
+}, true);
+const all = () => document.querySelectorAll("details.cat");
+document.getElementById("expand").onclick = () => all().forEach(d => d.open = true);
+document.getElementById("collapse").onclick = () => all().forEach(d => d.open = false);
+</script>

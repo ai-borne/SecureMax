@@ -1,0 +1,426 @@
+2602|Authorised requests before case work
+2603|Case opening on manager approval
+2604|Enter cases in case system
+2605|Corroborate initial case information
+2606|Define case predication and objectives
+2607|Investigative plans for complex cases
+2608|Open cases from initiation documents
+2609|Investigation lifecycle through to leverage
+2610|Case assignment by caseload, expertise
+2611|Inquiry assignment to accounting specialists
+2612|Investigator conflicts in case assignment
+2613|Subcontracted investigator work control
+2614|Investigation management across three levels
+2615|Written investigation policy statement
+2616|Zero-tolerance ethics policy for unit
+2617|Investigator personal integrity standards
+2618|Anonymous and open reporting channels
+2619|Employee complaints hotline
+2620|Consolidated hotline with trained operators
+2621|Triage every received communication
+2622|Protect reporters from retaliation
+2623|Contractor whistleblower allegation outcomes
+2624|Ethics hotline report handling
+2625|Channels for reporting suspicious activity
+2626|Tracking liaison contacts and information
+2627|Counterfeit ring intelligence to police
+2628|Regular case status briefings
+2629|Track case leads
+2630|Case asset values and recoveries
+2631|Periodic written case reporting
+2632|Update case resolution and objectives
+2633|Track case resources
+2634|Post-case disposition and file records
+2635|Core case record fields
+2636|Report dates and asset recoveries
+2637|Document case objective changes
+2638|Running case chronology of activity
+2639|Locked storage for hard-copy files
+2640|Suspense log for due dates
+2641|Open-case review by due date
+2642|Investigator diligence from case chronology
+2643|Expected investigator output targets
+2644|Case averages for scheduling, budgets
+2645|Case completion time as KPI
+2646|Monthly operational and cost evaluation
+2647|Retain operation records at close
+2648|Retain results for trend analysis
+2649|Retain originals until appeals end
+2650|Records retention and destruction timing
+2651|Hand files to records custodian
+2652|Archive reports as highly confidential
+2653|Background checks on foreign franchisees
+2654|Due diligence before major transactions
+2655|Due diligence before investments, outsourcing
+2656|Market-entry due diligence checks
+2657|Valuing IP in market entry
+2658|IP infringement and registration risk
+2659|IP protection after deals
+2660|On-site inspection of transaction targets
+2661|Contract, licence and insurance validity
+2662|Local consultants for each region
+2663|Uncovering new lines of enquiry
+2664|Insider fraud checks before deals
+2665|Red flags from missing financials
+2666|Testing claimed investment returns
+2667|Continue checks if discouraged
+2668|Outside experts for unbiased diligence
+2669|Vendor competence and capability checks
+2670|Distributor business history, track record
+2671|Distributor fleet and delivery method
+2672|Distributor product tracking system
+2673|Counterparty affiliations and relationships
+2674|Counterparty litigation history review
+2675|Management reputation and background
+2676|Counterparty financial condition and debt
+2677|Counterparty sales and marketing capability
+2678|Counterparty current sales volume
+2679|Counterparty facilities and condition
+2680|Counterparty profitability over time
+2681|Wider due diligence scope areas
+2682|Target claims against primary sources
+2683|Governance and privacy policy alignment
+2684|Foreign-affiliated firms and individuals
+2685|International labour and trade-zone risks
+2686|Vetting diligence firms before contracting
+2687|Written objectives with outsourced providers
+2688|Outsourcing sensitive diligence, leak risk
+2689|Briefing diligence providers in detail
+2690|Pursue leads by risk appetite
+2691|Diligence report contents and disclaimers
+2692|Confidentiality controls for diligence reports
+2693|Defensible findings in reporting formats
+2694|Understanding client needs before investigating
+2695|Deal-specific factors that matter
+2696|Background and party relationships
+2697|Main players and their interests
+2698|Transaction type, size and complexity
+2699|Corporate charter and structural changes
+2700|Shareholder list and option plans
+2701|Parent, subsidiary and affiliate mapping
+2702|Shareholder agreements and board minutes
+2703|Product offerings and patents review
+2704|Five-year and prior business plans
+2705|Capital expenditure history and priorities
+2706|Competitor comparison by product line
+2707|Major contract terms by product
+2708|Lender terms and repayment schedules
+2709|Union contracts and pension funding
+2710|Environmental remediation cost projections
+2711|Property and expansion plans
+2712|Equipment list and appraisal values
+2713|Five years of audited statements
+2714|Year-to-date monthly statements
+2715|Seasonality-adjusted sales projections
+2716|Insurance policy coverage review
+2717|Recent transactions and purchase agreements
+2718|Current and threatened litigation exposure
+2719|Key personnel and compensation terms
+2720|Pricing strategy and top customers
+2721|Market share and backlog history
+2722|Receivables ageing and credit policy
+2723|Inventory turnover and valuation method
+2724|Historical tax rate and losses
+2725|SEC filings and broker-dealer searches
+2726|Secretary of State registry checks
+2727|UCC filings for secured debt
+2728|Patent record searches
+2729|News and corporate database searches
+2730|Signed releases before credit reports
+2731|Letterhead examination request contents
+2732|Evidence lists in examination requests
+2733|Keyword lists for targeted examinations
+2734|Investigator and examiner coordination
+2735|Records and database checks
+2736|Forensic audit for suspected fraud
+2737|Statement analysis of written accounts
+2738|Forensic psychology and polygraph support
+2739|Criminal behavioural profiling
+2740|Handwriting and questioned document analysis
+2741|Lab tests for physical evidence
+2742|Private labs for documentary evidence
+2743|Call lab before packaging evidence
+2744|Submit original documents, not copies
+2745|Preserve documents as found
+2746|Registered shipping for custody chain
+2747|Seal each evidence item separately
+2748|BIOHAZARD and LATENT container labels
+2749|Request copy in each shipment
+2750|Trained technicians for hazardous shipments
+2751|Live ammunition packing and labelling
+2752|Shipment tracking on custody forms
+2753|Labels for shipped items
+2754|Labels for recording media
+2755|Metallurgical examination of failed metal
+2756|Metal failure cause and load
+2757|Metal comparison for common source
+2758|Metallurgical testing for specification fraud
+2759|Heat exposure of burned metal
+2760|Cut method and heat source
+2761|Explosive detonation in metal fragments
+2762|Watch and timer stop conditions
+2763|Lamp bulb glowing at breakage
+2764|X-ray internal construction examination
+2765|Paint chip collection to substrate
+2766|Paint specimen packaging in vials
+2767|Pepper-spray swabbing with control
+2768|Hit-and-run vehicle trim comparison
+2769|Vehicle lens fragment reconstruction
+2770|Control samples in tampering cases
+2771|Submit ropes and cords entire
+2772|Safe insulation collection from damage
+2773|Recovering obliterated serial numbers
+2774|Footwear and tyre impression photography
+2775|Examination-quality impression photography
+2776|Minimum oblique impression image counts
+2777|Protecting snow impressions from sun
+2778|Casting impressions in dental stone
+2779|Drying and packaging impression casts
+2780|Lifting two-dimensional footwear impressions
+2781|Storing lift film correctly
+2782|Soil samples from scene routes
+2783|Tape submission, adhesive side down
+2784|Unique cutting patterns on tape
+2785|Tools submitted over test cuts
+2786|Lock and key toolmark examination
+2787|Urine after drug-facilitated assault
+2788|Toxicology quantities agreed with laboratory
+2789|Toxicology specimens packaged separately
+2790|Incident report with toxicology samples
+2791|Wood species and fracture matching
+2792|Glass from each window
+2793|Laminated glass labelled by side
+2794|Glass particle recovery by section
+2795|Fractured glass piece labelling
+2796|Laminated glass packing protection
+2797|Controlled substances in sealed bags
+2798|Pharmaceuticals listed with containers
+2799|Sample of each suspect substance
+2800|Stain transfer with control swab
+2801|DNA collection by qualified personnel
+2802|DNA packaging to legal standards
+2803|Blood tube types by test
+2804|Blood tube labelling and refrigeration
+2805|Liquid blood absorbed onto cotton
+2806|Blood from snow or water
+2807|Bloodstained garments air-dried intact
+2808|Saliva, urine and semen collection
+2809|Cigarette butts collected with forceps
+2810|Gum, envelopes and stamps
+2811|Buccal swabs air-dried in paper
+2812|Hair groups collected separately
+2813|Tissue, bone and teeth freezing
+2814|Building debris removal by examiners
+2815|Known samples from damaged areas
+2816|Unknown powders and liquids submission
+2817|Photograph latent prints before processing
+2818|PPE for scene print development
+2819|Lubricant-contaminated items submitted entire
+2820|No fingerprint powder on computers
+2821|Handwriting exemplars under original conditions
+2822|Exemplars on separate, initialled sheets
+2823|Exemplar quantity and both hands
+2824|Classifying traced, simulated, freehand signatures
+2825|Typewriting and photocopy source matching
+2826|Photocopy exemplars by placement method
+2827|Photo and video authenticity checks
+2828|Comparing images with known items
+2829|Deriving dimensions by photogrammetry
+2830|Checking whether images are altered
+2831|Watermark and torn edge matching
+2832|Preserving soaked, frozen, burned documents
+2833|Estimating document preparation dates
+2834|Ink evidence packed separately
+2835|Impressions for source identification
+2836|Protecting firearm evidence
+2837|Tagging firearm parts and containers
+2838|Bullets and casings packaged separately
+2839|Cartridge case ballistics network scans
+2840|Muzzle-to-garment distance by test-fire
+2841|Gunshot-residue clothing air-dried
+2842|BIOHAZARD labels on bloodstained clothing
+2843|Write-protecting original audio and video
+2844|Original recordings over copies
+2845|Cueing video and timestamp requests
+2846|Film processing before submission
+2847|Procurement shell-company and kickback tests
+2848|Executive travel and expense review
+2849|Forensic accounting for irregularities
+2850|Lapping and kiting checks
+2851|Fraud evidence from interviews
+2852|Preliminary check before formal investigation
+2853|Forensic specialists for fraud audits
+2854|Defined roles, evidence-based reports
+2855|Fair action against confirmed perpetrators
+2856|Restitution and insurance claim recovery
+2857|Theft methods recorded for training
+2858|Individual disposition of theft cases
+2859|Partner-site audits for leakage
+2860|Customs and IP enforcement collaboration
+2861|Property markers for theft investigations
+2862|Workplace investigations separate from discipline
+2863|Factual check before recommending discipline
+2864|Organised crime and violence indicators
+2865|Documenting threats and violence incidents
+2866|Identifying anonymous threat authors
+2867|Structured threat subject interviews
+2868|Witness data in threat assessments
+2869|Multidisciplinary workplace violence fact-finding
+2870|Incident audits for new vulnerabilities
+2871|Incident archive and trend analysis
+2872|Loss data refines protection goals
+2873|Alarm and forced-door root cause
+2874|Suspicious activity reported by staff
+2875|Source credibility at incident start
+2876|Routing incidents by loss thresholds
+2877|Setting loss thresholds for investigation
+2878|Decision matrix for assigning responsibility
+2879|Executive approval of investigation protocols
+2880|Checklists tailored to legal context
+2881|Documenting situational and environmental conditions
+2882|Officials involved in response listed
+2883|Notifications logged for each incident
+2884|Follow-on action and referral decisions
+2885|Retrievable incident database entries
+2886|Follow-up and referral flags
+2887|Simple incidents documented on form
+2888|Incident report form fields
+2889|Injury and medical transport record
+2890|Stolen and damaged property values
+2891|Suspect details and barring notices
+2892|Witness details and written statements
+2893|Incident sign-off and actions taken
+2894|Operations-division incident report fields
+2895|Non-suggestive caller information capture
+2896|Central database of incidents, near-misses
+2897|Root causes of recurring incidents
+2898|Post-incident reviews for control gaps
+2899|Proof or disproof of allegations
+2900|Factual basis for management decisions
+2901|Incident management coordinating breach response
+2902|Information loss and compromise investigations
+2903|Law enforcement in information-loss cases
+2904|External experts for specialised investigations
+2905|Identity theft and privacy notices
+2906|Reporting sensitive information loss immediately
+2907|Immediate information compromise investigations
+2908|Counsel-coordinated investigation plans
+2909|Liaison with ISACs and cyber-forensics
+2910|Identifying exactly which records compromised
+2911|Root-cause analysis after breach
+2912|Custody chain for seized servers
+2913|Unauthorised wire and ACH transfers
+2914|Breach notice for PHI breaches
+2915|Notifying individuals of unencrypted loss
+2916|Sensitivity of stolen personal records
+2917|Red-flag monitoring for identity misuse
+2918|Prompt reporting of targeting attempts
+2919|Counsel-directed compromise investigations
+2920|Forensic and incident response specialists
+2921|Law enforcement liaison on compromises
+2922|Root-cause analysis of compromises
+2923|Joint task forces, intelligence programmes
+2924|Post-travel debriefings after conferences
+2925|Documenting every lead, even irrelevant
+2926|Following leads without fixed theories
+2927|Independent verification before hypotheses
+2928|Dropping hypotheses unsupported by facts
+2929|Corroborating through diverse source types
+2930|Re-checking key leads for consistency
+2931|Relevance and depth of detail
+2932|Causes before reporting weaknesses
+2933|Eyewitness accuracy and conflicting accounts
+2934|Measuring physical quantities directly
+2935|Testing sole informant consistency
+2936|Internal contradictions in information
+2937|Informant motives and accuracy
+2938|Critical evaluation of all input
+2939|Thoroughness versus over-collection
+2940|Open investigations promptly, preserving evidence
+2941|Completing investigations without rushing
+2942|Parallel investigative leads opened early
+2943|Peer brainstorming on approaches
+2944|Exploratory investigation purpose
+2945|Browser hijacking and unusual conditions
+2946|Root-cause analysis in exploratory inquiries
+2947|Understanding IT and access-control systems
+2948|Bias review of incident investigations
+2949|Adequacy of internal investigation process
+2950|Reviewing material for fabricated evidence
+2951|Evidence handling tampering review
+2952|Reviewing interviews for threats, promises
+2953|Protecting sensitive investigative information
+2954|The five investigation attributes
+2955|Cultural and language factors abroad
+2956|Culture-dependent interview and surveillance techniques
+2957|Cultural diversity and country-specific law
+2958|Local investigators for international cases
+2959|Brand integrity via local contacts
+2960|Intelligence collection cycle stages
+2961|Defining collection requirements in advance
+2962|Diverse intelligence collection sources
+2963|Geographic scope set at outset
+2964|Source credibility in intelligence processing
+2965|Corroborating intelligence inputs
+2966|Intelligence placed in organisational context
+2967|Dissemination of finished intelligence
+2968|Checking collection requirements are met
+2969|Recipients, format, timing of products
+2970|Classifying intelligence products by protection
+2971|Intelligence retention periods
+2972|Link analysis of connections
+2973|Link analysis trends over time
+2974|Operational intelligence and suspect profiles
+2975|Strategic intelligence for early warning
+2976|Criminal intelligence analysis for investigations
+2977|Criminal intelligence analysis capability
+2978|Intelligence objectives and collection tasks
+2979|Checking own files first
+2980|Legal methods and sources only
+2981|Controlled sharing of investigator sources
+2982|News, online, court file sources
+2983|Internal audit trails and procurement
+2984|HR and personnel records
+2985|Protected records via lawful means
+2986|Ethical open-source competitive intelligence
+2987|Dark web searches, approved tools
+2988|Reliability of online information
+2989|Subscription databases for baseline checks
+2990|Verifying online database results
+2991|Courthouse records where online unavailable
+2992|Online research planning checklist
+2993|Source bias, especially social media
+2994|Digitised archival news searches
+2995|Local news for incident narratives
+2996|Multi-platform social media footprint
+2997|Social media in most investigations
+2998|Keyword searches for company sites
+2999|Algorithmic and location search bias
+3000|County assessor and recorder records
+3001|Criminal history from court searches
+3002|Public record agencies and availability
+3003|Regulatory enforcement action searches
+3004|State licensing board checks
+3005|Business registration searches
+3006|County clerk liens and judgments
+3007|Secondary sources against originals
+3008|FOIA requests for government records
+3009|Criminal records and PACER dockets
+3010|Background-screening firm history checks
+3011|Property ownership, sales, satellite views
+3012|Primary and secondary research sources
+3013|Limits on social media investigations
+3014|Social media for reputation, conflicts
+3015|Corroborating watchdog organisation data
+3016|Logical, methodical, lawful investigation conduct
+3017|Forensics, surveillance and polygraph tools
+3018|Information gaps and filling sources
+3019|Civil liability and reputational consequences
+3020|Strategic and regulatory investigation support
+3021|Permitted activity under statute check
+3022|Civil remedies alongside criminal outcomes
+3023|Documenting investigations for testimony
+3024|Operation records stand on merit
+3025|Evidence-based timelines and security changes
+3026|Materiality of each evidence item
+3027|Hearsay admissibility and evidence classification

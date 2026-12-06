@@ -1,0 +1,691 @@
+697|Conduct formal debriefs after workplace violence training and drills and update protocols
+698|Verify the workplace violence policy handbook is disseminated to all staff to build recognition of warning signs
+699|Assess the threat level and escalate to active-danger protocols when violence poses immediate danger
+700|Use threat-team input for disciplinary action and procedural or policy recommendations
+701|Engage outside threat-assessment experts for workplace violence cases requiring intervention interviews
+702|Conduct threat assessments for workplace, internal and third-party violence indicators
+703|Verify every threat report, from any source or medium, is routed immediately to the TMT intake coordinator
+704|Apply passive monitoring to low-risk cases and active monitoring with proactive check-ins for moderate- and high-risk cases
+705|Apply stabilising interventions as needed: structured interview, discipline, fitness-for-duty evaluation, no-trespass or protective orders, psychiatric evaluation, police engagement
+706|Maintain a long-term threat management plan beyond stabilising measures, applying the "do no harm" principle
+707|Handle employees with mental-health concerns with counsel and HR under the Mental Healthcare Act 2017 and RPwD Act 2016; keep medical files separate; use fitness-for-duty evaluations
+708|Obtain a CEO-signed workplace violence policy with funding, staffing and audit authority; executive-signed policy with prohibited behaviours and mandated reporting
+709|Verify the WVPI policy defines prohibited conduct, bans weapons on premises and in vehicles (licensed firearms are not carried at work except by authorised guards) and mandates immediate reporting
+710|Verify the WVPI policy commits to non-retaliation for good-faith reports; verify the no-retaliation wording against the sample policy and require reporting of protective orders
+711|Specify WVPI discipline up to termination and criminal prosecution
+712|Avoid "zero tolerance" wording in WVPI policy; use zero tolerance for violence and maximum tolerance for supportive reporting
+713|Define WPV scope to include verbal and written threats, harassment, intimidation and bullying
+714|Design facility-specific security policies and procedures for WVPI
+715|Implement the WVPI programme step by step: team designation, compliance mapping, written intake and assessment SOPs, policy dissemination
+716|Conduct continuous incident review and periodic process debriefings with quarterly or annual case audits
+717|Operate an anonymous, zero-retaliation hotline with resolved-complaint metrics, compliant with local privacy law
+718|Verify employees know how, when and to whom to report concerning behaviour, with multiple channels including an anonymous hotline
+719|Verify supervisors escalate hazard or threat reports received from employees through mandatory escalation paths
+720|Verify employees are trained to recognise and escalate suspicious contact by fixated persons
+721|Protect against duty-of-care failures: protect employees from internal and external threats, including off-premises and domestic threats
+722|Establish anonymous channels for reporting workplace safety concerns
+723|Require immediate escalation to Security or HR of any terminated former coworker sighted on or near premises
+724|Record and upload officer performance ratings to the security database and review trends to trigger counselling or training (METR, IT)
+725|Establish a threat management team for workplace violence (see PERS)
+726|Question the agency on its experience with investigations similar to the matter
+727|Check agency references and trade association standing
+728|Obtain upper-management sanction and a joint security and HR team to develop the screening policy
+729|Select screening resources (security department, HR, outside agency) by organisation size, staffing, expertise, efficiency and cost
+730|Establish a permanent Threat Management Team with outside forensic and law-enforcement experts for case management
+731|Establish Policy, Stakeholder and Threat Management working groups with defined membership and tasks
+732|Mandate immediate, mandatory reporting duties and multiple reporting channels within the programme
+733|Establish Policy, Stakeholder and Threat Management working groups with defined membership and tasks
+734|Maintain permanent Threat Management Team with outside forensic and law enforcement experts for case management
+735|Assess job-classification risk: access to money or sensitive data, public contact, keys, credentials, firearms, dangerous materials, driving
+736|Assess liability exposure of high-responsibility roles and the consequences of incompetent performance
+737|Verify candidate skills through practical or knowledge-assessment tests
+738|Audit the contractor's hiring, background and training records periodically
+739|Verify SOC staff are suited to complex networks, electronic systems and high-stress conditions
+740|Establish a non-punitive "noticed-reported" policy requiring reporting of pre-incident warning signs
+741|Mandate reporting of restraining or protective orders to security and enforce access control and visitor restrictions
+742|Assist victims in enforcing protective orders: secure photo and vehicle description of the abuser, alert reception and gate security
+743|Relocate the victim's workstation to an interior space away from windows and street visibility
+744|Install silent panic buttons or personal alarms and pre-program emergency numbers for the victim
+745|Have another employee screen and log incoming calls and divert the abuser's communications to a third-party monitored mailbox
+746|Provide secure concealed parking and escorts to vehicles or transit for the victim
+747|Separate scheduling of victim and abuser when both are employed, and enforce disciplinary procedures
+748|Notify police immediately if the abuser trespasses, stalks or conducts unauthorised surveillance
+749|Apply universal precautions to blood and body fluids: barrier protection, eye protection, correct glove removal, hand washing
+750|Do not recap, bend or handle contaminated sharps; place them in puncture-resistant containers labelled BIOHAZARD
+751|Decontaminate equipment after use with fresh 1:10 bleach or 70 percent isopropyl alcohol, allowing full contact time
+752|Require eyewear rated for the light source (BIS or EN marked; correct laser optical density) during UV or laser use
+753|Wear safety glasses or goggles for biological, chemical and radioactive materials; face shields only over eyewear; contact-lens users wear goggles
+754|Require BIS-certified safety helmets (IS 2925) at scenes with possible structural damage
+755|Limit respiratory protection and work in airborne-contaminant areas to certified personnel, with ventilation
+756|Use protective equipment against skin contact with contaminated materials
+757|Prohibit food, drink, smoking and cosmetics in contaminated areas
+758|Wear work gloves and exercise caution when handling sharp or broken objects
+759|Identify flammable, explosive, pyrophoric, oxidising and corrosive hazards before handling chemicals, and obtain Safety Data Sheets
+760|Separate oxidisers from flammable and combustible materials and check for peroxide-forming or unstable explosive materials
+761|Have a trained person assess confined spaces and issue a permit before entry, with continuous calibrated atmospheric monitoring and documented readings
+762|Allow only certified personnel into confined spaces, with ventilation, barriers, constant communication and backup communication
+763|Ensure PPE for confined spaces including SCBA and harness, and rescue services and first-aid or CPR personnel on site
+764|Limit only designated rescue team members to attempt confined-space rescue
+765|Shield the x-ray device, object and operator, clear non-essential personnel, limit exposure time and wear monitoring devices when using portable x-ray
+766|Select PPE for each scene through a hazard-risk assessment by trained and qualified personnel
+767|Select glove material by hazard, use low-protein powder-free gloves and offer alternatives for latex-allergic staff
+768|Inspect gloves before use, remove rings, double-glove for heavy contamination, change torn gloves and never reuse disposables
+769|Require protective footwear to IS 15298 where there are foot or electrical hazards, and use shoe covers where needed
+770|Verify background investigation of candidates, including prior theft history
+771|Verify remote and hybrid access to security systems and data is controlled and monitored
+772|Verify need-to-know compartmentalisation and traceability controls exist for sensitive security project information
+773|Enforce need-to-know so proprietary knowledge is confined to authorised individuals
+774|Restrict Internal Use access to employees, contractors and NDA-covered partners
+775|Apply need-to-know access within the investigative unit, agency or company
+776|Verify access to internal information is limited to personnel and partners with signed NDAs and satisfactory background checks
+777|Verify access is role-based under need-to-know rather than granted by rank
+778|Verify stored documentation has assigned access tiers
+779|Assess insider-threat exposure from employees, vendors, customers, JV partners, subcontractors and outsourced providers
+780|Verify personnel with prior knowledge of insider theft plans or direct threats are escalated
+781|Verify written acknowledgement that company hardware and data are company property
+782|Classify protected information into a 2–4 level scheme and mark files physically and digitally with their sensitivity level
+783|Classify all organisational information into one of four categories before handling
+784|Classify information with the 10-criterion questionnaire (advantage, competitor interest, operational impact, privacy, reputation, partner confidence, IP loss, time-to-market, market share, valuation); adopt the majority level
+785|Default information to Unrestricted unless it meets Internal Use criteria or is DPDP personal data, sector-regulated data or GDPR data
+786|Map information forms across the lifecycle and classify so the highest-value assets get the strongest safeguards
+787|Verify the originator or asset owner sets classification and approves any disclosure
+788|Verify Internal Use, Restricted and Highly Restricted information carries required markings and handling controls
+789|Mark Restricted information on the first page or entry screen of applications and websites
+790|Mark Highly Restricted information on every page and screen that displays or provides access to it
+791|Verify Internal Use items with broad corporate circulation are marked and shared in non-editable formats
+792|Verify written-confidential marking, or a memo summary within 30 days, for NDA-covered disclosures
+793|Assign a classification to each information class, with protection controls and handling procedures defined per level
+794|Verify IAP classification levels are documented and communicated to all personnel
+795|Verify information is classified and assigned data owners who manage access permissions
+796|Set intelligence classification and dissemination controls
+797|Verify all information shared is protected as its classification requires
+798|Confirm information assets are categorised (PII, proprietary, trade secrets, IP, financial, regulated) and protected per category
+799|Verify Unrestricted information is approved for public release before it is shared
+800|Verify Internal Use information is kept from public distribution and not published externally
+801|Verify IAP handling, marking, storage, transmission, copying, declassifying and destruction procedures are published on the intranet
+802|Verify Highly Restricted hard copies are cross-cut shredded under witness, and media are sanitised or physically destroyed
+803|Verify Internal Use hard copies are shredded or placed in locked recycle bins, and files are deleted
+804|Verify paper is destroyed by high-security cross-cut shredding or pulverising after retention limits, not strip-cut
+805|Verify recyclable paper is recycled only after complete secure shredding or pulverising
+806|Verify electronic data is sanitised by multi-pass overwriting or degaussing, not simple deletion or formatting
+807|Place shredders or locked bins beside printers, copiers and fax machines, with visible destruction signage
+808|Place daily incidental waste (messages, drafts, bid calculations, memos) in secure consolidation bins, not open wastebaskets
+809|Destroy trash, incidental notes, drafts and copies containing sensitive information immediately after use
+810|Destroy sensitive records so reconstruction is precluded; record date and place of destruction and obtain a Certificate of Destruction
+811|Vet destruction vendors through background checks, verified secure transport and unannounced site audits
+812|Audit the destruction vendor's subcontractors before relying on their shredding services
+813|Destroy obsolete and duplicate records per the documented retention schedule
+814|Verify customer databases, pricing, correspondence and memos are destroyed on an automated retention-based schedule
+815|Store media awaiting destruction in locked, tamper-resistant containers, never in open bins or public trash
+816|Verify shredded or discarded records are not left in public trash, dumpsters or open recycling
+817|Verify body-worn camera video is stored, retained and accessed under secure, defined retention schedules
+818|Verify obsolete equipment, scrap and custom tooling are disposed of without revealing process or material composition
+819|Verify the IAP programme is aligned with the organisation's business mission and strategy
+820|Coordinate IAP controls across functions (legal, HR, security, IT, R&D, PR, facilities) and engage them in information-loss matters
+821|Verify data stored or processed by IT and telecom infrastructure is securely protected
+822|Collaborate with IT security to protect electronic information across physical, procedural and logical controls
+823|Maintain offline, air-gapped encrypted backups and test their restoration time regularly
+824|Formulate an information security programme with risk-based mitigation and identify protection gaps
+825|Identify and prioritise information assets and their relative value to the business mission
+826|Identify high-theft targets: time, finished goods, supplies, scrap, waste and intellectual property
+827|Assess inadvertent threats: training gaps, procedure failures, lax enforcement, deadline pressure, understaffing
+828|Develop, promulgate and strictly enforce practical IAP policies addressing inadvertent threats
+829|Verify policy mandates sensitivity evaluation and countermeasures for CIA, accountability, recoverability, auditability and non-repudiation
+830|Conduct regular random audits of IAP policy compliance
+831|Govern threat-intelligence gathering, integration, storage, sharing and access under a formal corporate intelligence programme
+832|Perform OPSEC or information risk-management reviews from an adversary's perspective, especially at departmental hand-offs
+833|Verify non-business use of company systems is minimal and that security measures still apply
+834|Verify no inappropriate material is stored or processed on company systems
+835|Treat operational data, corporate files and blueprints as strictly confidential
+836|Assess ransomware exposure of PACS/VSS servers and PII databases
+837|Apply layered physical and logical safeguards scaled to the sensitivity and exposure of critical information assets
+838|Verify successive protective layers complement rather than conflict with each other
+839|Verify telecom cabling enters via two physically separate underground conduits to distinct central offices
+840|Verify telecom riser and hatch covers are tamper-supervised
+841|Verify security networks are segmented from corporate data and encrypted
+842|Verify cordless telephones and unencrypted radio are not used for sensitive information
+843|Verify voice and cellular communications are encrypted against interception
+844|Verify information is protected while resident on systems and while processed, copied, transmitted, received or exchanged
+845|Verify equipment is reasonably protected from theft, tampering and misuse
+846|Verify encryption protects sensitive data (Aadhaar, PAN, card numbers, passwords) on mobile devices and in transit
+847|Store sensitive information on devices in encrypted, locked, nondescript cases; tag and engrave laptops for recovery
+848|Verify OS hides last logged-in username on lock screens and unsafe auto-connect to unsecured Wi-Fi is disabled
+849|Verify sensitive documents and media in transit are protected in locked containers, seals, escorts, RFID tags and transport logs
+850|Verify Restricted and Highly Restricted internal mailings use double sealed envelopes with addressee-only inner marking
+851|Verify information of different classifications is stored separately
+852|Verify Restricted physical files are kept in locked storage and electronic files are encrypted with restricted permissions
+853|Verify Highly Restricted documents are kept in high-security locked safes, with all files encrypted and access lists controlled
+854|Verify off-premises Restricted information stays under personal control or in locked cases with strong device encryption
+855|Prohibit removing Highly Restricted or classified material off premises without written authorisation; keep sensitive work on secure premises
+856|Verify any government-classified material is handled under the Official Secrets Act 1923 and contract security terms, and never stored outside authorised premises
+857|Secure written information and investigation office spaces
+858|Install visual safeguards (barriers, privacy screens, covers) where sensitive information may be seen by unauthorised people
+859|Verify fax controls: avoid faxing Highly Restricted material; confirm recipient and stand by for Restricted faxes; use unmarked cover sheets
+860|Document internal and external transfers of sensitive records with signature-verified chain-of-custody records
+861|Assess and protect loading-dock data (receipts, quantities, vendors) that reveals production capacity
+862|Verify IAP travel procedures cover visit notifications, reporting, material packaging and secure storage media
+863|Verify sensitive information is never checked in luggage or left with baggage staff or hotel storage
+864|Verify travellers carry minimum sensitive information as carry-on and avoid corporate branding
+865|Identify high-risk travellers by clearance and project role and apply specialised travel procedures
+866|Inventory laptops, media and prototypes before travel or trade shows, keeping backups secured in-house
+867|Ship physical files, presentation laptops and prototypes securely in lockboxes; secure chain of custody for event materials
+868|Prohibit handling sensitive documents on hotel fax, public copy centres, business-centre computers or printers, and avoid public Wi-Fi for sensitive data
+869|Verify home-office clean-desk policy requires confidential files to be locked away
+870|Verify teleconference use of approved services with dedicated PINs and privacy screens
+871|Audit home networks of principal, family and household staff against remote hijacking
+872|Verify SIM-swap, account-hijack and smishing defences for principal and household staff devices and accounts
+873|Verify PACS and alarm networks are covered by ISO/IEC 27001 controls and audited by a CERT-In empanelled auditor (NCIIPC guidelines for CII)
+874|Verify cloud or SECaaS data is encrypted and cloud providers are assessed
+875|Review public disclosures and footprints (press releases, filings, investor calls, website, executive social media, partner sites) for security-sensitive leakage
+876|Assess privacy, compliance and cyber risks in outsourced IT, cloud and security-data processors
+877|Preserve memory dumps, logs and network traffic for forensics; do not shut down devices where volatile data would be lost
+878|Limit cell phone, radio and wireless use; use encryption where possible
+879|Verify removable and physical media (CDs, DVDs, USB, backup tapes, SSDs) are physically destroyed before disposal
+880|Verify off-premises Internal Use information stays under direct control on password-protected devices
+881|Verify on-premises Internal Use workstations use password screensavers with inactivity timeouts under 15 minutes
+882|Verify Highly Restricted internal email and attachments are encrypted with approved corporate technology
+883|Verify external email of Restricted information uses approved encryption, validated business need and recipient identity
+884|Verify Highly Restricted external email is always encrypted; validate recipient identity and need before transfer
+885|Verify Internal Use external email is addressed to specific individuals and not posted on public forums
+886|Destroy or secure system documentation (network schematics, database schemas, camera blueprints) as sensitive information
+887|Verify notebook computers and handheld devices are protected in transit; restrict wireless use outside facilities
+888|Inspect telecom, network and AV infrastructure and floor plans before confirming a meeting venue
+889|Check meeting rooms for unencrypted wireless microphones, headsets, acoustic leakage and unsecured telecom terminals; assess TSCM need for AV devices
+890|Deploy layered physical and cyber controls on trade-secret environments
+891|Verify clean, IP-free travel devices are used abroad, with VPN, no public Wi-Fi, and shields and cable locks
+892|Verify social engineering, phishing and clean-desk controls are in place for employees
+893|Inventory all information asset forms (knowledge, processes, paper, devices, IT data, cloud and removable media); catalogue sensitive assets and set handling guidelines
+894|Maintain a secure centralised incident database of allegations, anomalies and confirmed compromises
+895|Assess cyber-physical exposure of IP-connected CCTV and PACS, including privileged admin account compromise
+896|Assess social engineering and OSINT-driven phishing exposure of staff, including impersonation of repair technicians
+897|Assess business email compromise and deepfake voice/face fraud exposure of payment processes
+898|Verify remote-worker policies: company-managed VPN and no unencrypted public Wi-Fi
+899|Protect investigative information from compromise, which may harm investigators, liaison relationships, subjects and the organisation
+900|Protect investigative information after case completion, including outcomes
+901|Apply heightened protection to cases involving senior executives, joint task forces, major compliance, terrorism, child exploitation, violence, major fraud or product safety
+902|Do not reveal derogatory information from one interviewee to subsequent interviewees
+903|Agree with joint task force agencies upfront what information is sensitive and how it is protected
+904|Define critical information at each phase of an investigation or operation
+905|Identify assets, define threats, analyse risk and implement countermeasures in the OPSEC cycle
+906|Identify likely adversaries: stakeholders, subject supporters, co-conspirators, media and copycats
+907|Assess adversary capabilities, motivation and likely collection methods against each activity
+908|Assess direct and indirect vulnerabilities, including predictable investigator behaviour
+909|Select surveillance vehicles, techniques and participants carefully to avoid detection
+910|Coordinate with public relations offices of participating agencies and companies
+911|Protect investigation data from view by anyone outside the investigative team, including storyboards and link-analysis material
+912|Ensure investigative reports are retained securely, with off-site backups accessible during disruption
+913|Segregate investigative materials from personal content on mobile devices
+914|Distribute reports only to those with a genuine need to know, with sensitivity marking and handling instructions
+915|Keep a distribution and access log for reports, including electronic downloads and modifications
+916|Keep case-file names free of references to the operative or the investigation
+917|Apply a tailored OPSEC plan for information protection in joint task forces, physical and electronic
+918|Withhold sensitive information from complainants, since complaints may lead to undercover operations
+919|Maintain confidentiality of informants and their safety
+920|Avoid disclosing investigation details to employees or the public before the case is concluded
+921|Identify and prevent any breach of sensitive information during an investigation
+922|Protect source and method identities using code names or numbers and controlled access
+923|Verify video copies on removable media used in investigations are encrypted and locked in a secure container
+924|Verify security-related OPSEC: signage and public information do not reveal critical locations
+925|Restrict conversations others can overhear; no discussion of strategy, patents, legal or investigation matters in public or unvetted spaces
+926|Limit social-media disclosure of investigation or executive information; train executives and family on social-media privacy
+927|Verify no restricted or highly restricted information is posted online without explicit authorisation
+928|Enforce formal pre-publication review and approval for papers, articles, presentations and brochures before release
+929|Verify presentations and publications to outside audiences are reported to External Affairs
+930|Protect slides during creation and editing; physically wipe projection systems after use
+931|Verify temporary presentation files are fully deleted after use, including from third-party computers and caches
+932|Verify slide decks are encrypted in transit and removed from non-company presentation computers
+933|Minimise printing and distribution of hard-copy meeting documents and account for all copies
+934|Keep high-security meetings low-profile: minimise signage, room lists and descriptions; use code-named or generic meeting titles
+935|Sanitise meeting rooms after sessions; collect and securely destroy notebooks, flip-charts, whiteboards, drafts and media
+936|Plan meeting security for critical and strategic meetings: IAP plan and secure venue selection with access control
+937|Verify IAP-protected material is not discussed in public or with people lacking need-to-know
+938|Prohibit discussion of trade secrets or M&A on platforms whose encryption cannot be verified
+939|Assess data-mining and open-source intelligence exposure of sensitive business information
+940|Conduct hostile open-source (OSINT) scans for exposed home addresses, phone numbers and family itineraries
+941|Manage observable indicators (job postings, supply orders, utility upgrades, hiring plans) that could reveal strategic plans or project timelines
+942|Establish a privacy policy and designate a responsible privacy programme manager
+943|Verify systems protect employee and customer privacy
+944|Provide a mechanism to investigate privacy compromises (including identity theft) and notify affected parties
+945|Verify employee and personal data is protected from unauthorised alteration, loss or disclosure, with reasonable administrative, physical and technical precautions
+946|Verify personnel records are kept private and personal data collected is necessary, relevant and securely obtained
+947|Verify employees can learn what personal information is held about them and how it is used
+948|Verify data-principal rights under DPDP: notice, consent and its withdrawal, correction, erasure and grievance redressal
+949|Verify ePrivacy compliance for tracking cookies, local storage and unsolicited electronic communications
+950|Verify published privacy-policy claims match implemented controls
+951|Mark PII with intended use, sharing, breach-notification steps and certified destruction or anonymisation at end of need
+952|Audit all personal and health data held for employees, customers and partners and map applicable rules (DPDP Act, sector rules, GDPR where relevant)
+953|Conduct structured privacy audits of business units against privacy and data-handling standards
+954|Prevent unauthorised or non-permitted uses or disclosures of patient data
+955|Maintain reasonable procedures to protect confidentiality, security and integrity of children's data
+956|Protect personal information and privacy of applicants
+957|Apply privacy-law safeguards (including GDPR where applicable) to personal information gathered during investigations
+958|Keep domestic violence disclosures confidential and remove employee contact details from public directories
+959|Verify biometric data privacy and secure disposal
+960|Verify technical reports are managed across the project lifecycle, including intermediate phases, not only the finished product
+961|Apply cradle-to-grave protection to technical reports, controlling secondary distribution and access to raw archival data
+962|Verify archived technical reports and raw data are protected by custodians who understand their value
+963|Assess the impact of a technical information compromise relative to the project phase
+964|Issue each R&D employee a numbered, registered bound notebook from the research librarian
+965|Verify completed notebooks are returned to the research librarian for archiving; temporary office retention is controlled
+966|File a formal invention disclosure for documented inventions per SOP; prohibit external notebook disclosure without release
+967|Verify conception is recorded in a dated, signed notebook entry witnessed by two independent people who understand the invention
+968|Verify reduction to practice is documented in a notebook and corroborated by two independent witnesses who observed the steps
+969|Verify extended reduction-to-practice steps are recorded on the date they occur and witnessed
+970|Verify conception and reduction-to-practice witnesses are not co-inventors and understand the technology
+971|Verify corroborating evidence (drawings, models, prototypes, sketches, samples) is contemporaneous and dated
+972|Verify notebooks use permanently stitched bound pages, never loose-leaf
+973|Verify each notebook entry states why, what, who, when, results and conclusions
+974|Verify entries are consecutive and unused page areas are struck through, dated and signed
+975|Verify coded terminology is fully defined within the notebook
+976|Verify corrections use a single-line strike-through with an adjacent initialled correction; no erasure or white-out
+977|Audit notebooks for falsification or alteration of records
+978|Verify notebook entries are in permanent ink or indelible pencil and are never backdated
+979|Verify electronic lab notebooks have access controls, cryptographic timestamps and digital signatures giving bound-paper integrity
+980|Regulate or prohibit unauthorised removal or remote synchronisation of electronic lab notebooks
+981|Verify prototypes, models and mock-ups receive the same physical, access, vetting and documentation controls as other information assets
+982|Destroy obsolete prototypes, models, test items and scrap test parts so they cannot be reverse-engineered
+983|Verify contractors and vendors holding prototypes are contractually bound to protect them, with return or disposition instructions
+984|Apply physical controls to tools, dies, molds and chemical formulas at international manufacturing sites
+985|Prohibit or strictly control photography, video and camera-equipped or unauthorised mobile devices in production, R&D and clean areas
+986|Number and track technical memoranda, schematics and R&D notebooks; assign unique serial numbers to memos, blueprints and reports
+987|Develop project-specific IAP protocols for major R&D, strategic and high-value initiatives involving restricted information
+988|Verify IP protection and classification are applied to new research, development, product-line and brand initiatives
+989|Verify trade-secret physical, technical and access controls meet the reasonable-protection standard
+990|Enforce granular need-to-know so staff reach only the trade-secret portions their job requires
+991|Strictly compartmentalise proprietary knowledge, sharing only isolated components with international partners
+992|Verify written NDA-backed controls protect trade secrets from disclosure before any transfer
+993|Document identification, valuation and competitive role of each trade secret; maintain a centralised trade-secret registry
+994|Deploy information warning notices and digital classification banners on trade-secret systems; mark trade-secret material with legal warning labels
+995|Implement strict destruction procedures for all trade-secret media, with certified destruction
+996|Verify trade-secret protection is supported by audited secrecy actions, including documented awareness training for privy employees
+997|Apply strict trade-secret protection to new processes or designs until a patent is issued; verify the patent vs trade-secret decision
+998|Assess nation-state and supply-chain backdoor threats to trade secrets
+999|Identify and close protection gaps between IP strategy, physical enforcement, international standards and JV partner controls
+1000|Assess IP theft and corporate-espionage vulnerabilities for R&D and clinical-trial compounds
+1001|Verify protection of intellectual property, trade secrets and proprietary data labelling
+1002|Verify product security and counterfeiting deterrence in the supply chain
+1003|Assess counterfeiting and piracy exposure of products and IP, including small-business and supply-chain exposure
+1004|Integrate anti-counterfeiting identifiers (holograms, RFID, chemical markers, serial barcodes) into packaging; deploy authenticity features
+1005|Train sales, distributor and customer-service staff to recognise counterfeit products, illegal copies and suspicious distribution routes
+1006|Share actionable counterfeiting intelligence with domestic and international law enforcement
+1007|Take immediate action on copyright violations: engage IP counsel, notify law enforcement and customs, raid, seize and litigate
+1008|Monitor online marketplaces, domains and markets for trademark misuse, infringing and counterfeit products
+1009|Conduct regular, random and target-based unannounced TSCM sweeps of sensitive offices, boardrooms, executive suites, meeting rooms and R&D facilities
+1010|Use qualified, certified TSCM professionals with spectrum analysers, non-linear junction detectors and thermal imaging
+1011|Sweep sensitive areas immediately before high-level confidential discussions, including hotel conference rooms, retreats and boardrooms
+1012|Schedule regular inspections of telecom equipment, data lines, cabling and terminals for surveillance devices
+1013|Assess technical espionage and eavesdropping exposure, including vetting of outsourced TSCM providers
+1014|Assume hotel rooms and public areas are subject to eavesdropping and protect conversations accordingly
+1015|Vet trusted parties and partners (including JV and outsourcing) through due diligence before sharing information, limited to need-to-know
+1016|Audit the IAP posture of JV partners, suppliers and distributors before sharing project details
+1017|Verify licensing, JV and alliance controls prevent loss of proprietary know-how and assess partners' risk of copying security capabilities
+1018|Verify NDA recipients and consultants return or secure loaned or classified material and do not reproduce or modify it
+1019|Verify receiving parties take affirmative measures to ensure employees, agents and consultants comply with confidentiality
+1020|Verify confidentiality agreements, IP assignments and NDAs are in place for employees and external partners
+1021|Verify production-area contractors, and contractors with production access, have executed NDAs
+1022|Verify meeting venue suppliers, AV teams and catering staff have signed comprehensive NDAs
+1023|Include information-protection clauses in contracts with security and investigative support providers
+1024|Ensure information and intelligence shared with recipients is under NDA
+1025|Restrict counterparty information to counsel-approved channels during due diligence
+1026|Require a signed NDA before any proprietary data is shared with consultants or vendors
+1027|Mark and govern classified and proprietary information given to or generated by consultants, including storage and transmission protocols
+1028|Restrict consultant interim and final findings to a defined need-to-know executive group
+1029|Verify consultant non-disclosure of proprietary information during and after the engagement
+1030|Verify PACS on an IT backbone meets ISO/IEC 27001 and passes a CERT-In empanelled security audit (GOV)
+1031|Participate in public-private information-sharing partnerships (CERT-In, NCIIPC, sectoral CSIRTs, DSCI; OSAC for overseas operations) (GOV)
+1032|Verify licensed software is installed on all company systems (GOV, IT)
+1033|Verify ISS policies define information security, objectives, scope, management intent and applicable compliance requirements per ISO/IEC 27002 (GOV)
+1034|Verify ISS practices and controls align with the frameworks in use (CERT-In guidelines, ISO/IEC 27001, CIS benchmarks, NIST SP 800 series as reference) (GOV)
+1035|Verify the organisation tracks relevant professional bodies and threat advisories (CERT-In, NCIIPC, DSCI, ISACA, CIS, OWASP, SANS) (GOV)
+1036|Set and enforce access permissions for electronic case files (see TECH)
+1037|Verify the IAP Program Manager determines classification levels and the controls within each level
+1038|Verify managers and directors train employees on classification levels and handling procedures and ensure local controls support the policy
+1039|Verify the organisation's IAP and ISS programmes are reviewed against the CISSP domains (access control, application security, BCP/DRP, cryptography, governance and risk, legal and investigations, operations security, physical environment, security architecture, telecom and network)
+1040|Require employees to apply caution before releasing any organisation-related information
+1041|Verify delay, detect and deter layers protect information assets
+1042|Enforce burner device mandates for high-threat foreign travel
+1043|Remove the employee's name, email and phone from public corporate directories and website
+1044|Pre-check venue entries and secure walking corridors to limit crowd exposure
+1045|Plan crowd control, egress route advances and de-escalation for high-density public venues
+1046|Conduct advance work: physical route advances, hotel surveys, local police liaison and verification of medical corridors
+1047|Survey every venue: entry and exit paths, utility disconnects, generators, fire escapes and nearest hospital response times
+1048|Designate a sterile, defensible hold room at every venue
+1049|Define and verify arrival and departure corridors, with alternate corridors and abort criteria
+1050|Map and survey the path of travel from vehicle to hold room and back to motorcade
+1051|Review run-of-show and trip itinerary for security coverage, contacts and manifests
+1052|Deploy explosive detection dog sweeps of perimeters, docks, backstages and arrival corridors before principal arrives
+1053|Verify executive close protection for high-profile or high-risk leaders
+1054|Review executive security arrangements for lavish double standards that undermine staff-facing security cost discipline
+1055|Determine whether each principal category (corporate leaders, public figures, controversial figures, UHNWIs) needs structured close protection
+1056|Align detail size and visibility to the principal's actual risk profile to avoid overkill
+1057|Apply graduated protection tiers to C-suite members based on individual exposure
+1058|Use discreet management of public approaches to preserve principal privacy
+1059|Apply cover-and-evacuate conditioned response; use armour and alarms only to buy defensive time
+1060|Apply the core protective mandate: avoid putting the principal in harm's way through advance planning; flee and evacuate when threatened
+1061|Verify secure meeting rooms are provided for sensitive discussions
+1062|Profile high-risk attendees (key researchers, developers, executives) and give personalised security briefings
+1063|Verify security drivers conduct primary and alternate route advances, traffic checks and secure pick-up and drop-off points
+1064|Coordinate motorcade vehicle selection and branding for corporate visits
+1065|Rehearse motorcade route surveys on primary and alternate routes under identical timing and traffic
+1066|Choose protective formation (box, diamond, V, loose, covert) to match threat level and crowd density
+1067|Verify security drivers do not double as close protection agents during events and remain with the vehicle ready to depart
+1068|Distinguish tactically trained security drivers from customer-service chauffeurs when staffing details
+1069|Specify armoured vehicle features (ballistic glass, run-flat tyres, protected fuel tanks, dual batteries) and blend with corporate fleet
+1070|Initiate coded routing check-ins with the SOC when the vehicle moves; escalate missed check-ins
+1071|Verify vehicle sterility: locked, alarmed garage, and a systematic search after any unattended period
+1072|Conduct executive lifestyle and financial inquiries as part of protection and integrity checks
+1073|Apply intelligence analysis to executive protection operations (static, local movement and travel)
+1074|Integrate protective-intelligence monitoring of social media, fan mail and digital communications for fixated persons
+1075|Plan protection against fixated, delusional or hostile persons targeting faith or high-profile leaders
+1076|Apply integrated brand, digital and protective-intelligence management to hybrid high-profile executives
+1077|Deploy EP specialist resources: digital protection, doxing and dark-web monitoring, TSCM sweeps, explosive detection K9, secure driving and route vetting
+1078|Verify executive corridors and areas are hardened
+1079|Design residential defence-in-depth: CPTED perimeter, electronic middle layer, physical inner core with panic room
+1080|Brief travellers on current travel advisories and obtain official pre-departure security briefings
+1081|Verify travellers carry no items (luggage tags, apparel) advertising corporate affiliation or personal wealth
+1082|Verify travellers carry only the files, prototypes and records strictly needed for the trip
+1083|Verify travellers treat hotel rooms, cafes and transit as eavesdropping-prone and do not discuss sensitive matters there
+1084|Verify travellers use privacy filters and cable locks when working in transit
+1085|Apply restrictions on wireless devices and networks used outside company facilities
+1086|Report any security issue, suspicious activity or targeting encountered during travel immediately
+1087|Coordinate travel logistics: flight manifests, FBO transfers, hotel security audits and local medical contingencies
+1088|Verify FBO access control, tarmac security and passenger screening before flights
+1089|Make all lodging, transport and venue reservations discreetly, using non-descript names
+1090|Complete international advance: advisories, time-zone shifts, tier-one trauma centres, secure transport, vaccination compliance and embassy contacts
+1091|Coordinate host-nation liaison with embassies, vetted regional drivers and local authorities
+1092|Set low-profile travel parameters and avoid high-density Western gathering places in high-risk zones
+1093|Design for critical detection point: ensure delay time after detection exceeds response time
+1094|Apply CPTED 3-D review: designation, definition and design of each space
+1095|Verify CPTED survey outcomes against natural access control, surveillance and territoriality
+1096|Verify CPTED-based parking vulnerability assessment
+1097|Verify CPTED site analysis at site selection: topography, vegetation, adjacent uses, sightlines, utilities and lighting
+1098|Verify CPTED zoning: high-visitor areas near perimeter, restricted facilities isolated
+1099|Apply CPTED principles to site design: territoriality, natural surveillance, natural access control, maintenance, legitimate activity support
+1100|Assess CPTED features: lighting, landscaping and natural access-control corridors
+1101|Verify layered Defense-in-Depth controls are applied rather than isolated measures
+1102|Assess deterrence measures: warning signs, security lighting, visible cameras, uniformed officers
+1103|Verify denial measures: physical barriers, locked doors, vaults, access control systems
+1104|Design all physical security measures around Deter, Detect, Delay and Deny
+1105|Engineer layered defence: each layer must be independent yet mutually supporting (perimeter, doors, sensors, CCTV, response)
+1106|Apply CPTED: territoriality, natural surveillance and natural access control via landscape, lighting, layout and organisational measures
+1107|Verify fence line is set back inside the property boundary for maintenance access and to prevent climbing aids
+1108|Verify chain-link fence height, fabric gauge and mesh size meet the security level
+1109|Verify chain-link selvage treatment is correct for fence height and mesh size
+1110|Verify fabric tension, tie spacing, bottom clearance, concrete apron or staking
+1111|Verify culverts, troughs and streams crossing the fence are protected with grates or bars
+1112|Verify fabric wire gauge meets required breaking strength
+1113|Verify line post spacing, footing depth and diameter, and concrete backfill strength
+1114|Verify post installation in rock or with driven anchors meets specification
+1115|Verify fence bracing: diagonals for fabric over 1.8 m, centre rail for fabric over 3.6 m, brace angle limit
+1116|Verify top guard (outrigger) is correctly oriented, angled and load-rated
+1117|Verify fence clear zone is free of climbing aids and overhanging branches on both sides
+1118|Verify gate construction (welded tubular frame, fabric tie spacing, lock type)
+1119|Verify fence coating and privacy screening meet environmental and visual needs
+1120|Assess decorative fencing and masonry walls for delay, visibility, blind spots and camera integration
+1121|Select fence type (cable, expanded metal, welded wire, wood, electric, chain link) to match threat
+1122|Verify wooden fence pickets and rail spacing for low-security use
+1123|Verify no-cut/no-climb fencing is specified where high security and delay are required
+1124|Verify fence-line and camera towers are positioned to avoid climbing bridges (camera towers 1-2 yd inside outer fence)
+1125|Verify the clear isolation zone between parallel fences (10-40 yd) balances sensor and camera needs
+1126|Verify culvert and drainage openings are secured without blocking water flow
+1127|Verify fencing is integrated with a perimeter intrusion detection system (vibration, fibre-optic, infrared, laser/LiDAR)
+1128|Verify landscaping is graded down in size toward the facility and high growth is kept from the perimeter
+1129|Verify trees and foliage do not block camera or PIDS fields of view; prune and add cross-coverage cameras
+1130|Verify landscaping meets safe design standards: setbacks, shrub heights, tree limbing, vandal-resistant hard landscaping
+1131|Verify berms and plantings do not obstruct police or camera views
+1132|Assess perimeter and landscaping: natural barriers, berms, shrubs, boulders, neighbouring transit fences and vehicle barriers
+1133|Verify landscaping maintenance keeps camera fields of view clear and avoids blind spots
+1134|Verify landscaping and fences do not block loading dock or entrance visibility
+1135|Trim trees and vegetation that could fall onto power lines or buildings before cyclone and monsoon season
+1136|Verify interior and exterior lighting adequacy, emergency backup and wiring integrity
+1137|Verify exterior lighting levels by area: perimeter, walkways, roads, entrances, facades, parking, loading docks, gatehouse, control room, bank areas
+1138|Verify lighting uniformity ratios against IS 3646 and NBC Part 8 (IES as international reference)
+1139|Verify lighting is designed for security objectives, not only energy saving
+1140|Verify lighting spill, light trespass and glare are controlled with full-cutoff, directional fixtures
+1141|Verify lighting does not blind officers, response forces or cameras; balance interior and exterior light
+1142|Verify lighting for neighbouring bright sites and remote sites is set to the actual context
+1143|Verify lighting colour rendering (CRI) and lamp type suit CCTV identification
+1144|Verify ground lighting of trees and shrubs to remove hiding places
+1145|Verify pole spacing gives lighting overlap (twice mast height) and secondary restraint in vibration areas
+1146|Verify high-mast, Fresnel and floodlight selection suits perimeter purpose
+1147|Verify backup power (batteries, generators, UPS) for security lighting on high-security areas and egress routes
+1148|Verify lighting is operated by photosensors or timers and that outages are detected
+1149|Verify perimeter fence lighting meets regulatory minimum (e.g. 0.2 fc) at the fence and clear zone
+1150|Verify building exterior and approaches are illuminated and free of hiding places
+1151|Assess lighting for deterrence, detection and CCTV support, and for public/private space and liability
+1152|Verify exterior and interior lighting balance so interior is not visible from outside
+1153|Verify lighting uniformity ratios for working areas, walkways and roadways
+1154|Verify school grounds are lit dusk-to-dawn
+1155|Verify parking facilities are visible from the road and occupied buildings
+1156|Verify ground-level parking protection (metal screens, barriers) and open-sided upper floors with overshoot cable
+1157|Verify pedestrian paths are separated from vehicle paths and pass the attendant station
+1158|Verify vehicle access points are minimised and parking is controlled or removed beneath facilities
+1159|Verify parking is placed far from the building within view of occupied rooms
+1160|Verify parking lighting levels: about 55-65 lux in stairs, lifts and ramps; 55 lux on walkways; 30 lux in open lots
+1161|Verify parking entrance lighting (10 fc or twice surrounding), fence illumination at least half average on both sides, and pathway lighting (3 fc, max 4:1)
+1162|Verify pedestrian-level lighting in parking to reduce car-glass reflection and shadows; light-coloured garage interior
+1163|Verify parking signage is lit with letters at least 8 in tall and graffiti removed promptly
+1164|Assess mixed-use parking (retail frontage) to increase territoriality
+1165|Assess CPTED behaviour and place factors in car parks and public areas (open structures, call boxes, shadow-free lighting)
+1166|Survey the neighbourhood, perimeter, building envelope and interior rings in sequence
+1167|Assess barriers (fences, fence-top guards, bollards, access barriers, natural barriers) for operability, age, maintenance and compliance
+1168|Assess vehicle and pedestrian ingress/egress patterns, vehicle registration, parking controls and secure perimeter gates
+1169|Coordinate perimeter barriers with neighbouring owners to close bypass routes
+1170|Verify grounds, zoning and layout to control ingress by design (zoning) and area vs point security
+1171|Verify natural features (berms, terrain, water) are used for perimeter control where appropriate
+1172|Verify perimeter detection-to-delay layout at site scale with delay barriers in remote settings (serpentine roads, crash-rated fence)
+1173|Verify site and perimeter are designed so all approaches to critical assets have equal delay
+1174|Verify sensors and cameras are placed to prevent hostile observers seeing critical assets
+1175|Verify a dedicated rear, fenced or isolated area for restricted buildings and hazardous storage
+1176|Verify neighbours' driveways and approaches are checked for bypass of site barriers
+1177|Confirm physical protection system can assess detected events before initiating emergency response
+1178|Verify deterrence measures (signs, lighting, visible barriers, patrols) make facility appear difficult to penetrate
+1179|Reassess site controls when nearby changes (e.g. new rail station) increase pedestrian cut-throughs; add walls, signage or staffed portals
+1180|Verify the site layout places visible, low-risk functions at the perimeter and restricted buildings at the rear
+1181|Verify exterior sensors are sited on flat terrain and clear of obstructions (active IR, microwave)
+1182|Verify the facility is visible from other occupied facilities and has unobstructed views around it
+1183|Verify site has clear ownership markers: signage, hedges, edging, boundary definition
+1184|Define traffic, perimeter and separate paths for public, private, service and pedestrian in industrial sites
+1185|Maintain clear physical, symbolic (signage) and verbal indicators of unauthorised boundaries to support civil trespass claims
+1186|Verify residential outer perimeter: natural barriers, defensive landscaping, clear zones, warning signage and specialised perimeter lighting
+1187|Conduct regular physical security surveys and CPTED audits
+1188|Verify outer perimeter has clear zones, warning signage, fencing, gates and LPR CCTV
+1189|Verify school campus boundaries, gathering areas, bus and car conflicts, and blind spots are assessed
+1190|Verify school parking and traffic calming: few long runs, speed and stop signs maintained
+1191|Verify school sightlines from classrooms and admin offices to entry roads and parking
+1192|Verify school walls do not create hiding places and perimeter walls are at least 2.1 m with a barbed top guard
+1193|Verify ATM sites are not in high-risk locations and have clear sightlines
+1194|Verify site entrances and pedestrian entries are visible from the street and direct
+1195|Verify natural surveillance: unobstructed views, windows, lighting and activity areas
+1196|Verify natural surveillance and receptionist sightlines across lobbies and suites
+1197|Verify guard booths and shacks give clear sightlines and hearing, with heating, cooling and ventilation
+1198|Verify signage is standardised, legible, unobstructed, well lit and placed at critical areas
+1199|Verify signage letter sizes and glare-free lighting so it reads from 15 m
+1200|Review signage so it does not reveal sensitive locations or attack points
+1201|Verify utilities (electric, gas, oil, water) are secured and physically hardened
+1202|Verify looped, redundant utility feeds from two separate entry points for critical facilities
+1203|Verify utility meters and shut-offs are located and controlled to balance maintenance access with sabotage risk
+1204|Verify utility portals (storm drains, sewers, large intakes, crawlspaces) have heavy grates, locks and sensors
+1205|Verify telecom and data backbone conduits are secured, monitored and protected
+1206|Verify trash and compactor access does not require leaving the building
+1207|Verify vehicle barriers (passive or active) at perimeter and entry control points match VBIED or forced-entry threat
+1208|Verify fixed bollard spacing, foundation and height, with accessible passage under the Harmonised Accessibility Guidelines
+1209|Verify planters and Jersey barriers are anchored into foundation and not free-standing
+1210|Verify angled posts and half-buried tire barriers are installed to specification
+1211|Verify wedge barrier installation depth, operating speed and duty-cycle rating
+1212|Verify active barriers are monitored, access-controlled and attended
+1213|Verify standoff distance from vehicles and blast sources is maximised for critical assets
+1214|Verify decorative buffer walls screen loading docks, compactors and generators from view and vehicle impact
+1215|Verify concentric blast standoff zones: clear zone, crash-rated fence, serpentine drive, retractable bollards
+1216|Verify serpentine access routes with planters or bollards force slow vehicle approach
+1217|Verify hazardous materials are stored away from evacuation routes and key roads
+1218|Verify bombing standoff distance (e.g. 30 m setback) and eliminate lines of vehicular approach perpendicular to the building
+1219|Verify the blast, standoff and hardening design is appropriate for the site and reviewed as threats change
+1220|Deploy rigorous physical barriers and emergency response plans against asymmetric attacks (vehicle ramming, IEDs, active shooter)
+1221|Conduct a physical security survey: examine facility, systems and procedures; document posture and deficiencies (METR)
+1222|Identify and evaluate single points of failure and collocation of critical systems in surveys (METR)
+1223|Verify deterrence is swift, certain and severe in monitored areas, with overt cameras and signage in high-risk areas
+1224|Assess security design of greenfield or newly acquired foreign facilities before occupation
+1225|Verify physical infrastructure design meets recognised security design requirements to resist identified threats
+1226|Verify door classification matches threat level: personnel, attack-resistant, bullet-resistant, vehicle, vault, blast
+1227|Verify exterior personnel doors meet minimum spec: thickness, steel gauge, non-hollow composite core, internal channels
+1228|Verify door frame, strike and lock frame are reinforced against prying (frame separation limit)
+1229|Verify hollow steel door frames are grouted to at least 18 in above strike plates
+1230|Verify astragal covers the lock gap to specified size and overlap
+1231|Verify outward-opening door hinges are secured: security studs, welded pins, piano hinge or Z-strip
+1232|Verify door thermal-attack resistance (e.g. redwood core between steel plates)
+1233|Verify panic-bar and crash-bar protection: drill-resistant shield, exterior knobs and cylinders removed on exit-only doors
+1234|Assess door construction, swing direction, frames, astragals, hinges, hinge pins, locks and lock throws
+1235|Specify physical hardening: barriers, locking mechanisms and high-security glazing for building openings
+1236|Integrate vehicle barriers, ballistic glass and secure vestibules into building plans before finalisation
+1237|Verify residential high-security panic (shelter-in-place) room is provided
+1238|Provide secure shelter-in-place rooms with emergency communications and life-support where EMS response is slow
+1239|Verify target hardening/delay measures (reinforced doors, security glass, delay-rated barriers) buy response time
+1240|Verify exterior building has reinforced doors/locks, glass-break and vibration sensors and outer badge readers
+1241|Verify stairwell (hightower) locks are energised on stair side and fail-safe on fire or power loss
+1242|Verify stairwell terminations at lowest level have no hiding spots and roof exits are secured
+1243|Verify high-rise fire and smoke systems do not conflict with security (smoke control, stairwell pressurisation)
+1244|Verify stairwell and exit doors allow free egress while preventing re-entry to tenant floors
+1245|Verify elevator hardening: elevator access requires credentials, freight elevators locked at sensitive floors
+1246|Verify elevators: separate freight and personnel cars; elevator lobby and shafts designed for access control
+1247|Verify delayed-egress hardware is installed where code permits (15-30 s delay, local alarm, release on fire or power loss)
+1248|Verify electrified door locks are fail-safe or fail-secure per egress code and asset need
+1249|Verify no battery backup on electromagnetic locks along emergency egress paths
+1250|Verify electric deadbolts are not used on emergency egress doors
+1251|Verify electric strikes are continuous-duty where physical attack resistance is required
+1252|Verify electromagnetic locks have bond sensors and shear-lock or multi-magnet holding force
+1253|Verify structural balance: premium locks are not fitted to flimsy doors, frames, sheetrock or open ceiling tiles over doors
+1254|Verify unattended openings (vents, ducts, windows) are 100 mm or less in new construction
+1255|Verify tunnels and large HVAC ducts have steel grates, locked hatches and IDS sensors
+1256|Verify riser closets and trunk pathways are concrete or high-resistivity conduit with tamper-supervised covers
+1257|Verify HVAC fresh-air intakes are elevated or protected by 90-degree baffle, grille and intrusion sensors
+1258|Verify HVAC intakes have fast-acting isolation dampers controllable from the SOC
+1259|Assess other openings: manholes, skylights, roof hatches, vents/shafts, penthouse and roof/veranda access
+1260|Verify HVAC air intakes, exhaust vents and water lines for sensitive facilities are secured within a hardened interior core
+1261|Verify natural access control: thorny plants under low windows, non-exterior door hinges, secured rooftop access
+1262|Verify industrial shell openings larger than 620 sq cm and lower than 5.5 m are reinforced
+1263|Verify exterior emergency exits are alarmed and under CCTV
+1264|Verify service doors open directly to service areas and are under surveillance
+1265|Verify dock is inside the building with driver waiting area
+1266|Verify separation of shipping and receiving areas and locked valuables cages on dock
+1267|Verify R&D and sensitive activities are located away from normal circulation
+1268|Commission an engineering inspection of roof panels and flashing before cyclone and monsoon season
+1269|Anchor tall bookcases, file cabinets and racks to walls before cyclone season or in seismic zones, and move fragile assets to interior rooms
+1270|Verify seismic sway bracing on sprinkler and suppression lines per IS 15105 and NBC Part 4 (NFPA 13 as reference)
+1271|Bolt heavy bookcases, file cabinets, racks, industrial shelving and chemical cabinets to slabs or wall studs
+1272|Strap water heaters to structural walls and install flexible gas connections
+1273|Verify safe or container type, classification and weight/anchoring suit the stored asset
+1274|Verify fire-rated safes match media: paper (350 F), magnetic (150 F, RH limit), digital (125 F)
+1275|Verify safe grade (EN 1143-1, BIS where applicable; UL TL/TRTL as reference) matches the threat
+1276|Verify vault location (interior wall, not basement) and balanced delay on all six faces
+1277|Verify vault wall construction: reinforced concrete thickness, rebar size and spacing
+1278|Verify vault wall fire-resistance meets NBC 2016 ratings (NFPA 232 as reference)
+1279|Verify vault procedures: two-person access, combination set-up by locksmith, internal escape release, two-way audio CCTV
+1280|Verify vault doors, hinges and locksets are inspected periodically by a certified locksmith
+1281|Verify vault wall construction: 300 mm reinforced concrete, 12 mm or larger bars at 150 mm centres, tied and centred
+1282|Verify information of different classifications is stored in separate rooms, cabinets or vaults
+1283|Verify interior high-value spaces have biometric PACS on server/vault doors, interior motion sensors and locked enclosures
+1284|Verify walls resist penetration: avoid wood sheathing, corrugated, hollow block; test concrete walls for breach time
+1285|Specify two reinforced concrete walls in series with rebar grid spacing, diameter and anchoring for delay
+1286|Verify roof and floor penetration resistance; embed steel mesh under membrane where roof is soft
+1287|Verify roofs in high-threat zones avoid loose ballast and use adhered or paver systems
+1288|Verify interior walls and metal-deck roof assemblies resist hand-tool attack for the required time
+1289|Verify interior protection of sensitive zones (vault, records, control rooms) by layered construction
+1290|Verify executive corridors are hardened with masonry or steel-reinforced drywall
+1291|Verify building envelope blast resistance: reinforced façades, steel frame, standoff
+1292|Verify building façade geometry is considered for blast reflection and loading
+1293|Verify progressive-collapse risk for buildings of three or more storeys using IS 4991 and international guidance, with redundant load paths
+1294|Verify equipment and ceilings are anchored against blast and seismic loads
+1295|Install storm shutters or anchor boards over windows and glass doors before a cyclone
+1296|Assess glazing type (annealed, tempered, wired, laminated, polycarbonate, acrylic, composite) against delay and fragment-retention needs
+1297|Verify windows are engineered as a system: anchored sashes, fixed preferred, locks shielded from outside
+1298|Verify window bars comply with building and fire egress codes
+1299|Verify fragment retention film, blast curtains or shutters on glazing where blast or storm risk exists
+1300|Verify glass uses laminated or tempered material with fragment retention in blast and storm zones
+1301|Verify window bite and frame engineering match the glass pressure rating
+1302|Specify central catch bars for retrofit window projects
+1303|Verify glazing and window film for blast and storm risk in executive or high-risk areas
+1304|Assess window accessibility from ground, glazing, locks, frames and protection (bars, screens, grilles)
+1305|Verify school windows have self-engaging locks and are sized to prevent crawl-through
+1306|Verify ground-floor doors and windows receive extra protection
+1307|Select meeting rooms by visual and acoustic security parameters
+1308|Verify high-security zones are central and mailrooms or high-risk areas are on reinforced exterior walls or off site
+1309|Verify open-plan versus compartmentalised layout trade-off for sightlines, cover, shelter-in-place and egress
+1310|Verify lobby compartmentation: meeting areas outside check desk, elevator lobby behind desk
+1311|Verify emergency exit paths are kept free of furniture and displays
+1312|Verify reception desk, cash office and sensitive areas are designed for view and access control
+1313|Verify building entrances are designed to signal the correct entry point and minimised in number
+1314|Verify building design allows security features to be removed or installed as occupancy changes
+1315|Verify warehouse and tool room design (ceiling enclosures, controlled doors)
+1316|Verify parking structure design: round columns, exterior loop ramps, screened portholes, visible glazed stairwells
+1317|Verify building operating modes and access sectors (common, tenant, maintenance) are documented
+1318|Verify delay barriers (locks, vaults, fences, reinforced walls) slow adversary progress
+1319|Verify robust access control layers and lockable interior doors for active assailant survivability
+1320|Verify perimeter layers (outer fence, shutters, locked elevators, secured stairwells) can isolate upper floors if the lobby is breached
+1321|Verify concentric trust-level access applied to physical spaces and server directories
+1322|Verify physical and environmental security establishes secure perimeters, barriers and hardware controls, and protects servers, network closets, power supplies and utility lines
+1323|Train security and facility personnel in utility shut-off locations and operation
+1324|Verify fire and life-safety conflicts are resolved and coordinated with fire engineers
+1325|Verify asset removal controls for sensitive assets
+1326|Verify officers question persons removing company property and require administrative authorisation
+1327|Verify no company property, blueprints, photographs or proprietary documents leave without a valid signed property pass
+1328|Verify shipping, receiving, ordering and warehousing duties are segregated so no single person both orders and receives goods
+1329|Verify dual-authorisation limits and physical locks are implemented per loss analysis, without excessive bureaucracy
+1330|Verify ATM daily cash-withdrawal limits and site selection
+1331|Verify ATM vestibule and entrance access controls, including duress alarms with real response
+1332|Verify ATM and cash-handling access procedures for staff and customers
+1333|Verify credential type (photo badge, exchange badge, stored-image, coded) matches security level
+1334|Verify secure badge production: locked blank stock, two-person issue, anti-forgery features, photo refresh
+1335|Verify exchange badges stay in the controlled zone, with personal badges held at the guard post
+1336|Verify card encoding uses high-coercivity stripes, proprietary encoding and facility codes
+1337|Verify smart card or mobile (NFC/BLE) credentials are used where encryption is required
+1338|Verify credential-based access grants are confirmed to identity, biometrically where positive ID is needed
+1339|Verify PIN keypads use scrambling, 4-6 digit PINs, no predictable PINs, duress codes and lockout
+1340|Manage tokens and hardware credentials for physical access
+1341|Verify employees display badges and comply with identity verification protocols
+1342|Verify staff wear and display identification badges per policy
+1343|Verify identity verification and access-management methods follow defined secure methods per a recognised standard
+1344|Verify package and mail accountability, tracking and protection, incoming and outgoing
+1345|Verify mailroom layout and controls
+1346|Verify suspicious-package procedures, inspection equipment and sterile receiving (scan, audit, sweep) are in place
+1347|Verify package spot checks and receipt audits are performed
+1348|Verify parcels, bags and mail entering or leaving the facility are checked
+1349|Verify shipping and receiving uses physical observation of shipments against bills of lading or inventory
+1350|Verify incoming and outgoing cargo is physically segregated to prevent theft and errors
+1351|Verify high-value goods are kept in locked cages
+1352|Verify trash removal and compactor access routes are controlled
+1353|Verify A/V intercoms at delivery docks and secondary doors require ID before remote access
+1354|Cancel, postpone or reroute deliveries and shipments before severe weather or flooding
+1355|Assess security of inbound and outbound logistics and supply routes against theft, diversion and tampering
+1356|Verify security controls on direct-to-store and third-party carrier deliveries that bypass distribution centres
+1357|Assess security impact of suppliers co-locating facilities adjacent to company sites, including access, perimeter and goods control
+1358|Verify security of exported goods across transit, tariff and transhipment points
+1359|Verify security controls at alternative pickup or delivery points where local infrastructure is limited
+1360|Establish touchless pickup and delivery procedures and alternate supply vendors for pandemic
+1361|Notify external visitors of access restrictions and strictly restrict visitor access during pandemic
+1362|Verify officers screen access points for symptoms, body temperature and clothing during public health emergencies where tasked
+1363|Verify contraband interdiction at entry points for weapons, explosives and other contraband
+1364|Verify officers report persons attempting to bring contraband, weapons or unauthorised substances onto premises
+1365|Verify school main entrances are few and obvious, with weapon detection integrated where used
+1366|Assess CT and dual-energy X-ray nuisance alarm rates and capital cost before procurement
+1367|Verify explosives trace detection method suits sampling (swipe vs vapour), sensitivity (LOD) and selectivity
+1368|Assess trace portal footprint and cost before deployment
+1369|Verify chemical agent point sensors at perimeters and a biological detection plan for post-exposure response
+1370|Restrict access to facilities and systems holding company information to authorised persons and approved visitors, at all times
+1371|Require unique, pre-authorised physical and logical credentials for access to internal or confidential information
+1372|Grant information access by current job function and need-to-know, not corporate position
+1373|Grant Restricted information access by job role, with non-employee access only for NDA-covered approved persons
+1374|Restrict Highly Restricted information to named need-to-know individuals with signed NDA, executive approval and specific contracts
+1375|Verify Restricted and Highly Restricted access lists are maintained by content owners
+1376|Review Highly Restricted access lists quarterly
+1377|Verify access rights reflect role-based operational requirements and are reviewed
+1378|Verify key and card control records, inventory, accountability, protocol and recovery procedures
+1379|Verify keys and locks are re-keyed on turnover of key personnel or after theft or burglary
+1380|Verify key and lock policy is written, assigns responsibility and accountability, and defines door numbering
+1381|Verify interchangeable-core locks are used so keys can be re-keyed quickly
+1382|Verify master-key hierarchy is justified, split-pin master keying is limited, and sidebar cylinders prevent duplication where needed
+1383|Verify lock types match application and resist picking, bumping and duplication (pin-tumbler, high-security, wafer, lever)
+1384|Verify lever locks on lockers, safe deposit boxes and desks resist picking
+1385|Verify wafer locks are limited where easily picked (cars, desks, cabinets)
+1386|Verify obsolete warded locks are phased out
+1387|Verify dial combination locks are set and used correctly and combination strength is adequate

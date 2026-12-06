@@ -1,0 +1,27 @@
+22|EEO and wage-hour compliance|US federal employment-law concepts (EEOC, FLSA wage-hour); India uses its own labour codes
+58|culpability reduction through self-reporting|reflects US Federal Sentencing Guidelines (Ch. 8) culpability scoring
+92|under-13 users|US COPPA age threshold; Indian law (DPDP Act) uses under-18
+94|written identity-theft prevention programme for red flags|US Red Flags Rule programme requirement (FACTA)
+95|Red Flags Rule|US federal rule under FACTA
+147|OSAC|US State Department Overseas Security Advisory Council
+167|work product|US litigation doctrine term with no Indian equivalent as written
+169|privileged work product|US work-product doctrine; India relies on legal professional privilege (BSA s.132)
+171|Daubert, Joiner and Kumho|US federal expert-evidence case law
+216|peace-officer or deputised status|US concept of deputised security officers with police-like powers; not in the Indian PSARA framework
+231|negligent-security lawsuits|US tort litigation category
+249|admitted vs non-admitted carriers, guaranty funds, diligent search, E&S placements|US insurance market and regulatory structure (surplus lines)
+258|FEMA and UFC|US federal agency (FEMA) and US DoD Unified Facilities Criteria
+296|unemployment claims|US state unemployment-insurance fraud
+300|BLS homicide statistics|US Bureau of Labor Statistics data
+343|ePHI|US HIPAA Security Rule term
+439|the 16 sectors|US critical infrastructure sector framework (PPD-21)
+472|ANSI/RIMS RA.1|US standard from ANSI and RIMS (US risk management society)
+503|DD-214 and honourable/dishonourable discharge|US military discharge document and characterisation of service
+508|nolo contendere|US criminal plea type
+550|Jury of Peers test judged by 12 citizens|US jury concept
+600|tax-credit programmes|US hiring tax-credit incentives (e.g. WOTC)
+648|NIDA, SAMHSA, HHS or CAP certification|US federal drug-testing bodies and College of American Pathologists
+649|Bottle B split-specimen re-test|US DOT/HHS workplace drug-testing procedure
+651|Medical Review Officer interview|US DOT/HHS drug-testing role
+653|drug conviction notification within five calendar days|US Drug-Free Workplace Act requirement
+663|CSA schedule classification|US Controlled Substances Act; India uses the NDPS Act

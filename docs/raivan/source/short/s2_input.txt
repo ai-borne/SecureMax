@@ -1,0 +1,564 @@
+480|PERS|Application form & candidate data|Verify applicant's right to work and any age thresholds
+481|PERS|Application form & candidate data|Collect applicant data on a standard company application with supplemental paperwork
+482|PERS|Application form & candidate data|Require the company's application form even where a résumé is supplied; do not accept a résumé in its place
+483|PERS|Application form & candidate data|Remove applicants lacking required experience or education from the hiring pool
+484|PERS|Application form & candidate data|Check for unsigned application forms and incomplete addresses
+485|PERS|Application form & candidate data|Conduct an in-person initial interview to clarify omissions and incomplete work histories
+486|PERS|Application form & candidate data|Tell clearly unqualified applicants promptly
+487|PERS|Application form & candidate data|Apply the same standards to remote interviews as to in-person interviews
+488|PERS|Application form & candidate data|Collect driver's licence, SSN, date of birth and residence details for verification
+489|PERS|Application form & candidate data|Obtain the applicant's certification of accuracy and at-will acknowledgement on the application
+490|PERS|Application form & candidate data|Record application reviewer name, signature and date
+491|PERS|Application form & candidate data|Record the applicant's desired pay, preferred contact method and how they heard of the employer
+492|PERS|Application form & candidate data|Record education level, years completed and graduation status for high school and college
+493|PERS|Application form & candidate data|Record military branch, service dates and relevant military training
+494|PERS|Application form & candidate data|Check résumé claims, references, criminal records, licences and credentials at final selection
+495|PERS|Application form & candidate data|Confirm applicant's background, education, experience and skills so hiring decisions rest on facts
+496|PERS|Criminal, licence & background checks|Investigate criminal convictions through court and police records, considering rehabilitation, relevance and underlying facts
+497|PERS|Criminal, licence & background checks|Check criminal and motor-vehicle histories for relevance to the job
+498|PERS|Criminal, licence & background checks|Check job-specific poor credit history where relevant to the role
+499|PERS|Criminal, licence & background checks|Verify criminal records, previous employment and other records in background investigations
+500|PERS|Criminal, licence & background checks|Check state regulatory and licensing board records for licence status, complaints, judgments and training of individuals
+501|PERS|Criminal, licence & background checks|Verify the applicant's previous addresses for the periods to be checked
+502|PERS|Criminal, licence & background checks|Verify the applicant's full name and any other names used
+503|PERS|Criminal, licence & background checks|Verify military service record and discharge character via applicant disclosure, discharge document (e.g. DD-214) and honourable/dishonourable disclosure
+504|PERS|Criminal, licence & background checks|Verify the subject's personal and professional reputation, lifestyle indicators and "skeletons in the closet"
+505|PERS|Criminal, licence & background checks|Investigate the subject's undisclosed affiliations, conflicts of interest and financial condition in due diligence
+506|PERS|Criminal, licence & background checks|Actively search for information an applicant may hide, such as criminal activity or previous terminations
+507|PERS|Criminal, licence & background checks|Check prior employment, education, and civil, criminal or medical history as the job requires
+508|PERS|Criminal, licence & background checks|Ask about criminal convictions, guilty pleas and nolo contendere over a defined look-back period
+509|PERS|Criminal, licence & background checks|Ask whether the applicant has open criminal cases or any conviction, including deferred or suspended sentences
+510|PERS|Criminal, licence & background checks|State on the application that a criminal conviction is not automatically grounds for rejection; assess each conviction individually
+511|PERS|Criminal, licence & background checks|Request court documents for disclosed offences showing court, offence code, classification, plea, verdict, sentence and disposition
+512|PERS|Criminal, licence & background checks|Use criminal-history information only for licensure eligibility where that is the stated purpose
+513|PERS|Criminal, licence & background checks|Check conviction details and underlying facts, not just the conviction record
+514|PERS|Criminal, licence & background checks|Verify SSN against the area where it was claimed to be issued (US)
+515|PERS|Domestic violence & employee protection|Establish a domestic violence support plan with confidentiality, flexible schedules, geographically customised security, panic buttons and parking escorts
+516|PERS|Domestic violence & employee protection|Watch for domestic violence indicators: attendance, productivity, physical trauma, anxiety, communication patterns and travel avoidance
+517|PERS|Domestic violence & employee protection|Offer flexible working hours, telecommuting or immediate paid leave to employees experiencing domestic violence
+518|PERS|Domestic violence & employee protection|Keep domestic violence disclosures, records and safety measures strictly confidential
+519|PERS|Domestic violence & employee protection|Protect employees affected by intimate partner violence: gate photos and vehicle details, relocation, changed contact details, escorts and advocacy referrals
+520|PERS|Employment, education & credential verification|Verify educational claims: school, programme, dates, status, degree, grades and reason for withdrawal
+521|PERS|Employment, education & credential verification|Verify any unfamiliar school or institution by contacting it directly
+522|PERS|Employment, education & credential verification|Investigate and verify claimed credentials for misrepresentation at all levels, including C-suite
+523|PERS|Employment, education & credential verification|Verify employment history and education for background investigations, comparing with the applicant's own statements
+524|PERS|Employment, education & credential verification|Compare background findings with the subject's application and investigate inconsistencies as red flags
+525|PERS|Employment, education & credential verification|Verify applicant-provided information such as education and job history as a confirmatory check
+526|PERS|Employment, education & credential verification|Investigate employment or life-history gaps longer than one month
+527|PERS|Employment, education & credential verification|Examine abnormal employment patterns and changes of occupation closely
+528|PERS|Employment, education & credential verification|Follow up incomplete employment data and former employers that are out of business
+529|PERS|Employment, education & credential verification|Check for conflicting dates of employment, education or military service
+530|PERS|Employment, education & credential verification|Record a complete chronological employment, self-employment and unemployment history for the look-back period
+531|PERS|Employment, education & credential verification|Obtain for each prior job: employer name and address, initial and final titles, period, reason for leaving and last supervisor contact
+532|PERS|Employment, education & credential verification|List all positions held in the last ten years, including temporary, contract and volunteer work, and explain all gaps
+533|PERS|Employment, education & credential verification|Obtain applicant authorisation to release detailed academic records
+534|PERS|Employment, education & credential verification|Verify licences and professional certifications with the issuing body and confirm they are current and not expired
+535|PERS|Employment, education & credential verification|Verify training, licences and alcohol or drug history for high-liability roles such as pilots, doctors and childcare workers
+536|PERS|Honesty, aptitude & medical testing (pre-hire)|Use honesty testing or polygraph in background screening where lawful
+537|PERS|Honesty, aptitude & medical testing (pre-hire)|Test applicant aptitude, personality and integrity, with results used as one factor only
+538|PERS|Honesty, aptitude & medical testing (pre-hire)|Administer job-skill tests such as writing tests or subject-matter knowledge assessments
+539|PERS|Honesty, aptitude & medical testing (pre-hire)|Ensure medical screening is limited to job-related requirements
+540|PERS|Honesty, aptitude & medical testing (pre-hire)|Verify physical job requirements and record any reasons the applicant cannot meet them
+541|PERS|Honesty, aptitude & medical testing (pre-hire)|Apply final-selection tests (drug or alcohol, psychological, aptitude, medical, polygraph, job-related) within legal limits
+542|PERS|Honesty, aptitude & medical testing (pre-hire)|Consider drug or alcohol screening, psychological and integrity testing, aptitude, medical, polygraph and job-specific tests, subject to legal review
+543|PERS|Insider threat indicators, access & search rights|Assess insider threat risks: employee theft and collusion at shipping and receiving
+544|PERS|Insider threat indicators, access & search rights|Verify insider threat controls: tamper switches on 24-hour unsupervised zones, dual-person rules, segregated duties
+545|PERS|Insider threat indicators, access & search rights|Assess the personnel and human-element risks created by staffing shortages or poor selection
+546|PERS|Insider threat indicators, access & search rights|Monitor insiders for financial or personal stressors, declining loyalty and workplace disaffection
+547|PERS|Insider threat indicators, access & search rights|Check for pre-incident red flags such as inappropriate workplace behaviour, poor performance and negative work events
+548|PERS|Insider threat indicators, access & search rights|Assess employee theft and fraud exposure, including clues such as secretive relationships, missing documents, substance indicators and irregular hours
+549|PERS|Insider threat indicators, access & search rights|Assess legal and privacy risk before deploying biometric, wearable or health-tracking surveillance of employees
+550|PERS|Insider threat indicators, access & search rights|Apply the Jury of Peers test: surveillance and investigative actions must be reasonable and respectful as judged by 12 citizens
+551|PERS|Insider threat indicators, access & search rights|Investigate inappropriate life-insurance, beneficiary or estate-planning inquiries as possible warning indicators
+552|PERS|Insider threat indicators, access & search rights|Address arrogant-user insider threat by enforcing equitable progressive discipline across all tiers with executive backing
+553|PERS|Insider threat indicators, access & search rights|Reserve the right to inspect offices, desks, lockers, vehicles, toolboxes, packages and lunch containers with or without notice
+554|PERS|Insider threat indicators, access & search rights|Verify zero tail-gating and no door-holding by any employee, including former colleagues
+555|PERS|Insider threat indicators, access & search rights|Verify executive personnel background records and private medical data are controlled as Highly Restricted
+556|PERS|Insider threat indicators, access & search rights|Require employees to report suspicious behaviour and cooperate in investigations under policy
+557|PERS|Misconduct, discipline & termination|Act promptly on minor misconduct rather than waiting for the annual review
+558|PERS|Misconduct, discipline & termination|Enforce policies through monitoring and administrative penalties for violations
+559|PERS|Misconduct, discipline & termination|Apply disciplinary action, administrative action, prosecution or civil suits for policy violations
+560|PERS|Misconduct, discipline & termination|Verify the existence of a corporate policy employees have been clearly informed of, with stated consequences
+561|PERS|Misconduct, discipline & termination|Write and enforce policies detailing prohibited activities and disciplinary actions
+562|PERS|Misconduct, discipline & termination|Verify termination, prosecution and restitution decisions are made, with restitution prioritised
+563|PERS|Misconduct, discipline & termination|Verify resignation offers are accepted without vindictiveness in dishonesty cases
+564|PERS|Misconduct, discipline & termination|Apply zero tolerance for serious misconduct: weapon negligence, excessive force, unjustified post abandonment, on-duty crime, reporting under the influence
+565|PERS|Misconduct, discipline & termination|Maintain a written progressive disciplinary policy to support just-cause terminations where unions or collective agreements apply
+566|PERS|Misconduct, discipline & termination|Apply the 37 disciplinary grounds, including sleeping on post, falsification, unauthorised phone use, gratuities, post-order violations, weapons, data theft and post abandonment
+567|PERS|Misconduct, discipline & termination|Verify severe discipline passes a fundamental fairness check: necessity, expectation, communication, consistency, investigation, mitigation, attitude, proportionality and record
+568|PERS|Misconduct, discipline & termination|Verify severe disciplinary hearings are decided by a committee of two or more executive managers
+569|PERS|Misconduct, discipline & termination|Apply graduated discipline: documented oral reprimand, written warning, unsatisfactory appraisal, corrective probation, suspension without pay, demotion or reassignment, discharge
+570|PERS|Misconduct, discipline & termination|Verify supervisors document infractions on an Employee Warning Notice and submit them to executive management
+571|PERS|Misconduct, discipline & termination|Verify supervisors conduct preliminary factual investigations and recommend corrective measures
+572|PERS|Misconduct, discipline & termination|Verify supervisors take minor emergency action, such as sending home an officer who reports under the influence
+573|PERS|Misconduct, discipline & termination|Apply non-negotiable immediate-termination grounds: law violations on duty, theft or falsification, extreme negligence, post abandonment, sleeping on post, no-call/no-show, repeated unexcused absence, wilful refusal of post orders; include immediate reassignment grounds such as gratuities, intoxication and insubordination
+574|PERS|Misconduct, discipline & termination|Obtain signed employee acknowledgement of the disciplinary policy with a witness signature
+575|PERS|Misconduct, discipline & termination|Verify management reviews investigation findings with HR before any discipline; where no discipline is warranted, offer supportive intervention
+576|PERS|Misconduct, discipline & termination|Apply progressive discipline (oral warning, written warning, suspension, termination) when intervention fails
+577|PERS|Misconduct, discipline & termination|Choose the outcome after follow-up: reintegrate with monitoring, or start progressive discipline and a conditional agreement
+578|PERS|Misconduct, discipline & termination|Apply disciplinary criteria: seriousness, harm, mitigation or aggravation, attitude, history, precedent and welfare
+579|PERS|Misconduct, discipline & termination|Apply equitable progressive discipline across all tiers, with executive backing
+580|PERS|Reference & former-employer checks|Assess the honesty and reliability of references, considering the referee's motives
+581|PERS|Reference & former-employer checks|Verify personal references independently rather than accepting them at face value
+582|PERS|Reference & former-employer checks|Conduct reference checks with former employers, supervisors, coworkers and educators
+583|PERS|Reference & former-employer checks|Obtain at least three non-related references who have known the applicant for one year or more, plus secondary references
+584|PERS|Reference & former-employer checks|Record the length and basis of each reference's acquaintance with the applicant, plus the giver's name, title and date
+585|PERS|Reference & former-employer checks|Ask former employers for conduct-related information, not only employment dates
+586|PERS|Reference & former-employer checks|Send reference requests to former employers only with applicant authorisation
+587|PERS|Reference & former-employer checks|Verify employment dates, reason for separation and eligibility for rehire
+588|PERS|Reference & former-employer checks|Rate former employees on performance, attendance, punctuality, professionalism, cooperation, honesty and attitude
+589|PERS|Reference & former-employer checks|Gather information from previous employers, coworkers and associates to identify behaviour patterns
+590|PERS|Reference & former-employer checks|Conduct preliminary reference calls through HR to check skills and experience
+591|PERS|Reference & former-employer checks|Avoid negative or judgement-prompting questions to reference sources
+592|PERS|Reference & former-employer checks|Obtain applicant permission to contact each listed former employer and record employer contact, dates, position and reason for leaving
+593|PERS|Reference & former-employer checks|Obtain three personal references who are not former employers or relatives, with occupation, contact details and years known
+594|PERS|Reference & former-employer checks|Obtain authorisation to contact references and to run employment, education, driving, criminal and public-record checks
+595|PERS|Reference & former-employer checks|Ask applicants directly for their reasons for leaving previous employment
+596|PERS|Screening policy, process & governance|Run a comprehensive, legally permissible, fairly executed pre-employment screening programme that is confirmatory and investigative
+597|PERS|Screening policy, process & governance|Conduct screening before a position is offered, and order cost-effective screening with the most expensive components last
+598|PERS|Screening policy, process & governance|Document screening as due diligence to support legal defence
+599|PERS|Screening policy, process & governance|Verify pre-employment vetting of staff with access to sensitive areas
+600|PERS|Screening policy, process & governance|Verify hiring and recruitment initiatives, including ex-offender or tax-credit programmes, include security-approved screening criteria
+601|PERS|Screening policy, process & governance|Set a standard screening scope per job classification, applied consistently to temporary, permanent, contract and volunteer workers, with look-back periods
+602|PERS|Screening policy, process & governance|Tailor screening depth to information access, position sensitivity, liability and industry regulation
+603|PERS|Screening policy, process & governance|Define disqualifying criteria and the decision team (HR, security, legal) using a good-faith standard of proof
+604|PERS|Screening policy, process & governance|Communicate the screening policy and its purpose to the workforce
+605|PERS|Screening policy, process & governance|Refer background inconsistencies to HR for further investigation
+606|PERS|Screening policy, process & governance|Follow standardised, written screening and background-investigation policies; analyse screening data and make documented hiring decisions
+607|PERS|Screening policy, process & governance|Periodically review screening, due diligence, vetting policies and their compliance across the enterprise, for candidates, employees and trusted third parties
+608|PERS|Screening policy, process & governance|Ensure long-lead screening investigations are completed so managers do not bypass procedures
+609|PERS|Screening policy, process & governance|Establish an effective communication channel with the functions that carry out personnel screening
+610|PERS|Screening policy, process & governance|Verify facilities housing IT assets are secured, candidates are screened, and security expectations are in job descriptions
+611|PERS|Screening policy, process & governance|Verify security screening staff are trained investigators using reference materials, with an experienced investigator analysing search results
+612|PERS|Screening policy, process & governance|Verify household staff undergo recurring background screening and are governed by a central access registry
+613|PERS|Screening policy, process & governance|Mitigate negligent-hiring liability through reasonable background screening
+614|PERS|Screening policy, process & governance|Verify strict background screening is applied to all applicants
+615|PERS|Screening policy, process & governance|Screen applicants for problematic behaviour and any history of violence before hire, and verify a process exists to identify employees with violence history
+616|PERS|Screening policy, process & governance|Check every application for wilful omissions and misrepresentations of material facts
+617|PERS|Screening policy, process & governance|Check screening results against written policy on disqualifying prior conduct before deciding; disclose negative findings and allow correction of false information
+618|PERS|Screening policy, process & governance|Include in the application that omissions and misstatements are grounds to end the hiring process
+619|PERS|Substance abuse: policy, testing & support|Enforce drug-free policies and test when an incident or suspicion warrants it
+620|PERS|Substance abuse: policy, testing & support|Communicate the drug-testing policy (when, how, consequences) to all applicants and employees
+621|PERS|Substance abuse: policy, testing & support|Continue marijuana testing for safety-sensitive positions such as drivers and pilots, and be transparent on expectations in legal-marijuana jurisdictions
+622|PERS|Substance abuse: policy, testing & support|Test operatives periodically for drug use and require no illegal drug use
+623|PERS|Substance abuse: policy, testing & support|Conduct pre-employment substance screening with HR trained in advanced screening methods
+624|PERS|Substance abuse: policy, testing & support|Verify pre-employment drug and alcohol screen after conditional offer; withdraw offer and bar reapplication for one year on failure or refusal
+625|PERS|Substance abuse: policy, testing & support|Track early indicators of substance abuse: attendance decline, slipping performance, mood swings, on-site use, locker or desk storage, mailroom shipments
+626|PERS|Substance abuse: policy, testing & support|Monitor for drugs or cash hidden in lockers, toolboxes, restricted closets and supply rooms; monitor workplace drug transactions and fronting
+627|PERS|Substance abuse: policy, testing & support|Recognise drug-class warning signs: alcohol odour and gait, opioid pinpoint pupils and nodding, stimulant dilated pupils and tremors, hallucinogen disorientation
+628|PERS|Substance abuse: policy, testing & support|Verify the drug-free workplace policy covers objectives, prohibited conduct, impairment definition, testing protocols, penalties, EAP access and confidentiality
+629|PERS|Substance abuse: policy, testing & support|Use "impairment" or "detectable level" wording for non-alcohol drugs; reserve "under the influence" for alcohol
+630|PERS|Substance abuse: policy, testing & support|Allow a 30-to-60-day education period before enforcing a new substance policy
+631|PERS|Substance abuse: policy, testing & support|Limit the supervisor role to monitoring performance and behaviour, not detecting narcotics use or sales
+632|PERS|Substance abuse: policy, testing & support|Apply zero tolerance for detectable controlled substances in safety-sensitive roles, including security officers, regardless of state law
+633|PERS|Substance abuse: policy, testing & support|Verify supervisors document objective performance deficiencies in writing and stop enabling behaviours
+634|PERS|Substance abuse: policy, testing & support|Refer co-dependent or problem employees to HR and EAP while enforcing objective metrics and boundaries
+635|PERS|Substance abuse: policy, testing & support|Apply the six-step management intervention: observe and document, remove unsafe officers, confront privately, interview with witness and EAP offer, document, brief HR, hold follow-up
+636|PERS|Substance abuse: policy, testing & support|Hold the intervention interview with a management witness; present documented facts; record responses; offer EAP; set boundaries and a review date
+637|PERS|Substance abuse: policy, testing & support|Document the intervention session including demeanour and responses; calendar the follow-up
+638|PERS|Substance abuse: policy, testing & support|Brief management and HR, and provide notes and performance documentation for employment-law compliance
+639|PERS|Substance abuse: policy, testing & support|Hold the scheduled follow-up; return to monitoring if met, or invoke progressive discipline if not
+640|PERS|Substance abuse: policy, testing & support|Verify EAP remains confidential and functions as assessment and referral clearinghouse, with treatment coordinated through insurance
+641|PERS|Substance abuse: policy, testing & support|Apply ADA obligations: reasonable accommodation for employees in supervised rehabilitation; discipline current illegal drug users
+642|PERS|Substance abuse: policy, testing & support|Use mandatory EAP referral as an alternative to termination, with progress reports, a signed reintegration agreement and unannounced testing; consider one-time rehabilitation with a clean return-to-duty screen
+643|PERS|Substance abuse: policy, testing & support|Model drug-free behaviour and maintain active supervisor presence to deter abuse
+644|PERS|Substance abuse: policy, testing & support|Support reintegration of recovering employees: avoid enabling, enforce reasonable goals, reinforce milestones
+645|PERS|Substance abuse: policy, testing & support|Verify drug-testing matrix: pre-employment, reasonable suspicion (documented, with senior concurrence), post-accident, return-to-duty, follow-up, and random for safety-sensitive roles only
+646|PERS|Substance abuse: policy, testing & support|Select specimen type against detection window and cost: urine, oral fluid, hair, blood
+647|PERS|Substance abuse: policy, testing & support|Verify two-tier testing: immunoassay screen followed by GC/MS or LC/MS/MS confirmation
+648|PERS|Substance abuse: policy, testing & support|Verify testing laboratory holds NIDA, SAMHSA, HHS or CAP certification and runs blind control specimens
+649|PERS|Substance abuse: policy, testing & support|Verify split-specimen collection, with independent re-test of Bottle B where required by law
+650|PERS|Substance abuse: policy, testing & support|Verify collection at certified sites: identity check, secured water supply, specimen temperature within four minutes, tamper-evident sealing
+651|PERS|Substance abuse: policy, testing & support|Verify every lab result passes a Medical Review Officer interview before being reported as confirmed positive
+652|PERS|Substance abuse: policy, testing & support|Verify signed testing consent forms before collection; treat refusal as withdrawal or termination
+653|PERS|Substance abuse: policy, testing & support|Verify drug conviction notification is made in writing within five calendar days
+654|PERS|Substance abuse: policy, testing & support|Verify injured employees unable to give a specimen sign a hospital toxicology authorisation
+655|PERS|Substance abuse: policy, testing & support|Verify state workers' compensation premium incentives for a certified drug-free programme, and presumption rules for positive or refused post-accident tests
+656|PERS|Substance abuse: policy, testing & support|Verify legal medication rules: no prescription abuse, advance notice of safety-impairing medication, accommodation offered
+657|PERS|Substance abuse: policy, testing & support|Verify chain-of-custody documentation has no gaps or unsigned steps that would invalidate results
+658|PERS|Substance abuse: policy, testing & support|Outsource specimen collection, transport and analysis to licensed third parties; never collect specimens in-house
+659|PERS|Substance abuse: policy, testing & support|Use the supervisor substance-abuse indicators checklist (attendance, performance, interpersonal behaviour, appearance); refer sustained clusters for reasonable-suspicion testing
+660|PERS|Substance abuse: policy, testing & support|Observe supervisor do-and-avoid rules: no diagnosis, no enabling, no lecturing, protect privacy, no binding promises without HR and legal counsel
+661|PERS|Substance abuse: policy, testing & support|Watch for depressed, withdrawn, paranoid, irritable or morbidly preoccupied behaviour as supervisor checklist items
+662|PERS|Substance abuse: policy, testing & support|Establish a sample corporate substance abuse policy covering scope, prohibited conduct, paraphernalia, impairment standards and off-duty rules
+663|PERS|Substance abuse: policy, testing & support|Verify CSA schedule classification of drugs used on premises when assessing policy scope
+664|PERS|Substance abuse: policy, testing & support|Track absenteeism, workers' compensation and health-claim patterns linked to substance abuse
+665|PERS|Substance abuse: policy, testing & support|Verify workers' compensation claims for signs of feigned on-the-job injury
+666|PERS|Substance abuse: policy, testing & support|Provide non-punitive EAP referral pathway for substance-related treatment
+667|PERS|Substance abuse: policy, testing & support|Verify the company pays for mandatory testing, with treatment costs coordinated through employee medical insurance
+668|PERS|Substance abuse: policy, testing & support|Verify the drug-free workplace programme goals, written policy, signed acknowledgement and equitable enforcement
+669|PERS|Substance abuse: policy, testing & support|Verify reasonable accommodation obligations before acting on substance-abuse cases in applicable jurisdictions
+670|PERS|Substance abuse: policy, testing & support|Run drug-free workplace auditing to evaluate programme compliance and results
+671|PERS|Substance abuse: policy, testing & support|Assess employees for substance-abuse indicators: absences, health decline, grooming, secrecy and financial distress
+672|PERS|Substance abuse: policy, testing & support|Enforce substance-abuse policies consistently and distinguish discipline from non-punitive intervention
+673|PERS|Substance abuse: policy, testing & support|Refer employees with substance problems to EAP for confidential assessment and counselling
+674|PERS|Substance abuse: policy, testing & support|Define a drug-testing programme covering pre-employment, reasonable suspicion, post-accident, random, return-to-duty and follow-up tests
+675|PERS|Substance abuse: policy, testing & support|Resolve the seven drug-testing policy questions: substances, triggers, methodology, testing pool, collection authority, venue, information custody
+676|PERS|Substance abuse: policy, testing & support|Assess workplace substance abuse impact on productivity, claims, shrinkage, accident and negligent retention exposure
+677|PERS|Third-party vetting, NDAs & separations|Conduct due diligence investigations of prospective business partners
+678|PERS|Third-party vetting, NDAs & separations|Conduct pre-employment screening and vet subcontractors, vendors and consultants
+679|PERS|Third-party vetting, NDAs & separations|Verify vetting covers all trusted parties with whom protected information may be shared; mandate background vetting for external trusted parties before access
+680|PERS|Third-party vetting, NDAs & separations|Require all employees to sign a comprehensive NDA as a condition of employment, confirming company ownership of proprietary data
+681|PERS|Third-party vetting, NDAs & separations|Conduct formal exit interviews re-verifying departing employees' lifelong NDA obligations
+682|PERS|Third-party vetting, NDAs & separations|Verify HR security clauses: background checks, NDAs, security training and termination lockouts
+683|PERS|Third-party vetting, NDAs & separations|Verify HR security covers candidate vetting, staff training and separation management
+684|PERS|Third-party vetting, NDAs & separations|Assess insider threat from vendors, customers, JV partners, visitors, subcontractors and outsourced providers
+685|PERS|Third-party vetting, NDAs & separations|Verify contracting organisations perform due diligence screening and enforce IS policies for shared data
+686|PERS|Third-party vetting, NDAs & separations|Assess and close gaps where HR/Legal-run screening misses temporary staff, contractors and vendor staff with equivalent access
+687|PERS|Third-party vetting, NDAs & separations|Verify vendor information is accurate and current; verify the vendor offers all required screening services or identify a second vendor
+688|PERS|Third-party vetting, NDAs & separations|Verify the vendor's procedures for establishing the applicant's true identity; obtain and review a sample vendor report before contracting
+689|PERS|Third-party vetting, NDAs & separations|Plan high-risk separations: private neutral venue, concise respectful meeting, deactivation of access before the meeting
+690|PERS|Third-party vetting, NDAs & separations|Hold termination meetings in a private neutral location, concise and respectful
+691|PERS|Workplace violence & threat management|Verify workplace violence prevention measures are in place: duress alarms, call boxes and response
+692|PERS|Workplace violence & threat management|Respond to Level 1 workplace violence (bullying, intimidation, verbal abuse): document, report to HR and security for threat assessment, supervisor intervention with EAP referral
+693|PERS|Workplace violence & threat management|Respond to Level 2 workplace violence (sabotage, theft, overt threats): escalate, document, secure the area, call police if escalating
+694|PERS|Workplace violence & threat management|Establish and use a multidisciplinary threat management team (HR, safety, security, legal) to evaluate workplace violence indicators and share information within legal limits
+695|PERS|Workplace violence & threat management|Verify the workplace violence policy and procedures manual covers early warning signs and response protocols
+696|PERS|Workplace violence & threat management|Foster a management culture that recognises workplace violence can occur at any time
+697|PERS|Workplace violence & threat management|Conduct formal debriefs after workplace violence training and drills and update protocols
+698|PERS|Workplace violence & threat management|Verify the workplace violence policy handbook is disseminated to all staff to build recognition of warning signs
+699|PERS|Workplace violence & threat management|Assess the threat level and escalate to active-danger protocols when violence poses immediate danger
+700|PERS|Workplace violence & threat management|Use threat-team input for disciplinary action and procedural or policy recommendations
+701|PERS|Workplace violence & threat management|Engage outside threat-assessment experts for workplace violence cases requiring intervention interviews
+702|PERS|Workplace violence & threat management|Conduct threat assessments for workplace, internal and third-party violence indicators
+703|PERS|Workplace violence & threat management|Verify every threat report, from any source or medium, is routed immediately to the TMT intake coordinator
+704|PERS|Workplace violence & threat management|Apply passive monitoring to low-risk cases and active monitoring with proactive check-ins for moderate- and high-risk cases
+705|PERS|Workplace violence & threat management|Apply stabilising interventions as needed: structured interview, discipline, fitness-for-duty evaluation, no-trespass or protective orders, psychiatric evaluation, police engagement
+706|PERS|Workplace violence & threat management|Maintain a long-term threat management plan beyond stabilising measures, applying the "do no harm" principle
+707|PERS|Workplace violence & threat management|Handle employees with mental-health concerns with legal counsel and HR under ADA and FMLA; keep medical files segregated; use fitness-for-duty evaluations
+708|PERS|Workplace violence & threat management|Obtain a CEO-signed workplace violence policy with funding, staffing and audit authority; executive-signed policy with prohibited behaviours and mandated reporting
+709|PERS|Workplace violence & threat management|Verify the WVPI policy defines prohibited conduct, bans weapons on premises and in vehicles to the extent law allows, mandates immediate reporting; weapons are not carried regardless of concealed-carry permits except by authorised security
+710|PERS|Workplace violence & threat management|Verify the WVPI policy commits to non-retaliation for good-faith reports; verify the no-retaliation wording against the sample policy and require reporting of protective orders
+711|PERS|Workplace violence & threat management|Specify WVPI discipline up to termination and criminal prosecution
+712|PERS|Workplace violence & threat management|Avoid "zero tolerance" wording in WVPI policy; use zero tolerance for violence and maximum tolerance for supportive reporting
+713|PERS|Workplace violence & threat management|Define WPV scope to include verbal and written threats, harassment, intimidation and bullying
+714|PERS|Workplace violence & threat management|Design facility-specific security policies and procedures for WVPI
+715|PERS|Workplace violence & threat management|Implement the WVPI programme step by step: team designation, compliance mapping, written intake and assessment SOPs, policy dissemination
+716|PERS|Workplace violence & threat management|Conduct continuous incident review and periodic process debriefings with quarterly or annual case audits
+717|PERS|Workplace violence & threat management|Operate an anonymous, zero-retaliation hotline with resolved-complaint metrics, compliant with local privacy law
+718|PERS|Workplace violence & threat management|Verify employees know how, when and to whom to report concerning behaviour, with multiple channels including an anonymous hotline
+719|PERS|Workplace violence & threat management|Verify supervisors escalate hazard or threat reports received from employees through mandatory escalation paths
+720|PERS|Workplace violence & threat management|Verify employees are trained to recognise and escalate suspicious contact by fixated persons
+721|PERS|Workplace violence & threat management|Protect against duty-of-care failures: protect employees from internal and external threats, including off-premises and domestic threats
+722|PERS|Workplace violence & threat management|Establish anonymous channels for reporting workplace safety concerns
+723|PERS|Workplace violence & threat management|Require immediate escalation to Security or HR of any terminated former coworker sighted on or near premises
+724|PERS|Cross-filed from other categories|Record and upload officer performance ratings to the security database and review trends to trigger counselling or training (METR, IT)
+725|PERS|Cross-filed from other categories|Establish a threat management team for workplace violence (see PERS)
+726|PERS|Cross-filed from other categories|Question the agency on its experience with investigations similar to the matter
+727|PERS|Cross-filed from other categories|Check agency references and trade association standing
+728|PERS|Cross-filed from other categories|Obtain upper-management sanction and a joint security and HR team to develop the screening policy
+729|PERS|Cross-filed from other categories|Select screening resources (security department, HR, outside agency) by organisation size, staffing, expertise, efficiency and cost
+730|PERS|Cross-filed from other categories|Establish a permanent Threat Management Team with outside forensic and law-enforcement experts for case management
+731|PERS|Cross-filed from other categories|Establish Policy, Stakeholder and Threat Management working groups with defined membership and tasks
+732|PERS|Cross-filed from other categories|Mandate immediate, mandatory reporting duties and multiple reporting channels within the programme
+733|PERS|Cross-filed from other categories|Establish Policy, Stakeholder and Threat Management working groups with defined membership and tasks
+734|PERS|Cross-filed from other categories|Maintain permanent Threat Management Team with outside forensic and law enforcement experts for case management
+735|PERS|Cross-filed from other categories|Assess job-classification risk: access to money or sensitive data, public contact, keys, credentials, firearms, dangerous materials, driving
+736|PERS|Cross-filed from other categories|Assess liability exposure of high-responsibility roles and the consequences of incompetent performance
+737|PERS|Cross-filed from other categories|Verify candidate skills through practical or knowledge-assessment tests
+738|PERS|Cross-filed from other categories|Audit the contractor's hiring, background and training records periodically
+739|PERS|Cross-filed from other categories|Verify SOC staff are suited to complex networks, electronic systems and high-stress conditions
+740|PERS|Cross-filed from other categories|Establish a non-punitive "noticed-reported" policy requiring reporting of pre-incident warning signs
+741|PERS|Cross-filed from other categories|Mandate reporting of restraining or protective orders to security and enforce access control and visitor restrictions
+742|PERS|Cross-filed from other categories|Assist victims in enforcing protective orders: secure photo and vehicle description of the abuser, alert reception and gate security
+743|PERS|Cross-filed from other categories|Relocate the victim's workstation to an interior space away from windows and street visibility
+744|PERS|Cross-filed from other categories|Install silent panic buttons or personal alarms and pre-program emergency numbers for the victim
+745|PERS|Cross-filed from other categories|Have another employee screen and log incoming calls and divert the abuser's communications to a third-party monitored mailbox
+746|PERS|Cross-filed from other categories|Provide secure concealed parking and escorts to vehicles or transit for the victim
+747|PERS|Cross-filed from other categories|Separate scheduling of victim and abuser when both are employed, and enforce disciplinary procedures
+748|PERS|Cross-filed from other categories|Notify police immediately if the abuser trespasses, stalks or conducts unauthorised surveillance
+749|PERS|Cross-filed from other categories|Apply universal precautions to blood and body fluids: barrier protection, eye protection, correct glove removal, hand washing
+750|PERS|Cross-filed from other categories|Do not recap, bend or handle contaminated sharps; place them in puncture-resistant containers labelled BIOHAZARD
+751|PERS|Cross-filed from other categories|Decontaminate equipment after use with fresh 1:10 bleach or 70 percent isopropyl alcohol, allowing full contact time
+752|PERS|Cross-filed from other categories|Require protective eyewear rated for light sources (ANSI-marked goggles; correct laser optical density) during UV or laser use
+753|PERS|Cross-filed from other categories|Wear safety glasses or goggles for biological, chemical and radioactive materials; face shields only over eyewear; contact-lens users wear goggles
+754|PERS|Cross-filed from other categories|Require ANSI Z89.1 protective helmets at scenes with possible structural damage
+755|PERS|Cross-filed from other categories|Limit respiratory protection and work in airborne-contaminant areas to certified personnel, with ventilation
+756|PERS|Cross-filed from other categories|Use protective equipment against skin contact with contaminated materials
+757|PERS|Cross-filed from other categories|Prohibit food, drink, smoking and cosmetics in contaminated areas
+758|PERS|Cross-filed from other categories|Wear work gloves and exercise caution when handling sharp or broken objects
+759|PERS|Cross-filed from other categories|Identify flammable, explosive, pyrophoric, oxidising and corrosive hazards before handling chemicals, and obtain Safety Data Sheets
+760|PERS|Cross-filed from other categories|Separate oxidisers from flammable and combustible materials and check for peroxide-forming or unstable explosive materials
+761|PERS|Cross-filed from other categories|Have a trained person assess confined spaces and issue a permit before entry, with continuous calibrated atmospheric monitoring and documented readings
+762|PERS|Cross-filed from other categories|Allow only certified personnel into confined spaces, with ventilation, barriers, constant communication and backup communication
+763|PERS|Cross-filed from other categories|Ensure PPE for confined spaces including SCBA and harness, and rescue services and first-aid or CPR personnel on site
+764|PERS|Cross-filed from other categories|Limit only designated rescue team members to attempt confined-space rescue
+765|PERS|Cross-filed from other categories|Shield the x-ray device, object and operator, clear non-essential personnel, limit exposure time and wear monitoring devices when using portable x-ray
+766|PERS|Cross-filed from other categories|Select PPE for each scene through a hazard-risk assessment by trained and qualified personnel
+767|PERS|Cross-filed from other categories|Select glove material by hazard, use low-protein powder-free gloves and offer alternatives for latex-allergic staff
+768|PERS|Cross-filed from other categories|Inspect gloves before use, remove rings, double-glove for heavy contamination, change torn gloves and never reuse disposables
+769|PERS|Cross-filed from other categories|Require protective footwear meeting ASTM F2412 and F2413 where there are foot or electrical hazards, and use shoe covers where needed
+770|PERS|Cross-filed from other categories|Verify background investigation of candidates, including prior theft history
+771|INFO|Access, need-to-know & insider threat|Verify remote and hybrid access to security systems and data is controlled and monitored
+772|INFO|Access, need-to-know & insider threat|Verify need-to-know compartmentalisation and traceability controls exist for sensitive security project information
+773|INFO|Access, need-to-know & insider threat|Enforce need-to-know so proprietary knowledge is confined to authorised individuals
+774|INFO|Access, need-to-know & insider threat|Restrict Internal Use access to employees, contractors and NDA-covered partners
+775|INFO|Access, need-to-know & insider threat|Apply need-to-know access within the investigative unit, agency or company
+776|INFO|Access, need-to-know & insider threat|Verify access to internal information is limited to personnel and partners with signed NDAs and satisfactory background checks
+777|INFO|Access, need-to-know & insider threat|Verify access is role-based under need-to-know rather than granted by rank
+778|INFO|Access, need-to-know & insider threat|Verify stored documentation has assigned access tiers
+779|INFO|Access, need-to-know & insider threat|Assess insider-threat exposure from employees, vendors, customers, JV partners, subcontractors and outsourced providers
+780|INFO|Access, need-to-know & insider threat|Verify personnel with prior knowledge of insider theft plans or direct threats are escalated
+781|INFO|Access, need-to-know & insider threat|Verify written acknowledgement that company hardware and data are company property
+782|INFO|Classification & marking|Classify protected information into a 2–4 level scheme and mark files physically and digitally with their sensitivity level
+783|INFO|Classification & marking|Classify all organisational information into one of four categories before handling
+784|INFO|Classification & marking|Classify information with the 10-criterion questionnaire (advantage, competitor interest, operational impact, privacy, reputation, partner confidence, IP loss, time-to-market, market share, valuation); adopt the majority level
+785|INFO|Classification & marking|Default information to Unrestricted unless it meets Internal Use criteria or falls under HIPAA, GLBA or GDPR/CCPA
+786|INFO|Classification & marking|Map information forms across the lifecycle and classify so the highest-value assets get the strongest safeguards
+787|INFO|Classification & marking|Verify the originator or asset owner sets classification and approves any disclosure
+788|INFO|Classification & marking|Verify Internal Use, Restricted and Highly Restricted information carries required markings and handling controls
+789|INFO|Classification & marking|Mark Restricted information on the first page or entry screen of applications and websites
+790|INFO|Classification & marking|Mark Highly Restricted information on every page and screen that displays or provides access to it
+791|INFO|Classification & marking|Verify Internal Use items with broad corporate circulation are marked and shared in non-editable formats
+792|INFO|Classification & marking|Verify written-confidential marking, or a memo summary within 30 days, for NDA-covered disclosures
+793|INFO|Classification & marking|Assign a classification to each information class, with protection controls and handling procedures defined per level
+794|INFO|Classification & marking|Verify IAP classification levels are documented and communicated to all personnel
+795|INFO|Classification & marking|Verify information is classified and assigned data owners who manage access permissions
+796|INFO|Classification & marking|Set intelligence classification and dissemination controls
+797|INFO|Classification & marking|Verify all information shared is protected as its classification requires
+798|INFO|Classification & marking|Confirm information assets are categorised (PII, proprietary, trade secrets, IP, financial, regulated) and protected per category
+799|INFO|Classification & marking|Verify Unrestricted information is approved for public release before it is shared
+800|INFO|Classification & marking|Verify Internal Use information is kept from public distribution and not published externally
+801|INFO|Classification & marking|Verify IAP handling, marking, storage, transmission, copying, declassifying and destruction procedures are published on the intranet
+802|INFO|Destruction, retention & disposal|Verify Highly Restricted hard copies are cross-cut shredded under witness, and media are sanitised or physically destroyed
+803|INFO|Destruction, retention & disposal|Verify Internal Use hard copies are shredded or placed in locked recycle bins, and files are deleted
+804|INFO|Destruction, retention & disposal|Verify paper is destroyed by high-security cross-cut shredding or pulverising after retention limits, not strip-cut
+805|INFO|Destruction, retention & disposal|Verify recyclable paper is recycled only after complete secure shredding or pulverising
+806|INFO|Destruction, retention & disposal|Verify electronic data is sanitised by multi-pass overwriting or degaussing, not simple deletion or formatting
+807|INFO|Destruction, retention & disposal|Place shredders or locked bins beside printers, copiers and fax machines, with visible destruction signage
+808|INFO|Destruction, retention & disposal|Place daily incidental waste (messages, drafts, bid calculations, memos) in secure consolidation bins, not open wastebaskets
+809|INFO|Destruction, retention & disposal|Destroy trash, incidental notes, drafts and copies containing sensitive information immediately after use
+810|INFO|Destruction, retention & disposal|Destroy sensitive records so reconstruction is precluded; record date and place of destruction and obtain a Certificate of Destruction
+811|INFO|Destruction, retention & disposal|Vet destruction vendors through background checks, verified secure transport and unannounced site audits
+812|INFO|Destruction, retention & disposal|Audit the destruction vendor's subcontractors before relying on their shredding services
+813|INFO|Destruction, retention & disposal|Destroy obsolete and duplicate records per the documented retention schedule
+814|INFO|Destruction, retention & disposal|Verify customer databases, pricing, correspondence and memos are destroyed on an automated retention-based schedule
+815|INFO|Destruction, retention & disposal|Store media awaiting destruction in locked, tamper-resistant containers, never in open bins or public trash
+816|INFO|Destruction, retention & disposal|Verify shredded or discarded records are not left in public trash, dumpsters or open recycling
+817|INFO|Destruction, retention & disposal|Verify body-worn camera video is stored, retained and accessed under secure, defined retention schedules
+818|INFO|Destruction, retention & disposal|Verify obsolete equipment, scrap and custom tooling are disposed of without revealing process or material composition
+819|INFO|Governance, policy & risk assessment|Verify the IAP programme is aligned with the organisation's business mission and strategy
+820|INFO|Governance, policy & risk assessment|Coordinate IAP controls across functions (legal, HR, security, IT, R&D, PR, facilities) and engage them in information-loss matters
+821|INFO|Governance, policy & risk assessment|Verify data stored or processed by IT and telecom infrastructure is securely protected
+822|INFO|Governance, policy & risk assessment|Collaborate with IT security to protect electronic information across physical, procedural and logical controls
+823|INFO|Governance, policy & risk assessment|Maintain offline, air-gapped encrypted backups and test their restoration time regularly
+824|INFO|Governance, policy & risk assessment|Formulate an information security programme with risk-based mitigation and identify protection gaps
+825|INFO|Governance, policy & risk assessment|Identify and prioritise information assets and their relative value to the business mission
+826|INFO|Governance, policy & risk assessment|Identify high-theft targets: time, finished goods, supplies, scrap, waste and intellectual property
+827|INFO|Governance, policy & risk assessment|Assess inadvertent threats: training gaps, procedure failures, lax enforcement, deadline pressure, understaffing
+828|INFO|Governance, policy & risk assessment|Develop, promulgate and strictly enforce practical IAP policies addressing inadvertent threats
+829|INFO|Governance, policy & risk assessment|Verify policy mandates sensitivity evaluation and countermeasures for CIA, accountability, recoverability, auditability and non-repudiation
+830|INFO|Governance, policy & risk assessment|Conduct regular random audits of IAP policy compliance
+831|INFO|Governance, policy & risk assessment|Govern threat-intelligence gathering, integration, storage, sharing and access under a formal corporate intelligence programme
+832|INFO|Governance, policy & risk assessment|Perform OPSEC or information risk-management reviews from an adversary's perspective, especially at departmental hand-offs
+833|INFO|Governance, policy & risk assessment|Verify non-business use of company systems is minimal and that security measures still apply
+834|INFO|Governance, policy & risk assessment|Verify no inappropriate material is stored or processed on company systems
+835|INFO|Governance, policy & risk assessment|Treat operational data, corporate files and blueprints as strictly confidential
+836|INFO|Governance, policy & risk assessment|Assess ransomware exposure of PACS/VSS servers and PII databases
+837|INFO|Governance, policy & risk assessment|Apply layered physical and logical safeguards scaled to the sensitivity and exposure of critical information assets
+838|INFO|Governance, policy & risk assessment|Verify successive protective layers complement rather than conflict with each other
+839|INFO|Handling, storage, transport & travel|Verify telecom cabling enters via two physically separate underground conduits to distinct central offices
+840|INFO|Handling, storage, transport & travel|Verify telecom riser and hatch covers are tamper-supervised
+841|INFO|Handling, storage, transport & travel|Verify security networks are segmented from corporate data and encrypted
+842|INFO|Handling, storage, transport & travel|Verify cordless telephones and unencrypted radio are not used for sensitive information
+843|INFO|Handling, storage, transport & travel|Verify voice and cellular communications are encrypted against interception
+844|INFO|Handling, storage, transport & travel|Verify information is protected while resident on systems and while processed, copied, transmitted, received or exchanged
+845|INFO|Handling, storage, transport & travel|Verify equipment is reasonably protected from theft, tampering and misuse
+846|INFO|Handling, storage, transport & travel|Verify encryption protects sensitive data (SSNs, card numbers, passwords) on mobile devices and in transit
+847|INFO|Handling, storage, transport & travel|Store sensitive information on devices in encrypted, locked, nondescript cases; tag and engrave laptops for recovery
+848|INFO|Handling, storage, transport & travel|Verify OS hides last logged-in username on lock screens and unsafe auto-connect to unsecured Wi-Fi is disabled
+849|INFO|Handling, storage, transport & travel|Verify sensitive documents and media in transit are protected in locked containers, seals, escorts, RFID tags and transport logs
+850|INFO|Handling, storage, transport & travel|Verify Restricted and Highly Restricted internal mailings use double sealed envelopes with addressee-only inner marking
+851|INFO|Handling, storage, transport & travel|Verify information of different classifications is stored separately
+852|INFO|Handling, storage, transport & travel|Verify Restricted physical files are kept in locked storage and electronic files are encrypted with restricted permissions
+853|INFO|Handling, storage, transport & travel|Verify Highly Restricted documents are kept in high-security locked safes, with all files encrypted and access lists controlled
+854|INFO|Handling, storage, transport & travel|Verify off-premises Restricted information stays under personal control or in locked cases with strong device encryption
+855|INFO|Handling, storage, transport & travel|Prohibit removing Highly Restricted or classified material off premises without written authorisation; keep sensitive work on secure premises
+856|INFO|Handling, storage, transport & travel|Verify classified-data handling complies with NISPOM and classified documents are not stored outside authorised facilities without a facility clearance
+857|INFO|Handling, storage, transport & travel|Secure written information and investigation office spaces
+858|INFO|Handling, storage, transport & travel|Install visual safeguards (barriers, privacy screens, covers) where sensitive information may be seen by unauthorised people
+859|INFO|Handling, storage, transport & travel|Verify fax controls: avoid faxing Highly Restricted material; confirm recipient and stand by for Restricted faxes; use unmarked cover sheets
+860|INFO|Handling, storage, transport & travel|Document internal and external transfers of sensitive records with signature-verified chain-of-custody records
+861|INFO|Handling, storage, transport & travel|Assess and protect loading-dock data (receipts, quantities, vendors) that reveals production capacity
+862|INFO|Handling, storage, transport & travel|Verify IAP travel procedures cover visit notifications, reporting, material packaging and secure storage media
+863|INFO|Handling, storage, transport & travel|Verify sensitive information is never checked in luggage or left with baggage staff or hotel storage
+864|INFO|Handling, storage, transport & travel|Verify travellers carry minimum sensitive information as carry-on and avoid corporate branding
+865|INFO|Handling, storage, transport & travel|Identify high-risk travellers by clearance and project role and apply specialised travel procedures
+866|INFO|Handling, storage, transport & travel|Inventory laptops, media and prototypes before travel or trade shows, keeping backups secured in-house
+867|INFO|Handling, storage, transport & travel|Ship physical files, presentation laptops and prototypes securely in lockboxes; secure chain of custody for event materials
+868|INFO|Handling, storage, transport & travel|Prohibit handling sensitive documents on hotel fax, public copy centres, business-centre computers or printers, and avoid public Wi-Fi for sensitive data
+869|INFO|Handling, storage, transport & travel|Verify home-office clean-desk policy requires confidential files to be locked away
+870|INFO|Handling, storage, transport & travel|Verify teleconference use of approved services with dedicated PINs and privacy screens
+871|INFO|Handling, storage, transport & travel|Audit home networks of principal, family and household staff against remote hijacking
+872|INFO|Handling, storage, transport & travel|Verify SIM-swap, account-hijack and smishing defences for principal and household staff devices and accounts
+873|INFO|IT, cyber & electronic-media safeguards|Verify FISMA and cyber certification of PACS and AC&D networks
+874|INFO|IT, cyber & electronic-media safeguards|Verify cloud or SECaaS data is encrypted and cloud providers are assessed
+875|INFO|IT, cyber & electronic-media safeguards|Review public disclosures and footprints (press releases, filings, investor calls, website, executive social media, partner sites) for security-sensitive leakage
+876|INFO|IT, cyber & electronic-media safeguards|Assess privacy, compliance and cyber risks in outsourced IT, cloud and security-data processors
+877|INFO|IT, cyber & electronic-media safeguards|Preserve memory dumps, logs and network traffic for forensics; do not shut down devices where volatile data would be lost
+878|INFO|IT, cyber & electronic-media safeguards|Limit cell phone, radio and wireless use; use encryption where possible
+879|INFO|IT, cyber & electronic-media safeguards|Verify removable and physical media (CDs, DVDs, USB, backup tapes, SSDs) are physically destroyed before disposal
+880|INFO|IT, cyber & electronic-media safeguards|Verify off-premises Internal Use information stays under direct control on password-protected devices
+881|INFO|IT, cyber & electronic-media safeguards|Verify on-premises Internal Use workstations use password screensavers with inactivity timeouts under 15 minutes
+882|INFO|IT, cyber & electronic-media safeguards|Verify Highly Restricted internal email and attachments are encrypted with approved corporate technology
+883|INFO|IT, cyber & electronic-media safeguards|Verify external email of Restricted information uses approved encryption, validated business need and recipient identity
+884|INFO|IT, cyber & electronic-media safeguards|Verify Highly Restricted external email is always encrypted; validate recipient identity and need before transfer
+885|INFO|IT, cyber & electronic-media safeguards|Verify Internal Use external email is addressed to specific individuals and not posted on public forums
+886|INFO|IT, cyber & electronic-media safeguards|Destroy or secure system documentation (network schematics, database schemas, camera blueprints) as sensitive information
+887|INFO|IT, cyber & electronic-media safeguards|Verify notebook computers and handheld devices are protected in transit; restrict wireless use outside facilities
+888|INFO|IT, cyber & electronic-media safeguards|Inspect telecom, network and AV infrastructure and floor plans before confirming a meeting venue
+889|INFO|IT, cyber & electronic-media safeguards|Check meeting rooms for unencrypted wireless microphones, headsets, acoustic leakage and unsecured telecom terminals; assess TSCM need for AV devices
+890|INFO|IT, cyber & electronic-media safeguards|Deploy layered physical and cyber controls on trade-secret environments
+891|INFO|IT, cyber & electronic-media safeguards|Verify clean, IP-free travel devices are used abroad, with VPN, no public Wi-Fi, and shields and cable locks
+892|INFO|IT, cyber & electronic-media safeguards|Verify social engineering, phishing and clean-desk controls are in place for employees
+893|INFO|IT, cyber & electronic-media safeguards|Inventory all information asset forms (knowledge, processes, paper, devices, IT data, cloud and removable media); catalogue sensitive assets and set handling guidelines
+894|INFO|IT, cyber & electronic-media safeguards|Maintain a secure centralised incident database of allegations, anomalies and confirmed compromises
+895|INFO|IT, cyber & electronic-media safeguards|Assess cyber-physical exposure of IP-connected CCTV and PACS, including privileged admin account compromise
+896|INFO|IT, cyber & electronic-media safeguards|Assess social engineering and OSINT-driven phishing exposure of staff, including impersonation of repair technicians
+897|INFO|IT, cyber & electronic-media safeguards|Assess business email compromise and deepfake voice/face fraud exposure of payment processes
+898|INFO|IT, cyber & electronic-media safeguards|Verify remote-worker policies: company-managed VPN and no unencrypted public Wi-Fi
+899|INFO|Investigation information & case files|Protect investigative information from compromise, which may harm investigators, liaison relationships, subjects and the organisation
+900|INFO|Investigation information & case files|Protect investigative information after case completion, including outcomes
+901|INFO|Investigation information & case files|Apply heightened protection to cases involving senior executives, joint task forces, major compliance, terrorism, child exploitation, violence, major fraud or product safety
+902|INFO|Investigation information & case files|Do not reveal derogatory information from one interviewee to subsequent interviewees
+903|INFO|Investigation information & case files|Agree with joint task force agencies upfront what information is sensitive and how it is protected
+904|INFO|Investigation information & case files|Define critical information at each phase of an investigation or operation
+905|INFO|Investigation information & case files|Identify assets, define threats, analyse risk and implement countermeasures in the OPSEC cycle
+906|INFO|Investigation information & case files|Identify likely adversaries: stakeholders, subject supporters, co-conspirators, media and copycats
+907|INFO|Investigation information & case files|Assess adversary capabilities, motivation and likely collection methods against each activity
+908|INFO|Investigation information & case files|Assess direct and indirect vulnerabilities, including predictable investigator behaviour
+909|INFO|Investigation information & case files|Select surveillance vehicles, techniques and participants carefully to avoid detection
+910|INFO|Investigation information & case files|Coordinate with public relations offices of participating agencies and companies
+911|INFO|Investigation information & case files|Protect investigation data from view by anyone outside the investigative team, including storyboards and link-analysis material
+912|INFO|Investigation information & case files|Ensure investigative reports are retained securely, with off-site backups accessible during disruption
+913|INFO|Investigation information & case files|Segregate investigative materials from personal content on mobile devices
+914|INFO|Investigation information & case files|Distribute reports only to those with a genuine need to know, with sensitivity marking and handling instructions
+915|INFO|Investigation information & case files|Keep a distribution and access log for reports, including electronic downloads and modifications
+916|INFO|Investigation information & case files|Keep case-file names free of references to the operative or the investigation
+917|INFO|Investigation information & case files|Apply a tailored OPSEC plan for information protection in joint task forces, physical and electronic
+918|INFO|Investigation information & case files|Withhold sensitive information from complainants, since complaints may lead to undercover operations
+919|INFO|Investigation information & case files|Maintain confidentiality of informants and their safety
+920|INFO|Investigation information & case files|Avoid disclosing investigation details to employees or the public before the case is concluded
+921|INFO|Investigation information & case files|Identify and prevent any breach of sensitive information during an investigation
+922|INFO|Investigation information & case files|Protect source and method identities using code names or numbers and controlled access
+923|INFO|Investigation information & case files|Verify video copies on removable media used in investigations are encrypted and locked in a secure container
+924|INFO|OPSEC, publications & meetings|Verify security-related OPSEC: signage and public information do not reveal critical locations
+925|INFO|OPSEC, publications & meetings|Restrict conversations others can overhear; no discussion of strategy, patents, legal or investigation matters in public or unvetted spaces
+926|INFO|OPSEC, publications & meetings|Limit social-media disclosure of investigation or executive information; train executives and family on social-media privacy
+927|INFO|OPSEC, publications & meetings|Verify no restricted or highly restricted information is posted online without explicit authorisation
+928|INFO|OPSEC, publications & meetings|Enforce formal pre-publication review and approval for papers, articles, presentations and brochures before release
+929|INFO|OPSEC, publications & meetings|Verify presentations and publications to outside audiences are reported to External Affairs
+930|INFO|OPSEC, publications & meetings|Protect slides during creation and editing; physically wipe projection systems after use
+931|INFO|OPSEC, publications & meetings|Verify temporary presentation files are fully deleted after use, including from third-party computers and caches
+932|INFO|OPSEC, publications & meetings|Verify slide decks are encrypted in transit and removed from non-company presentation computers
+933|INFO|OPSEC, publications & meetings|Minimise printing and distribution of hard-copy meeting documents and account for all copies
+934|INFO|OPSEC, publications & meetings|Keep high-security meetings low-profile: minimise signage, room lists and descriptions; use code-named or generic meeting titles
+935|INFO|OPSEC, publications & meetings|Sanitise meeting rooms after sessions; collect and securely destroy notebooks, flip-charts, whiteboards, drafts and media
+936|INFO|OPSEC, publications & meetings|Plan meeting security for critical and strategic meetings: IAP plan and secure venue selection with access control
+937|INFO|OPSEC, publications & meetings|Verify IAP-protected material is not discussed in public or with people lacking need-to-know
+938|INFO|OPSEC, publications & meetings|Prohibit discussion of trade secrets or M&A on platforms whose encryption cannot be verified
+939|INFO|OPSEC, publications & meetings|Assess data-mining and open-source intelligence exposure of sensitive business information
+940|INFO|OPSEC, publications & meetings|Conduct hostile open-source (OSINT) scans for exposed home addresses, phone numbers and family itineraries
+941|INFO|OPSEC, publications & meetings|Manage observable indicators (job postings, supply orders, utility upgrades, hiring plans) that could reveal strategic plans or project timelines
+942|INFO|Privacy & personal data|Establish a privacy policy and designate a responsible privacy programme manager
+943|INFO|Privacy & personal data|Verify systems protect employee and customer privacy
+944|INFO|Privacy & personal data|Provide a mechanism to investigate privacy compromises (including identity theft) and notify affected parties
+945|INFO|Privacy & personal data|Verify employee and personal data is protected from unauthorised alteration, loss or disclosure, with reasonable administrative, physical and technical precautions
+946|INFO|Privacy & personal data|Verify personnel records are kept private and personal data collected is necessary, relevant and securely obtained
+947|INFO|Privacy & personal data|Verify employees can learn what personal information is held about them and how it is used
+948|INFO|Privacy & personal data|Verify Safe Harbor privacy principles: notice, choice (opt-out), data integrity and individual access to correct or delete data
+949|INFO|Privacy & personal data|Verify ePrivacy compliance for tracking cookies, local storage and unsolicited electronic communications
+950|INFO|Privacy & personal data|Verify published privacy-policy claims match implemented controls
+951|INFO|Privacy & personal data|Mark PII with intended use, sharing, breach-notification steps and certified destruction or anonymisation at end of need
+952|INFO|Privacy & personal data|Audit all PII/PHI held for employees, customers and partners and map which regulations apply (GDPR, CCPA, HIPAA)
+953|INFO|Privacy & personal data|Conduct structured privacy audits of business units against privacy and data-handling standards
+954|INFO|Privacy & personal data|Prevent unauthorised or non-permitted uses or disclosures of patient data
+955|INFO|Privacy & personal data|Maintain reasonable procedures to protect confidentiality, security and integrity of children's data
+956|INFO|Privacy & personal data|Protect personal information and privacy of applicants
+957|INFO|Privacy & personal data|Apply privacy-law safeguards (including GDPR where applicable) to personal information gathered during investigations
+958|INFO|Privacy & personal data|Keep domestic violence disclosures confidential and remove employee contact details from public directories
+959|INFO|Privacy & personal data|Verify biometric data privacy and secure disposal
+960|INFO|R&D, trade secrets, IP & counterfeiting|Verify technical reports are managed across the project lifecycle, including intermediate phases, not only the finished product
+961|INFO|R&D, trade secrets, IP & counterfeiting|Apply cradle-to-grave protection to technical reports, controlling secondary distribution and access to raw archival data
+962|INFO|R&D, trade secrets, IP & counterfeiting|Verify archived technical reports and raw data are protected by custodians who understand their value
+963|INFO|R&D, trade secrets, IP & counterfeiting|Assess the impact of a technical information compromise relative to the project phase
+964|INFO|R&D, trade secrets, IP & counterfeiting|Issue each R&D employee a numbered, registered bound notebook from the research librarian
+965|INFO|R&D, trade secrets, IP & counterfeiting|Verify completed notebooks are returned to the research librarian for archiving; temporary office retention is controlled
+966|INFO|R&D, trade secrets, IP & counterfeiting|File a formal invention disclosure for documented inventions per SOP; prohibit external notebook disclosure without release
+967|INFO|R&D, trade secrets, IP & counterfeiting|Verify conception is recorded in a dated, signed notebook entry witnessed by two independent people who understand the invention
+968|INFO|R&D, trade secrets, IP & counterfeiting|Verify reduction to practice is documented in a notebook and corroborated by two independent witnesses who observed the steps
+969|INFO|R&D, trade secrets, IP & counterfeiting|Verify extended reduction-to-practice steps are recorded on the date they occur and witnessed
+970|INFO|R&D, trade secrets, IP & counterfeiting|Verify conception and reduction-to-practice witnesses are not co-inventors and understand the technology
+971|INFO|R&D, trade secrets, IP & counterfeiting|Verify corroborating evidence (drawings, models, prototypes, sketches, samples) is contemporaneous and dated
+972|INFO|R&D, trade secrets, IP & counterfeiting|Verify notebooks use permanently stitched bound pages, never loose-leaf
+973|INFO|R&D, trade secrets, IP & counterfeiting|Verify each notebook entry states why, what, who, when, results and conclusions
+974|INFO|R&D, trade secrets, IP & counterfeiting|Verify entries are consecutive and unused page areas are struck through, dated and signed
+975|INFO|R&D, trade secrets, IP & counterfeiting|Verify coded terminology is fully defined within the notebook
+976|INFO|R&D, trade secrets, IP & counterfeiting|Verify corrections use a single-line strike-through with an adjacent initialled correction; no erasure or white-out
+977|INFO|R&D, trade secrets, IP & counterfeiting|Audit notebooks for falsification or alteration of records
+978|INFO|R&D, trade secrets, IP & counterfeiting|Verify notebook entries are in permanent ink or indelible pencil and are never backdated
+979|INFO|R&D, trade secrets, IP & counterfeiting|Verify electronic lab notebooks have access controls, cryptographic timestamps and digital signatures giving bound-paper integrity
+980|INFO|R&D, trade secrets, IP & counterfeiting|Regulate or prohibit unauthorised removal or remote synchronisation of electronic lab notebooks
+981|INFO|R&D, trade secrets, IP & counterfeiting|Verify prototypes, models and mock-ups receive the same physical, access, vetting and documentation controls as other information assets
+982|INFO|R&D, trade secrets, IP & counterfeiting|Destroy obsolete prototypes, models, test items and scrap test parts so they cannot be reverse-engineered
+983|INFO|R&D, trade secrets, IP & counterfeiting|Verify contractors and vendors holding prototypes are contractually bound to protect them, with return or disposition instructions
+984|INFO|R&D, trade secrets, IP & counterfeiting|Apply physical controls to tools, dies, molds and chemical formulas at international manufacturing sites
+985|INFO|R&D, trade secrets, IP & counterfeiting|Prohibit or strictly control photography, video and camera-equipped or unauthorised mobile devices in production, R&D and clean areas
+986|INFO|R&D, trade secrets, IP & counterfeiting|Number and track technical memoranda, schematics and R&D notebooks; assign unique serial numbers to memos, blueprints and reports
+987|INFO|R&D, trade secrets, IP & counterfeiting|Develop project-specific IAP protocols for major R&D, strategic and high-value initiatives involving restricted information
+988|INFO|R&D, trade secrets, IP & counterfeiting|Verify IP protection and classification are applied to new research, development, product-line and brand initiatives
+989|INFO|R&D, trade secrets, IP & counterfeiting|Verify trade-secret physical, technical and access controls meet the reasonable-protection standard
+990|INFO|R&D, trade secrets, IP & counterfeiting|Enforce granular need-to-know so staff reach only the trade-secret portions their job requires
+991|INFO|R&D, trade secrets, IP & counterfeiting|Strictly compartmentalise proprietary knowledge, sharing only isolated components with international partners
+992|INFO|R&D, trade secrets, IP & counterfeiting|Verify written NDA-backed controls protect trade secrets from disclosure before any transfer
+993|INFO|R&D, trade secrets, IP & counterfeiting|Document identification, valuation and competitive role of each trade secret; maintain a centralised trade-secret registry
+994|INFO|R&D, trade secrets, IP & counterfeiting|Deploy information warning notices and digital classification banners on trade-secret systems; mark trade-secret material with legal warning labels
+995|INFO|R&D, trade secrets, IP & counterfeiting|Implement strict destruction procedures for all trade-secret media, with certified destruction
+996|INFO|R&D, trade secrets, IP & counterfeiting|Verify trade-secret protection is supported by audited secrecy actions, including documented awareness training for privy employees
+997|INFO|R&D, trade secrets, IP & counterfeiting|Apply strict trade-secret protection to new processes or designs until a patent is issued; verify the patent vs trade-secret decision
+998|INFO|R&D, trade secrets, IP & counterfeiting|Assess nation-state and supply-chain backdoor threats to trade secrets
+999|INFO|R&D, trade secrets, IP & counterfeiting|Identify and close protection gaps between IP strategy, physical enforcement, international standards and JV partner controls
+1000|INFO|R&D, trade secrets, IP & counterfeiting|Assess IP theft and corporate-espionage vulnerabilities for R&D and clinical-trial compounds
+1001|INFO|R&D, trade secrets, IP & counterfeiting|Verify protection of intellectual property, trade secrets and proprietary data labelling
+1002|INFO|R&D, trade secrets, IP & counterfeiting|Verify product security and counterfeiting deterrence in the supply chain
+1003|INFO|R&D, trade secrets, IP & counterfeiting|Assess counterfeiting and piracy exposure of products and IP, including small-business and supply-chain exposure
+1004|INFO|R&D, trade secrets, IP & counterfeiting|Integrate anti-counterfeiting identifiers (holograms, RFID, chemical markers, serial barcodes) into packaging; deploy authenticity features
+1005|INFO|R&D, trade secrets, IP & counterfeiting|Train sales, distributor and customer-service staff to recognise counterfeit products, illegal copies and suspicious distribution routes
+1006|INFO|R&D, trade secrets, IP & counterfeiting|Share actionable counterfeiting intelligence with domestic and international law enforcement
+1007|INFO|R&D, trade secrets, IP & counterfeiting|Take immediate action on copyright violations: engage IP counsel, notify law enforcement and customs, raid, seize and litigate
+1008|INFO|R&D, trade secrets, IP & counterfeiting|Monitor online marketplaces, domains and markets for trademark misuse, infringing and counterfeit products
+1009|INFO|TSCM & eavesdropping countermeasures|Conduct regular, random and target-based unannounced TSCM sweeps of sensitive offices, boardrooms, executive suites, meeting rooms and R&D facilities
+1010|INFO|TSCM & eavesdropping countermeasures|Use qualified, certified TSCM professionals with spectrum analysers, non-linear junction detectors and thermal imaging
+1011|INFO|TSCM & eavesdropping countermeasures|Sweep sensitive areas immediately before high-level confidential discussions, including hotel conference rooms, retreats and boardrooms
+1012|INFO|TSCM & eavesdropping countermeasures|Schedule regular inspections of telecom equipment, data lines, cabling and terminals for surveillance devices
+1013|INFO|TSCM & eavesdropping countermeasures|Assess technical espionage and eavesdropping exposure, including vetting of outsourced TSCM providers
+1014|INFO|TSCM & eavesdropping countermeasures|Assume hotel rooms and public areas are subject to eavesdropping and protect conversations accordingly
+1015|INFO|Third parties, partners & NDAs|Vet trusted parties and partners (including JV and outsourcing) through due diligence before sharing information, limited to need-to-know
+1016|INFO|Third parties, partners & NDAs|Audit the IAP posture of JV partners, suppliers and distributors before sharing project details
+1017|INFO|Third parties, partners & NDAs|Verify licensing, JV and alliance controls prevent loss of proprietary know-how and assess partners' risk of copying security capabilities
+1018|INFO|Third parties, partners & NDAs|Verify NDA recipients and consultants return or secure loaned or classified material and do not reproduce or modify it
+1019|INFO|Third parties, partners & NDAs|Verify receiving parties take affirmative measures to ensure employees, agents and consultants comply with confidentiality
+1020|INFO|Third parties, partners & NDAs|Verify confidentiality agreements, IP assignments and NDAs are in place for employees and external partners
+1021|INFO|Third parties, partners & NDAs|Verify production-area contractors, and contractors with production access, have executed NDAs
+1022|INFO|Third parties, partners & NDAs|Verify meeting venue suppliers, AV teams and catering staff have signed comprehensive NDAs
+1023|INFO|Third parties, partners & NDAs|Include information-protection clauses in contracts with security and investigative support providers
+1024|INFO|Third parties, partners & NDAs|Ensure information and intelligence shared with recipients is under NDA
+1025|INFO|Third parties, partners & NDAs|Restrict counterparty information to counsel-approved channels during due diligence
+1026|INFO|Third parties, partners & NDAs|Require a signed NDA before any proprietary data is shared with consultants or vendors
+1027|INFO|Third parties, partners & NDAs|Mark and govern classified and proprietary information given to or generated by consultants, including storage and transmission protocols
+1028|INFO|Third parties, partners & NDAs|Restrict consultant interim and final findings to a defined need-to-know executive group
+1029|INFO|Third parties, partners & NDAs|Verify consultant non-disclosure of proprietary information during and after the engagement
+1030|INFO|Cross-filed from other categories|Verify PACS on an IT backbone meets FISMA and completes certification and accreditation audits (GOV)
+1031|INFO|Cross-filed from other categories|Participate in public-private information-sharing partnerships (ISACs, InfraGard, OSAC) (GOV)
+1032|INFO|Cross-filed from other categories|Verify licensed software is installed on all company systems (GOV, IT)
+1033|INFO|Cross-filed from other categories|Verify ISS policies define information security, objectives, scope, management intent and applicable compliance requirements per ISO/IEC 27002 (GOV)
+1034|INFO|Cross-filed from other categories|Verify ISS practices and controls align with the frameworks in use (CIS benchmarks; NIST SP 800-100, 800-61, 800-92, 800-83, 800-86, 800-64, 800-58, 800-50, 800-47) (GOV)
+1035|INFO|Cross-filed from other categories|Verify the organisation maintains awareness of relevant professional bodies, certifications and threat advisories (ISACA, CIS, CERT, NIST, OWASP, SANS, InfraGard, US-CERT) (GOV)
+1036|INFO|Cross-filed from other categories|Set and enforce access permissions for electronic case files (see TECH)
+1037|INFO|Cross-filed from other categories|Verify the IAP Program Manager determines classification levels and the controls within each level
+1038|INFO|Cross-filed from other categories|Verify managers and directors train employees on classification levels and handling procedures and ensure local controls support the policy
+1039|INFO|Cross-filed from other categories|Verify the organisation's IAP and ISS programmes are reviewed against the CISSP domains (access control, application security, BCP/DRP, cryptography, governance and risk, legal and investigations, operations security, physical environment, security architecture, telecom and network)
+1040|INFO|Cross-filed from other categories|Require employees to apply caution before releasing any organisation-related information
+1041|INFO|Cross-filed from other categories|Verify delay, detect and deter layers protect information assets
+1042|INFO|Cross-filed from other categories|Enforce burner device mandates for high-threat foreign travel
+1043|INFO|Cross-filed from other categories|Remove the employee's name, email and phone from public corporate directories and website

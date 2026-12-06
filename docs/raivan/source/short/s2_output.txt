@@ -1,0 +1,564 @@
+480|Applicant right-to-work and age checks
+481|Applicant data on standard forms
+482|Company application form, not résumés
+483|Remove applicants lacking required experience
+484|Unsigned forms and incomplete addresses
+485|In-person interview for work-history gaps
+486|Prompt notice to unqualified applicants
+487|Same standards for remote interviews
+488|Licence, SSN and residence verification
+489|Accuracy certification and at-will acknowledgement
+490|Reviewer name, signature and date
+491|Desired pay and referral source
+492|Education level and graduation status
+493|Military branch and service dates
+494|Final-stage résumé and credential checks
+495|Background facts behind hiring decisions
+496|Criminal convictions via court records
+497|Criminal and motor-vehicle history relevance
+498|Job-specific credit history checks
+499|Criminal and employment record verification
+500|State licence status and complaints
+501|Previous addresses for checked periods
+502|Full name and aliases
+503|Military discharge character and DD-214
+504|Personal reputation and lifestyle indicators
+505|Undisclosed affiliations, conflicts and finances
+506|Hidden crime and previous terminations
+507|Prior employment and medical history
+508|Disclosure of convictions and pleas
+509|Open cases and suspended sentences
+510|Convictions not automatic rejection grounds
+511|Court documents for disclosed offences
+512|Criminal history for licensure only
+513|Underlying facts behind convictions
+514|SSN verified against issue area
+515|Domestic violence support plan
+516|Domestic violence warning indicators
+517|Flexible hours and paid leave
+518|Confidential domestic violence disclosures
+519|Intimate partner violence protection steps
+520|Education claims and withdrawal reasons
+521|Direct contact with unfamiliar schools
+522|Credential misrepresentation at all levels
+523|Employment history against self-statements
+524|Application inconsistencies as red flags
+525|Confirmatory education and job checks
+526|Employment gaps over one month
+527|Abnormal employment and occupation changes
+528|Defunct employers and incomplete data
+529|Conflicting employment and service dates
+530|Chronological employment and unemployment history
+531|Prior roles and last-supervisor contact
+532|Ten-year positions and gap explanations
+533|Authorisation for academic record release
+534|Professional licence and certification checks
+535|High-liability role training and history
+536|Lawful honesty and polygraph testing
+537|Aptitude, personality and integrity testing
+538|Job-skill writing and knowledge tests
+539|Job-related medical screening limits
+540|Physical job requirements and limitations
+541|Final-selection tests within legal limits
+542|Legal review of test battery
+543|Insider theft at shipping, receiving
+544|Dual-person rules and segregated duties
+545|Staffing shortage and selection risks
+546|Insider stressors and disaffection signs
+547|Pre-incident red flags at work
+548|Employee theft and fraud clues
+549|Biometric and wearable surveillance risk
+550|Jury of Peers surveillance test
+551|Life-insurance and beneficiary inquiries
+552|Arrogant-user insiders and equitable discipline
+553|Inspection rights for lockers, vehicles
+554|Zero tail-gating and door-holding
+555|Executive vetting and medical controls
+556|Mandatory reporting of suspicious behaviour
+557|Prompt action on minor misconduct
+558|Monitoring and administrative penalties
+559|Escalation: discipline, prosecution, civil suits
+560|Communicated policy with stated consequences
+561|Written policy on prohibited activities
+562|Restitution prioritised in termination decisions
+563|Resignation offers in dishonesty cases
+564|Zero tolerance for serious misconduct
+565|Progressive discipline for just-cause terminations
+566|37 disciplinary grounds catalogue
+567|Fairness checks for severe discipline
+568|Executive committee for severe hearings
+569|Graduated discipline, reprimand to discharge
+570|Employee Warning Notice submissions
+571|Supervisor preliminary factual investigations
+572|Supervisor emergency action on impairment
+573|Immediate-termination grounds and reassignment
+574|Signed disciplinary policy acknowledgement
+575|HR review before any discipline
+576|Progressive discipline after failed intervention
+577|Reintegration with monitoring after follow-up
+578|Seriousness, harm, mitigation and precedent
+579|Equitable progressive discipline across tiers
+580|Referee motives and reference reliability
+581|Independent personal reference verification
+582|Former employer and educator references
+583|Non-related references known one year
+584|Reference acquaintance length and details
+585|Conduct details from former employers
+586|Reference requests need authorisation
+587|Separation reason and rehire eligibility
+588|Ratings of former employee conduct
+589|Behaviour patterns from past associates
+590|Preliminary HR reference calls
+591|Avoid judgement-prompting reference questions
+592|Employer contacts and leaving reasons
+593|Three non-relative personal references
+594|Consent for public-record checks
+595|Applicant's reasons for leaving
+596|Confirmatory pre-employment screening programme
+597|Screening before offer, costliest last
+598|Screening as documented due diligence
+599|Vetting for sensitive-area staff
+600|Hiring schemes with screening criteria
+601|Screening scope per job classification
+602|Screening depth by access level
+603|Disqualifying criteria and decision team
+604|Communicating screening policy to workforce
+605|Referring background inconsistencies to HR
+606|Standardised screening policies, documented decisions
+607|Periodic vetting policy compliance review
+608|Completing long-lead screening before bypass
+609|Communication channel with screening functions
+610|IT facility screening expectations
+611|Trained investigators and analyst review
+612|Recurring household staff screening
+613|Negligent-hiring liability mitigation
+614|Strict screening for all applicants
+615|Violence history screening before hire
+616|Wilful omissions and misrepresentations
+617|Results checked against disqualifying policy
+618|Omissions ending hiring process
+619|Drug-free policy and incident testing
+620|Drug-testing policy communicated to all
+621|Marijuana testing in safety-sensitive roles
+622|Periodic operative drug testing
+623|Pre-employment substance screening by HR
+624|Post-offer drug screen, one-year bar
+625|Early substance-abuse indicators at work
+626|Drugs hidden in lockers, toolboxes
+627|Alcohol, opioid, stimulant use signs
+628|Drug-free policy content and penalties
+629|Impairment wording beyond alcohol
+630|Education period before policy enforcement
+631|Supervisor role limited to performance
+632|Zero tolerance for safety-sensitive roles
+633|Written supervisor records of deficiencies
+634|Co-dependent employees referred to EAP
+635|Six-step management intervention process
+636|Intervention interview with management witness
+637|Documenting intervention sessions and follow-up
+638|Briefing management and HR notes
+639|Follow-up outcome: monitoring or discipline
+640|EAP confidentiality as referral clearinghouse
+641|ADA accommodation in rehabilitation
+642|EAP referral as termination alternative
+643|Supervisor presence to deter abuse
+644|Reintegrating recovering employees carefully
+645|Drug-testing matrix by trigger type
+646|Specimen choice by detection window
+647|Immunoassay screen, GC/MS confirmation
+648|Lab certification and blind controls
+649|Split-specimen collection and Bottle B
+650|Certified collection site standards
+651|Medical Review Officer result interview
+652|Signed testing consent before collection
+653|Five-day drug conviction notification
+654|Toxicology authorisation for injured staff
+655|Workers' compensation drug-free incentives
+656|Legal medication and impairment disclosure
+657|Chain-of-custody gaps and unsigned steps
+658|Licensed third parties for specimens
+659|Supervisor substance-abuse indicators checklist
+660|Supervisor do-and-avoid rules
+661|Mood and withdrawal checklist items
+662|Sample substance-abuse policy scope
+663|CSA schedule classification of drugs
+664|Substance-linked absenteeism and claims
+665|Feigned injury in compensation claims
+666|Non-punitive EAP treatment pathway
+667|Company-paid mandatory testing costs
+668|Drug-free programme goals and enforcement
+669|Accommodation duties before substance action
+670|Drug-free workplace compliance auditing
+671|Staff substance-abuse indicators, grooming, secrecy
+672|Consistent enforcement versus intervention
+673|EAP confidential assessment and counselling
+674|Drug-testing programme test categories
+675|Seven drug-testing policy questions
+676|Substance abuse impact on productivity
+677|Due diligence on business partners
+678|Vetting subcontractors, vendors, consultants
+679|Vetting external parties before access
+680|Comprehensive NDA as employment condition
+681|Exit interviews reaffirming NDA duties
+682|HR security clauses and lockouts
+683|HR security: vetting and separations
+684|Insider threat from third parties
+685|Contractor due diligence, shared data
+686|Screening gaps for temporary staff
+687|Vendor accuracy and screening services
+688|Vendor identity procedures, sample reports
+689|High-risk separation planning
+690|Private, neutral termination meetings
+691|Duress alarms and call boxes
+692|Level 1 bullying and intimidation
+693|Level 2 sabotage and threats
+694|Multidisciplinary threat management team
+695|Violence policy early warning signs
+696|Management culture on violence risk
+697|Debriefs after violence drills
+698|Handbook distributed to all staff
+699|Active-danger protocols when imminent
+700|Threat-team input for discipline
+701|External experts for intervention interviews
+702|Threat assessments for internal indicators
+703|Immediate routing of threat reports
+704|Monitoring tiers by threat risk
+705|Stabilising interventions for high-risk cases
+706|Long-term threat plan, do-no-harm
+707|Mental-health concerns under ADA, FMLA
+708|CEO-signed violence policy with funding
+709|WVPI weapons ban, mandatory reporting
+710|Non-retaliation for good-faith reports
+711|WVPI discipline up to prosecution
+712|Avoid zero-tolerance policy wording
+713|Violence scope: threats and bullying
+714|Facility-specific violence security procedures
+715|WVPI implementation steps and SOPs
+716|Continuous incident and case reviews
+717|Anonymous zero-retaliation hotline metrics
+718|Reporting channels for concerning behaviour
+719|Supervisor escalation of threat reports
+720|Spotting fixated-person suspicious contact
+721|Duty-of-care against domestic threats
+722|Anonymous workplace safety reporting channels
+723|Escalating terminated coworkers sighted on-site
+724|Officer performance ratings trend review
+725|Threat management team for violence
+726|Agency experience with similar investigations
+727|Agency references and association standing
+728|Management sanction for screening policy
+729|Screening resource selection by cost
+730|Establishing threat team with experts
+731|Working groups: policy, stakeholder, threat
+732|Mandatory reporting duties and channels
+733|Working groups with defined membership
+734|Threat team with forensic experts
+735|Job-classification risk, access and firearms
+736|High-responsibility role liability exposure
+737|Practical skills tests for candidates
+738|Contractor hiring and training audits
+739|SOC staff suitability for stress
+740|Non-punitive noticed-reported policy
+741|Restraining orders reported to security
+742|Protective order support for victims
+743|Relocating victim's workstation from windows
+744|Silent panic buttons for victims
+745|Screening and diverting abuser calls
+746|Concealed parking and victim escorts
+747|Separate scheduling, victim and abuser
+748|Police alert for stalking
+749|Universal precautions for body fluids
+750|Sharps handling and disposal rules
+751|Equipment decontamination with bleach
+752|Eyewear rated for light sources
+753|Eye protection for hazardous materials
+754|ANSI helmets at structural damage
+755|Certified respiratory protection and ventilation
+756|Skin protection from contaminated materials
+757|Contamination-zone food and smoking bans
+758|Gloves when handling broken items
+759|Chemical hazards, Safety Data Sheets
+760|Oxidiser and peroxide segregation
+761|Confined-space permits and gas monitoring
+762|Confined-space entry, ventilation, communications
+763|Confined-space PPE, SCBA, rescue
+764|Designated confined-space rescue team
+765|Portable x-ray shielding and exposure
+766|Scene PPE from hazard assessment
+767|Glove material and latex-allergy options
+768|Glove inspection and double-gloving
+769|Protective footwear to ASTM standards
+770|Background checks including theft history
+771|Remote and hybrid access controls
+772|Compartmentalised security project information
+773|Proprietary knowledge need-to-know enforcement
+774|Internal Use access for partners
+775|Need-to-know within investigative units
+776|Access limited to signed-NDA personnel
+777|Role-based access, not rank-based
+778|Access tiers for stored documents
+779|Insider exposure from partners, subcontractors
+780|Escalating known insider theft plans
+781|Written acknowledgement of company property
+782|Two-to-four level classification scheme
+783|Four-category classification before handling
+784|Ten-criterion questionnaire, majority level
+785|Unrestricted default; regulated data exceptions
+786|Lifecycle classification of high-value assets
+787|Originator sets classification and disclosure
+788|Required markings for protected levels
+789|Restricted marking on first screen
+790|Highly Restricted marking, every page
+791|Internal Use marking, non-editable formats
+792|Written-confidential marking or 30-day memo
+793|Per-level protection controls and procedures
+794|IAP levels documented and communicated
+795|Data owners managing access permissions
+796|Intelligence classification and dissemination
+797|Shared information protected per classification
+798|Information asset categories and protection
+799|Unrestricted information approved before release
+800|Internal Use kept from public
+801|IAP handling procedures on intranet
+802|Witnessed shredding of Highly Restricted
+803|Locked bins for Internal Use
+804|Cross-cut or pulverised paper destruction
+805|Recycling only after secure shredding
+806|Electronic sanitisation, not simple deletion
+807|Shredders beside printers and copiers
+808|Secure bins for incidental waste
+809|Destroying drafts and notes immediately
+810|Certificate of Destruction for records
+811|Destruction vendor vetting and audits
+812|Destruction vendors' subcontractor audits
+813|Records destroyed per retention schedule
+814|Automated retention-based data destruction
+815|Locked containers for destruction media
+816|Records kept from public bins
+817|Body-worn camera retention and access
+818|Scrap disposal without revealing process
+819|IAP aligned with business mission
+820|Cross-functional IAP control coordination
+821|IT and telecom data protection
+822|IT security collaboration on data
+823|Air-gapped encrypted backup restoration testing
+824|Risk-based information security gap analysis
+825|Prioritised information assets by value
+826|High-theft targets, including IP
+827|Inadvertent threats from training gaps
+828|Practical policies for inadvertent threats
+829|CIA, accountability and non-repudiation
+830|Random IAP policy compliance audits
+831|Threat-intelligence governance and sharing
+832|Adversary-view OPSEC reviews at hand-offs
+833|Minimal non-business use of systems
+834|No inappropriate material on systems
+835|Operational data strictly confidential
+836|Ransomware exposure of PACS, VSS
+837|Layered safeguards scaled to sensitivity
+838|Protective layers must not conflict
+839|Telecom cabling via separate conduits
+840|Tamper-supervised telecom riser covers
+841|Segmented, encrypted security networks
+842|Cordless phones and unencrypted radio
+843|Encrypted voice and cellular communications
+844|Information protected in use, transit
+845|Equipment protected from theft
+846|Encrypted sensitive mobile device data
+847|Nondescript cases and engraved laptops
+848|Lock-screen usernames and auto-connect Wi-Fi
+849|Locked containers and transport logs
+850|Double-sealed envelopes for internal mail
+851|Separate storage by classification
+852|Restricted files: locked and encrypted
+853|Highly Restricted documents in safes
+854|Off-premises Restricted information controls
+855|No off-premises Highly Restricted material
+856|NISPOM classified-data handling compliance
+857|Securing investigation office spaces
+858|Privacy screens and visual barriers
+859|Fax controls for sensitive material
+860|Signed chain-of-custody for record transfers
+861|Loading-dock data revealing capacity
+862|IAP travel notices and media
+863|Sensitive information kept from luggage
+864|Minimal carry-on information, no branding
+865|High-risk travellers identified by clearance
+866|Pre-travel device and prototype inventory
+867|Lockbox shipping and event custody
+868|Hotel fax and public Wi-Fi
+869|Home-office files locked away
+870|Teleconference PINs and privacy screens
+871|Principal and staff home networks
+872|SIM-swap and smishing defences
+873|FISMA certification for PACS networks
+874|Cloud and SECaaS data encryption
+875|Public disclosures leaking security details
+876|Outsourced processor cyber risk
+877|Preserving memory and forensic logs
+878|Limiting cell phone, radio use
+879|Physical destruction of removable media
+880|Internal Use data, protected devices
+881|Screensaver timeouts under 15 minutes
+882|Encrypted Highly Restricted internal email
+883|External Restricted email encryption
+884|Encrypting external Highly Restricted email
+885|Internal Use email, named recipients
+886|Securing network schematics and schemas
+887|Notebook and handheld transit protection
+888|Venue telecom inspection before meetings
+889|Meeting-room microphone and TSCM checks
+890|Layered controls for trade-secret environments
+891|Clean travel devices abroad
+892|Social engineering and phishing controls
+893|Information asset inventory and handling
+894|Secure centralised incident database
+895|Cyber-physical exposure of CCTV, PACS
+896|OSINT phishing and impersonation exposure
+897|Business email compromise and deepfakes
+898|Remote-worker VPN and Wi-Fi policy
+899|Protecting investigative information from compromise
+900|Post-closure investigation information protection
+901|Heightened protection for sensitive cases
+902|Derogatory details kept from interviewees
+903|Joint task force sensitive-information agreement
+904|Critical information per investigation phase
+905|OPSEC cycle: assets, threats, countermeasures
+906|Likely adversaries in investigations
+907|Adversary capabilities and collection methods
+908|Predictable investigator behaviour as vulnerability
+909|Surveillance vehicles and participant selection
+910|Coordinating PR with partner agencies
+911|Investigation data hidden from outsiders
+912|Secure investigative report retention
+913|Separating case data from phones
+914|Need-to-know report distribution rules
+915|Access log for investigative reports
+916|Neutral case-file naming conventions
+917|Tailored OPSEC for task forces
+918|Withholding information from complainants
+919|Informant confidentiality and safety
+920|No investigation details before closure
+921|Preventing breaches during investigations
+922|Code names for source identities
+923|Encrypted, locked investigation video copies
+924|Signage must not reveal locations
+925|Avoiding overheard sensitive conversations
+926|Social-media limits for executives, families
+927|No restricted information posted online
+928|Pre-publication review for papers
+929|Presentations reported to External Affairs
+930|Slide protection and projector wiping
+931|Temporary presentation files fully deleted
+932|Encrypted slide decks in transit
+933|Minimising hard-copy meeting documents
+934|Low-profile meetings with generic titles
+935|Post-meeting room sanitisation and destruction
+936|Critical meeting venue security plan
+937|IAP material kept from outsiders
+938|Unverified platforms banned for secrets
+939|Data-mining exposure of business information
+940|Hostile OSINT scans, personal data
+941|Observable indicators revealing strategic plans
+942|Privacy policy and programme manager
+943|Employee and customer privacy protection
+944|Privacy breach investigation and notification
+945|Personal data protection from loss
+946|Personnel records kept private
+947|Employee access to personal data
+948|Safe Harbor notice, choice, access
+949|ePrivacy for cookies, local storage
+950|Privacy-policy claims versus controls
+951|PII use, sharing and destruction
+952|PII and PHI regulatory audit
+953|Structured business-unit privacy audits
+954|Preventing unauthorised patient data disclosure
+955|Children's data confidentiality safeguards
+956|Applicant personal information privacy
+957|Privacy safeguards for investigation data
+958|Removing staff from public directories
+959|Biometric data privacy and disposal
+960|Technical reports across project lifecycle
+961|Cradle-to-grave technical report protection
+962|Archived reports and data custodianship
+963|Compromise impact by project phase
+964|Numbered notebooks issued to R&D
+965|Completed notebooks archived by librarian
+966|Formal invention disclosure per SOP
+967|Conception entries witnessed by two
+968|Reduction-to-practice notebook witnesses
+969|Extended reduction-to-practice steps dated
+970|Witnesses independent of co-inventors
+971|Contemporaneous, dated corroborating evidence
+972|Permanently bound notebook pages only
+973|Notebook entry content requirements
+974|Consecutive entries, struck unused pages
+975|Coded terminology defined in notebook
+976|Single-line strike-through corrections
+977|Notebook audits for falsification
+978|Permanent ink, no backdating
+979|Electronic notebook timestamps and signatures
+980|Restricting electronic notebook removal
+981|Prototype controls match other assets
+982|Destroying prototypes against reverse engineering
+983|Contractual prototype protection for vendors
+984|Tools, dies and moulds controls
+985|Photography restrictions in production areas
+986|Numbered memos, schematics and notebooks
+987|Project-specific IAP protocols for R&D
+988|IP classification for new initiatives
+989|Trade-secret controls, reasonable standard
+990|Granular need-to-know for trade secrets
+991|Compartmentalised sharing with foreign partners
+992|NDA-backed controls before trade-secret transfer
+993|Central trade-secret registry and valuation
+994|Warning notices on trade-secret systems
+995|Certified destruction of trade-secret media
+996|Audited secrecy actions and training
+997|Trade-secret protection before patent issue
+998|Nation-state and supply-chain backdoors
+999|Closing IP and JV gaps
+1000|IP theft in R&D, trials
+1001|IP and proprietary data labelling
+1002|Supply-chain product security deterrence
+1003|Counterfeiting and piracy exposure
+1004|Anti-counterfeit identifiers on packaging
+1005|Training staff to spot counterfeits
+1006|Counterfeit intelligence shared with police
+1007|Copyright violation response steps
+1008|Monitoring marketplaces for trademark misuse
+1009|Unannounced TSCM sweeps, sensitive areas
+1010|Certified TSCM professionals and equipment
+1011|Sweeps before confidential discussions
+1012|Telecom surveillance device inspections
+1013|Technical espionage and TSCM vetting
+1014|Assuming eavesdropping in hotels
+1015|Partner due diligence, need-to-know only
+1016|Partner IAP posture audits
+1017|Licensing and alliance know-how protection
+1018|Returning loaned material after NDA
+1019|NDA recipients ensuring agent compliance
+1020|Confidentiality, IP assignment and NDAs
+1021|Production-area contractor NDAs
+1022|Venue, AV and catering NDAs
+1023|Security provider information clauses
+1024|Shared intelligence under NDA
+1025|Counterparty information via counsel
+1026|NDA before consultant data sharing
+1027|Consultant handling of proprietary information
+1028|Consultant findings to executive group
+1029|Consultant non-disclosure during and after
+1030|PACS FISMA accreditation on backbone
+1031|Public-private information-sharing partnerships
+1032|Licensed software on all systems
+1033|ISO/IEC 27002 security policy scope
+1034|CIS and NIST framework alignment
+1035|Professional bodies and threat advisories
+1036|Electronic case-file access permissions
+1037|IAP Program Manager sets classification
+1038|Managers train staff on classification
+1039|CISSP domain review of IAP
+1040|Caution before releasing organisation information
+1041|Delay, detect and deter layers
+1042|Burner devices for high-threat travel
+1043|Staff contact removed from directories

@@ -1,0 +1,448 @@
+3704|Security funding business case
+3705|Budgets backed by ROI analysis
+3706|Dynamic risk versus countermeasure cost
+3707|Unit budgets from historical data
+3708|Benchmark budgets where no history
+3709|Revisit unit budgets on change
+3710|Budget equipment, travel and contracts
+3711|Charge outsourced costs back
+3712|Shared cost investigation budget planning
+3713|Budget post-investigation equipment purchases
+3714|Cost-benefit of investigative force multipliers
+3715|Programme ROI as continuity enabler
+3716|Guard force versus technology investment
+3717|PDCA monitoring with compliance checks
+3718|PDCA loop in programme management
+3719|Asset protection inspections and reporting
+3720|PDCA for physical protection gaps
+3721|PDCA with standards benchmarking
+3722|Safeguards monitored against plan outcomes
+3723|Lessons learned feeding improvement
+3724|Process-improvement tools in security workflows
+3725|Standardised security routines tracked
+3726|Adapting peer practices with rationale
+3727|Staff improvement idea submissions
+3728|Root-cause analysis before remediation
+3729|PDCA standardising successful solutions
+3730|Recognised standards as assessment tools
+3731|Investigation findings driving policy updates
+3732|Investigation resource use efficiency
+3733|Cross-department investigation interface review
+3734|New liaison contacts from investigations
+3735|Root-cause findings improving all programmes
+3736|Post-investigation morale and communication
+3737|Correcting faults to avoid repeats
+3738|Computer forensic capability development
+3739|Preparing for white-collar self-investigation
+3740|Scientific reliability of techniques
+3741|ISMS process approach for improvement
+3742|ISMS PDCA cycle execution
+3743|Internal ISMS audits and reviews
+3744|Remediation plan capacity assessment
+3745|Sustained improvement against evolving threats
+3746|Security culture diagnosis for dysfunction
+3747|Culture tolerating dissent, not punishing
+3748|Culture-fit screening and manager replacement
+3749|Ethics code practised by leaders
+3750|Leadership competency model by role
+3751|Proactive leader goals, not reactive
+3752|Leadership style for crisis decisions
+3753|Management team decision-validation skills
+3754|Skill mix by management level
+3755|Managers delegate, not frontline work
+3756|Leaders walk floor with guards
+3757|Executives visibly endorse security
+3758|Managers not bypassing access controls
+3759|Management valuing the guard force
+3760|Unified hybrid force culture
+3761|Aligned contract and proprietary expectations
+3762|Replacing dysfunctional security cultural elements
+3763|Investigator ethics code, zero tolerance
+3764|Avoiding unethical investigation conduct
+3765|Truthful sworn statements, liaison influence
+3766|Remediating prior investigations after misconduct
+3767|Investigative credibility over shortcuts
+3768|Ethics Check for security decisions
+3769|Anti-fraud policy covering expenses, bribery
+3770|Code enforced equally, including seniors
+3771|Board-backed, field-tested conduct code
+3772|Active ethics programme beyond writing
+3773|Ethical-hazards assessment of perverse incentives
+3774|Ethical climate as misconduct early-warning
+3775|Culture indicators for security alignment
+3776|Core values as decision yardstick
+3777|Independent inspector-general-style reporting channel
+3778|Employee surveys gauging ESRM culture
+3779|Ethics as investigation unit pillar
+3780|Documented decision criteria before options
+3781|Decisions record evidence and assumptions
+3782|Eight-step documented decision process
+3783|Structured decision process with assumptions
+3784|Bias review of security decisions
+3785|Access breaches handled by SOPs
+3786|Ill-structured decisions with custom analysis
+3787|Leaders' decision style fit
+3788|Groupthink and dissent in forums
+3789|Devil's advocate and external review
+3790|Impartial decision-makers, no pre-set solutions
+3791|AI tools with human oversight
+3792|Heuristic judgements validated by analysis
+3793|Independent recommendations, not pleasing executives
+3794|Decisions on deadlines, not over-analysis
+3795|Avoiding panic-driven post-incident decisions
+3796|High-impact control decisions: insurance, legal
+3797|Unified ESRM across risk types
+3798|ESRM independent of convergence
+3799|ESRM placement within ERM
+3800|Security measures integrated into ERM
+3801|Asset owners as risk owners
+3802|Named owners for every asset
+3803|Top management above security leader
+3804|Security as trusted risk advisor
+3805|Executive visibility of critical risks
+3806|Risk owner mitigation options menu
+3807|Insurance and indemnity risk transfer
+3808|Documented security risk management plan
+3809|ESRM governance body oversight
+3810|Senior commitment with budget authority
+3811|Risk decisions validated against mission
+3812|Risk-orchestrated measures, not vendor-driven
+3813|Mitigation options per risk
+3814|Assets prioritised by mission criticality
+3815|Risks prioritised by mission threat
+3816|Mitigation in priority order
+3817|ESRM foundation principles in place
+3818|Documented organisational context and mission
+3819|Risk appetite and tolerance fit
+3820|Physical operating-environment risk factors
+3821|Non-physical operating-environment risk factors
+3822|Logical operating-environment risk factors
+3823|Asset categories and critical assets
+3824|Tangible asset inventory coverage
+3825|Intangible asset inventory coverage
+3826|People, process and technology countermeasures
+3827|Management valuing assets for resilience
+3828|Shrinkage variance trend investigation
+3829|Security's role socialised upward
+3830|Policy, standard and procedure hierarchy
+3831|Security documents kept current
+3832|Policies closing control gaps
+3833|Visible resolve against offenders
+3834|No employee as own check
+3835|Asset-protection duties across roles
+3836|IAP strategy aligned to goals
+3837|Risk-optimised, not risk-minimised protection
+3838|Leadership commitment and business alignment
+3839|Dedicated IAP enforcement owner
+3840|IAP policy binding on partners
+3841|IAP policy core security principles
+3842|Mid-level management daily compliance
+3843|Dedicated security officers for programme
+3844|CISO managing CIA risk
+3845|Information security executive with authority
+3846|Board oversight of breach notification
+3847|IAP programme manager as contact
+3848|Early security involvement in initiatives
+3849|Policies aligned to legal duties
+3850|Enforceable IAP policy statement
+3851|Policy content scope and compliance
+3852|Policies changing employee behaviour
+3853|Eight-step policy development process
+3854|Policy review with legal counsel
+3855|Annual policy reviews
+3856|IAP policy published and tailored
+3857|IAP policy covering extended enterprise
+3858|IAP policy communicated to partners
+3859|IAP integrated with business continuity
+3860|Sanctions for policy violations
+3861|Organisation self-compliance with IAP
+3862|Organisational policy directives approved
+3863|Local processes supporting IAP
+3864|Policies for human-error threats
+3865|Trade secret safeguarding plan
+3866|Pre-planned legal enforcement strategy
+3867|IAP business enablement and oversight
+3868|Outsourced IAP accountability, retained oversight
+3869|Protect, detect, recover, comply objectives
+3870|Control costs against business impact
+3871|Cost-effective CIA protection
+3872|Security roles and partner structure
+3873|Formal ISMS covering eleven practices
+3874|Senior ownership of ISMS
+3875|Continual ISMS risk treatment cycle
+3876|Disclosure committee reviewing IT controls
+3877|Integrating information and physical security
+3878|Physical risk insights to IT
+3879|Leadership backing integrated security
+3880|Logical paradigm mastery for staff
+3881|Governed physical and IT convergence
+3882|Dedicated information-protection governance function
+3883|Metric-driven protection briefings
+3884|Coordinated information and physical protection
+3885|Integrated multi-measure protection strategy
+3886|Investigation unit goals and resources
+3887|Unit role aligned to executives
+3888|Needs assessment for unit structure
+3889|Choosing investigation unit reporting line
+3890|Separate internal and external units
+3891|Regional investigation units evaluated
+3892|Unit organised by focus area
+3893|Planning flexibility beyond focus areas
+3894|Backup manager for outside resources
+3895|Final decision maker, contingency channel
+3896|Unit location near key functions
+3897|Re-prioritising focus with conditions
+3898|Unit expansion, contraction and outsourcing
+3899|Independence from micromanaging departments
+3900|Handling criminal and unethical behaviour
+3901|Unit charter and annual objectives
+3902|Investigation and background-check policy
+3903|Annual objectives with metrics
+3904|Operational level and case management
+3905|Formal intelligence management programme
+3906|Unit sizing from caseload
+3907|Specialist investigator candidate assessment
+3908|Information assets and informant handling
+3909|Pre-arranged global contingency resources
+3910|Authorised cases with traceable assignments
+3911|Matching expertise to right cases
+3912|Formal controls as unit grows
+3913|Documented, answered investigation requests
+3914|Assignment ledger held by controller
+3915|Documented case authorisation reviews
+3916|Case status and quality control
+3917|Case file custody responsibility
+3918|Balanced investigator workload
+3919|Executive expectations on case timelines
+3920|Investigator burnout and ethical pressure
+3921|Six Rules of Wise Procurement
+3922|Vendor bias and ongoing costs
+3923|Procurement format and vendor competition
+3924|Realistic RFP preparation timeline
+3925|Detailed drawings for lowest-bid IFB
+3926|Independently certified vendor products
+3927|Performance-based criteria over checklists
+3928|Independent C&A audits of systems
+3929|Single systems integrator prime contractor
+3930|Maintenance contracts with SLAs
+3931|Support model from failure data
+3932|Vendor lock-in and concentration risk
+3933|Vendor financial health before award
+3934|Personnel versus electronic cost-benefit
+3935|Contractor stability and transparent pricing
+3936|RFP scope from building design
+3937|Solicitation summary and admin details
+3938|Thirteen-heading RFP structure
+3939|Post schedule and task scope
+3940|Bidders' list of agencies
+3941|Bidders' conference with facility walkthrough
+3942|Bid evaluation criteria and compliance
+3943|Lowest consolidated total billing scoring
+3944|Local presence versus lowest bid
+3945|Fringe benefit penalty points
+3946|Incentive pricing against market target
+3947|Wage steps and hybrid parity
+3948|Enforceable penalties for contract breaches
+3949|Site supervisor above 400 hours
+3950|Single agency point of contact
+3951|Award terms and liability division
+3952|Addressing minor contractor infractions
+3953|Itemised billing audits
+3954|Wage steps matching approved bid
+3955|Equipment lease and surcharge checks
+3956|Group life and medical benefits
+3957|Contracted fringe benefit delivery
+3958|Wage changes need client approval
+3959|Liability for unauthorised contractor acts
+3960|Pre-approved outside investigation vendors
+3961|Vendor ethical and honest service
+3962|Vendor technical expertise match
+3963|Vendor industry and geography experience
+3964|Vendor capacity for urgent investigations
+3965|Vendor workforce talent and stability
+3966|Vendor billing structure transparency
+3967|Partnerships with integrators and vendors
+3968|Vendor licensing in all areas
+3969|Investigator training and certification
+3970|Vendor liaison and subcontractor network
+3971|Vendor quality assurance mechanisms
+3972|Vendor communication mechanisms
+3973|Vendor client information safeguarding record
+3974|In-house surveillance and forensic capability
+3975|Principals' background and affiliations
+3976|Vendor professional liability insurance
+3977|Vendor identification through peers
+3978|Subcontractor pass-through contract terms
+3979|Contract investigator licensing and weapons
+3980|Safety measures for evidence-handling contractors
+3981|Vendor client references and satisfaction
+3982|Vendor ordering, turnaround and price
+3983|Five-step consultant selection protocol
+3984|Justifying external consultant retention
+3985|Overcoming internal consultant resistance
+3986|Consultant independence, no commissions
+3987|Consultant KSAs and licence status
+3988|Consultant credentials and audit references
+3989|Work samples and interview fit
+3990|External expert relevance before reliance
+3991|Consultant billing structure choice
+3992|Consultant expense reimbursement rules
+3993|Daily consultant time-log verification
+3994|Contracts and NDA before work
+3995|Professional ethics code for consultants
+3996|CEO announcement mandating cooperation
+3997|Project coordinator and executive sponsor
+3998|Cross-functional advisory committee
+3999|Consultant orientation package contents
+4000|Technical staff supplying system data
+4001|Administrative support for consultants
+4002|Consultant work plan milestones
+4003|Timely internal data and scheduling
+4004|Progress minutes with actions
+4005|Multi-disciplinary consultant alliance
+4006|On-demand specialists when downsizing
+4007|Guard-force model options evaluation
+4008|Security planning from site selection
+4009|Early architect and engineer involvement
+4010|Cross-functional project stakeholder team
+4011|New build versus retrofit comparison
+4012|CPTED before hardware purchases
+4013|Human factors in design
+4014|Tenant mix in security planning
+4015|Multi-tenant policy coordination
+4016|Design coordinated with life-safety codes
+4017|Life-safety conflicts and compensating measures
+4018|Sequenced design phase delivery
+4019|Requirements analysis matrix
+4020|Conceptual narrative and budget estimate
+4021|Design development package contents
+4022|Construction document schedules
+4023|CSI-format construction specifications
+4024|Concentric security rings with delay
+4025|Detect and delay performance objectives
+4026|Confidence-level requirements per area
+4027|Security project goals and trade-offs
+4028|Project manager roles and authority
+4029|Defending scope against creep
+4030|Nine PMI knowledge areas
+4031|Scheduling software for dependencies
+4032|Project manager PMP credentials
+4033|Change Review Board membership
+4034|Operating procedures and maintenance schedules
+4035|Backup staffing for electronic failures
+4036|Tested operational security procedures
+4037|Retractable bollard maintenance and risks
+4038|Property upkeep against abandonment signs
+4039|Hotspot legitimate activity support
+4040|Parking profile before controls
+4041|Access point throughput assessment
+4042|Custom measures after crime analysis
+4043|Integrated protection mix design
+4044|Proportionate measures with operational flow
+4045|Contracts aligned to corporate culture
+4046|Security risk register maintenance
+4047|Real-time progress reporting to leaders
+4048|Budgets directed to validated risks
+4049|Spend aligned to priority assets
+4050|Risk-based guidance executives understand
+4051|Avoiding check-the-box programme
+4052|Shared vision of security function
+4053|Early monitoring of emerging vectors
+4054|Resources aligned to prioritised risks
+4055|Legal and contractual obligation alignment
+4056|Mapping legal and compliance requirements
+4057|Regulation as risk mitigation drivers
+4058|Reviewing corporate documents for risk
+4059|Policy culture risk indicators
+4060|Strategic plans reviewed for risks
+4061|External threat sources, corroborated claims
+4062|Security in strategic business areas
+4063|Trained assessors with reproducible process
+4064|Strategy aligned with parent company
+4065|Documented security vision and values
+4066|Security plan as strategy
+4067|Integrated functional security strategy
+4068|Strategy adapted to threat changes
+4069|SWOT-based security strategies
+4070|Prioritised front-burner list for executives
+4071|Objectives not conflicting with functions
+4072|Enterprise-wide decentralised security effort
+4073|Solid-line versus dotted-line reporting risk
+4074|Central versus delegated decision authority
+4075|Management bandwidth across sites
+4076|Central standards with local adaptations
+4077|Shareable security resources across units
+4078|Clear, consistent, non-rigid policies
+4079|Security consulted on guard-model changes
+4080|Strategy view of competitive goals
+4081|Key success factors delivered
+4082|Resources supporting company strategy
+4083|Security weaknesses making function vulnerable
+4084|Ten execution-task assessment
+4085|Corporate strategy validated against security
+4086|Budget requests screened for strategy
+4087|Operating procedures removing bottlenecks
+4088|Communicating strategy logic to employees
+4089|Senior approval of security programme
+4090|PDCA for security and resilience
+4091|CEO-signed policy funded and auditable
+4092|Balancing security with life safety
+4093|Balancing security with brand culture
+4094|Mitigation without operational bottlenecks
+4095|Access controls brand-congruent and viable
+4096|Balanced measures, avoiding tech reliance
+4097|No weaker entry paths
+4098|Physical security with other disciplines
+4099|Workplace violence programme resource pillars
+4100|Security support staffing adequacy
+4101|Policies, SOPs and post orders
+4102|Preparing for regulatory audits
+4103|Executive-protection manager duties
+4104|Security integrated with resilience
+4105|Internal and external stakeholder consultation
+4106|Mapping all stakeholders and priorities
+4107|Asset owner relationship-building meetings
+4108|Stakeholder alignment for ESRM adoption
+4109|Security communication matching stakeholder concerns
+4110|Business units open to security
+4111|Cross-functional involvement in asset protection
+4112|Promoting security value to businesses
+4113|Stakeholder engagement in risk management
+4114|Transparent risk steps with owners
+4115|Communicating measures, reasons and decisions
+4116|Factual risk presentation, not exaggerated
+4117|Decision-support, not fear-based guidance
+4118|Media statements via designated PIO
+4119|Coordinating peripheral functions with security
+4120|Physical security linked to IT
+4121|Community joint environmental risks
+4122|Cross-boundary security coordination
+4123|ISS coordination with legal
+4124|Formal and informal liaison relationships
+4125|Formal liaison across corporate functions
+4126|Informal liaison networks, peers, merchants
+4127|Law enforcement liaison development
+4128|Early counsel and HR coordination
+4129|External experts for rare-case protocols
+4130|Associations and exercises for liaison
+4131|Multilateral forums like InfraGard
+4132|Courtesy visits to emergency officials
+4133|Internal executive and functional contacts
+4134|Formal channels for crisis information
+4135|Pre-crisis international counterpart liaison
+4136|Local liaison for overseas investigations
+4137|Periodic liaison contact without need
+4138|Liaison trust and gift limits
+4139|Managing joint task force agendas
+4140|Joint task force information agreements
+4141|Trafficking support with NGOs
+4142|ISACs, InfraGard and OSAC sharing
+4143|Public-private information-sharing arrangements
+4144|Reporting protocols and mental-health liaison
+4145|Programme outcomes audited against plan
+4146|ESRM framing, avoiding quick-fix purchases
+4147|Regional supplier labour-standards audits
+4148|Real-time incident and guard data
+4149|Searchable digital reports showing value
+4150|EP operating model selection
+4151|Purchasing, payroll and receiving supervision

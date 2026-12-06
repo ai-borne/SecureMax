@@ -1,0 +1,9 @@
+3502|consent-order period|US regulatory enforcement mechanism (e.g. FTC consent orders), not used as written in India
+3533|DoS K4/K8/K12 vehicle barrier ratings|US Department of State vehicle barrier crash rating scheme
+3535|GSA test method|US General Services Administration test method for blast-resistant glazing
+3876|disclosure committee (CFO, controller, division heads)|SEC/SOX-style disclosure committee reviewing IT controls and material weaknesses, a US listed-company practice
+3928|independent C&A audits|Certification and Accreditation process is a US federal/DoD system-approval practice
+3943|fringe penalties (lowest consolidated total wins)|fringe penalties in guard-contract bidding follow US federal service-contract practice
+3949|joint-employer liability|US labour-law doctrine (FLSA/NLRA joint-employer test)
+4023|CSI format ... Division 28|CSI MasterFormat is a US construction-specification convention
+4142|OSAC for overseas operations|Overseas Security Advisory Council is a US State Department programme

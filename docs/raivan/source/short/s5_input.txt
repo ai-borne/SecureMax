@@ -1,0 +1,407 @@
+1822|CRIS|Active threat & bomb threat|Verify the active-assailant options-based flowchart (run, hide, fight, police arrival) is documented and trained
+1823|CRIS|Active threat & bomb threat|Respond to Level 3 active danger or assault: evacuate, call 911 and internal ERT, cooperate with police, apply Run/Hide/Fight
+1824|CRIS|Active threat & bomb threat|Monitor critical infrastructure and IT networks for compromise during a coordinated physical attack
+1825|CRIS|Active threat & bomb threat|Verify vehicle ramming response: flee the vehicle path, seek hard cover, avoid approaching the vehicle, evacuate struck buildings, maintain VBIED standoff
+1826|CRIS|Active threat & bomb threat|Verify RUN response: evacuate immediately, leave belongings, warn others, do not delay for injured, zig-zag, flee to rally point
+1827|CRIS|Active threat & bomb threat|Verify HIDE response: lock and barricade, move to corners out of sight, silence devices, turn off lights, prioritise hard cover
+1828|CRIS|Active threat & bomb threat|Verify FIGHT as last resort: maximum aggression, improvised weapons, swarming, noise, and securing any disarmed weapon
+1829|CRIS|Active threat & bomb threat|Verify dispatcher-ready information is captured when calling 911 from a barricaded room
+1830|CRIS|Active threat & bomb threat|Verify conduct when law enforcement arrives: hands visible, drop items, no sudden movement, expect detention
+1831|CRIS|Active threat & bomb threat|Verify roles, responsibilities and decision authority are defined for all active-threat response personnel
+1832|CRIS|Active threat & bomb threat|Verify threat is neutralised with law enforcement and tactical EMS before recovery begins
+1833|CRIS|Active threat & bomb threat|Preserve crime scene and forensic evidence (footage, logs, access card reads) with law enforcement
+1834|CRIS|Active threat & bomb threat|Verify immediate-phase actions: life safety, accounting for personnel, containing hazard, rapid communications and perimeter with first responders
+1835|CRIS|Active threat & bomb threat|Verify short-term-phase actions: scene preservation, responder trauma monitoring, reunification and verified information flow
+1836|CRIS|Active threat & bomb threat|Designate a multidisciplinary Threat Management Team in advance, keeping it engaged from active response through recovery
+1837|CRIS|Active threat & bomb threat|Verify the physical-violence response plan covers evacuation, barricading and last-resort defence procedures
+1838|CRIS|Active threat & bomb threat|Coordinate responses with police, emergency services and county mental health crisis teams
+1839|CRIS|Active threat & bomb threat|Verify active-shooter and hostile-event response follows NFPA 3000
+1840|CRIS|Active threat & bomb threat|Verify response to terrorism through secure perimeters and standoff
+1841|CRIS|Active threat & bomb threat|Verify blast and CBR response, including HVAC emergency isolation dampers
+1842|CRIS|Active threat & bomb threat|Arrange additional guards, temporary barriers and an access control audit after an incident
+1843|CRIS|Active threat & bomb threat|Maintain a pre-positioned mobile threat and bomb-threat kit: plans, schematics, contacts, master cards, PIO templates and mobile EOC comms
+1844|CRIS|Active threat & bomb threat|Treat every bomb threat as serious until a formal credibility evaluation is complete
+1845|CRIS|Active threat & bomb threat|Apply the five-step bomb threat system: recognise, capture information, report internally, evaluate credibility, respond
+1846|CRIS|Active threat & bomb threat|Train switchboard, reception and front-line staff to keep callers on the line and use the Telephonic Bomb Threat Checklist
+1847|CRIS|Active threat & bomb threat|Train mailroom staff to recognise suspicious packages, isolate the room and notify security; do not touch, shake or open
+1848|CRIS|Active threat & bomb threat|Establish outdoor bomb-threat assembly points at least 300-500 ft outside the blast and fragmentation radius, distinct from fire assembly
+1849|CRIS|Active threat & bomb threat|Appoint a multidisciplinary Threat Evaluation Team (Security Director, Facility Manager, HR, legal) to evaluate credibility in real time
+1850|CRIS|Active threat & bomb threat|Evaluate bomb-threat credibility against the Low/Medium/High matrix and decide between search, partial evacuation and full evacuation
+1851|CRIS|Active threat & bomb threat|Low-credibility bomb threat response: notify security and police, log the call, and continue operations without causing panic
+1852|CRIS|Active threat & bomb threat|Medium-credibility bomb threat response: convene the TET, notify police, run a targeted employee search and prepare partial evacuation
+1853|CRIS|Active threat & bomb threat|High-credibility bomb threat response: full evacuation, call 911 and bomb disposal, external Command Post at standoff, shut HVAC, activate BCP
+1854|CRIS|Active threat & bomb threat|Conduct a systematic bomb-threat search: staff sweep own workspaces, security sweeps public areas, elevator shafts and exterior bins
+1855|CRIS|Active threat & bomb threat|On finding a suspicious object: do not touch, set a 300-ft perimeter, notify emergency services, vent by opening windows and doors, coordinate evacuation
+1856|CRIS|Active threat & bomb threat|Pre-plan bomb threat standoff perimeters and equipment checklists
+1857|CRIS|Active threat & bomb threat|Restock warning tape and search checklists and test communications gear after a bomb threat
+1858|CRIS|Business impact analysis & recovery objectives|Estimate disruption likelihood from security profile, mitigations and geography, and consequence from asset criticality
+1859|CRIS|Business impact analysis & recovery objectives|Estimate Maximum Tolerable Period of Disruption (MTPD) for each business function
+1860|CRIS|Business impact analysis & recovery objectives|Derive RTO and RPO from MTPD, ensuring RTO is strictly below MTD
+1861|CRIS|Business impact analysis & recovery objectives|Evaluate assets, staff, technology and interdependencies required to resume within RTO
+1862|CRIS|Business impact analysis & recovery objectives|Verify a formal, documented BIA methodology exists with executive-confirmed scope
+1863|CRIS|Business impact analysis & recovery objectives|Collect BIA data via structured interviews, online questionnaires and operational documents from internal and external sources
+1864|CRIS|Business impact analysis & recovery objectives|Map operational interdependencies and resource requirements from BIA data
+1865|CRIS|Business impact analysis & recovery objectives|Present BIA recommendations and justifications to executive management for approval
+1866|CRIS|Business impact analysis & recovery objectives|Translate approved BIA metrics into business continuity strategies
+1867|CRIS|Business impact analysis & recovery objectives|Apply the standard BIA questionnaire to every unit: minimum recovery times, dependencies, criticality, workarounds, backlog, compliance, outage tolerance and financial threshold
+1868|CRIS|Business impact analysis & recovery objectives|Verify manual workarounds and alternate or hot/cold DR sites exist for system outage
+1869|CRIS|Business impact analysis & recovery objectives|Estimate backlog clearance hours per downtime day and whether recovery is sequential or concurrent
+1870|CRIS|Business impact analysis & recovery objectives|Identify all mandatory internal and external reporting obligations with owners, recipients, frequency and penalties
+1871|CRIS|Business impact analysis & recovery objectives|Determine the maximum outage before material harm to stakeholders, suppliers and brand
+1872|CRIS|Business impact analysis & recovery objectives|Define the financial disruption threshold for each business function
+1873|CRIS|Business impact analysis & recovery objectives|Perform a BIA quantifying financial, operational, legal and reputational impacts over time
+1874|CRIS|Business impact analysis & recovery objectives|Map legal, regulatory and contractual requirements governing each critical business process
+1875|CRIS|Business impact analysis & recovery objectives|Verify BCP recovery objectives are derived from the BIA
+1876|CRIS|Business impact analysis & recovery objectives|Verify BCP responses are prioritised by operational impact rather than cause
+1877|CRIS|Business impact analysis & recovery objectives|Verify planning assumptions and internal and external interdependencies are analysed and documented
+1878|CRIS|Civil unrest & cyber-physical attack|Assess civil unrest nature, size, timeline and crowd mood to select the protective strategy
+1879|CRIS|Civil unrest & cyber-physical attack|Prioritise protection of people, property, information and reputation during civil unrest
+1880|CRIS|Civil unrest & cyber-physical attack|Establish early communication with protest captains to set expectations on time, place and boundaries
+1881|CRIS|Civil unrest & cyber-physical attack|Analyse legal differences between general civil unrest, wildcat strikes and formal union protests
+1882|CRIS|Civil unrest & cyber-physical attack|Maintain transparent workforce communication on unrest, curfews and road closures
+1883|CRIS|Civil unrest & cyber-physical attack|Establish work-from-home protocols for non-essential staff on scheduled event days
+1884|CRIS|Civil unrest & cyber-physical attack|Account for child care and transit bottlenecks affecting staff during unrest
+1885|CRIS|Civil unrest & cyber-physical attack|Establish direct channels with police, sheriffs and fire departments to share intelligence and coordinate perimeters
+1886|CRIS|Civil unrest & cyber-physical attack|Define decision authority for evacuation, official spokesperson (PIO) and protest-leader liaison
+1887|CRIS|Civil unrest & cyber-physical attack|Run tabletop drills of realistic civil unrest scenarios with the CMT using if-then decision trees
+1888|CRIS|Civil unrest & cyber-physical attack|Decide between high-visibility and low-profile security posture for unrest
+1889|CRIS|Civil unrest & cyber-physical attack|Test PA systems, handheld radios and mass notification text systems before unrest
+1890|CRIS|Civil unrest & cyber-physical attack|Secure valuable assets and proprietary files in reinforced vaults or transfer them to alternate facilities
+1891|CRIS|Civil unrest & cyber-physical attack|Remove or secure portable exterior items (bins, benches, gravel, signs) that could be used as projectiles
+1892|CRIS|Civil unrest & cyber-physical attack|Enable rapid welfare status reporting for all personnel on-site and in transit during unrest
+1893|CRIS|Civil unrest & cyber-physical attack|Issue real-time security bulletins on road closures, transit delays and curfews
+1894|CRIS|Civil unrest & cyber-physical attack|Centralise all external communications through the CMT and PIO during unrest
+1895|CRIS|Civil unrest & cyber-physical attack|Prepare alternate evacuation routes leading away from the crowd path
+1896|CRIS|Civil unrest & cyber-physical attack|Board up ground-floor windows, secure exterior gates and configure remote CCTV before a high-tension protest
+1897|CRIS|Civil unrest & cyber-physical attack|Configure physical layers to isolate upper floors if the lobby is breached during unrest
+1898|CRIS|Civil unrest & cyber-physical attack|Adopt an intelligence-led unrest posture: OSINT monitoring and target hardening before demonstrations
+1899|CRIS|Civil unrest & cyber-physical attack|Prepare civil-unrest plans covering life safety, asset protection, business continuity and reputational exposure
+1900|CRIS|Civil unrest & cyber-physical attack|Sweep the facility for damage, broken glass, graffiti and structural vulnerabilities after unrest, before re-entry
+1901|CRIS|Civil unrest & cyber-physical attack|Mobilise contracted biohazard and debris removal teams and sanitise the property after unrest
+1902|CRIS|Civil unrest & cyber-physical attack|Restock medical kits, water and barrier materials after unrest
+1903|CRIS|Civil unrest & cyber-physical attack|Verify a cyber-physical crisis plan exists for attacks that disable access control, fire suppression, elevators, water or cooling
+1904|CRIS|Civil unrest & cyber-physical attack|Verify a CISO and Director of Physical Security operational partnership exists for cyber-physical resilience
+1905|CRIS|Civil unrest & cyber-physical attack|Map mission-critical data, IP and OT assets and apply tiered risk classification
+1906|CRIS|Civil unrest & cyber-physical attack|Pre-arrange mutual aid and retain external forensic, PR and cybersecurity response firms before an incident
+1907|CRIS|Civil unrest & cyber-physical attack|Convene the CIRT and CMT immediately when a cyber breach is detected
+1908|CRIS|Civil unrest & cyber-physical attack|Isolate infected servers, endpoints and zones on the network while keeping vital standby systems active
+1909|CRIS|Civil unrest & cyber-physical attack|Switch compromised HVAC, power and access control to local manual control modes
+1910|CRIS|Civil unrest & cyber-physical attack|Coordinate cyber communications with corporate comms, legal and law enforcement without alerting attackers
+1911|CRIS|Civil unrest & cyber-physical attack|Scan and validate restored systems for residual malware or backdoors before return to production
+1912|CRIS|Civil unrest & cyber-physical attack|Notify affected clients, employees and regulators within legal windows under breach-notification laws
+1913|CRIS|Civil unrest & cyber-physical attack|Conduct root-cause analysis with IT and external forensic experts to identify entry point and exploited vulnerabilities
+1914|CRIS|Civil unrest & cyber-physical attack|Harden defences after a cyber incident: rebuild perimeters, deploy EDR agents and update training from lessons learned
+1915|CRIS|Civil unrest & cyber-physical attack|Maintain backup plans for every element of the CSIRT
+1916|CRIS|Continuity plans, recovery & vital records|Develop business continuity plans with readiness, response and recovery phases based on a business impact analysis
+1917|CRIS|Continuity plans, recovery & vital records|Incorporate the information asset protection plan into the BCP so information keeps confidentiality, integrity and availability through response and recovery
+1918|CRIS|Continuity plans, recovery & vital records|Verify BCP includes pre-disruption, active-disruption and post-disruption checklists, and BCM documents preparation, response and resumption checklists
+1919|CRIS|Continuity plans, recovery & vital records|Verify BCP includes alternate operating locations or temporary transport resources
+1920|CRIS|Continuity plans, recovery & vital records|Verify BCP gives specific immediate steps for the first hours of a disruption
+1921|CRIS|Continuity plans, recovery & vital records|Verify BCP allows flexible response to unanticipated threats and changing conditions
+1922|CRIS|Continuity plans, recovery & vital records|Verify BCP responses are predefined, actionable and minimise consequences
+1923|CRIS|Continuity plans, recovery & vital records|Verify BCP includes scenario-specific hazard modules and threat-specific annexes such as cyber extortion, pandemic and utility failure
+1924|CRIS|Continuity plans, recovery & vital records|Verify critical business functions have predetermined restoration levels and recovery strategies: resume in place, outsource or relocate
+1925|CRIS|Continuity plans, recovery & vital records|Verify the BCP includes off-site data backups and warm or hot recovery sites
+1926|CRIS|Continuity plans, recovery & vital records|Verify BCM secures operations against disasters and hardware failure, including server redundancy, generator backup and backup-site security
+1927|CRIS|Continuity plans, recovery & vital records|Verify ISS recovery capability restores operations and business continuity after incidents
+1928|CRIS|Continuity plans, recovery & vital records|Activate BCP, incident response and database recovery procedures after information loss
+1929|CRIS|Continuity plans, recovery & vital records|Verify operational data, recovery schedules and contact lists are current, redundant and accessible from alternate sites
+1930|CRIS|Continuity plans, recovery & vital records|Initiate emergency database backups and replicate critical data to out-of-region servers before flooding
+1931|CRIS|Continuity plans, recovery & vital records|Verify vital records are identified, backed up and replicated off-site and integrated into the BCP and COOP
+1932|CRIS|Continuity plans, recovery & vital records|Verify governance and legal vital records are held in 4-hour fire-rated vaults, off-site storage or secure digital replication
+1933|CRIS|Continuity plans, recovery & vital records|Verify daily encrypted financial backups are replicated to secondary data centres with read-only access controls
+1934|CRIS|Continuity plans, recovery & vital records|Verify operations and asset records use dual-custody secure cloud storage with off-site secondary repositories
+1935|CRIS|Continuity plans, recovery & vital records|Verify HR records are held in RBAC-controlled encrypted databases with secure off-site payroll processing
+1936|CRIS|Continuity plans, recovery & vital records|Verify engineering and technical records are version-controlled, with physical copies at the alternate headquarters
+1937|CRIS|Continuity plans, recovery & vital records|Seal non-digitised legal, insurance, tax and ledger records in waterproof containers and replicate them off-site
+1938|CRIS|Continuity plans, recovery & vital records|Answer key continuity questions: critical functions, restoration resources, relocation triggers and order, primary relocation site, long-term timing
+1939|CRIS|Continuity plans, recovery & vital records|Verify portable equipment loads are stored in containers for rapid deployment
+1940|CRIS|Continuity plans, recovery & vital records|Verify high-value assets are not concentrated in high-hazard zones and can be relocated under pre-arranged transport
+1941|CRIS|Continuity plans, recovery & vital records|Verify alternate facilities are pre-arranged for relocated business units and essential staff
+1942|CRIS|Continuity plans, recovery & vital records|Verify redundant telecommunications (cell, satellite, citizens' band, backup internet) are secured for alternate sites
+1943|CRIS|Continuity plans, recovery & vital records|Reroute customer service and IT lines to secondary facilities and distribute satellite phones to critical nodes
+1944|CRIS|Continuity plans, recovery & vital records|Verify relocation facility has briefing and press space, computers, copiers, recorders and fax
+1945|CRIS|Continuity plans, recovery & vital records|Verify relocation facility has redundant voice and data networks with remote IT connectivity
+1946|CRIS|Continuity plans, recovery & vital records|Verify relocation facility has life support: food service, sanitation and emergency lodging for essential staff
+1947|CRIS|Continuity plans, recovery & vital records|Verify relocation facility has emergency power generators with adequate fuel storage
+1948|CRIS|Continuity plans, recovery & vital records|Verify relocation facility has robust access control, visitor logs and guard coverage
+1949|CRIS|Continuity plans, recovery & vital records|Plan emergency logistics for displaced personnel and backup facility security jointly with IT disaster recovery
+1950|CRIS|Continuity plans, recovery & vital records|Establish and maintain a pre-approved salvage priority list for critical-path equipment and unique intellectual property
+1951|CRIS|Continuity plans, recovery & vital records|Verify response teams have plans for damage assessment, site restoration, payroll, HR, IT and administrative support
+1952|CRIS|Continuity plans, recovery & vital records|Conduct a structured damage and economic impact assessment covering records, operations, legal, financial and business-interruption impacts
+1953|CRIS|Continuity plans, recovery & vital records|Verify structural inspection, hazmat cleanup and re-occupancy are completed, and operations resume in phases only after formal certification
+1954|CRIS|Continuity plans, recovery & vital records|Verify professional photo and video documentation of the scene is made for insurance, legal and historical records
+1955|CRIS|Continuity plans, recovery & vital records|Consult corporate counsel to prepare for regulatory reviews, OSHA audits and civil litigation
+1956|CRIS|Continuity plans, recovery & vital records|Declare temporary closure of the site after an incident
+1957|CRIS|Crisis communications, media & people support|Verify crisis communications are honest, transparent and rapid, avoiding spin, downplaying or blame deflection
+1958|CRIS|Crisis communications, media & people support|Develop tailored crisis messages for each stakeholder group: employees, families, shareholders, vendors, customers and regulators
+1959|CRIS|Crisis communications, media & people support|Verify the Crisis Communications Team is integrated into the CMT with a liaison link to the incident command post
+1960|CRIS|Crisis communications, media & people support|Verify CCT roles are staffed: senior communications advisor, crisis communications manager, communications officers, incident PIO and external PR retainer
+1961|CRIS|Crisis communications, media & people support|Document for each crisis scenario: affected audiences, concerns, core messages, spokespeople and delivery tactics
+1962|CRIS|Crisis communications, media & people support|Verify CCP activation and notification protocols match the CMT activation triggers
+1963|CRIS|Crisis communications, media & people support|Verify annual media and interview training for CCT members and designated spokespeople
+1964|CRIS|Crisis communications, media & people support|Begin drafting recovery communication strategies while the operational team is still in active response
+1965|CRIS|Crisis communications, media & people support|Designate and train one spokesperson as the single centralised source for official releases, legally approved
+1966|CRIS|Crisis communications, media & people support|Provide structured CMT updates to the PR director and alternates so statements are accurate
+1967|CRIS|Crisis communications, media & people support|Provide prepared press releases and brief oral updates to news media on arrival
+1968|CRIS|Crisis communications, media & people support|Train spokespeople to avoid "no comment" responses
+1969|CRIS|Crisis communications, media & people support|Explain media access restrictions transparently and arrange safe responder or expert interviews as feasible
+1970|CRIS|Crisis communications, media & people support|Verify names of deceased or injured personnel are withheld until immediate family has been notified
+1971|CRIS|Crisis communications, media & people support|Pre-arrange media logistics: briefing room, filing centre, escorted scene tours, press credentials and remote broadcast parking with power
+1972|CRIS|Crisis communications, media & people support|Verify consistent, factual crisis communications across press, social media and direct releases, with unified corporate statements
+1973|CRIS|Crisis communications, media & people support|Instruct all staff not to share details, rumours or photos on social media after an incident
+1974|CRIS|Crisis communications, media & people support|Coordinate external notifications to customers and vendors when declaring temporary site closure
+1975|CRIS|Crisis communications, media & people support|Designate who is authorised to give official incident updates to evacuees
+1976|CRIS|Crisis communications, media & people support|Update the corporate employee hotline with factual status and re-entry instructions
+1977|CRIS|Crisis communications, media & people support|Verify communications with victims and families avoid missteps that could damage moral standing and brand
+1978|CRIS|Crisis communications, media & people support|Assign a single empathetic corporate point of contact for families with timely, accurate updates
+1979|CRIS|Crisis communications, media & people support|Coordinate the family and victim support plan with public safety, Red Cross and federal emergency management
+1980|CRIS|Crisis communications, media & people support|Pre-arrange lodging, food, transport, trauma counselling, EAP and pastoral care for victims and families
+1981|CRIS|Crisis communications, media & people support|Establish a dedicated family support centre isolated from media briefings and response operations, away from the active scene
+1982|CRIS|Crisis communications, media & people support|Pre-designate a separate corporate EOC, media briefing centre and staging areas, away from tactical operations and public safety command posts
+1983|CRIS|Crisis communications, media & people support|Deploy trauma counsellors, psychologists, CISD specialists and EAP for employees, responders and families
+1984|CRIS|Crisis communications, media & people support|Integrate psychological first aid and trauma/PTSD plans into preplanning, response, recovery and business continuity phases
+1985|CRIS|Crisis communications, media & people support|Make structured family notifications and file regulatory reports, including OSHA
+1986|CRIS|Crisis communications, media & people support|Provide EAP support for employees distressed by social tension or the incident
+1987|CRIS|Crisis communications, media & people support|Maintain communication trees and pre-approved messaging templates, with pre-scripted statements for each pathway
+1988|CRIS|Crisis communications, media & people support|Establish internal and external notification and communication protocols in the BCP
+1989|CRIS|Crisis communications, media & people support|Verify the crisis plan protects brand, reputation, finances, relationships and IP with coordinated executive, legal and PR response
+1990|CRIS|Crisis communications, media & people support|Perform a BCM risk assessment on reputation: evaluate how disruptions could affect public perception
+1991|CRIS|Crisis communications, media & people support|Conduct pre-crisis reputation research: audience surveys, opinion leader interviews and peer benchmarking
+1992|CRIS|Crisis communications, media & people support|Verify the Crisis Communications Plan includes brand-preservation strategies that remedy pre-crisis brand weaknesses
+1993|CRIS|Crisis communications, media & people support|Assess pre-crisis brand equity and public trust as a determinant of recovery capacity
+1994|CRIS|Crisis communications, media & people support|Publish incident resolutions to the workforce in anonymised form
+1995|CRIS|Crisis communications, media & people support|Provide welfare supplies (cots, blankets, food, water, hygiene kits) to employees stranded at the facility
+1996|CRIS|Crisis communications, media & people support|Provide long-term psychological support and facilitate access to government recovery and relief programmes
+1997|CRIS|Crisis communications, media & people support|Maintain long-term-phase support: structured debriefs, replenishing medical supplies, and EAP support for affected staff
+1998|CRIS|Crisis communications, media & people support|Prepare for extended absenteeism and manage workers' compensation, disability and EAP cases
+1999|CRIS|Crisis communications, media & people support|Execute rehiring campaigns for employees unable or unwilling to return to the site
+2000|CRIS|Crisis communications, media & people support|Plan a dignified timeline and protocol for removing temporary memorials and permanent remembrances
+2001|CRIS|Crisis communications, media & people support|Rebuild relationships with clients, vendors, shareholders and community through transparent communication
+2002|CRIS|Crisis team, command & activation|Verify the crisis team includes executive leadership, legal counsel, risk management, PR, HR, finance, operations and security
+2003|CRIS|Crisis team, command & activation|Verify CMT members are senior leaders with authority for high-impact strategic decisions
+2004|CRIS|Crisis team, command & activation|Verify CMT and BCM roles are designated by position title with primary and alternate holders, not by name
+2005|CRIS|Crisis team, command & activation|Verify BCM team members are appointed by position with alternates and know their roles, reporting lines and reporting location
+2006|CRIS|Crisis team, command & activation|Verify BCM team members know when, where and how to activate and report for recovery
+2007|CRIS|Crisis team, command & activation|Verify each CMT role documents incident responsibilities, redundant contact channels and alternate succession pathways
+2008|CRIS|Crisis team, command & activation|Verify CMT structure covers Team Leader, Operations, Communications, Legal and Regulatory, and HR and Medical leads
+2009|CRIS|Crisis team, command & activation|Verify crisis teams are structured as operational, tactical and strategic tiers
+2010|CRIS|Crisis team, command & activation|Verify the CMT is separated from senior executive leadership in large multinational organisations
+2011|CRIS|Crisis team, command & activation|Verify the crisis plan defines activation triggers: severe weather, physical failure, cyber breach and reputational incident
+2012|CRIS|Crisis team, command & activation|Verify a standardised CMT notification and activation method exists, such as mass notification and call trees
+2013|CRIS|Crisis team, command & activation|Verify activation authority is held by named positions with designated alternates
+2014|CRIS|Crisis team, command & activation|Verify pre-established physical and virtual CMT meeting locations exist
+2015|CRIS|Crisis team, command & activation|Verify a formal process exists for declaring a corporate-wide crisis
+2016|CRIS|Crisis team, command & activation|Verify escalation thresholds from local site emergencies to the corporate parent CMT are defined for multi-site organisations
+2017|CRIS|Crisis team, command & activation|Verify the crisis plan documents activation and escalation thresholds, command succession, resource directories and communication protocols
+2018|CRIS|Crisis team, command & activation|Alert corporate HQ, executive leadership and the board of CMT activation, even when no crisis is declared
+2019|CRIS|Crisis team, command & activation|Verify a need-to-know crisis command succession list is maintained and board-authorised
+2020|CRIS|Crisis team, command & activation|Verify the senior on-site representative is authorised to initiate the plan and take command until an executive arrives
+2021|CRIS|Crisis team, command & activation|Review emergency succession provisions with corporate counsel so decisions stay legally binding without board quorum
+2022|CRIS|Crisis team, command & activation|Convene the CMT immediately on incident notification and let it coordinate response once initial warnings are issued
+2023|CRIS|Crisis team, command & activation|Verify all potentially disruptive events are reported and escalated to the CMT immediately
+2024|CRIS|Crisis team, command & activation|Verify a method exists to move normal operations into and back out of crisis mode
+2025|CRIS|Crisis team, command & activation|Verify at least two alternates are designated, trained and tested for each critical emergency role and the primary decision-maker
+2026|CRIS|Crisis team, command & activation|Verify all functional areas (HR, Security, IT, PR) are prepared to support response and no single department dominates
+2027|CRIS|Crisis team, command & activation|Verify response team members are recruited on skills, commitment and vested interest
+2028|CRIS|Crisis team, command & activation|Include PR and legal experts on the CMT for HAZMAT-exposed facilities
+2029|CRIS|Crisis team, command & activation|Coordinate the Threat Management Team with corporate crisis management, disaster recovery and business continuity teams
+2030|CRIS|Emergency operations, ICS & liaison|Verify an overarching Emergency Operations Plan exists for multi-site organisations, supported by site-specific plans and annexes
+2031|CRIS|Emergency operations, ICS & liaison|Verify the emergency plan has universal elements (team structures, roles, directories, assembly protocols) plus all-hazards or hazard-specific annexes
+2032|CRIS|Emergency operations, ICS & liaison|Select an all-hazards or threat-specific EOP format based on sector, footprint and risk profile
+2033|CRIS|Emergency operations, ICS & liaison|Verify EOP responsibilities are unambiguous and actionable under high-stress conditions
+2034|CRIS|Emergency operations, ICS & liaison|Verify a single Emergency Coordinator holds a documented appointment, authority over all levels and visible senior support
+2035|CRIS|Emergency operations, ICS & liaison|Verify a representative emergency committee includes Legal, HR, Medical, Transportation, PR, Facility Engineering, IT and Security
+2036|CRIS|Emergency operations, ICS & liaison|Verify existing organisational structure is reconfigured for emergencies rather than a separate command structure being built
+2037|CRIS|Emergency operations, ICS & liaison|Verify the plan establishes teams with defined tasks before, during and after a disruptive event
+2038|CRIS|Emergency operations, ICS & liaison|Establish response teams and command structures in advance and exercise role clarity
+2039|CRIS|Emergency operations, ICS & liaison|Verify an ICS-aligned incident structure with Incident Commander, PIO, Safety Officer, Liaison Officer, and Operations, Planning, Logistics and Finance roles
+2040|CRIS|Emergency operations, ICS & liaison|Verify a Unified Command arrangement is documented for multi-agency incidents
+2041|CRIS|Emergency operations, ICS & liaison|Verify the internal incident structure aligns with national frameworks such as NIMS, Gold/Silver/Bronze, ICS Canada and Australian state plans
+2042|CRIS|Emergency operations, ICS & liaison|Verify liaison roles, contacts and operational interfaces are documented in emergency operating procedures
+2043|CRIS|Emergency operations, ICS & liaison|Verify liaison channels are set up with first responders, EOD, IT/cyber, legal, employees, families, government, media and neighbours
+2044|CRIS|Emergency operations, ICS & liaison|Establish liaison and mutual-aid agreements with police, fire and EMS, sharing facility maps and blueprints, and exercise them jointly
+2045|CRIS|Emergency operations, ICS & liaison|Verify radio interoperability with police, fire and EMS responders
+2046|CRIS|Emergency operations, ICS & liaison|Secure private-line emergency dispatch numbers and pre-programme them on CMT devices
+2047|CRIS|Emergency operations, ICS & liaison|Verify responders use SMS, observe 10-second redial spacing and carry charged spare batteries or vehicle chargers
+2048|CRIS|Emergency operations, ICS & liaison|Verify a designated EOC or CMC exists, is access-controlled, and is equipped with monitoring, mapping and communication tools
+2049|CRIS|Emergency operations, ICS & liaison|Pre-configure a secure Virtual Command Post for decentralised operations
+2050|CRIS|Emergency operations, ICS & liaison|Verify primary and alternate EOC and ICC locations are pre-designated in separate buildings or zones
+2051|CRIS|Emergency operations, ICS & liaison|Verify the alternate EOC has redundant communications, backup power, independent water, sanitation, feeding and lodging for multi-day operations
+2052|CRIS|Emergency operations, ICS & liaison|Identify and train a dedicated Building Emergency Response Team (BERT) per facility
+2053|CRIS|Emergency operations, ICS & liaison|Define BERT duties: initiate life safety, evacuation or shelter-in-place; execute notifications; escalate to CMT; interface with public responders
+2054|CRIS|Emergency operations, ICS & liaison|Verify officers direct and execute management's emergency response plans for listed emergency types
+2055|CRIS|Emergency operations, ICS & liaison|Verify responders who remain in threat areas have the highest available protective gear and shelter
+2056|CRIS|Emergency operations, ICS & liaison|Verify pre-positioned suppression, barriers and trained personnel can deploy immediately to control loss
+2057|CRIS|Emergency operations, ICS & liaison|Verify EOC backup activation and relocation procedures are initiated if structural damage is severe
+2058|CRIS|Emergency operations, ICS & liaison|Verify responders can access the facility via rapid-entry key vaults
+2059|CRIS|Emergency operations, ICS & liaison|Verify officers' first-responder role and coordination with emergency services
+2060|CRIS|Emergency operations, ICS & liaison|Verify CMT members and key staff carry charged phones, radios and spare batteries, with vehicle chargers distributed
+2061|CRIS|Evacuation, shelter & life safety|Verify the evacuation plan keeps primary and secondary routes clear, muster points away from hazards, wardens trained and accountability in place
+2062|CRIS|Evacuation, shelter & life safety|Verify low-level, glow-in-the-dark exit signage
+2063|CRIS|Evacuation, shelter & life safety|Verify coded, neutral muster point names that do not reveal protected personnel
+2064|CRIS|Evacuation, shelter & life safety|Verify evacuation plans address short-term (under 1 hour) and extended (over 1 hour) scenarios, including outdoor assembly
+2065|CRIS|Evacuation, shelter & life safety|Verify primary and alternate emergency exits are marked, unobstructed and regularly inspected
+2066|CRIS|Evacuation, shelter & life safety|Verify employees know how to use exits for non-fire emergencies such as gas leaks or active threats
+2067|CRIS|Evacuation, shelter & life safety|Verify redundant multi-modal alerts (SMS, PA, email, desktop override, duress) reach occupants for evacuation, shelter-in-place or threats
+2068|CRIS|Evacuation, shelter & life safety|Issue pre-established alerts for evacuation, shelter-in-place or lockdown
+2069|CRIS|Evacuation, shelter & life safety|Verify assisted evacuation procedures, equipment and designated buddies exist for persons with disabilities
+2070|CRIS|Evacuation, shelter & life safety|Designate short-term assembly areas and backup locations
+2071|CRIS|Evacuation, shelter & life safety|Pre-arrange sheltered extended assembly facilities and transport to them
+2072|CRIS|Evacuation, shelter & life safety|Verify inclement-weather shelter options exist for evacuations in extreme cold, heat or precipitation
+2073|CRIS|Evacuation, shelter & life safety|Verify the accountability protocol accounts for employees, contractors, vendors and visitors, with a rapid centralised headcount in crisis
+2074|CRIS|Evacuation, shelter & life safety|Verify a protocol exists for vehicles trapped inside a police or fire perimeter
+2075|CRIS|Evacuation, shelter & life safety|Verify fortified shelter-in-place zones exist with independent ventilation, sanitation, water, food and communication links
+2076|CRIS|Evacuation, shelter & life safety|Maintain a central contact point to track evacuees during floods
+2077|CRIS|Evacuation, shelter & life safety|Move occupants not needed for response to designated safe locations immediately
+2078|CRIS|Evacuation, shelter & life safety|Identify and eliminate facility conditions (blocked exits, poor lighting) that increase injury risk in an emergency
+2079|CRIS|Evacuation, shelter & life safety|Verify pre-planned rescue, extraction and first-aid capabilities exist
+2080|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Train occupants in indoor earthquake response: drop, cover and hold, move from windows, avoid elevators
+2081|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Train occupants in outdoor and driving earthquake response: open ground, avoid structures and overpasses, stay in vehicle
+2082|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|After an earthquake, account for all employees, check for injuries and administer first aid
+2083|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Enforce no open flames after an earthquake; shut gas only on a confirmed leak
+2084|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Maintain a geographically tailored Weather Response Plan developed with HR, Communications, Operations and Facilities
+2085|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Issue employee alerts and weather advisories with specific safety instructions when severe weather is forecast
+2086|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Account for on-site personnel and verify critical-path shift coverage before severe weather
+2087|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Verify work-from-home and administrative staff have VPN remote access before severe weather
+2088|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Load-test emergency diesel generators, verify fuel levels and fill backup fuel tanks before storms
+2089|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Power down non-essential machinery, servers and equipment using pre-tested shutdown scripts
+2090|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Secure or store loose exterior objects and board up or shutter high-wind-exposed windows before storms
+2091|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Position sandbags and flood barriers at low-lying areas and exterior entry points
+2092|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Relocate high-value inventory and sensitive warehouse materials to higher shelving before storms
+2093|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Arrange additional guards to secure damaged gates or doors during power outages
+2094|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Obtain official power restoration timelines from the electrical utility after a storm
+2095|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Trim trees and foliage that could fall onto power lines or buildings before a hurricane
+2096|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Place snow and ice removal contractors on active standby
+2097|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Have engineering clean, inspect and service boilers and heat-producing equipment before winter
+2098|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Prevent pipe freezing: drain idle pumps, keep building heat above 40°F and maintain slow flow at vulnerable faucets
+2099|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Position space heaters, snow blowers and backup generators in accessible locations during winter storms
+2100|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Continuously clear walkways, parking lots and emergency exits of snow and ice
+2101|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Inspect driveways and access roads for washout and collapse risk after floodwaters recede
+2102|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Monitor emergency services and evacuate immediately on advisories or rising water
+2103|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Dismiss non-essential personnel before local roads flood
+2104|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Raise elevators to the second floor or higher and lock them out of service during floods
+2105|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Install flood vents, structural barriers and sewer plugs to prevent floodwater backup
+2106|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Secure, elevate or relocate hazardous chemicals and fuels before flooding
+2107|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Verify municipal water safety with public health authorities before on-site consumption after a flood
+2108|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Warn personnel to avoid floodwater and downed or underground power lines after a flood
+2109|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Verify main electrical and gas shut-offs are mapped and secured, and ground fuel tanks are anchored against flotation
+2110|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Verify individual responsibilities for emergency equipment shutdown are assigned, simple and regularly drilled
+2111|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Verify fortified independent shelters exist for crews who must run high-hazard systems during evacuation
+2112|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Shut down and unplug non-essential computers, servers and sensitive electronics before grid power is restored
+2113|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Restore power to critical equipment item-by-item under a strict engineered procedure that avoids system-wide overloads
+2114|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Redirect corporate lines to mobile or off-site answering during floods
+2115|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Conduct regular risk assessments of all hazardous materials stored or used on site
+2116|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Execute structured HAZMAT response: identify via SDS, contain, assess, notify occupants and community, decontaminate
+2117|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Execute large chemical spill protocol: notify, contain, secure area, restrict cleanup to certified staff, arrange medical relief, call contractor, order evacuation
+2118|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Execute small chemical spill protocol: notify supervisor, isolate fumes, follow SDS, use PPE, dispose of waste in certified containers
+2119|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Document medical response procedures: EMS meeting point, internal notifications and specialist training by risk profile
+2120|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Verify medical emergency steps: call EMS, give dispatch details, maintain the call, escort responders, avoid moving the victim, administer first aid or AED
+2121|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Prioritise post-incident medical care, transport and continuous health monitoring of injured personnel
+2122|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Verify specialised plans exist for industries needing distinct protocols, such as healthcare biological outbreak
+2123|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Plan minimum viable operations under up to 40% workforce absenteeism, using flexible staffing and remote-work models
+2124|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Accommodate high-risk employees with long-term work-from-home options
+2125|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Identify critical processes and establish delegations of authority and succession lists for pandemic
+2126|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Appoint a Pandemic Response Manager and map communication matrices to all six WHO alert phases
+2127|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Review tier-one supplier continuity plans and pilot-test remote access in alert Phase 3
+2128|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Evaluate critical workarounds and shift corporate meetings to virtual conferencing in Phases 4-5
+2129|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Issue regular status updates to employees, clients, partners and stakeholders in Phases 4-5
+2130|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Adjust pre-scripted pandemic communication templates to health directives and counter rumours immediately
+2131|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Activate emergency decontamination and deep-cleaning contractor agreements and restrict visitor access
+2132|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Mandate remote work for non-essential staff and launch counselling and mental health support
+2133|CRIS|Natural hazards, utilities, HAZMAT, medical & pandemic|Verify pandemic and border-closure plans cover guard-force staffing, workforce shortages and transport bottlenecks
+2134|CRIS|Programme governance, reviews & plan maintenance|Verify all-hazard contingency and emergency planning covers both natural and manmade events
+2135|CRIS|Programme governance, reviews & plan maintenance|Verify the crisis management programme is companywide and explicitly covers terrorism and crisis-level events
+2136|CRIS|Programme governance, reviews & plan maintenance|Verify BCP and crisis management plans are complete, consistent and compatible across all divisions
+2137|CRIS|Programme governance, reviews & plan maintenance|Review historical facility incidents (bombing, contamination, labour violence, homicide) for lessons learned and open liabilities
+2138|CRIS|Programme governance, reviews & plan maintenance|Verify crisis-management and resilience plans exist to absorb macro shocks such as pandemics, supply-chain crises and regime instability
+2139|CRIS|Programme governance, reviews & plan maintenance|Verify physical security and resilience plans exist for each unstable-country operation
+2140|CRIS|Programme governance, reviews & plan maintenance|Verify the plan defines the scope of a crisis or emergency in organisation-relevant terms
+2141|CRIS|Programme governance, reviews & plan maintenance|Verify the plan establishes a framework to continually test and maintain plans and response capabilities
+2142|CRIS|Programme governance, reviews & plan maintenance|Verify crisis evaluation and response procedures are predefined, with communication protocols, training and scenario rehearsals
+2143|CRIS|Programme governance, reviews & plan maintenance|Verify regional regulatory and emergency-response requirements applicable to the facility are identified
+2144|CRIS|Programme governance, reviews & plan maintenance|Verify emergency management covers mitigation, preparedness, response and recovery
+2145|CRIS|Programme governance, reviews & plan maintenance|Verify the emergency response plan supports the mission, accounts for stakeholder interests and assesses immediate impact
+2146|CRIS|Programme governance, reviews & plan maintenance|Verify mitigation measures exist to reduce likelihood or impact, such as flood barriers, fire-rated structure and anchored cabinets
+2147|CRIS|Programme governance, reviews & plan maintenance|Verify crisis management covers physical and non-physical events such as recalls, regulatory and legal action, and financial stress
+2148|CRIS|Programme governance, reviews & plan maintenance|Verify BCP objectives cover human safety, asset protection, process restoration, reputation and customer relations, with life safety ranked above commercial restoration
+2149|CRIS|Programme governance, reviews & plan maintenance|Verify BCM objectives and targets are measurable, senior-management approved and translated from BCM policy
+2150|CRIS|Programme governance, reviews & plan maintenance|Establish KPIs aligned with BCM objectives to evaluate programme performance
+2151|CRIS|Programme governance, reviews & plan maintenance|Verify BCM is defined early in the security programme so continuity scope aligns with physical, cyber and operational boundaries
+2152|CRIS|Programme governance, reviews & plan maintenance|Verify BCM plan structure is adapted to organisation culture, resources, industry, complexity and maturity
+2153|CRIS|Programme governance, reviews & plan maintenance|Verify BCM programme conformance against ISO 22301:2019 requirements
+2154|CRIS|Programme governance, reviews & plan maintenance|Benchmark the BCM programme against BCI Good Practice Guidelines and DRI Professional Practices to find gaps
+2155|CRIS|Programme governance, reviews & plan maintenance|Verify the BCM plan rests on a formal risk assessment that prioritises threats and vulnerabilities and integrates with ESRM
+2156|CRIS|Programme governance, reviews & plan maintenance|Define BCM context: mission, corporate goals, critical functions, vital assets and risk-decision stakeholders
+2157|CRIS|Programme governance, reviews & plan maintenance|Verify the BCP is regularly evaluated, continuously updated and treated as a living process rather than shelved
+2158|CRIS|Programme governance, reviews & plan maintenance|Require BCM team input into annual plan reviews
+2159|CRIS|Programme governance, reviews & plan maintenance|Verify plans are revised from exercise and incident lessons and reflect real operational requirements of business units
+2160|CRIS|Programme governance, reviews & plan maintenance|Run the BCM planning cycle: define mission, BIA, draft EOP and checklists, train, test, audit and revise
+2161|CRIS|Programme governance, reviews & plan maintenance|Verify a written, regularly drilled crisis management plan has explicit roles, checklists and communication protocols
+2162|CRIS|Programme governance, reviews & plan maintenance|Draft and test recovery procedures before they are needed, and re-review risk assessments continuously
+2163|CRIS|Programme governance, reviews & plan maintenance|Verify the organisational resilience programme covers emergency, crisis and business continuity management
+2164|CRIS|Programme governance, reviews & plan maintenance|Conduct formal after-action reviews and update the plans and the Crisis Management Playbook
+2165|CRIS|Programme governance, reviews & plan maintenance|Conduct a comprehensive post-pandemic review of physical, operational and financial impacts
+2166|CRIS|Programme governance, reviews & plan maintenance|Maintain a chronological incident log of security actions, notifications and police liaison, and hold a post-incident review to refine plans
+2167|CRIS|Resources, stockpiles & logistics|Verify a method exists to use existing resources and obtain additional resources during an event
+2168|CRIS|Resources, stockpiles & logistics|Verify a senior-management-approved emergency resource plan covers emergency-only inventory, operational redundancy and external procurement
+2169|CRIS|Resources, stockpiles & logistics|Verify a logistics manager and alternate are assigned for crisis transport coordination
+2170|CRIS|Resources, stockpiles & logistics|Verify an updated inventory of corporate-owned and leased vehicles is maintained
+2171|CRIS|Resources, stockpiles & logistics|Designate operational assets such as fleet vehicles and laptops for immediate crisis redeployment
+2172|CRIS|Resources, stockpiles & logistics|Verify vehicle rental agreements, personal-vehicle use policy, reimbursement templates and heavy equipment leasing are pre-arranged
+2173|CRIS|Resources, stockpiles & logistics|Assess each external logistics source for quantity, delivery time, 24/7 support, transit time, emergency rates, contacts and review frequency
+2174|CRIS|Resources, stockpiles & logistics|Verify primary and secondary commercial logistics sources and after-hours contact procedures for each vendor
+2175|CRIS|Resources, stockpiles & logistics|Verify logistics vendors' transport, maintenance responsibilities and documentation such as emergency POs are defined
+2176|CRIS|Resources, stockpiles & logistics|Verify the logistics vendor list is reviewed and verified at a set frequency
+2177|CRIS|Resources, stockpiles & logistics|Verify CMT members with pre-authorised emergency spending authority are identified
+2178|CRIS|Resources, stockpiles & logistics|Verify emergency funds, lines of credit and alternate financing are secured in advance
+2179|CRIS|Resources, stockpiles & logistics|Define emergency purchasing, crisis expense capture and insurance-claim financial guidelines
+2180|CRIS|Resources, stockpiles & logistics|Verify the BCP includes dedicated resource requirements and essential emergency supplies
+2181|CRIS|Resources, stockpiles & logistics|Maintain a BCM resource directory of hardware, licences, vendors and specialised tools
+2182|CRIS|Resources, stockpiles & logistics|Plan alternate transport, relocation routes, vehicles and lodging for critical staff
+2183|CRIS|Resources, stockpiles & logistics|Redeploy security staff quickly to priority tasks during a crisis, without waiting for slow budget negotiation
+2184|CRIS|Resources, stockpiles & logistics|Stage emergency response kits: radios, flashlights, master keys, override cards, floor plans and bleeding-control or trauma supplies
+2185|CRIS|Resources, stockpiles & logistics|Stock the EOC, essential areas and staffed facilities with universal emergency supplies: food, water, medical, communications, tools, cash
+2186|CRIS|Resources, stockpiles & logistics|Verify water stock of 1 gallon per person per day, purification tablets and a 3-day food supply
+2187|CRIS|Resources, stockpiles & logistics|Verify AED, first-aid kit, trauma dressings and spare medications are stocked
+2188|CRIS|Resources, stockpiles & logistics|Verify NOAA radio, two-way radios, satellite phones and signal flares are available
+2189|CRIS|Resources, stockpiles & logistics|Verify fire extinguishers, smoke detectors, flashlights and spare fuel are available
+2190|CRIS|Resources, stockpiles & logistics|Verify hard-copy contact lists, local maps, cash and backup keys or access cards are held
+2191|CRIS|Resources, stockpiles & logistics|Maintain a personal emergency kit at desk or in vehicle (medication, food, light, radio, whistle, out-of-town contacts, proof of residence)
+2192|CRIS|Resources, stockpiles & logistics|Put emergency backup vendors (fuel, generator rental, HVAC, UPS) on standby
+2193|CRIS|Resources, stockpiles & logistics|Coordinate fuel and vehicle vendors to secure emergency supplies after an earthquake
+2194|CRIS|Training, drills & exercises|Verify BCM and emergency response personnel are trained on the most likely scenarios by site and on facility-specific construction and function
+2195|CRIS|Training, drills & exercises|Verify situation-specific training and equipment exist for the unique hazards affecting the facility
+2196|CRIS|Training, drills & exercises|Verify BCM team members are fully trained on roles, responsibilities and decision authority
+2197|CRIS|Training, drills & exercises|Verify BCM team members participate regularly in testing and plan-validation exercises
+2198|CRIS|Training, drills & exercises|Verify all personnel with assigned duties are trained, clear on their responsibilities, and exercise the plan rather than leaving it on a shelf
+2199|CRIS|Training, drills & exercises|Verify the active-threat training and drills programme is realistic and continuous
+2200|CRIS|Training, drills & exercises|Train all security and facility personnel in first aid, CPR, AED use, and the location and operation of emergency utility shut-offs and medical equipment
+2201|CRIS|Training, drills & exercises|Include the CCT in CMT tabletop and functional exercises to practise message development and media tracking
+2202|CRIS|Training, drills & exercises|Recognise emergency planning exercises as a chance to build liaison and review plans
+2203|CRIS|Training, drills & exercises|Maintain preparedness through training, communication protocols and systems before incidents
+2204|CRIS|Cross-filed from other categories|Verify interoperability of physical equipment, networks and emergency protocols with external first responders (GOV)
+2205|CRIS|Cross-filed from other categories|Incorporate IAP guidelines into BCP and DR plans to preserve CIA through crisis phases (GOV)
+2206|CRIS|Cross-filed from other categories|Verify off-site data backups and warm/hot recovery sites exist within the business continuity plan
+2207|CRIS|Cross-filed from other categories|Audit building access control and stockpile PPE, sanitiser, disinfectants and tissues before pandemic shortages
+2208|CRIS|Cross-filed from other categories|Implement daily disinfection of high-touch surfaces per CDC guidance during pandemic Phase 6
+2209|CRIS|Cross-filed from other categories|Conduct a structural safety sweep, rope off damaged zones, and bar re-entry until a certified engineer completes inspection
+2210|CRIS|Cross-filed from other categories|Verify the post-incident structural survey includes a qualified professional for structural, hazmat and electrical hazards before re-entry
+2211|CRIS|Cross-filed from other categories|Verify HVAC filtration upgrades and clear backlogged maintenance after pandemic
+2212|CRIS|Cross-filed from other categories|Restrict non-critical corporate travel, track employees in travel status, and prepare repatriation and recall protocols
+2213|CRIS|Cross-filed from other categories|Strap servers, computers and lab instruments to desks or seismic-rated racks; base-isolate heavy machinery
+2214|CRIS|Cross-filed from other categories|Train CMT and response teams on tactical execution, communication tools and decision authority
+2215|CRIS|Cross-filed from other categories|Train occupants in indoor earthquake response: drop, cover and hold, move away from windows, do not run outside
+2216|CRIS|Cross-filed from other categories|Train occupants in outdoor and driving earthquake response
+2217|CRIS|Cross-filed from other categories|Launch employee hygiene awareness campaigns (handwashing, cough etiquette) in pandemic Phase 3
+2218|CRIS|Cross-filed from other categories|Monitor workforce psychological and social welfare and coordinate community psychosocial support in pandemic Phase 6
+2219|CRIS|Cross-filed from other categories|Provide hands-on, continuous training to all staff assigned recovery responsibilities
+2220|CRIS|Cross-filed from other categories|Coordinate joint physical and logical incident response teams (CSIRT)
+2221|CRIS|Cross-filed from other categories|Establish a CSIRT following the 19-step CERT process: stakeholders, sponsorship, project plan, requirements, constituency, mission, funding, services, reporting structure, resources, interfaces, roles, workflows, procedures, phased rollout, announcement, metrics, backup, flexibility
+2222|CRIS|Cross-filed from other categories|Define incident-handling policies and technical procedures for the CSIRT
+2223|CRIS|Cross-filed from other categories|Include a CIRT within incident response procedures to handle and recover from severe incidents
+2224|CRIS|Cross-filed from other categories|Verify incident response policy includes management commitment, purpose, scope, incident definitions and severity classes
+2225|CRIS|Cross-filed from other categories|Verify incident response policy defines IR team authority to confiscate or disconnect equipment and monitor suspicious activity
+2226|CRIS|Cross-filed from other categories|Define incident prioritisation, severity rating and containment priority criteria
+2227|CRIS|Cross-filed from other categories|Define incident reporting protocols to internal functions, regulators and law enforcement
+2228|CRIS|Cross-filed from other categories|Maintain an incident response capability to detect incidents, minimise loss, mitigate exploited weaknesses and restore services

@@ -1,0 +1,4 @@
+1388|ALOA (Associated Locksmiths of America)-certified locksmiths|US locksmith certification body; an Indian site cannot use this certification as written.
+1389|Knox-style rapid-entry key vault|Knox Box is a US fire-service key-box product/standard; Indian sites would use the local fire-service equivalent.
+1599|electronic PHI (protected health information)|HIPAA-defined US health-privacy term with no Indian legal equivalent as written.
+1767|"1 in opening" and "0.5 in movement" (inches)|US unit (inches) in a sensor specification; an Indian reader expects mm/cm.

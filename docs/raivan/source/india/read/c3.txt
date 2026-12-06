@@ -1,0 +1,691 @@
+1388|Verify locks, keys and locksmith work are performed by ALOA-certified locksmiths
+1389|Verify a Knox-style rapid-entry key vault exists where the AHJ requires it and is IDS-monitored
+1390|Verify safe and container combination and key control
+1391|Assess lock types, quality, security level, adequacy and maintenance
+1392|Verify a single master key set is never duplicated or removed, and rekeying costs are recovered after loss or unauthorised copy
+1393|Restrict keys, lock combinations and ciphers for evidence storage to a few named individuals
+1394|Maintain chain of custody through access control to evidence storage areas
+1395|Maintain a terminated-employee register (photos, vehicle details) and enforce banishment without written authorisation and escort
+1396|Recover keys, ID badges, parking permits, corporate cards, laptops and mobile devices during termination
+1397|Verify terminated-employee access is blocked at gates and entry posts using current rosters
+1398|Verify notebooks and records are returned on termination or transferred with ongoing research
+1399|Verify vehicle gate has a pedestrian barrier and guards are trained for pedestrian containment
+1400|Verify restricted or retractable barriers and gate arms control vehicle entry
+1401|Verify building entry points are minimised and pedestrian flow is directed through control portals
+1402|Verify employee entrances connect directly to employee parking and are supervised
+1403|Verify vehicles entering the property (trains, heavy equipment, cars, delivery trucks) are monitored and logged
+1404|Verify turnstiles are full-height where tailgating or climbing must be prevented
+1405|Verify high-rise lobby optical turnstiles with card or biometric readers deter tailgating
+1406|Verify tailgating and piggybacking controls are in place at access points
+1407|Verify attendant booth has 360-degree view, security glazing, duress alarm and drop safe with signage
+1408|Verify parking entries and exits capture licence plates and use roll-down gates after hours
+1409|Verify a dedicated entry is used for visitors, deliveries and contractors
+1410|Verify visitors sign in and out through an automated system or manual log and wear identification badges
+1411|Verify visitors are issued passes and their movements are regulated through a permit process
+1412|Verify visitors sign in via visitor management and stay escorted in production areas, with high-visibility authorisation badges
+1413|Verify temporary vendors, visitors and deliveries are vetted through an access-control registry with approvals
+1414|Coordinate consultant site access, security badges and travel logistics in advance
+1415|Verify reception desk has eye-level CCTV monitors and an under-counter door-release switch
+1416|Verify access control at all site and building entrances, exits and restricted internal points
+1417|Verify access control combines organised, mechanical and natural methods at each access point
+1418|Verify security zones (unrestricted, controlled, restricted) and sensitive areas (vaults, records, chemicals, control rooms, labs) have access assigned per zone
+1419|Verify warehousing is separated from operations by access-controlled doors
+1420|Verify access rules limit entry to authorised zones, shifts and times
+1421|Define the access profile (public, private or mixed), business hours and dual-egress lockdown constraints
+1422|Verify access-control usability so staff do not prop doors open
+1423|Verify high-security portals and biometric locks deny entry to restricted zones
+1424|Verify secure power and utility access, with visitor escort for utility areas inside the perimeter
+1425|Verify high-rise closed-mode checks: credential validation at lobby and visitor vetting at registration desk
+1426|Verify card access rules for high-security floors apply inside elevator cabs
+1427|Verify automated access points that need no human judgement (mantrap, card readers, intercom, remote CCTV) are used
+1428|Verify officers deny entry to unauthorised persons, weapons, explosives, recording devices and unauthorised communication equipment
+1429|Verify a vetted access control list governs entry to secure perimeters, backstage and private offices
+1430|Verify production area access is limited to employees who need it for their duties
+1431|Verify branch facilities meet access-control standards and physical-security guidance
+1432|Prohibit or strictly control mobile devices with embedded cameras in R&D, manufacturing and restricted meeting areas
+1433|Restrict meeting-room access and post officers for round-the-clock protection if required
+1434|Hold a written locking policy and key control accountability
+1435|Restrict access to manufacturing floors, cleanrooms and chemical areas to staff whose duties require presence
+1436|Verify emergency release of electrified locks on fire alarm and power loss
+1437|Verify recovery procedures for keys and access after an incident
+1438|Verify focused accountability and regular audits of high-value inventory and operations
+1439|Verify AC&D reports alarms within milliseconds with no perceptible operator interface delay
+1440|Verify AC&D operator interface is usable and avoids cognitive overload
+1441|Verify AC&D subsystems are designed: communication, line supervision, information handling, control and display, assessment and off-line operation
+1442|Verify AC&D has MTBF targets and zero critical data loss with redundant routing
+1443|Verify alarm monitoring topology (proprietary, central station or hybrid) and its response protocols
+1444|Verify multiplexed alarm trunks have redundant paths (alternate copper, backup dialler, RF)
+1445|Verify TDM synchronisation and FDM channel allocation on alarm transmission
+1446|Verify transmission media choice and protection: underground conduit for copper; fibre, radio, cellular, microwave, laser or satellite
+1447|Verify microwave links are licensed by the WPC Wing (DoT) and laser or fibre path interruption triggers an alarm
+1448|Verify radio links use FM and distributed antenna systems where steel and concrete limit range
+1449|Verify radio and cellular emergency communications for staff and occupants in routine and emergency conditions
+1450|Verify the operator console and NVR link to all door and alarm controllers in the control centre
+1451|Verify the console duplicates primary tools and communications at each operator position
+1452|Verify console status colours (red, yellow, green) and non-intrusive audible alerts
+1453|Verify SOC GUI limits: maximum three windows, nested menus of 9 items by 3 levels, button bar of nine
+1454|Verify SOC maps use 1:5,000 vector layout, maximum 50 sensor icons per view, and worst-case group status
+1455|Verify SOC colour palette is limited to seven colours, with red, yellow and green reserved for sensor status
+1456|Verify critical SOC commands execute with a single click or keystroke
+1457|Verify incoming alarms do not override an active assessment screen
+1458|Verify video assessment links captured video to triggered sensors for rapid verification
+1459|Verify SOC supports single-operator monitoring of 3-4 access points where automated posts are used
+1460|Verify a PSIM or integration platform aggregates multiple security systems into one operator interface
+1461|Verify SOC has real-time alarm reporting to dispatch or to public fire and police
+1462|Verify alarm and emergency notifications route to supervised, redundant pathways (IP plus cellular/radio backup)
+1463|Verify SOC integrates CCTV, access control, fire and life-safety, building management, duress and environmental alarms
+1464|Verify video feeds are sequenced to limit monitor load and video motion detection alerts are used
+1465|Verify staff are rotated out of continuous video monitoring to prevent vigilance degradation
+1466|Verify monitoring displays are ergonomic and support sustained sensory focus
+1467|Measure false-alarm rates and detection performance to detect "cry wolf" disablement; tune PACS and video alarm sensitivity to reduce nuisance alarms
+1468|Avoid assigning security officers to passive building-management monitoring without training
+1469|Verify watch tour monitoring is configured
+1470|Verify detection capability: CCTV, intrusion detection, motion sensors, patrols and transactional audit flags
+1471|Verify technical surveillance is backed by policy, human expertise and active monitoring
+1472|Verify PACS, VSS and IDS interoperate: a door-forced alert triggers camera preset, SOC display and event logging
+1473|Define written VSS purpose and enforce security primacy so secondary business uses do not degrade security
+1474|Define the purpose and job description of each camera, including visible vs covert placement within privacy law
+1475|Document each camera's mounting height, angle, bearing and view on floor plans and site drawings
+1476|Verify camera resolution at the target plane meets the required level (general, monitor, detect, observe, recognise, subject ID, licence plate, facial)
+1477|Verify analog subject identification requires the target to occupy 10-20% of scene width
+1478|Verify lens focal length and type suit working distance; refocus varifocal lenses after any change
+1479|Verify lens format equals or exceeds sensor format to avoid vignetting
+1480|Verify C/CS mount compatibility and the 5 mm adapter to avoid sensor damage
+1481|Verify iris control suits lighting (fixed, DC/LC, AC/EC) and high-contrast scenes do not silhouette subjects
+1482|Verify megapixel cameras use megapixel-rated lenses and day-night cameras use IR-corrected lenses
+1483|Verify camera type (analog, IP edge, thermal, true day-night with IR-cut filter) matches its purpose
+1484|Verify camera minimum illuminance, lux rating, lens f-stop and white balance match site lighting
+1485|Verify AGC, WDR, BLC and backlight settings to avoid noisy or black images
+1486|Verify privacy masks are applied and locked to imager coordinates
+1487|Verify camera housings have heaters in cold climates, fans or A/C in hot climates, and sun shields or visors
+1488|Verify camera-to-subject distance and mounting height calculations for field of view
+1489|Verify a single camera is tasked with no more than two objectives and auto-pan is limited to 45 degrees
+1490|Verify 360-degree coverage uses enough cameras or panoramic units
+1491|Verify video signal is calibrated to 1.0 Vpp
+1492|Verify overlapping camera fields of view at loading docks, accounting for high trailers blocking sightlines
+1493|Verify camera layout avoids redundant cameras per door and uses shared coverage where possible
+1494|Verify colour cameras and licence-plate capture at parking entries and exits
+1495|Verify CCTV is placed in constant light, out of reach and in vandal-resistant domes
+1496|Verify camera placement gives unhindered views and integrates with alarm call-up
+1497|Verify ATM cameras record the user close-up and the area behind, are visible, and are not dummies
+1498|Verify IR illuminators are matched to lens spread and PTZ mechanism
+1499|Verify metal halide or colour-accurate lamps are used for parking CCTV identification
+1500|Verify surveillance supports access control through patrols, lighting, video and natural observation points
+1501|Assess video surveillance purpose and drive design from the site-wide risk assessment
+1502|Select camera style, lens, transmission medium and recording/SOC infrastructure against defined requirements
+1503|Decide whether to seize computers and media or examine them on site
+1504|Submit only CPUs and internal and external storage media for computer examination
+1505|Mark and control printouts and copies so forensic examination can be sterile
+1506|Use bit-stream backups and sterile forensic copies to preserve the integrity of computer media
+1507|Photograph, label and document computer and cable connections as found before disconnecting; check for data erasure or physical traps
+1508|Leave computers off if found off; do not touch keyboards of active computers; note applications and open no files
+1509|Note unusual conditions of the computer and its surroundings
+1510|Refer networked computer systems to a computer crimes investigator
+1511|Remove and process storage media as evidence
+1512|Apply tamper-evident tape across drive entrances and case, initialled and dated, until imaging
+1513|Seize other storage devices, mobile phones, PDAs, pagers and caller-ID devices found with a computer
+1514|Package computers, CPUs, disks and drives so they cannot move, avoiding packing peanuts, shredded paper, plastic bags and loose foam
+1515|Transport digital evidence away from radio transmitters and extreme heat or cold
+1516|Extract data from mobile devices and examine interception-of-communication devices for operating characteristics and modifications
+1517|Apply a computer seizure policy to every computer evidence seizure
+1518|Determine whether a mobile device should be seized as evidence and plan for it being unavailable to the investigator
+1519|Segregate investigative data from personal content on any mobile device used for investigations
+1520|Protect audio-visual and digital evidence from duplication or enhancement that could compromise the originals
+1521|Test investigative equipment under varied light, microphone and noise conditions before operational use
+1522|Pre-set procedures for marking, logging and storing audio, video, electronic and removable-media evidence
+1523|Verify that any device used to capture evidence cannot be confused with personal use or lost to the investigation
+1524|Verify surveillance and recording equipment is maintained and tested before deployment
+1525|Commission computer forensic examination when digital evidence is involved
+1526|Conduct technical surveillance and countersurveillance (TSCM) sweeps as a deterrent, including regular unannounced sweeps of boardrooms, offices, aircraft cabins, hotel suites and residences
+1527|Mandate MFA with two independent factors on remote access, VPNs, privileged accounts, network-connected security systems, admin dashboards and web collaboration tools
+1528|Verify biometric and card systems match the required authentication factor (have, know, are)
+1529|Verify identity verification in PACS uses possession, knowledge and biometric factors appropriate to risk
+1530|Require multi-factor access (card + PIN + biometric) for high-security points such as server rooms and vaults
+1531|Gate access to confidential data with MFA or unique pre-authorised credentials, including encryption at rest, tokenisation, DLP and access logging for PII
+1532|Test multi-factor and one-time-passcode authentication against real-time credential interception and counterfeit-page attacks
+1533|Verify RFID credential risk is mitigated by shielding or dual-factor authentication
+1534|Replace Wiegand reader links with encrypted, mutually authenticated protocols (e.g. OSDP AES-128) that resist sniffing, splicing and falsified credentials
+1535|Verify access-control network traffic is encrypted so badge IDs and configuration cannot be sniffed
+1536|Encrypt data in transit (TLS 1.3, AES-256) and at rest for security systems, video streams, admin credentials, public portals and electronic transactions
+1537|Encrypt sensitive files and credentials on disk with current algorithms
+1538|Encrypt or mask stored cardholder data, encrypt its transmission, and never store passwords or card data in clear text
+1539|Verify digital certificates use asymmetric key exchange to establish trust and encrypted sessions
+1540|Verify digital signatures authenticate senders and ensure integrity for e-mail and e-commerce
+1541|Verify confidentiality controls (strong encryption, MFA, biometrics) restrict access to authorised users
+1542|Change default and weak admin passwords and accounts on deployment; prevent reuse across systems; verify privileged device credentials are secured
+1543|Apply AAA (authentication, authorisation, auditing) to all user and system access
+1544|Verify authorisation rights are granted by role and reviewed
+1545|Restrict administrative privileges and enforce separation of duties so no single administrator can create untraceable credentials or control data systems unchecked
+1546|Verify lockout rules disable accounts after consecutive failed logins on video recorder web ports
+1547|Verify administrative credentials on console workstations are protected from malware capture
+1548|Verify session tokens and credentials are protected against broken authentication
+1549|Verify logical network access control uniquely identifies, authenticates and authorises users and devices
+1550|Assess wireless locks for communications security, battery and hub reliability
+1551|Verify IP cameras and control systems use mutual authentication and transport encryption
+1552|Verify VoIP exposure to sniffing, session hijacking and network exploits is assessed
+1553|Verify legacy PBX RMAT dial-in ports require strong authentication to prevent call-forwarding and billing fraud
+1554|Verify IP alarm communicators encrypt packets (AES-128/256) for off-premises alarms
+1555|Verify advanced line security (variance restriction, quasi-random pulses, IP encryption) is used where basic EOL supervision is inadequate
+1556|Verify radio and cellular voice links are encrypted, cordless phones are avoided for sensitive talk, and police speed-dial is operational
+1557|Verify voice scrambling method and keystream are selected against eavesdropping risk
+1558|Protect the SAN against unauthorised administrative wiping of archives and restrict administrator access to it
+1559|Establish secure guest portals for sharing camera feeds with police or responders without exposing admin credentials
+1560|Lock mobile devices automatically after inactivity (max 5 minutes) with strong PIN or biometric authentication
+1561|Prohibit storage of highly sensitive data (Aadhaar, PAN, card numbers, passwords) unencrypted on mobile devices
+1562|Configure system screens to hide the last logged-in username
+1563|Control electronic case-file access permissions and audit trail via the system administrator; use technology to collect, protect and share employment information securely
+1564|Deactivate building badges, parking transponders, network and VPN access before a termination meeting
+1565|Verify remote traffic across untrusted networks uses an encrypted VPN tunnel
+1566|Verify end-to-end encryption, unique passwords, lobby waiting rooms and host approval for virtual meetings and web conferencing
+1567|Enforce automated, formal patch and firmware management for OS, applications, devices and security clients; address zero-day vulnerabilities promptly
+1568|Install and keep current antivirus, anti-malware and host firewalls on all servers and client devices; block unauthorised software and keep signatures current
+1569|Deploy HIPS and EDR on workstations, servers and endpoints
+1570|Scan workstations and devices for malicious code before reuse
+1571|Enforce MDM on smartphones and tablets: lock, track and remotely wipe lost or stolen devices
+1572|Verify networked mobile and other devices conform to IAP controls
+1573|Verify network printers, copiers and MFDs are physically secured and their drives wiped periodically
+1574|Inventory and assess all network hosts (servers, workstations, laptops, smartphones, printers, copiers)
+1575|Sanitise storage media before reuse or disposal using secure overwrite, degaussing or physical destruction
+1576|Enforce formal change management for hardware, software and routing; prohibit independent access-server upgrades; IT consults physical security before OS upgrades
+1577|Coordinate patch scheduling for video and access servers in low-risk windows, using temporary backup cameras for critical zones
+1578|Acceptance-test security devices before network connection, auditing default and hardcoded passwords, pre-installed vulnerabilities and the network security baseline
+1579|Vet all acquired security hardware and software through code review and security configuration tests before deployment
+1580|Define security requirements in software specifications; back-ends must re-authenticate requests; test database back-ends for front-end login bypass
+1581|Enforce secure SDLC: secure coding, review of application integration for SQL injection, database encryption and patching across the lifecycle
+1582|Test web-based security management interfaces against the OWASP Top 10 (injection, XSS, broken authentication, IDOR, CSRF and others)
+1583|Verify web management interfaces check authorisation on object references and admin URLs, use anti-CSRF protection, and validate redirects
+1584|Verify WAF protects web interfaces against SQL injection and XSS
+1585|Test application code for logic errors, race conditions and buffer overflows that bypass checks
+1586|Verify access-control OS and database administrative vulnerabilities are patched to prevent user-record modification
+1587|Test the access-control system for logical and physical bypass, and test whether unencrypted access-control protocols allow injection of falsified credential commands
+1588|Test physical-security devices for DoS and resource exhaustion
+1589|Test video feeds for forged pre-recorded injection into the NVR and for in-transit stream modification
+1590|Verify door controllers and security systems do not run unsupported operating systems
+1591|Verify system architectures are reviewed for misconfigurations
+1592|Verify IT staff document and secure firewalls, patching and system hardening to best practice
+1593|Verify the startup sequence for IP cameras, switches, NVRs and SANs is documented and followed
+1594|Plan emergency shutdown procedures for server rooms (water leak, cooling failure)
+1595|Plan for access-control server restart time so monitoring and logging gaps are managed
+1596|Automate, test and encrypt backups of access-control databases, video and access archives
+1597|Verify communications and operations procedures harden networks, manage backups and control system changes
+1598|Verify integrity controls (cryptographic hashes, CRCs, strict access) confirm critical identity, privilege and application files are untampered
+1599|Verify CIA of all electronic PHI created, received, maintained or transmitted
+1600|Verify the 12 PCI DSS requirements are met (firewall, defaults, protected cardholder data, antivirus, need-to-know, unique IDs, monitoring, testing)
+1601|Verify critical security patches, antivirus signatures and system log monitoring are maintained for intrusion detection
+1602|Verify network-enabled physical-security hardware and software are protected against direct hacking
+1603|Verify PACS maintenance covers panel, communications and database servers
+1604|Implement a preventive maintenance programme covering scheduled electromechanical checks, software patches, tuning and calibration
+1605|Verify AC&D networks, databases, wiring and configuration software are access-restricted and hardened
+1606|Verify security devices are hardened against becoming cyber entry points into the corporate network
+1607|Verify two-person rule for configuration changes, key overrides and maintenance on SCIF-grade networks
+1608|Verify automated access-control database management, scalability, placement, maintenance and routine inspection
+1609|Select replacement platform with 15-20% expansion capacity and HR-database integration
+1610|Use the CVE dictionary and NVD to drive systematic vulnerability and patch management
+1611|Synchronise clocks (NTP) so physical alarm, video, firewall and access logs correlate for forensic use; verify device time stamps are accurate
+1612|Keep immutable access-control audit logs and door transaction records that administrators cannot delete or disable, including system changes
+1613|Aggregate and monitor firewall, IDS, host and access logs in real time (SIEM or PSIM) to detect unauthorised access
+1614|Monitor IDS sensors for attack signatures and patterns
+1615|Record video and log evidence so forensic examiners can correlate physical and logical events
+1616|Verify video and log evidence chain of custody is maintained during breach response
+1617|Verify physical access log monitoring is performed during a logical intrusion
+1618|Track and monitor all access to network resources and cardholder data
+1619|Review data storage, identity management and access controls of cloud and third-party backup, warehousing and archival services
+1620|Verify company-owned computers and devices are subject to monitoring and review, and staff understand no privacy expectation exists
+1621|Verify acquisition, development and upgrade of security systems does not compromise confidentiality, integrity and availability of data streams
+1622|Prioritise MFA capability when vetting security vendors
+1623|Evaluate cloud and SECaaS providers for access control, video monitoring, guard tours and disaster recovery
+1624|Verify vendor's information security and data-protection procedures for screening data
+1625|Verify vendor and provider controls for video, VoIP and web-collaboration: transit paths, password policies and security controls
+1626|Store electronic case-file copies securely and back them up off-site
+1627|Acquire, preserve, retrieve and present electronically stored data using forensically sound methods
+1628|Determine computer types, operating systems, network software, server locations and number of machines before examination
+1629|Determine whether encryption or password protection is used on computer evidence
+1630|Unplug standalone computers rather than shutting down normally; remove laptop battery before disconnecting
+1631|Check the area for written passwords and seize attached devices, software and manuals
+1632|Collect electronic evidence (email, access requests, logons, file downloads, remote sessions) in misconduct cases
+1633|Investigate misuse of computer and IT systems, including inappropriate downloads, unauthorised access, spamming and phishing
+1634|Use case management software that holds exhibits, photographs and link analysis, accessible to all investigative staff
+1635|Use link-analysis software to chart connections among people, places, communications and events
+1636|Collaborate with the CIO and IT staff on pattern analysis, keystroke monitoring and insider-threat identification within legal limits
+1637|Assess and secure IT systems that process sensitive investigative information with sound cybersecurity procedures
+1638|Review IT policies, electronic record-retention policies and cyber security history of a target
+1639|Assess IT infrastructure, data security and cyber preparedness of a target in due diligence
+1640|Check for internal investigations, cyber-breach history and data-security weaknesses of a target
+1641|Commission threat-intelligence, dark-web, leaked-data, penetration-test and network-vulnerability assessments in cyber due diligence
+1642|Build a cyber risk profile with forensic auditors and IT experts
+1643|Include cyber experts early and throughout due diligence
+1644|Identify sensitive, proprietary, trade-secret and financial information vulnerable in a target's systems
+1645|Verify keys are stored in restricted key cabinets and tracked in a database
+1646|Verify scheduling and workforce software provides role-based access, time and attendance, overtime control and remote visibility
+1647|Verify incident-management software authenticates officers, timestamps entries, assigns sequential event numbers and provides real-time visibility
+1648|Segregate security, video and OT networks from corporate networks using VLANs, VPNs and stateful firewalls, and restrict access between zones
+1649|Keep access-control controllers, databases and switches off corporate and public-facing networks, with no internet reachability
+1650|Place access-control controllers and servers on a dedicated, segmented VLAN behind the firewall, and assess topology exposure
+1651|Segregate IP cameras and video servers on a separate subnet, and map the physical-security network architecture to assess video/corporate segregation
+1652|Verify network-connected physical-security devices are protected from unauthorised remote access and direct hacking
+1653|Verify router and network device authorisation standards govern network access for physical-security devices
+1654|Verify server rooms and IDFs have physical access control, CCTV and environmental monitoring, and secure unprotected switches and servers
+1655|Limit and monitor physical access to servers, switches, routers and cabling paths, and prevent tampering through unsecured cable paths
+1656|Verify the server room houses CPUs, video switching and transmission electronics separate from the console
+1657|Verify PACS database and reader configuration matches door and egress modes, including system programming for the configured egress mode (e.g. turnstile free egress)
+1658|Verify layer-by-layer OSI controls: WAF, email gateway, TLS, session tokens, port filtering, stateful firewalls, routers, VLANs and 802.1X
+1659|Verify switch configurations are hardened and assess MAC spoofing and LAN sniffing risk
+1660|Verify routers exchange routing tables securely and WAN paths are protected
+1661|Enforce NAC and 802.1X device authentication on Ethernet, wireless and IP camera ports, and assess rogue-device substitution
+1662|Verify IPS is tuned so it does not block critical legitimate business services
+1663|Evaluate the need for IPS and DLP in high-threat environments to block attacks and data exfiltration
+1664|Verify DLP sensors block unauthorised transfer of trade secrets or IP outside the network
+1665|Verify the e-mail gateway inspects inbound and outbound mail for spam, phishing and malware
+1666|Verify a web gateway or proxy filters outbound web requests and scrubs pages for malware
+1667|Enforce WPA3-Enterprise on corporate WLANs, protect wireless from wardriving, and restrict sensitive data over wireless
+1668|Configure laptops to disable auto-connection to unsecured wireless access points
+1669|Verify internal firewalls isolate the cardholder data zone from the internet
+1670|Verify wireless alarm signals use dual-mode transmission and automatic polling
+1671|Verify bandwidth utilisation is kept at or below 45% on any port, switch or segment carrying video
+1672|Verify integrated systems do not cascade-fail from a single switch or database server
+1673|Verify electrical and telecom infrastructure is designed to survive outages and cyber threats
+1674|Verify shared IT infrastructure supporting the security system is evaluated for reliability and security
+1675|Verify the monitored alarm communication network and visitor/case management databases are integrated
+1676|Verify cable lengths and media meet distance and bandwidth limits, using fibre beyond about 300 m
+1677|Verify UPS and backup generators support critical network and physical-security servers
+1678|Verify availability controls: off-site backups, UPS and generators, hardware redundancy and clustered failover
+1679|Verify emergency bandwidth and camera-feed access SLAs are codified and bandwidth is pre-planned for threat-event spikes
+1680|Track and forecast bandwidth, processing, storage and EDP capacity of security systems as network loads peak
+1681|Monitor corporate network loads and scale IT support for remote connections
+1682|Verify remote network capacity (VPN bandwidth, remote desktops) and pre-position remote hardware for essential staff
+1683|Verify VoIP call servers are fully redundant and QoS is configured
+1684|Verify VoIP security policy covers server redundancy, unencrypted voice packets and backup power
+1685|Verify converged switches and VoIP routers have battery and generator backup supporting at least 12 hours
+1686|Verify electronic multimodal mass notification (mobile, SMS, email) can push alerts and accountability checks simultaneously
+1687|Verify smartphone and tablet data transit cannot bypass the physical perimeter
+1688|Review SCADA and networked control systems, ensuring internet-exposed control backbones are assessed
+1689|Logically and physically segregate outsourced personnel workspaces, with role-based access and monitored network activity logs
+1690|Verify security systems run on a dedicated independent network rather than a shared enterprise network
+1691|Verify residential electronic systems (IR sensors, smart IP cameras, biometric portals) have automated power backup and secondary network paths
+1692|Carry out the preventive maintenance checklist: cabinets, filters, thermal checks, locks, mounting, wiring, grounding, torque and functional tests
+1693|Verify door locks, strikes, hinges and alignment plates are inspected and lubricated at each PM visit
+1694|Perform periodic point-by-point functional tests of motion, glass-break and door sensors during maintenance
+1695|Verify reader and door hardware is inspected for dirt, misreads and malfunction
+1696|Maintain continuous chronological maintenance logs for every device on site
+1697|Verify CCTV dome, lens and sensor cleaning is performed with approved solutions
+1698|Verify camera repairs, cleaning and focus changes are logged
+1699|Maintain a spare parts inventory of approximately 5% of system capital cost per year, and a 10-20% on-site spare inventory of critical cameras
+1700|Budget recurring maintenance and warranty at about 11% of capital cost in life-cycle cost
+1701|Evaluate life-cycle cost (capital plus maintenance) when comparing vendor bids
+1702|Assess component failure rates to choose time-and-materials or fixed-price maintenance contract
+1703|Use a single qualified system integrator for preventive and remedial maintenance across networked platforms
+1704|Verify on-site walk-through matches construction documents, and vet installer device layouts, access controls and sensor locations against drawings before hardware installation
+1705|Perform contractor site inspection and document changes or non-functional systems, with written approval before correction
+1706|Install and tune systems per manufacturer and electrical/communications standards to facility workflows
+1707|Implement a maintenance plan from initial design, prioritising critical-path components (servers, biometric portals)
+1708|Vet local maintenance technician availability; budget for spare parts stockpile and on-site certified technicians if unavailable
+1709|Follow the six-stage PPS lifecycle: planning/assessment, requirements, design/spec, implementation, acceptance testing, maintenance
+1710|Manage security projects within time, cost and scope constraints
+1711|Specify independently certified products (e.g. blast-rated glazing, crash-tested bollards) and verify installation matches the tested configuration
+1712|Verify electronic systems are robust to environmental extremes and humidity at exterior placements
+1713|Verify patrol tour system, bicycle and two-way radios are maintained and supported under the equipment lease
+1714|Plan system replacement with IT, HR and Facilities stakeholders, assessing obsolescence, spares and maintenance cost
+1715|Evaluate future-proofing (ONVIF, SECaaS, mobile credentials) for a 7-10 year system life
+1716|Verify system components are ONVIF or open-standard interoperable
+1717|Evaluate emerging technologies (AI analytics, robotics, drones, smart credentials, hybrid devices) before adoption
+1718|Assess intrusion detection system cost-competitiveness, upgrades, integration, sensor coverage, maintenance and lifecycle updates
+1719|Verify alarm monitoring agreements and hold-harmless clauses are reviewed
+1720|Verify intrusion alarm monitoring company certification and access-authorisation protocols
+1721|Review failing security technology spend to determine whether continued investment is justified or is an escalation of commitment
+1722|Monitor security technology for obsolescence and assess whether lower-cost alternatives would deliver equal or better protection
+1723|Assess security vendor lock-in and substitute options for critical electronic security systems before contract renewal
+1724|Evaluate robotic augmentation (UAV, UGV, USV) for reconnaissance and patrol, weighing autonomy liability
+1725|Verify robots with analytics and sensors are integrated with manned guards and audio prompts for low-level incidents
+1726|Review vendor submittals and draft equipment specifications for compatibility and reliability
+1727|Recommend and install access control, visitor screening, duress alarms and video monitoring to counter workplace violence
+1728|Verify armoured vehicles include secure GPS telemetry and direct-link emergency assistance
+1729|Assign robots and drones to repetitive, hazardous perimeter patrols and thermal scans, with humans retained for judgement tasks
+1730|Use drones or overhead photography for surveillance and assessment support where lawful
+1731|Verify electronic access control meets objectives: authorised transit, audit logs, contraband, asset protection and alerting
+1732|Verify PACS event alarms (forced door, held open, card rejects) are configured and triaged
+1733|Verify forced-door alarm root causes (user error, malicious, malfunction) are investigated
+1734|Verify held-open alarm delay is set (e.g. 15 min) to focus on significant propped doors
+1735|Verify door position switches, exit devices and alignment are maintained to stop false forced-door alarms
+1736|Verify electrified lockset and exit device wiring, including REX and four-wire transfer hinge
+1737|Verify all access control doors are wired to junction boxes and panels per door elevation (REX, contact, strike, reader)
+1738|Verify PACS features are configured: instant revocation, time zones, holiday schedules, reader groups, anti-passback, alarm management and CCTV call-up
+1739|Verify PACS integrations with visitor, HR, directories (AD/LDAP), contractor billing and biometric templates
+1740|Verify PACS audit logs are retained and reviewed for policy compliance
+1741|Verify PACS interface with elevators, door hardware, fire relays, HVAC and environmental enclosures
+1742|Verify high-rise elevators and stair locks integrate with SOC alarm and camera call-up
+1743|Verify interlocking door (mantrap) logic uses Boolean door-state rules
+1744|Verify automatic access control door unlocking/locking logic is tested end to end
+1745|Verify alarm events from access control can be verified immediately so officers do not learn to ignore them
+1746|Verify silent duress alarms dial police and alert the central station, and let a threatened person call for help discreetly
+1747|Match IDS elements (sensors, alarms, transmission) to facility type, space and environment; test for false positives and negatives
+1748|Set PIDS performance envelopes: probability of detection, confidence level, nuisance and false-alarm rates
+1749|Verify PIDS raises priority alarms for intrusion, process change, power failure, circuit tampering and component failure
+1750|Verify field equipment operates within specified temperature and humidity envelopes
+1751|Verify sensors are protected against bypass, path exploitation and spoofing
+1752|Verify detection occurs before an adversary crosses the critical detection point (remaining delay exceeds response-force time)
+1753|Verify sensors, card readers and video can detect and assess unauthorised penetration
+1754|Verify sensor placement and guard patrol routes do not cause system-on-system false alarms (e.g. fence-line patrols triggering perimeter sensors)
+1755|Verify buried leaky-coax zones are sized and tested for groundwater, metal and frozen-soil effects
+1756|Verify fence disturbance sensors meet post and fabric rigidity limits, and fence-mounted sensors sit on the inner fence of a double-fence system
+1757|Verify taut-wire, fibre-optic and capacitance sensor fences are tensioned, supervised and tuned
+1758|Verify active infrared beams are installed on flat terrain and checked for fog, snow and bird blockage
+1759|Verify bistatic microwave isolation zone is clear and flat
+1760|Verify exterior sensor technology is selected for each perimeter: passive/active, covert/visible, LOS/terrain-following, volumetric/line
+1761|Verify the sensor grade (EN 50131) and masking/range-reduction detection needed for the threat
+1762|Verify PIDS supervision: EOL resistor inside field device housing and line supervision modes (Class A/B)
+1763|Verify every sensor has a tamper switch wired to a 24-hour unsupervised zone that stays armed
+1764|Verify sensors and panels self-test at random and EOL loops are verified
+1765|Verify interior sensor type matches detection role: trap, spot, channel or volumetric
+1766|Verify volumetric coverage detects a person moving at 0.3 m/s across four 75 cm steps in 3 of 4 tries
+1767|Verify balanced magnetic switches alarm at 1 in opening and ignore 0.5 in movement
+1768|Verify high-security door switches are used for strongrooms and high-security areas (EN 50131 grade 3-4 or UL 634 as reference)
+1769|Verify glass-break sensors cover the windows, use dual-technology AND logic, and are not blinded by curtains or furniture
+1770|Verify microwave sensors are rigid-mounted, not aimed at fluorescent fixtures, and do not detect movement outside the room
+1771|Verify PIR sensors suit the thermal background and crosswalk motion, and high ambient temperatures are addressed
+1772|Verify dual-technology (microwave plus PIR, AND-gate) motion sensors are used to reduce nuisance and false alarms
+1773|Verify spot sensors (pressure mats, safe capacitance, continuity break-wire grids) protect specific high-value assets
+1774|Verify magnetic door-position switches and glass-break sensors on secondary exits and windows trigger silent alarms at the central station
+1775|Assess motion sensors for lighting and machine idling as an alternative to patrol action
+1776|Verify backup power (UPS, generator) for security systems with automatic switchover, confirmed by load test
+1777|Verify power and data buses are isolated and short-circuit protected
+1778|Verify electrical wiring integrity and protection for security circuits
+1779|Verify grounding and shield connections are tested to prevent video noise
+1780|Verify CAN/ULC fire alarm inspection and testing
+1781|Verify high-rise fire alarm, smoke detection, heat detection, sprinkler flow and smoke control are integrated with security
+1782|Verify fire alarm systems are maintained and nuisance alarms are reduced to avoid desensitisation
+1783|Verify door closers and electromagnetic door holders meet ULC-S567, and commissioning meets ULC-S575
+1784|Verify exit signage and path marking meet ULC-S572
+1785|Verify emergency notification (mass communication) is integrated with the alarm system
+1786|Verify audible warning systems are audible given ambient noise and layout; install outdoor sirens or PA for exterior grounds
+1787|Verify visual strobes plus audible alarms where ambient noise exceeds 95 dBA or hearing-impaired occupants are present
+1788|Verify 112 (ERSS) caller-location and public-address messaging are configured for emergency communications
+1789|Verify electronic systems are coordinated with building controls (elevators, lighting, zone lockdown, environmental sensors)
+1790|Verify conduit and cabling are planned for security during building design
+1791|Assess HID lighting restrike and start times as a power-interruption vulnerability; provide backup or two-tube lamps where needed
+1792|Verify architectural, electronic and operational pillars are integrated into a cohesive protective posture
+1793|Verify physical security measures are integrated with technical protective measures as one converged approach
+1794|Design integrated access control, CCTV, intrusion and SOC systems, and integrate barriers, ballistic glass and vestibules in construction
+1795|Audit and test existing cables and signal lines before integration; no disconnection without written customer authorisation
+1796|Verify video is monitored in real time, digitally recorded and recordings archived
+1797|Assess CCTV camera layouts, recording systems and digital storage management
+1798|Verify CCTV in schools runs continuously with archived recordings
+1799|Verify video analytics (event detection, face and plate search) are assessed and configured
+1800|Verify camera focus is set at night under operating light, and remote focus calibration is available
+1801|Verify contingency plans for VSS failure: officers to blind spots or portable temporary cameras
+1802|Verify video evidence is original, continuous, unaltered and legally admissible, with retention, integrity and chain of custody; commission authenticity examinations where needed
+1803|Verify surveillance video retention periods are known and video is secured before overwrite
+1804|Commission audio or video enhancement of recordings
+1805|Identify and describe the locations of relevant images on original video when submitting for analysis
+1806|Verify camera recording and video archive integrity are protected by secure data repositories
+1807|Verify residential CCTV and alarm log custody: named owner for updating, maintaining and auditing logs and video archives
+1808|Set body-worn camera deployment protocols that define when filming is mandated and who may view footage
+1809|Verify ARC link-failure notification times and dual-link requirements by alarm grade (GOV)
+1810|Verify maintenance visit frequency meets the alarm grade requirement (GOV)
+1811|Reduce SOC noise by tuning detection to avoid false alarms and operator fatigue (METR)
+1812|Measure energy and lamp output decline and plan cleaning and relamping cycles (METR)
+1813|Establish IT and physical security coordination so IT upgrades do not break physical security applications
+1814|Deliver manufacturer-certified operator and technical training at least 30 days before site acceptance testing
+1815|Provide operator manuals, lesson agendas, architectures and admin guides to trainees
+1816|Verify VSS and alarm contingency plans, with officers covering blind spots and portable cameras as backup
+1817|Verify UPS, emergency power and backup generators keep critical systems and physical-security servers running during power failure
+1818|Verify camera feeds and door-controller software fail over to a secure alternate site, with redundant off-site servers able to take over recording and access control
+1819|Verify backup and restore procedures exist for video and access-control data to meet regulatory retention after drive failure
+1820|Verify removed security hardware is reused or disposed of, avoiding duplicated cost during tenant transition
+1821|Verify package and cargo X-ray screening type matches the contraband threat and operator training
+1822|Verify the active-assailant options-based flowchart (run, hide, fight, police arrival) is documented and trained
+1823|Respond to Level 3 active danger or assault: evacuate, call 112 and the internal ERT, cooperate with police, apply Run/Hide/Fight
+1824|Monitor critical infrastructure and IT networks for compromise during a coordinated physical attack
+1825|Verify vehicle ramming response: flee the vehicle path, seek hard cover, avoid approaching the vehicle, evacuate struck buildings, maintain VBIED standoff
+1826|Verify RUN response: evacuate immediately, leave belongings, warn others, do not delay for injured, zig-zag, flee to rally point
+1827|Verify HIDE response: lock and barricade, move to corners out of sight, silence devices, turn off lights, prioritise hard cover
+1828|Verify FIGHT as last resort: maximum aggression, improvised weapons, swarming, noise, and securing any disarmed weapon
+1829|Verify dispatcher-ready information is captured when calling 112 from a barricaded room
+1830|Verify conduct when law enforcement arrives: hands visible, drop items, no sudden movement, expect detention
+1831|Verify roles, responsibilities and decision authority are defined for all active-threat response personnel
+1832|Verify threat is neutralised with law enforcement and tactical EMS before recovery begins
+1833|Preserve crime scene and forensic evidence (footage, logs, access card reads) with law enforcement
+1834|Verify immediate-phase actions: life safety, accounting for personnel, containing hazard, rapid communications and perimeter with first responders
+1835|Verify short-term-phase actions: scene preservation, responder trauma monitoring, reunification and verified information flow
+1836|Designate a multidisciplinary Threat Management Team in advance, keeping it engaged from active response through recovery
+1837|Verify the physical-violence response plan covers evacuation, barricading and last-resort defence procedures
+1838|Coordinate responses with police, emergency services and District Mental Health Programme teams (Tele-MANAS 14416)
+1839|Verify active-assailant response follows local police SOPs, with NFPA 3000 as international reference
+1840|Verify response to terrorism through secure perimeters and standoff
+1841|Verify blast and CBR response, including HVAC emergency isolation dampers
+1842|Arrange additional guards, temporary barriers and an access control audit after an incident
+1843|Maintain a pre-positioned mobile threat and bomb-threat kit: plans, schematics, contacts, master cards, PIO templates and mobile EOC comms
+1844|Treat every bomb threat as serious until a formal credibility evaluation is complete
+1845|Apply the five-step bomb threat system: recognise, capture information, report internally, evaluate credibility, respond
+1846|Train switchboard, reception and front-line staff to keep callers on the line and use the Telephonic Bomb Threat Checklist
+1847|Train mailroom staff to recognise suspicious packages, isolate the room and notify security; do not touch, shake or open
+1848|Establish outdoor bomb-threat assembly points at least 90-150 m outside the blast and fragmentation radius, distinct from fire assembly
+1849|Appoint a multidisciplinary Threat Evaluation Team (Security Director, Facility Manager, HR, legal) to evaluate credibility in real time
+1850|Evaluate bomb-threat credibility against the Low/Medium/High matrix and decide between search, partial evacuation and full evacuation
+1851|Low-credibility bomb threat response: notify security and police, log the call, and continue operations without causing panic
+1852|Medium-credibility bomb threat response: convene the TET, notify police, run a targeted employee search and prepare partial evacuation
+1853|High-credibility bomb threat: full evacuation, call 112, police and the bomb disposal squad (BDDS), external command post at standoff, shut HVAC, activate BCP
+1854|Conduct a systematic bomb-threat search: staff sweep own workspaces, security sweeps public areas, elevator shafts and exterior bins
+1855|On finding a suspicious object: do not touch, set a 100 m cordon, call police and the bomb disposal squad, vent by opening windows and doors, coordinate evacuation
+1856|Pre-plan bomb threat standoff perimeters and equipment checklists
+1857|Restock warning tape and search checklists and test communications gear after a bomb threat
+1858|Estimate disruption likelihood from security profile, mitigations and geography, and consequence from asset criticality
+1859|Estimate Maximum Tolerable Period of Disruption (MTPD) for each business function
+1860|Derive RTO and RPO from MTPD, ensuring RTO is strictly below MTD
+1861|Evaluate assets, staff, technology and interdependencies required to resume within RTO
+1862|Verify a formal, documented BIA methodology exists with executive-confirmed scope
+1863|Collect BIA data via structured interviews, online questionnaires and operational documents from internal and external sources
+1864|Map operational interdependencies and resource requirements from BIA data
+1865|Present BIA recommendations and justifications to executive management for approval
+1866|Translate approved BIA metrics into business continuity strategies
+1867|Apply the standard BIA questionnaire to every unit: minimum recovery times, dependencies, criticality, workarounds, backlog, compliance, outage tolerance and financial threshold
+1868|Verify manual workarounds and alternate or hot/cold DR sites exist for system outage
+1869|Estimate backlog clearance hours per downtime day and whether recovery is sequential or concurrent
+1870|Identify all mandatory internal and external reporting obligations with owners, recipients, frequency and penalties
+1871|Determine the maximum outage before material harm to stakeholders, suppliers and brand
+1872|Define the financial disruption threshold for each business function
+1873|Perform a BIA quantifying financial, operational, legal and reputational impacts over time
+1874|Map legal, regulatory and contractual requirements governing each critical business process
+1875|Verify BCP recovery objectives are derived from the BIA
+1876|Verify BCP responses are prioritised by operational impact rather than cause
+1877|Verify planning assumptions and internal and external interdependencies are analysed and documented
+1878|Assess civil unrest nature, size, timeline and crowd mood to select the protective strategy
+1879|Prioritise protection of people, property, information and reputation during civil unrest
+1880|Establish early communication with protest captains to set expectations on time, place and boundaries
+1881|Analyse legal differences between civil unrest, bandhs, illegal strikes and lawful union protests
+1882|Maintain transparent workforce communication on unrest, curfews and road closures
+1883|Establish work-from-home protocols for non-essential staff on scheduled event days
+1884|Account for child care and transit bottlenecks affecting staff during unrest
+1885|Establish direct channels with police, bomb disposal squads and fire services to share intelligence and coordinate perimeters
+1886|Define decision authority for evacuation, official spokesperson (PIO) and protest-leader liaison
+1887|Run tabletop drills of realistic civil unrest scenarios with the CMT using if-then decision trees
+1888|Decide between high-visibility and low-profile security posture for unrest
+1889|Test PA systems, handheld radios and mass notification text systems before unrest
+1890|Secure valuable assets and proprietary files in reinforced vaults or transfer them to alternate facilities
+1891|Remove or secure portable exterior items (bins, benches, gravel, signs) that could be used as projectiles
+1892|Enable rapid welfare status reporting for all personnel on-site and in transit during unrest
+1893|Issue real-time security bulletins on road closures, transit delays and curfews
+1894|Centralise all external communications through the CMT and PIO during unrest
+1895|Prepare alternate evacuation routes leading away from the crowd path
+1896|Board up ground-floor windows, secure exterior gates and configure remote CCTV before a high-tension protest
+1897|Configure physical layers to isolate upper floors if the lobby is breached during unrest
+1898|Adopt an intelligence-led unrest posture: OSINT monitoring and target hardening before demonstrations
+1899|Prepare civil-unrest plans covering life safety, asset protection, business continuity and reputational exposure
+1900|Sweep the facility for damage, broken glass, graffiti and structural vulnerabilities after unrest, before re-entry
+1901|Mobilise contracted biohazard and debris removal teams and sanitise the property after unrest
+1902|Restock medical kits, water and barrier materials after unrest
+1903|Verify a cyber-physical crisis plan exists for attacks that disable access control, fire suppression, elevators, water or cooling
+1904|Verify a CISO and Director of Physical Security operational partnership exists for cyber-physical resilience
+1905|Map mission-critical data, IP and OT assets and apply tiered risk classification
+1906|Pre-arrange mutual aid and retain external forensic, PR and cybersecurity response firms before an incident
+1907|Convene the CIRT and CMT immediately when a cyber breach is detected
+1908|Isolate infected servers, endpoints and zones on the network while keeping vital standby systems active
+1909|Switch compromised HVAC, power and access control to local manual control modes
+1910|Coordinate cyber communications with corporate comms, legal and law enforcement without alerting attackers
+1911|Scan and validate restored systems for residual malware or backdoors before return to production
+1912|Notify affected clients, employees and regulators within legal windows under breach-notification laws
+1913|Conduct root-cause analysis with IT and external forensic experts to identify entry point and exploited vulnerabilities
+1914|Harden defences after a cyber incident: rebuild perimeters, deploy EDR agents and update training from lessons learned
+1915|Maintain backup plans for every element of the CSIRT
+1916|Develop business continuity plans with readiness, response and recovery phases based on a business impact analysis
+1917|Incorporate the information asset protection plan into the BCP so information keeps confidentiality, integrity and availability through response and recovery
+1918|Verify BCP includes pre-disruption, active-disruption and post-disruption checklists, and BCM documents preparation, response and resumption checklists
+1919|Verify BCP includes alternate operating locations or temporary transport resources
+1920|Verify BCP gives specific immediate steps for the first hours of a disruption
+1921|Verify BCP allows flexible response to unanticipated threats and changing conditions
+1922|Verify BCP responses are predefined, actionable and minimise consequences
+1923|Verify BCP includes scenario-specific hazard modules and threat-specific annexes such as cyber extortion, pandemic and utility failure
+1924|Verify critical business functions have predetermined restoration levels and recovery strategies: resume in place, outsource or relocate
+1925|Verify the BCP includes off-site data backups and warm or hot recovery sites
+1926|Verify BCM secures operations against disasters and hardware failure, including server redundancy, generator backup and backup-site security
+1927|Verify ISS recovery capability restores operations and business continuity after incidents
+1928|Activate BCP, incident response and database recovery procedures after information loss
+1929|Verify operational data, recovery schedules and contact lists are current, redundant and accessible from alternate sites
+1930|Initiate emergency database backups and replicate critical data to out-of-region servers before flooding
+1931|Verify vital records are identified, backed up and replicated off-site and integrated into the BCP and COOP
+1932|Verify governance and legal vital records are held in 4-hour fire-rated vaults, off-site storage or secure digital replication
+1933|Verify daily encrypted financial backups are replicated to secondary data centres with read-only access controls
+1934|Verify operations and asset records use dual-custody secure cloud storage with off-site secondary repositories
+1935|Verify HR records are held in RBAC-controlled encrypted databases with secure off-site payroll processing
+1936|Verify engineering and technical records are version-controlled, with physical copies at the alternate headquarters
+1937|Seal non-digitised legal, insurance, tax and ledger records in waterproof containers and replicate them off-site
+1938|Answer key continuity questions: critical functions, restoration resources, relocation triggers and order, primary relocation site, long-term timing
+1939|Verify portable equipment loads are stored in containers for rapid deployment
+1940|Verify high-value assets are not concentrated in high-hazard zones and can be relocated under pre-arranged transport
+1941|Verify alternate facilities are pre-arranged for relocated business units and essential staff
+1942|Verify redundant telecommunications (cell, satellite, citizens' band, backup internet) are secured for alternate sites
+1943|Reroute customer service and IT lines to secondary facilities and distribute satellite phones to critical nodes
+1944|Verify relocation facility has briefing and press space, computers, copiers, recorders and fax
+1945|Verify relocation facility has redundant voice and data networks with remote IT connectivity
+1946|Verify relocation facility has life support: food service, sanitation and emergency lodging for essential staff
+1947|Verify relocation facility has emergency power generators with adequate fuel storage
+1948|Verify relocation facility has robust access control, visitor logs and guard coverage
+1949|Plan emergency logistics for displaced personnel and backup facility security jointly with IT disaster recovery
+1950|Establish and maintain a pre-approved salvage priority list for critical-path equipment and unique intellectual property
+1951|Verify response teams have plans for damage assessment, site restoration, payroll, HR, IT and administrative support
+1952|Conduct a structured damage and economic impact assessment covering records, operations, legal, financial and business-interruption impacts
+1953|Verify structural inspection, hazmat cleanup and re-occupancy are completed, and operations resume in phases only after formal certification
+1954|Verify professional photo and video documentation of the scene is made for insurance, legal and historical records
+1955|Consult corporate counsel to prepare for regulatory reviews, factory-inspectorate inspections and civil litigation
+1956|Declare temporary closure of the site after an incident
+1957|Verify crisis communications are honest, transparent and rapid, avoiding spin, downplaying or blame deflection
+1958|Develop tailored crisis messages for each stakeholder group: employees, families, shareholders, vendors, customers and regulators
+1959|Verify the Crisis Communications Team is integrated into the CMT with a liaison link to the incident command post
+1960|Verify CCT roles are staffed: senior communications advisor, crisis communications manager, communications officers, incident PIO and external PR retainer
+1961|Document for each crisis scenario: affected audiences, concerns, core messages, spokespeople and delivery tactics
+1962|Verify CCP activation and notification protocols match the CMT activation triggers
+1963|Verify annual media and interview training for CCT members and designated spokespeople
+1964|Begin drafting recovery communication strategies while the operational team is still in active response
+1965|Designate and train one spokesperson as the single centralised source for official releases, legally approved
+1966|Provide structured CMT updates to the PR director and alternates so statements are accurate
+1967|Provide prepared press releases and brief oral updates to news media on arrival
+1968|Train spokespeople to avoid "no comment" responses
+1969|Explain media access restrictions transparently and arrange safe responder or expert interviews as feasible
+1970|Verify names of deceased or injured personnel are withheld until immediate family has been notified
+1971|Pre-arrange media logistics: briefing room, filing centre, escorted scene tours, press credentials and remote broadcast parking with power
+1972|Verify consistent, factual crisis communications across press, social media and direct releases, with unified corporate statements
+1973|Instruct all staff not to share details, rumours or photos on social media after an incident
+1974|Coordinate external notifications to customers and vendors when declaring temporary site closure
+1975|Designate who is authorised to give official incident updates to evacuees
+1976|Update the corporate employee hotline with factual status and re-entry instructions
+1977|Verify communications with victims and families avoid missteps that could damage moral standing and brand
+1978|Assign a single empathetic corporate point of contact for families with timely, accurate updates
+1979|Coordinate the family and victim support plan with police, the Indian Red Cross Society and the district disaster management authority
+1980|Pre-arrange lodging, food, transport, trauma counselling, EAP and pastoral care for victims and families
+1981|Establish a dedicated family support centre isolated from media briefings and response operations, away from the active scene
+1982|Pre-designate a separate corporate EOC, media briefing centre and staging areas, away from tactical operations and public safety command posts
+1983|Deploy trauma counsellors, psychologists, CISD specialists and EAP for employees, responders and families
+1984|Integrate psychological first aid and trauma/PTSD plans into preplanning, response, recovery and business continuity phases
+1985|Make structured family notifications and file statutory accident reports under the Factories Act and OSH Code
+1986|Provide EAP support for employees distressed by social tension or the incident
+1987|Maintain communication trees and pre-approved messaging templates, with pre-scripted statements for each pathway
+1988|Establish internal and external notification and communication protocols in the BCP
+1989|Verify the crisis plan protects brand, reputation, finances, relationships and IP with coordinated executive, legal and PR response
+1990|Perform a BCM risk assessment on reputation: evaluate how disruptions could affect public perception
+1991|Conduct pre-crisis reputation research: audience surveys, opinion leader interviews and peer benchmarking
+1992|Verify the Crisis Communications Plan includes brand-preservation strategies that remedy pre-crisis brand weaknesses
+1993|Assess pre-crisis brand equity and public trust as a determinant of recovery capacity
+1994|Publish incident resolutions to the workforce in anonymised form
+1995|Provide welfare supplies (cots, blankets, food, water, hygiene kits) to employees stranded at the facility
+1996|Provide long-term psychological support and facilitate access to government recovery and relief programmes
+1997|Maintain long-term-phase support: structured debriefs, replenishing medical supplies, and EAP support for affected staff
+1998|Prepare for extended absenteeism and manage employees' compensation, ESIC, disability and counselling cases
+1999|Execute rehiring campaigns for employees unable or unwilling to return to the site
+2000|Plan a dignified timeline and protocol for removing temporary memorials and permanent remembrances
+2001|Rebuild relationships with clients, vendors, shareholders and community through transparent communication
+2002|Verify the crisis team includes executive leadership, legal counsel, risk management, PR, HR, finance, operations and security
+2003|Verify CMT members are senior leaders with authority for high-impact strategic decisions
+2004|Verify CMT and BCM roles are designated by position title with primary and alternate holders, not by name
+2005|Verify BCM team members are appointed by position with alternates and know their roles, reporting lines and reporting location
+2006|Verify BCM team members know when, where and how to activate and report for recovery
+2007|Verify each CMT role documents incident responsibilities, redundant contact channels and alternate succession pathways
+2008|Verify CMT structure covers Team Leader, Operations, Communications, Legal and Regulatory, and HR and Medical leads
+2009|Verify crisis teams are structured as operational, tactical and strategic tiers
+2010|Verify the CMT is separated from senior executive leadership in large multinational organisations
+2011|Verify the crisis plan defines activation triggers: severe weather, physical failure, cyber breach and reputational incident
+2012|Verify a standardised CMT notification and activation method exists, such as mass notification and call trees
+2013|Verify activation authority is held by named positions with designated alternates
+2014|Verify pre-established physical and virtual CMT meeting locations exist
+2015|Verify a formal process exists for declaring a corporate-wide crisis
+2016|Verify escalation thresholds from local site emergencies to the corporate parent CMT are defined for multi-site organisations
+2017|Verify the crisis plan documents activation and escalation thresholds, command succession, resource directories and communication protocols
+2018|Alert corporate HQ, executive leadership and the board of CMT activation, even when no crisis is declared
+2019|Verify a need-to-know crisis command succession list is maintained and board-authorised
+2020|Verify the senior on-site representative is authorised to initiate the plan and take command until an executive arrives
+2021|Review emergency succession provisions with corporate counsel so decisions stay legally binding without board quorum
+2022|Convene the CMT immediately on incident notification and let it coordinate response once initial warnings are issued
+2023|Verify all potentially disruptive events are reported and escalated to the CMT immediately
+2024|Verify a method exists to move normal operations into and back out of crisis mode
+2025|Verify at least two alternates are designated, trained and tested for each critical emergency role and the primary decision-maker
+2026|Verify all functional areas (HR, Security, IT, PR) are prepared to support response and no single department dominates
+2027|Verify response team members are recruited on skills, commitment and vested interest
+2028|Include PR and legal experts on the CMT for HAZMAT-exposed facilities
+2029|Coordinate the Threat Management Team with corporate crisis management, disaster recovery and business continuity teams
+2030|Verify an overarching Emergency Operations Plan exists for multi-site organisations, supported by site-specific plans and annexes
+2031|Verify the emergency plan has universal elements (team structures, roles, directories, assembly protocols) plus all-hazards or hazard-specific annexes
+2032|Select an all-hazards or threat-specific EOP format based on sector, footprint and risk profile
+2033|Verify EOP responsibilities are unambiguous and actionable under high-stress conditions
+2034|Verify a single Emergency Coordinator holds a documented appointment, authority over all levels and visible senior support
+2035|Verify a representative emergency committee includes Legal, HR, Medical, Transportation, PR, Facility Engineering, IT and Security
+2036|Verify existing organisational structure is reconfigured for emergencies rather than a separate command structure being built
+2037|Verify the plan establishes teams with defined tasks before, during and after a disruptive event
+2038|Establish response teams and command structures in advance and exercise role clarity
+2039|Verify an incident structure aligned to the NDMA Incident Response System: Responsible Officer, Incident Commander, Information & Media, Safety and Liaison officers; Operations, Planning and Logistics sections
+2040|Verify a Unified Command arrangement is documented for multi-agency incidents
+2041|Verify the internal incident structure aligns with the NDMA Incident Response System and the district disaster management plan
+2042|Verify liaison roles, contacts and operational interfaces are documented in emergency operating procedures
+2043|Verify liaison channels are set up with first responders, EOD, IT/cyber, legal, employees, families, government, media and neighbours
+2044|Establish liaison and mutual-aid agreements with police, fire and EMS, sharing facility maps and blueprints, and exercise them jointly
+2045|Verify radio interoperability with police, fire and EMS responders
+2046|Secure private-line emergency dispatch numbers and pre-programme them on CMT devices
+2047|Verify responders use SMS, observe 10-second redial spacing and carry charged spare batteries or vehicle chargers
+2048|Verify a designated EOC or CMC exists, is access-controlled, and is equipped with monitoring, mapping and communication tools
+2049|Pre-configure a secure Virtual Command Post for decentralised operations
+2050|Verify primary and alternate EOC and ICC locations are pre-designated in separate buildings or zones
+2051|Verify the alternate EOC has redundant communications, backup power, independent water, sanitation, feeding and lodging for multi-day operations
+2052|Identify and train a dedicated Building Emergency Response Team (BERT) per facility
+2053|Define BERT duties: initiate life safety, evacuation or shelter-in-place; execute notifications; escalate to CMT; interface with public responders
+2054|Verify officers direct and execute management's emergency response plans for listed emergency types
+2055|Verify responders who remain in threat areas have the highest available protective gear and shelter
+2056|Verify pre-positioned suppression, barriers and trained personnel can deploy immediately to control loss
+2057|Verify EOC backup activation and relocation procedures are initiated if structural damage is severe
+2058|Verify responders can access the facility via rapid-entry key vaults
+2059|Verify officers' first-responder role and coordination with emergency services
+2060|Verify CMT members and key staff carry charged phones, radios and spare batteries, with vehicle chargers distributed
+2061|Verify the evacuation plan keeps primary and secondary routes clear, muster points away from hazards, wardens trained and accountability in place
+2062|Verify low-level, glow-in-the-dark exit signage
+2063|Verify coded, neutral muster point names that do not reveal protected personnel
+2064|Verify evacuation plans address short-term (under 1 hour) and extended (over 1 hour) scenarios, including outdoor assembly
+2065|Verify primary and alternate emergency exits are marked, unobstructed and regularly inspected
+2066|Verify employees know how to use exits for non-fire emergencies such as gas leaks or active threats
+2067|Verify redundant multi-modal alerts (SMS, PA, email, desktop override, duress) reach occupants for evacuation, shelter-in-place or threats
+2068|Issue pre-established alerts for evacuation, shelter-in-place or lockdown
+2069|Verify assisted evacuation procedures, equipment and designated buddies exist for persons with disabilities
+2070|Designate short-term assembly areas and backup locations
+2071|Pre-arrange sheltered extended assembly facilities and transport to them
+2072|Verify inclement-weather shelter options exist for evacuations in extreme cold, heat or precipitation
+2073|Verify the accountability protocol accounts for employees, contractors, vendors and visitors, with a rapid centralised headcount in crisis
+2074|Verify a protocol exists for vehicles trapped inside a police or fire perimeter
+2075|Verify fortified shelter-in-place zones exist with independent ventilation, sanitation, water, food and communication links
+2076|Maintain a central contact point to track evacuees during floods
+2077|Move occupants not needed for response to designated safe locations immediately
+2078|Identify and eliminate facility conditions (blocked exits, poor lighting) that increase injury risk in an emergency

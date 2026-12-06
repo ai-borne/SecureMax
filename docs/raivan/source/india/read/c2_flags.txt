@@ -1,0 +1,10 @@
+1031|OSAC (for overseas operations)|OSAC is a US State Department-run security council, not an Indian or international body.
+1087|FBO transfers|FBO (fixed-base operator) is a US FAA aviation term an Indian reader would not use as written.
+1088|FBO access control|FBO (fixed-base operator) is a US FAA aviation term an Indian reader would not use as written.
+1124|1-2 yd|Yard is an imperial unit; metric (m) is used in India.
+1125|10-40 yd|Yard is an imperial unit; metric (m) is used in India.
+1149|0.2 fc|Foot-candle is an imperial lighting unit; lux is used in India.
+1161|10 fc, 3 fc|Foot-candle is an imperial lighting unit; lux is used in India.
+1163|8 in tall|Inch is an imperial unit; mm or cm is used in India.
+1229|18 in above strike plates|Inch is an imperial unit; mm is used in India.
+1274|350 F, 150 F, 125 F|Fahrenheit is a US temperature unit; Celsius is used in India.
