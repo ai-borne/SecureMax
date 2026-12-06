@@ -25,7 +25,6 @@ jest.mock('@/lib/encryption', () => ({
 
 const mockKeyFindMany = jest.fn();
 const mockKeyFindFirst = jest.fn();
-const mockKeyUpsert = jest.fn();
 const mockKeyCreate = jest.fn();
 const mockKeyUpdate = jest.fn();
 const mockAuditCreate = jest.fn();
@@ -35,7 +34,6 @@ jest.mock('@/lib/prisma', () => ({
     apiKey: {
       findMany: (...a: unknown[]) => mockKeyFindMany(...a),
       findFirst: (...a: unknown[]) => mockKeyFindFirst(...a),
-      upsert: (...a: unknown[]) => mockKeyUpsert(...a),
       create: (...a: unknown[]) => mockKeyCreate(...a),
       update: (...a: unknown[]) => mockKeyUpdate(...a),
     },
@@ -75,7 +73,6 @@ function getReq(provider?: string): NextRequest {
 beforeEach(() => {
   jest.clearAllMocks();
   mockVerifyAdmin.mockResolvedValue(ADMIN_SESSION);
-  mockKeyUpsert.mockResolvedValue({ id: 'key-1' });
   mockKeyCreate.mockResolvedValue({ id: 'key-2' });
   mockKeyUpdate.mockResolvedValue({ id: 'key-1' });
   mockKeyFindFirst.mockResolvedValue(null);
@@ -136,9 +133,9 @@ describe('POST ?action=store', () => {
     );
     expect(res.status).toBe(200);
 
-    const upsertArg = mockKeyUpsert.mock.calls[0][0];
-    expect(upsertArg.create.keyEncrypted).toBe(`enc(${SECRET})`);
-    expect(upsertArg.create.keyEncrypted).not.toBe(SECRET);
+    const createArg = mockKeyCreate.mock.calls[0][0];
+    expect(createArg.data.keyEncrypted).toBe(`enc(${SECRET})`);
+    expect(createArg.data.keyEncrypted).not.toBe(SECRET);
 
     expect(mockAuditCreate).toHaveBeenCalledWith(
       expect.objectContaining({ data: expect.objectContaining({ action: 'created' }) }),
@@ -159,7 +156,7 @@ describe('POST ?action=store', () => {
       postReq('store', { provider: 'evil-corp', keyName: 'x', keyValue: SECRET }),
     );
     expect(res.status).toBe(400);
-    expect(mockKeyUpsert).not.toHaveBeenCalled();
+    expect(mockKeyCreate).not.toHaveBeenCalled();
   });
 
   it('rejects keys shorter than 10 chars', async () => {
@@ -167,7 +164,7 @@ describe('POST ?action=store', () => {
       postReq('store', { provider: 'gemini', keyName: 'x', keyValue: 'short' }),
     );
     expect(res.status).toBe(400);
-    expect(mockKeyUpsert).not.toHaveBeenCalled();
+    expect(mockKeyCreate).not.toHaveBeenCalled();
   });
 });
 
@@ -227,9 +224,9 @@ describe('POST ?action=import-env', () => {
     expect(json.skipped).toContain('linkedin');
 
     // Stored encrypted via the manager
-    expect(mockKeyUpsert).toHaveBeenCalledWith(
+    expect(mockKeyCreate).toHaveBeenCalledWith(
       expect.objectContaining({
-        create: expect.objectContaining({ provider: 'resend', keyEncrypted: `enc(${SECRET})` }),
+        data: expect.objectContaining({ provider: 'resend', keyEncrypted: `enc(${SECRET})` }),
       }),
     );
 
@@ -247,7 +244,7 @@ describe('POST ?action=import-env', () => {
     });
     const res = await POST(req);
     expect(res.status).toBe(403);
-    expect(mockKeyUpsert).not.toHaveBeenCalled();
+    expect(mockKeyCreate).not.toHaveBeenCalled();
   });
 });
 

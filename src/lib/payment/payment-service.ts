@@ -8,7 +8,7 @@
  */
 
 import { prisma } from '@/lib/prisma';
-import { withUserContext } from '@/lib/db/with-user-context';
+import { withUserContext, withRlsBypass } from '@/lib/db/with-user-context';
 
 export interface PaymentUnlockResult {
   unlocked: boolean;
@@ -26,6 +26,17 @@ export async function persistPaymentUnlock(
     }),
   );
 
+  return { unlocked: result.count > 0 };
+}
+
+/**
+ * Webhook path: no user session exists, so this runs on the admin (RLS-bypass) connection.
+ * Only ever call it after the webhook signature has been verified. Idempotent.
+ */
+export async function unlockByOrderId(razorpayOrderId: string): Promise<PaymentUnlockResult> {
+  const result = await withRlsBypass((tx) =>
+    tx.auditSession.updateMany({ where: { razorpayOrderId }, data: { paid: true } }),
+  );
   return { unlocked: result.count > 0 };
 }
 

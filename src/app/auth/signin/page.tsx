@@ -1,6 +1,7 @@
 import { signIn } from '@/lib/auth';
 import { APP, AUTH, TRUST_STACK, VALID_TRACKS } from '@/config/strings';
 import { env } from '@/lib/env';
+import { sanitizeCallbackUrl } from '@/lib/security/safe-callback-url';
 import { Button } from '@/components/ui/Button';
 import { Card } from '@/components/ui/Card';
 
@@ -10,16 +11,6 @@ import { Card } from '@/components/ui/Card';
  */
 function sanitizeTrack(raw: string | undefined): string | null {
   if (raw && (VALID_TRACKS as readonly string[]).includes(raw)) return raw;
-  return null;
-}
-
-/**
- * Validates a callbackUrl is a safe same-origin relative path.
- * Prevents open-redirect attacks — must start with / and not be a protocol URL.
- */
-function sanitizeCallbackUrl(raw: string | undefined): string | null {
-  if (!raw) return null;
-  if (raw.startsWith('/') && !raw.startsWith('//') && !raw.includes(':')) return raw;
   return null;
 }
 
