@@ -17,6 +17,14 @@ export interface JWTToken {
   role?: string;
   track?: string;
   consentAt?: string | null;
+  authTime?: number;
+}
+
+export interface SignInDbUser {
+  id: string;
+  role: string;
+  track: string;
+  consentAt: string | null;
 }
 
 export interface SessionUser {
@@ -27,6 +35,31 @@ export interface SessionUser {
   role: string;
   track: string;
   consentAt: string | null;
+  authTime: number | null;
+}
+
+/**
+ * S3: the role a user gets on sign-in. ADMIN_EMAIL is the only source of admin,
+ * so anyone else — including a former admin — is set back to user.
+ */
+export function signInRole(email: string, adminEmail: string): string {
+  return !!adminEmail && email === adminEmail ? USER_ROLE.ADMIN : USER_ROLE.USER;
+}
+
+/** Token after OAuth sign-in: DB-sourced fields plus the sign-in time (S3). */
+export function hydrateSignInToken(
+  token: JWTToken,
+  dbUser: SignInDbUser,
+  nowSeconds: number,
+): JWTToken {
+  return {
+    ...token,
+    sub: dbUser.id,
+    role: dbUser.role,
+    track: dbUser.track,
+    consentAt: dbUser.consentAt,
+    authTime: nowSeconds,
+  };
 }
 
 export function handleJwt(token: JWTToken, user?: AuthUser): JWTToken {
@@ -48,6 +81,7 @@ export function handleSession(sessionUser: SessionUser, token: JWTToken): Sessio
     role: (token.role as string) ?? USER_ROLE.USER,
     track: (token.track as string) ?? TRACK.HNI,
     consentAt: (token.consentAt as string | null) ?? null,
+    authTime: typeof token.authTime === 'number' ? token.authTime : null,
   };
 }
 

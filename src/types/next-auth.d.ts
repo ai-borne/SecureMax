@@ -17,6 +17,8 @@ declare module 'next-auth' {
       role: string;
       track: string;
       consentAt: string | null;
+      /** Sign-in time, epoch seconds (S3). Null on tokens issued before S3. */
+      authTime: number | null;
     };
   }
 }
@@ -26,5 +28,6 @@ declare module 'next-auth/jwt' {
     role?: string;
     track?: string;
     consentAt?: string | null;
+    authTime?: number;
   }
 }

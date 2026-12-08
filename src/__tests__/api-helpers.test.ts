@@ -24,6 +24,7 @@ const mockAdminSession = {
     role: 'admin',
     track: 'hni',
     consentAt: '2026-01-01',
+    authTime: Math.floor(Date.now() / 1000),
   },
 };
 
@@ -39,6 +40,12 @@ const mockUserSession = {
 
 jest.mock('@/lib/auth', () => ({
   auth: jest.fn(),
+}));
+
+// verifyAdmin re-reads the admin from the DB (S3).
+const mockFindUnique = jest.fn();
+jest.mock('@/lib/prisma', () => ({
+  prisma: { user: { findUnique: (...args: unknown[]) => mockFindUnique(...args) } },
 }));
 
 import { auth } from '@/lib/auth';
@@ -76,7 +83,15 @@ describe('requireAuth', () => {
 });
 
 describe('requireAdmin', () => {
-  afterEach(() => jest.resetAllMocks());
+  const originalAdminEmail = process.env.ADMIN_EMAIL;
+  beforeEach(() => {
+    process.env.ADMIN_EMAIL = 'admin@raivan.com';
+    mockFindUnique.mockResolvedValue({ role: 'admin', email: 'admin@raivan.com' });
+  });
+  afterEach(() => {
+    jest.resetAllMocks();
+    process.env.ADMIN_EMAIL = originalAdminEmail;
+  });
 
   it('returns session when user is admin', async () => {
     mockAuth.mockResolvedValue(mockAdminSession);

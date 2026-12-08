@@ -119,7 +119,7 @@ Direct posting (`src/lib/admin/linkedin-post-service.ts`) targets the **company 
 
 The admin panel auto-signs-out after 30 minutes of inactivity via a client-side idle detector (`src/app/admin/_components/IdleLogout.tsx`, constants in `ADMIN_IDLE`). A warning appears 2 minutes before sign-out.
 
-**Known debt (P4)**: this guard is client-side only (JavaScript can be bypassed); the NextAuth session itself still uses the global 24h maxAge. A proper server-side fix requires role-specific session maxAge via NextAuth session callbacks.
+**Known debt (P4)**: this idle guard is client-side only (JavaScript can be bypassed). On the server, `verifyAdmin()` (`src/lib/admin/auth.ts`) re-reads the role from the DB on every admin request and ends admin access 8h after sign-in (`ADMIN_SESSION`, S3); the general session still uses the global 24h maxAge.
 
 ### Other Known Debt (P4)
 

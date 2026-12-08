@@ -85,3 +85,11 @@ export const SESSION_SECURITY = {
   HTTP_ONLY: true,
   SECURE: isProd,
 } as const;
+
+/**
+ * S3: admin access ends this long after sign-in, however active the session is
+ * (the general session above renews on use). Checked by verifyAdmin().
+ */
+export const ADMIN_SESSION = {
+  MAX_AGE_SECONDS: 8 * 60 * 60,
+} as const;
