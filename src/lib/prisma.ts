@@ -1,3 +1,4 @@
+import { PrismaPg } from '@prisma/adapter-pg';
 import { PrismaClient } from '@/generated/prisma/client';
 import { env } from '@/lib/env';
 
@@ -6,7 +7,20 @@ const globalForPrisma = globalThis as unknown as {
   prismaAdmin: PrismaClient | undefined;
 };
 
-export const prisma = globalForPrisma.prisma ?? new PrismaClient();
+/**
+ * Prisma 7 talks to Postgres through node-pg. Its pool would otherwise wait
+ * forever for a connection; these restore Prisma 6's timeouts.
+ */
+function createClient(connectionString: string): PrismaClient {
+  const adapter = new PrismaPg({
+    connectionString,
+    connectionTimeoutMillis: 5_000,
+    idleTimeoutMillis: 300_000,
+  });
+  return new PrismaClient({ adapter });
+}
+
+export const prisma = globalForPrisma.prisma ?? createClient(env.DATABASE_URL);
 
 if (process.env.NODE_ENV !== 'production') {
   globalForPrisma.prisma = prisma;
@@ -25,6 +39,6 @@ export function getAdminPrisma(): PrismaClient {
     // silently show zero rows under RLS.
     throw new Error('ADMIN_DATABASE_URL is not set (web_admin role connection)');
   }
-  globalForPrisma.prismaAdmin = new PrismaClient({ datasourceUrl: url });
+  globalForPrisma.prismaAdmin = createClient(url);
   return globalForPrisma.prismaAdmin;
 }

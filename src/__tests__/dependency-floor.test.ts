@@ -2,7 +2,9 @@
  * Security floor for framework packages (MASTER.md S16).
  * Fails if an installed version drops below the release that fixes the
  * critical/high advisories we were exposed to (Next.js Server Actions DoS and
- * proxy bypass; Auth.js fail-open on configuration errors).
+ * proxy bypass; Auth.js fail-open on configuration errors). Prisma 7 and its
+ * config parser's dependencies (deepmerge-ts stack exhaustion, effect ReDoS)
+ * are pinned the same way (MASTER.md S18).
  */
 
 import { readFileSync } from 'fs';
@@ -14,6 +16,10 @@ const FLOORS: Record<string, string> = {
   '@auth/core': '0.41.3',
   sharp: '0.35.6',
   zod: '4.6.7',
+  prisma: '7.10.1',
+  '@prisma/client': '7.10.1',
+  'deepmerge-ts': '8.0.0',
+  effect: '3.22.1',
 };
 
 function installedVersion(pkg: string): string {

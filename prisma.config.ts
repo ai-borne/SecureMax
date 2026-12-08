@@ -8,10 +8,10 @@ export default defineConfig({
   migrations: {
     path: 'prisma/migrations',
   },
-  engine: 'classic',
   datasource: {
     // CLI (migrate/db pull) needs the table owner; the runtime client uses
-    // DATABASE_URL (least-privilege web_app role) from schema.prisma.
+    // DATABASE_URL (least-privilege web_app role) via the pg adapter in
+    // src/lib/prisma.ts.
     url: process.env.MIGRATE_DATABASE_URL ?? env('DATABASE_URL'),
   },
 });
