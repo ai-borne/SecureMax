@@ -20,6 +20,7 @@ export {
   RATE_LIMITS,
   ENCRYPTION,
   SESSION_SECURITY,
+  ADMIN_SESSION,
   buildContentSecurityPolicy,
 } from './security';
 export {

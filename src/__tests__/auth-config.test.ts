@@ -42,6 +42,7 @@ describe('handleSession callback', () => {
       role: '',
       track: '',
       consentAt: null,
+      authTime: null,
     };
     const token = {
       sub: 'user-1',
@@ -66,6 +67,7 @@ describe('handleSession callback', () => {
       role: '',
       track: '',
       consentAt: null,
+      authTime: null,
     };
     const result = handleSession(sessionUser, {});
     expect(result.id).toBe('');

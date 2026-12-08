@@ -61,6 +61,7 @@ export const authConfig: NextAuthConfig = {
           role: '',
           track: '',
           consentAt: null,
+          authTime: null,
         },
         token,
       );

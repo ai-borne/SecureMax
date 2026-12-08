@@ -4,14 +4,13 @@
  */
 
 import { redirect } from 'next/navigation';
-import { auth } from '@/lib/auth';
-import { USER_ROLE } from '@/config/strings';
+import { verifyAdmin } from '@/lib/admin/auth';
 import { AdminNav } from './_components/AdminNav';
 import { IdleLogout } from './_components/IdleLogout';
 
 export default async function AdminLayout({ children }: { children: React.ReactNode }) {
-  const session = await auth();
-  if (!session?.user || session.user.role !== USER_ROLE.ADMIN) {
+  // S3: DB role + admin lifetime, not just the token role.
+  if (!(await verifyAdmin())) {
     redirect('/auth/signin?callbackUrl=/admin');
   }
 
