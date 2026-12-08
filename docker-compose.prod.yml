@@ -27,8 +27,11 @@ services:
   nextjs:
     ports: !reset []
     environment:
-      DATABASE_URL: 'postgresql://web_app:${WEB_APP_DB_PASSWORD}@postgres:5432/${POSTGRES_DB:-raivan_global}?schema=public&sslmode=require'
-      ADMIN_DATABASE_URL: 'postgresql://web_admin:${WEB_ADMIN_DB_PASSWORD:?WEB_ADMIN_DB_PASSWORD must be set in .env.docker}@postgres:5432/${POSTGRES_DB:-raivan_global}?schema=public&sslmode=require'
+      # Prisma 7 connects through node-pg, which reads a bare sslmode=require as
+      # full verification and rejects the self-signed cert. uselibpqcompat keeps
+      # libpq's meaning: encrypted, cert not verified (as before).
+      DATABASE_URL: 'postgresql://web_app:${WEB_APP_DB_PASSWORD}@postgres:5432/${POSTGRES_DB:-raivan_global}?schema=public&uselibpqcompat=true&sslmode=require'
+      ADMIN_DATABASE_URL: 'postgresql://web_admin:${WEB_ADMIN_DB_PASSWORD:?WEB_ADMIN_DB_PASSWORD must be set in .env.docker}@postgres:5432/${POSTGRES_DB:-raivan_global}?schema=public&uselibpqcompat=true&sslmode=require'
       # NextAuth v5 sits behind Caddy; trust its X-Forwarded-Host header.
       AUTH_TRUST_HOST: 'true'
 
