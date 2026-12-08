@@ -23,20 +23,20 @@
     "check:file-length": "./scripts/check-file-length.sh"
   },
   "dependencies": {
-    "@auth/prisma-adapter": "^2.11.2",
+    "@auth/prisma-adapter": "^2.11.3",
     "@heroicons/react": "^2.2.0",
     "@prisma/client": "^6",
     "@sentry/nextjs": "11.19.0",
     "@upstash/redis": "^1.38.0",
-    "next": "16.2.6",
-    "next-auth": "^5.0.0-beta.31",
+    "next": "16.5.1",
+    "next-auth": "^5.0.0-beta.32",
     "react": "19.2.4",
     "react-dom": "19.2.4",
     "resend": "^6.12.3",
     "sanitize-html": "^2.18.2",
     "server-only": "^0.0.1",
     "tailwind-merge": "^3.6.0",
-    "zod": "^4.4.3"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@playwright/test": "^1.60.0",
@@ -53,7 +53,7 @@
     "@types/sanitize-html": "^2.16.2",
     "concurrently": "^9.2.1",
     "eslint": "^9",
-    "eslint-config-next": "16.2.6",
+    "eslint-config-next": "16.5.1",
     "jest": "^29",
     "jest-axe": "^10.0.0",
     "jest-environment-jsdom": "^29.7.0",
