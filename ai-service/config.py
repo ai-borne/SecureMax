@@ -20,6 +20,9 @@ class Settings(BaseSettings):
 
     gemini_api_key: str = ""
     encryption_key: str = ""
+    # S5: during a key rotation, the key that was ENCRYPTION_KEY before. Read-only; remove it
+    # once scripts/reencrypt.py has moved every row to the current key.
+    encryption_key_previous: str = ""
     allow_insecure_local: bool = False
     dev_bypass_session_check: bool = False
     # Local development only: "fake" makes no Gemini calls, "flash" uses the cheap

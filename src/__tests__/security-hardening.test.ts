@@ -161,12 +161,12 @@ describe('Encryption key versioning', () => {
     expect(ENCRYPTION.KEY_VERSION_PREFIX.length).toBeGreaterThan(0);
   });
 
-  it('encrypt() output starts with version prefix v1:', () => {
+  it('encrypt() output starts with a key-id tag (S5: k<8 hex>:)', () => {
     process.env.ENCRYPTION_KEY = 'a'.repeat(64);
     jest.resetModules();
     const { encrypt } = require('@/lib/encryption');
     const result = encrypt('test plaintext');
-    expect(result).toMatch(/^v1:/);
+    expect(result).toMatch(/^k[0-9a-f]{8}:/);
   });
 
   it('decrypt() handles versioned ciphertext correctly', () => {
@@ -182,8 +182,9 @@ describe('Encryption key versioning', () => {
     process.env.ENCRYPTION_KEY = 'a'.repeat(64);
     jest.resetModules();
     const { encrypt, decrypt } = require('@/lib/encryption');
-    const versioned = encrypt('legacy test');
-    const unversioned = versioned.replace(/^v1:/, '');
+    const tagged = encrypt('legacy test');
+    const unversioned = tagged.replace(/^k[0-9a-f]{8}:/, ''); // the pre-S5 payload: iv:tag:data
+    expect(unversioned).not.toBe(tagged);
     const decrypted = decrypt(unversioned);
     expect(decrypted).toBe('legacy test');
   });

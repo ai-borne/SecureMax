@@ -30,11 +30,11 @@ describe('Encryption (AES-256-GCM)', () => {
     expect(a).not.toBe(b);
   });
 
-  it('ciphertext has 4 parts (v1:iv:tag:data)', () => {
+  it('ciphertext has 4 parts (k<key id>:iv:tag:data), see encryption-keyring.test.ts', () => {
     const encrypted = encrypt('test');
     const parts = encrypted.split(':');
     expect(parts).toHaveLength(4);
-    expect(parts[0]).toBe('v1');
+    expect(parts[0]).toMatch(/^k[0-9a-f]{8}$/);
   });
 
   it('throws on tampered ciphertext', () => {

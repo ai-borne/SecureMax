@@ -11,7 +11,7 @@ import asyncpg
 import report_repository as rpt_repo
 import session_repository as repo
 from config import get_settings
-from crypto import decrypt, derive_key, encrypt_bytes
+from crypto import KeyRing, decrypt, encrypt_bytes
 from db import acquire_for_tenant
 from gemini_client import GeminiClient
 from report.constants import (
@@ -27,7 +27,11 @@ from report.stage_log import log_stage
 
 logger = logging.getLogger(__name__)
 _settings = get_settings()
-_enc_key = derive_key(_settings.encryption_key) if _settings.encryption_key else None
+_enc_key = (
+    KeyRing(_settings.encryption_key, _settings.encryption_key_previous)
+    if _settings.encryption_key
+    else None
+)
 
 ERR_ENCRYPTION_NOT_CONFIGURED = "Encryption key not configured — cannot store report"
 ERR_PDF_RENDER_FAILED = "PDF rendering failed"
