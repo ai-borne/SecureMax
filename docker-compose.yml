@@ -127,5 +127,21 @@ services:
       postgres:
         condition: service_healthy
 
+  # One-off key rotation (S5b): `dc run --rm reencrypt` is a dry run; add
+  # `python scripts/reencrypt.py --apply` to write. Runs as the db_admin role, by hand
+  # (Rule 15 exception). Steps: DEPLOY.md, "Rotating ENCRYPTION_KEY".
+  reencrypt:
+    profiles: ['tools']
+    build:
+      context: ./ai-service
+      dockerfile: ../Dockerfile.backend
+    env_file: .env.docker
+    environment:
+      MIGRATE_DATABASE_URL: 'postgresql://${POSTGRES_USER:-postgres}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-raivan_global}'
+    command: ['python', 'scripts/reencrypt.py']
+    depends_on:
+      postgres:
+        condition: service_healthy
+
 volumes:
   pgdata:

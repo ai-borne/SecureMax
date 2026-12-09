@@ -51,6 +51,10 @@ services:
     environment:
       MIGRATE_DATABASE_URL: 'postgresql://${POSTGRES_USER:-postgres}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-raivan_global}?sslmode=require'
 
+  reencrypt:
+    environment:
+      MIGRATE_DATABASE_URL: 'postgresql://${POSTGRES_USER:-postgres}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-raivan_global}?sslmode=require'
+
   seed:
     environment:
       DATABASE_URL: 'postgresql+asyncpg://app_user:${APP_USER_DB_PASSWORD}@postgres:5432/${POSTGRES_DB:-raivan_global}?sslmode=require'

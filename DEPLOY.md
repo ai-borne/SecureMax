@@ -60,7 +60,8 @@ Copy the CPP source files into `~/app/cpp-pdfs/` (they are not in git), e.g.
 `scp -r cpp-pdfs deploy@<VPS_IP>:~/app/`.
 
 `ENCRYPTION_KEY` encrypts answers and reports at rest. **Store a copy off the server** (password
-manager). Losing it makes all encrypted data unreadable.
+manager). Losing it makes all encrypted data unreadable. To replace it, see "Rotating
+ENCRYPTION_KEY" below.
 
 ## 4. Database: migrate → provision roles → seed
 
@@ -144,7 +145,7 @@ caches that layer, so a plain `--build` keeps the old packages. CI scans freshly
 fails on fixable high/critical findings; when it does, or about monthly, rebuild without the cache:
 
 ```bash
-dc build --pull --no-cache nextjs fastapi migrate provision seed
+dc build --pull --no-cache nextjs fastapi migrate provision seed reencrypt
 dc up -d
 ```
 
@@ -201,6 +202,47 @@ a failure ping or a missing one. Create four heartbeats in Better Stack:
 Copy the four placeholder lines from `.env.docker.example` into `.env.docker`, then set each
 with `./deploy/set-env.sh <KEY>` and run `dc up -d` (FastAPI reads the job URLs at start;
 `backup.sh` reads its URL on every run).
+
+### Rotating ENCRYPTION_KEY (S5)
+
+Do it at once if the key may have leaked; otherwise on a schedule. One key string protects answers
+and AI reasoning (FastAPI), report PDFs (FastAPI) and stored API keys (Next.js); it must be 64 hex
+characters. Every ciphertext names the key that wrote it, so the old key keeps working while the
+`reencrypt` job moves all data to the new one. This is the second permitted overwrite of audit data
+(CLAUDE.md, Rule 15): the ciphertext changes, the plaintext never does.
+
+1. **Backup first.** `./deploy/backup.sh`, and confirm the copy reached R2.
+2. **New key, off the server first.** On your own machine run `openssl rand -hex 32` and save it
+   in the password manager (dated) before it touches the server. Keep the old key's entry too.
+3. **Switch.** The old key becomes read-only; new writes use the new key; old data still opens:
+
+   ```bash
+   cd ~/app
+   cp .env.docker .env.docker.pre-rotation && chmod 600 .env.docker.pre-rotation
+   OLD=$(sed -n 's/^ENCRYPTION_KEY=//p' .env.docker)
+   sed -i '/^ENCRYPTION_KEY_PREVIOUS=/d' .env.docker
+   printf 'ENCRYPTION_KEY_PREVIOUS=%s\n' "$OLD" >> .env.docker
+   unset OLD
+   ./deploy/set-env.sh ENCRYPTION_KEY       # paste the new key (hidden input)
+   dc up -d nextjs fastapi
+   ```
+
+4. **Dry run.** `dc run --rm reencrypt`. Expect `undecryptable=0` on every table and the number of
+   values to move. If any value cannot be decrypted, nothing was written: the log names the table
+   and row ids; fix `ENCRYPTION_KEY_PREVIOUS` and repeat. Exit 3 means a key is not 64 hex chars.
+5. **Apply.** `dc run --rm reencrypt python scripts/reencrypt.py --apply | tee ~/rotation-$(date +%F).log`
+   (counts and row ids only, no values). Exit 0 and "Done: every value uses the current key" is
+   success. Exit 2: something changed while it ran, so run it again. Exit 1: it stopped; read why.
+6. **Check.** Admin → API keys page loads, a paid report PDF opens, a test audit takes an answer.
+7. **Retire the old key.** Delete the `ENCRYPTION_KEY_PREVIOUS=` line from `.env.docker`, delete
+   `.env.docker.pre-rotation`, `dc up -d nextjs fastapi`. Note the date and the log's counts in
+   MASTER.md.
+8. **Backups.** Hourly backups taken before the rotation still hold data under the old key: keep
+   the old key in the password manager until the last of them has aged out of R2, and treat them as
+   exposed if that key leaked.
+
+**Rollback** (any time before step 7): make the old key `ENCRYPTION_KEY` again and the new one
+`ENCRYPTION_KEY_PREVIOUS`, then `dc up -d nextjs fastapi`. Values written under either key open.
 
 ## Troubleshooting
 
