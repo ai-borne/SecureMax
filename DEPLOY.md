@@ -139,6 +139,15 @@ dc run --rm --build migrate
 dc up -d --build
 ```
 
+**OS security updates (S4).** Both Dockerfiles run `apk upgrade` / `apt-get upgrade`, but Docker
+caches that layer, so a plain `--build` keeps the old packages. CI scans freshly built images and
+fails on fixable high/critical findings; when it does, or about monthly, rebuild without the cache:
+
+```bash
+dc build --pull --no-cache nextjs fastapi migrate provision seed
+dc up -d
+```
+
 ### One-time: admin database roles (migration `20261127120000_rls_admin_roles`)
 
 Admin pages and report recovery now connect as separate `web_admin` / `app_admin` roles.
