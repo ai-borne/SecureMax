@@ -151,11 +151,13 @@ jobs:
 
       # Fails on high-severity findings in application code (tests are excluded).
       - name: Bandit security scan
+        if: ${{ !cancelled() }}
         run: |
           cd ai-service
           bandit -r . -q --severity-level high -x ./tests,./.venv
 
       - name: Python dependency audit (pip-audit)
+        if: ${{ !cancelled() }}
         run: |
           cd ai-service
           pip-audit -r requirements.txt --progress-spinner off
@@ -478,6 +480,7 @@ jobs:
       # Scans the whole git history with the default rules plus .gitleaks.toml;
       # reviewed findings are listed in .gitleaksignore.
       - name: Gitleaks secret scan
+        if: ${{ !cancelled() }}
         run: |
           VERSION=8.30.1
           curl -sSfL -o gitleaks.tar.gz "https://github.com/gitleaks/gitleaks/releases/download/v${VERSION}/gitleaks_${VERSION}_linux_x64.tar.gz"

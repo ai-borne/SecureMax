@@ -55,6 +55,13 @@ describe('scan steps can fail the build', () => {
   });
 });
 
+describe('one failing step does not hide the other scans in its job', () => {
+  it.each([/Bandit/, /pip-audit/, /Gitleaks/])('%s runs even if an earlier step failed', (name) => {
+    const step = scanSteps.find((s) => name.test(s.name));
+    expect(step?.text).toMatch(/if:\s*\$\{\{\s*!cancelled\(\)\s*\}\}/);
+  });
+});
+
 describe('Trivy', () => {
   it('runs on both images and on the repository', () => {
     expect(trivySteps.filter((s) => /image-ref/.test(s.text)).length).toBeGreaterThanOrEqual(1);
