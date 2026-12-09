@@ -18,7 +18,7 @@ PUBLIC_HOST = "feed.public.test"
 PRIVATE_NAME = "db.internal.test"  # Docker-style name that resolves to a private IP
 PRIVATE_IP = "172.18.0.5"
 
-Route = Callable[["HostileServer"], tuple[int, dict[str, str], str]]
+Route = Callable[["HostileServer"], tuple[int, dict[str, str], str | bytes]]
 
 
 class HostileServer:
@@ -37,7 +37,7 @@ class HostileServer:
                 server.hits.append(self.path)
                 route = server.routes.get(self.path)
                 status, headers, body = route(server) if route else (404, {}, "")
-                data = body.encode()
+                data = body if isinstance(body, bytes) else body.encode()
                 self.send_response(status)
                 headers = {"Content-Type": "text/html", **headers}
                 for k, v in headers.items():
