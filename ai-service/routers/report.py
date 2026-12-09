@@ -32,7 +32,7 @@ from constants import (
     ERR_SESSION_NOT_FOUND,
     SESSION_COMPLETED,
 )
-from crypto import decrypt_bytes, derive_key
+from crypto import KeyRing, decrypt_bytes
 from db import get_bypass_db, get_user_db
 from questionnaire import get_node_map
 from report.background import (
@@ -56,7 +56,11 @@ from report.schemas import (
 from report.summary_view import free_summary_view
 
 _settings = get_settings()
-_enc_key = derive_key(_settings.encryption_key) if _settings.encryption_key else None
+_enc_key = (
+    KeyRing(_settings.encryption_key, _settings.encryption_key_previous)
+    if _settings.encryption_key
+    else None
+)
 
 logger = logging.getLogger(__name__)
 router = APIRouter(prefix="/report", tags=["report"])

@@ -28,7 +28,7 @@ from constants import (
     SESSION_COMPLETED,
 )
 from cpp_repository import get_relevant_chunks
-from crypto import decrypt, derive_key, encrypt
+from crypto import Key, KeyRing, decrypt, encrypt
 from db import get_user_db
 from models import (
     ResumeSessionRequest,
@@ -44,10 +44,14 @@ router = APIRouter(prefix="/questionnaire", tags=["questionnaire"])
 logger = logging.getLogger(__name__)
 
 _settings = get_settings()
-_enc_key = derive_key(_settings.encryption_key) if _settings.encryption_key else None
+_enc_key = (
+    KeyRing(_settings.encryption_key, _settings.encryption_key_previous)
+    if _settings.encryption_key
+    else None
+)
 
 
-def _require_enc_key() -> bytes:
+def _require_enc_key() -> Key:
     if _enc_key is None:
         raise HTTPException(status_code=500, detail="Encryption key not configured")
     return _enc_key
@@ -283,7 +287,7 @@ def _validate_answer_options(node: dict, answer: str | list[str]) -> None:
 def _decrypt_context_events(
     raw_events: list[dict],
     node_map: dict,
-    enc_key: bytes,
+    enc_key: Key,
 ) -> list[dict]:
     """Build a human-readable event list for AI context: decrypt answers + resolve question text."""
     result = []
@@ -323,7 +327,7 @@ async def _build_answer_response(
     session_id: str,
     branch: BranchResult,
     node_map: dict,
-    enc_key: bytes,
+    enc_key: Key,
     citations: list[str],
 ) -> SubmitAnswerResponse:
     next_id = branch.target_id

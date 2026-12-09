@@ -18,7 +18,7 @@ from constants import (
     TABLE_AUDIT_SESSIONS,
     TABLE_SESSION_EVENTS,
 )
-from crypto import decrypt
+from crypto import Key, decrypt
 from scoring import compute_radar_scores
 
 logger = logging.getLogger(__name__)
@@ -203,7 +203,7 @@ async def mark_report_ready(
     )
 
 
-def _decrypt_event_row(row: Any, encryption_key: bytes, session_id: str) -> dict:
+def _decrypt_event_row(row: Any, encryption_key: Key, session_id: str) -> dict:
     """Shared helper: decrypt one event row into a plain dict."""
     answer = decrypt(row["answer_encrypted"], encryption_key)
     try:
@@ -225,7 +225,7 @@ def _decrypt_event_row(row: Any, encryption_key: bytes, session_id: str) -> dict
 async def get_radar_scores(
     conn: asyncpg.Connection,
     session_id: str,
-    encryption_key: bytes,
+    encryption_key: Key,
 ) -> dict[str, float]:
     """Compute radar scores from persisted events."""
     rows = await conn.fetch(

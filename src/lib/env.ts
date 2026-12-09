@@ -102,6 +102,10 @@ export const env = {
   get ENCRYPTION_KEY(): string {
     return read('ENCRYPTION_KEY');
   },
+  /** S5: during a key rotation, the key that was ENCRYPTION_KEY before (decrypt-only). */
+  get ENCRYPTION_KEY_PREVIOUS(): string {
+    return read('ENCRYPTION_KEY_PREVIOUS');
+  },
   get ADMIN_EMAIL(): string {
     return read('ADMIN_EMAIL');
   },
