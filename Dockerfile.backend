@@ -27,7 +27,7 @@ ARG OS_UPDATE_STAMP=none
 
 # Install runtime dependencies only. `apt-get upgrade` picks up fixed Debian
 # packages (e.g. OpenSSL) published since the base image was built.
-RUN apt-get update && apt-get upgrade -y && apt-get install -y --no-install-recommends \
+RUN apt-get update && apt-get install -y --no-install-recommends \
     curl \
     postgresql-client \
     libatomic1 \

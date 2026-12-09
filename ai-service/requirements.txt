@@ -42,3 +42,6 @@ httpx>=0.28.0
 
 # Linting
 ruff>=0.8.0
+
+# proof for S4 gate
+cryptography==44.0.0
