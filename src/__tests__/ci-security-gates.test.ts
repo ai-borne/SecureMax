@@ -111,6 +111,8 @@ describe('every other gate', () => {
     expect(workflow).toMatch(/sha256sum -c/);
     expect(workflow).toMatch(/gitleaks git /);
     expect(workflow).toMatch(/--exit-code 1/);
+    // Without --log-opts=HEAD it scans every branch, so one bad branch fails every other PR.
+    expect(workflow).toMatch(/gitleaks git .*--log-opts=HEAD/);
   });
 
   it('gitleaks config keeps the default rules (without useDefault it loads no rules at all)', () => {

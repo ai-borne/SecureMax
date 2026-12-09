@@ -477,7 +477,7 @@ jobs:
           trivyignores: '.trivyignore.yaml'
 
       # The CLI is free; gitleaks-action needs a paid licence for organisation repos.
-      # Scans the whole git history with the default rules plus .gitleaks.toml;
+      # Scans the history of the checked-out commit (not other branches) with the default rules plus .gitleaks.toml;
       # reviewed findings are listed in .gitleaksignore.
       - name: Gitleaks secret scan
         if: ${{ !cancelled() }}
@@ -486,7 +486,7 @@ jobs:
           curl -sSfL -o gitleaks.tar.gz "https://github.com/gitleaks/gitleaks/releases/download/v${VERSION}/gitleaks_${VERSION}_linux_x64.tar.gz"
           echo "551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb  gitleaks.tar.gz" | sha256sum -c -
           tar -xzf gitleaks.tar.gz gitleaks
-          ./gitleaks git . --redact --no-banner --exit-code 1
+          ./gitleaks git . --redact --no-banner --exit-code 1 --log-opts=HEAD
 
   # ============================================================================
   # CODE QUALITY SUMMARY
