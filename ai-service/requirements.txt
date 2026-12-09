@@ -14,7 +14,7 @@ google-genai>=1.0.0
 httpx>=0.28.0
 
 # Error reporting (privacy settings in monitoring.py rely on the 3.x options)
-sentry-sdk[fastapi]>=3.0.1,<4
+sentry-sdk[fastapi]>=3.0.2,<4
 
 # PDF Processing
 PyMuPDF>=1.23.0
