@@ -215,6 +215,8 @@ Every session — questions asked, answers given, AI reasoning, findings generat
 
 **Exception — DPDP erasure** (the only permitted overwrite): when a user exercises their right to erasure, their answer and AI-reasoning content is overwritten and stamped with `anonymised_at`, their sessions' scores and property/facility type are cleared (status `erased`), their name and email are replaced with placeholders, and their report PDFs are deleted. Question IDs, timestamps, domain citations and the erasure record itself are kept. Implemented in `src/app/api/user/erasure/route.ts`; the DB grants allow exactly these columns (`scripts/verify-db-roles.sql`). Retention period for the anonymised record: to be confirmed with legal before pilot clients.
 
+**Exception — key rotation** (the second permitted overwrite, decided 2026-12-09): `ai-service/scripts/reencrypt.py` replaces the ciphertext in `session_events.answer_encrypted` / `ai_reasoning_encrypted` (and in `report_artifacts.pdf_encrypted` and `api_keys`) with the same plaintext encrypted under the current `ENCRYPTION_KEY`. It is run by hand as db_admin only; the app's DB grants do not change (`app_user` still cannot update `session_events`). It first checks that every value decrypts, verifies each new value before writing, never overwrites a value or an erasure that changed since it was read, skips DPDP-erased rows, and logs counts and row ids only. Runbook: `DEPLOY.md`, "Rotating ENCRYPTION_KEY".
+
 ### Rule 16 — Database Safety: Role-Based Access Control
 
 Database is split by role to prevent accidental deletion or unauthorized writes:

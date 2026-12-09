@@ -23,6 +23,8 @@ class Settings(BaseSettings):
     # S5: during a key rotation, the key that was ENCRYPTION_KEY before. Read-only; remove it
     # once scripts/reencrypt.py has moved every row to the current key.
     encryption_key_previous: str = ""
+    # S5b: db_admin DSN, set only on the one-off `reencrypt` compose service; the app never uses it.
+    migrate_database_url: str = ""
     allow_insecure_local: bool = False
     dev_bypass_session_check: bool = False
     # Local development only: "fake" makes no Gemini calls, "flash" uses the cheap

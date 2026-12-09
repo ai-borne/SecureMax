@@ -23,6 +23,8 @@ FastAPI app entry: `main.py` (app factory, mounts routers, initializes Gemini cl
 
 **Gemini Integration** (`gemini_client.py`): Single module owning all Gemini calls. Never import `google.genai` directly in other modules. Wrapper includes retry logic and exponential backoff.
 
+**Encryption & key rotation** (`crypto.py`, `rotation.py`): `KeyRing` encrypts with `ENCRYPTION_KEY` and also reads `ENCRYPTION_KEY_PREVIOUS`; every new ciphertext names its key. Pass a `KeyRing` (never a raw key) to `encrypt`/`decrypt`/`encrypt_bytes`/`decrypt_bytes`. `rotation.py` + `scripts/reencrypt.py` move all data to the current key (db_admin, by hand: Rule 15 exception, runbook in `DEPLOY.md`). `api_key_crypto.py` mirrors the Next.js `api_keys` format for that job only.
+
 ---
 
 ## Database Safety & Operations

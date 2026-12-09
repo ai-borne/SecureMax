@@ -111,6 +111,17 @@ describe('rotation', () => {
   });
 });
 
+describe('cross-language (the S5b rotation job is written in Python)', () => {
+  it('decrypts ciphertext written by ai-service/api_key_crypto.py', () => {
+    // Produced by ApiKeyRing('a' * 64).encrypt('python-wrote-this'); the key is OLD here.
+    const fromPython =
+      'kffe054fe:493a915d4c935d3c85993985343232a7:f27764eb2a4f29753b93566b5b0b9baa:ffc4e155160e52f76de1a2622890ba916d';
+    useKeys(OLD);
+    expect(decrypt(fromPython)).toBe('python-wrote-this');
+    expect(isCurrentKey(fromPython)).toBe(true);
+  });
+});
+
 describe('failure modes', () => {
   it('rejects tampered tagged ciphertext', () => {
     useKeys(NEW);
