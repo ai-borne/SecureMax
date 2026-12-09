@@ -19,6 +19,7 @@ from scraper.fetchers import fetch_news_api_tier, fetch_playwright_tier_wrapper,
 from scraper.gatekeeper import compute_composite_score, fallback_scores
 from scraper.models import ProcessedArticle, RawArticle, SourceHealth
 from scraper.sources import SECURITY_KEYWORDS
+from scraper.url_guard import article_link_allowed
 from untrusted import has_injection_marker, redact_contacts, sanitize_untrusted
 
 logger = logging.getLogger(__name__)
@@ -109,6 +110,10 @@ async def run_pipeline(
 
         for article in raw_articles:
             stats["fetched"] += 1
+            if not article_link_allowed(article.url):  # S7: never store file://, internal hosts
+                logger.warning("S7 dropped article with unsafe link from %s", article.source_name)
+                stats["rejected_untrusted"] += 1
+                continue
             article = _screen_untrusted(article)
             if article is None:
                 stats["rejected_untrusted"] += 1
