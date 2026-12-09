@@ -31,7 +31,10 @@ def strip_html(text: str) -> str:
 
 from config import get_settings
 from newsletter.constants import DOMAIN_KEYWORD_MAP
+from scraper.browser_proxy import BrowserProxy
 from scraper.models import RawArticle
+from scraper.safe_http import pinned_client, safe_get
+from scraper.url_guard import check_url
 
 logger = logging.getLogger(__name__)
 
@@ -96,8 +99,8 @@ _RSS_HEADERS = {
 
 async def fetch_rss_feed(feed_url: str, source_name: str) -> list[RawArticle]:
     """Tier 2: RSS feeds — stable, niche sources."""
-    async with httpx.AsyncClient(timeout=30, follow_redirects=True, headers=_RSS_HEADERS) as client:
-        resp = await client.get(feed_url)
+    async with pinned_client(timeout=30, headers=_RSS_HEADERS) as client:  # S7
+        resp = await safe_get(client, feed_url)
         if resp.status_code != 200:
             raise ConnectionError(f"RSS feed returned {resp.status_code}")
 
@@ -162,6 +165,9 @@ RSS_FEEDS = get_rss_feeds()
 
 PLAYWRIGHT_TARGETS = get_playwright_targets()
 
+# S7: WebRTC UDP bypasses the proxy; only the "force" variant of the flag stops it.
+BROWSER_ARGS = ["--force-webrtc-ip-handling-policy=disable_non_proxied_udp"]
+
 
 async def fetch_playwright_tier() -> list[RawArticle]:
     """Tier 3: Playwright — fragile, last resort for sites without RSS/API."""
@@ -173,11 +179,16 @@ async def fetch_playwright_tier() -> list[RawArticle]:
         return []
 
     try:
-        async with async_playwright() as p:
-            browser = await p.chromium.launch(headless=True)
+        # S7: all browser traffic goes through the validating proxy; no service workers.
+        async with async_playwright() as p, BrowserProxy() as proxy_url:
+            browser = await p.chromium.launch(
+                headless=True, proxy={"server": proxy_url}, args=BROWSER_ARGS
+            )
+            context = await browser.new_context(service_workers="block")
             for target in PLAYWRIGHT_TARGETS:
-                page = await browser.new_page()
+                page = await context.new_page()
                 try:
+                    check_url(target["url"])
                     await page.goto(
                         target["url"],
                         timeout=15000,
