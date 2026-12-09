@@ -43,6 +43,10 @@ FROM node:24-alpine
 
 WORKDIR /app
 
+# CI passes the date here so Docker's layer cache cannot keep serving packages
+# from before a security fix (the upgrade below re-runs when it changes).
+ARG OS_UPDATE_STAMP=none
+
 # dumb-init for proper signal handling. `apk upgrade` picks up fixed Alpine
 # packages. npm, npx, yarn and corepack are removed: the app starts with node
 # directly, and the copy of npm bundled in the base image carries its own

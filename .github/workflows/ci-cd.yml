@@ -6,6 +6,9 @@ on:
   pull_request:
     branches: [main, develop]
   workflow_dispatch:
+  # Weekly Monday 08:00 IST: new CVEs surface without needing a commit.
+  schedule:
+    - cron: '30 2 * * 1'
 
 env:
   REGISTRY: ghcr.io
@@ -23,12 +26,12 @@ jobs:
       matrix:
         node-version: [24.x]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           fetch-depth: 0
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: ${{ matrix.node-version }}
           cache: npm
@@ -65,10 +68,9 @@ jobs:
     runs-on: ubuntu-latest
     needs: frontend-quality
     steps:
-      - uses: actions/checkout@v4
-
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: ${{ env.NODE_VERSION }}
           cache: npm
@@ -83,7 +85,7 @@ jobs:
         continue-on-error: false
 
       - name: Upload coverage to Codecov
-        uses: codecov/codecov-action@v3
+        uses: codecov/codecov-action@ab904c41d6ece82784817410c45d8b8c02684457 # v3.1.6
         with:
           files: ./coverage/lcov.info
           flags: frontend
@@ -94,12 +96,10 @@ jobs:
     name: Frontend Security Scan
     runs-on: ubuntu-latest
     needs: frontend-quality
-    continue-on-error: true
     steps:
-      - uses: actions/checkout@v4
-
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: ${{ env.NODE_VERSION }}
           cache: npm
@@ -109,20 +109,9 @@ jobs:
         env:
           DATABASE_URL: 'postgresql://localhost/dummy'
 
+      # Fails on any high/critical advisory (production and dev dependencies).
       - name: Audit dependencies (npm audit)
-        run: npm audit --audit-level=moderate
-        continue-on-error: true
-
-      - name: OWASP Dependency Check
-        uses: dependency-check/Dependency-Check_Action@main
-        with:
-          project: 'Security-Crawler-Frontend'
-          path: '.'
-          format: 'JSON'
-          args: >
-            --enableExperimental
-            --enablePyPkg
-        continue-on-error: true
+        run: npm audit --audit-level=high
 
   # ============================================================================
   # BACKEND (FastAPI) — Lint, Type-Check, Test
@@ -134,10 +123,9 @@ jobs:
       matrix:
         python-version: ['3.11']
     steps:
-      - uses: actions/checkout@v4
-
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - name: Setup Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@7f4fc3e22c37d6ff65e88745f38bd3157c663f7c # v4.9.1
         with:
           python-version: ${{ matrix.python-version }}
           cache: pip
@@ -147,7 +135,7 @@ jobs:
           cd ai-service
           python -m pip install --upgrade pip
           pip install -r requirements.txt
-          pip install ruff bandit[toml]
+          pip install ruff bandit[toml] pip-audit
 
       - name: Ruff lint check
         run: |
@@ -161,11 +149,18 @@ jobs:
           ruff format --check .
         continue-on-error: false
 
+      # Fails on high-severity findings in application code (tests are excluded).
       - name: Bandit security scan
+        if: ${{ !cancelled() }}
         run: |
           cd ai-service
-          bandit -r . -f json -o bandit-report.json || true
-        continue-on-error: true
+          bandit -r . -q --severity-level high -x ./tests,./.venv
+
+      - name: Python dependency audit (pip-audit)
+        if: ${{ !cancelled() }}
+        run: |
+          cd ai-service
+          pip-audit -r requirements.txt --progress-spinner off
 
   backend-tests:
     name: Backend Unit & Integration Tests
@@ -186,10 +181,9 @@ jobs:
           - 5432:5432
 
     steps:
-      - uses: actions/checkout@v4
-
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - name: Setup Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@7f4fc3e22c37d6ff65e88745f38bd3157c663f7c # v4.9.1
         with:
           python-version: ${{ env.PYTHON_VERSION }}
           cache: pip
@@ -212,7 +206,7 @@ jobs:
         continue-on-error: false
 
       - name: Upload coverage to Codecov
-        uses: codecov/codecov-action@v3
+        uses: codecov/codecov-action@ab904c41d6ece82784817410c45d8b8c02684457 # v3.1.6
         with:
           files: ./ai-service/coverage.xml
           flags: backend
@@ -229,7 +223,6 @@ jobs:
     permissions:
       contents: read
       packages: write
-      security-events: write
 
     strategy:
       matrix:
@@ -243,43 +236,70 @@ jobs:
             context: ./ai-service
 
     steps:
-      - uses: actions/checkout@v4
-
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - name: Set up Docker Buildx
-        uses: docker/setup-buildx-action@v2
-
+        uses: docker/setup-buildx-action@885d1462b80bc1c1c7f0b00334ad271f09369c55 # v2.10.0
       - name: Log in to Container Registry
-        uses: docker/login-action@v2
+        uses: docker/login-action@465a07811f14bebb1938fbed4728c6a1ff8901fc # v2.2.0
         with:
           registry: ${{ env.REGISTRY }}
           username: ${{ github.actor }}
           password: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Build and push Docker image
-        uses: docker/build-push-action@v4
+      # Changes daily so Docker's layer cache cannot keep serving OS packages from
+      # before a security fix (the Dockerfiles run apk/apt upgrade after this ARG).
+      - name: OS update stamp
+        id: stamp
+        run: echo "day=$(date -u +%F)" >> "$GITHUB_OUTPUT"
+
+      # Built and loaded locally first: the scan below must pass before anything is pushed.
+      - name: Build Docker image
+        uses: docker/build-push-action@0a97817b6ade9f46837855d676c4cca3a2471fc9 # v4.2.1
         with:
           context: ${{ matrix.context }}
           file: ${{ matrix.dockerfile }}
-          push: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' }}
-          load: ${{ github.event_name != 'push' || github.ref != 'refs/heads/main' }}
+          load: true
+          build-args: OS_UPDATE_STAMP=${{ steps.stamp.outputs.day }}
+          tags: ${{ env.REGISTRY }}/${{ github.repository_owner }}/${{ matrix.image-name }}:${{ github.sha }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+      # Blocking: fixable HIGH/CRITICAL findings fail the build. Unfixed ones cannot
+      # be acted on, so they are only reported below. Allow-list: .trivyignore.yaml.
+      - name: Trivy image scan
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
+        with:
+          version: 'v0.77.0'
+          image-ref: ${{ env.REGISTRY }}/${{ github.repository_owner }}/${{ matrix.image-name }}:${{ github.sha }}
+          scanners: 'vuln,secret'
+          format: 'table'
+          severity: 'HIGH,CRITICAL'
+          ignore-unfixed: true
+          exit-code: '1'
+          trivyignores: '.trivyignore.yaml'
+
+      - name: Trivy image scan, unfixed findings (report only)
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
+        with:
+          version: 'v0.77.0'
+          image-ref: ${{ env.REGISTRY }}/${{ github.repository_owner }}/${{ matrix.image-name }}:${{ github.sha }}
+          scanners: 'vuln'
+          format: 'table'
+          severity: 'HIGH,CRITICAL'
+          exit-code: '0'
+
+      - name: Push Docker image
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: docker/build-push-action@0a97817b6ade9f46837855d676c4cca3a2471fc9 # v4.2.1
+        with:
+          context: ${{ matrix.context }}
+          file: ${{ matrix.dockerfile }}
+          push: true
+          build-args: OS_UPDATE_STAMP=${{ steps.stamp.outputs.day }}
           tags: |
             ${{ env.REGISTRY }}/${{ github.repository_owner }}/${{ matrix.image-name }}:${{ github.sha }}
             ${{ env.REGISTRY }}/${{ github.repository_owner }}/${{ matrix.image-name }}:latest
           cache-from: type=gha
-          cache-to: type=gha,mode=max
-
-      - name: Run Trivy vulnerability scanner
-        uses: aquasecurity/trivy-action@master
-        with:
-          image-ref: ${{ env.REGISTRY }}/${{ github.repository_owner }}/${{ matrix.image-name }}:${{ github.sha }}
-          format: 'sarif'
-          output: 'trivy-results.sarif'
-
-      - name: Upload Trivy results to GitHub Security
-        uses: github/codeql-action/upload-sarif@v3
-        with:
-          sarif_file: 'trivy-results.sarif'
-        continue-on-error: true
 
   # ============================================================================
   # DATABASE MIGRATIONS TEST
@@ -302,10 +322,9 @@ jobs:
           - 5432:5432
 
     steps:
-      - uses: actions/checkout@v4
-
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: ${{ env.NODE_VERSION }}
           cache: npm
@@ -372,16 +391,15 @@ jobs:
           - 5432:5432
 
     steps:
-      - uses: actions/checkout@v4
-
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: ${{ env.NODE_VERSION }}
           cache: npm
 
       - name: Setup Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@7f4fc3e22c37d6ff65e88745f38bd3157c663f7c # v4.9.1
         with:
           python-version: ${{ env.PYTHON_VERSION }}
 
@@ -439,32 +457,36 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: read
-      security-events: write
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           fetch-depth: 0
 
-      - name: Run Trivy filesystem scan
-        uses: aquasecurity/trivy-action@master
+      - name: Trivy filesystem scan
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
         with:
+          version: 'v0.77.0'
           scan-type: 'fs'
           scan-ref: '.'
-          format: 'sarif'
-          output: 'trivy-fs-results.sarif'
+          scanners: 'vuln,secret'
+          format: 'table'
+          severity: 'HIGH,CRITICAL'
+          ignore-unfixed: true
+          exit-code: '1'
+          trivyignores: '.trivyignore.yaml'
 
-      - name: Upload Trivy results
-        uses: github/codeql-action/upload-sarif@v3
-        with:
-          sarif_file: 'trivy-fs-results.sarif'
-        continue-on-error: true
-
-      - name: Gitleaks secret scanning
-        uses: gitleaks/gitleaks-action@v2
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        continue-on-error: true
+      # The CLI is free; gitleaks-action needs a paid licence for organisation repos.
+      # Scans the history of the checked-out commit (not other branches) with the default rules plus .gitleaks.toml;
+      # reviewed findings are listed in .gitleaksignore.
+      - name: Gitleaks secret scan
+        if: ${{ !cancelled() }}
+        run: |
+          VERSION=8.30.1
+          curl -sSfL -o gitleaks.tar.gz "https://github.com/gitleaks/gitleaks/releases/download/v${VERSION}/gitleaks_${VERSION}_linux_x64.tar.gz"
+          echo "551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb  gitleaks.tar.gz" | sha256sum -c -
+          tar -xzf gitleaks.tar.gz gitleaks
+          ./gitleaks git . --redact --no-banner --exit-code 1 --log-opts=HEAD
 
   # ============================================================================
   # CODE QUALITY SUMMARY
@@ -481,28 +503,22 @@ jobs:
         backend-tests,
         docker-build,
         migrations-test,
+        integration-tests,
         security,
       ]
     if: always()
 
     steps:
-      - name: Check Quality Gates
+      - name: Show job results
+        env:
+          NEEDS: ${{ toJSON(needs) }}
         run: |
-          echo "✅ Frontend Quality: ${{ needs.frontend-quality.result }}"
-          echo "✅ Frontend Tests: ${{ needs.frontend-tests.result }}"
-          echo "✅ Frontend Security: ${{ needs.frontend-security.result }}"
-          echo "✅ Backend Quality: ${{ needs.backend-quality.result }}"
-          echo "✅ Backend Tests: ${{ needs.backend-tests.result }}"
-          echo "✅ Docker Build: ${{ needs.docker-build.result }}"
-          echo "✅ Migrations Test: ${{ needs.migrations-test.result }}"
-          echo "✅ Security Scan: ${{ needs.security.result }}"
+          echo "$NEEDS" | jq -r 'to_entries[] | "\(.key): \(.value.result)"'
 
-      - name: Fail if critical checks failed
-        if: |
-          needs.frontend-quality.result == 'failure' ||
-          needs.frontend-tests.result == 'failure' ||
-          needs.backend-quality.result == 'failure' ||
-          needs.backend-tests.result == 'failure'
+      # Any failed or cancelled job (scans included) fails the pipeline and
+      # blocks the deploy jobs below. Skipped jobs (e.g. e2e on pull requests) pass.
+      - name: Fail if any job failed
+        if: contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled')
         run: exit 1
 
   # ============================================================================
@@ -518,8 +534,7 @@ jobs:
       url: https://staging.raivanglobal.com
 
     steps:
-      - uses: actions/checkout@v4
-
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - name: Deploy to staging
         run: |
           echo "Deploying to staging environment..."
@@ -543,10 +558,9 @@ jobs:
       deployments: write
 
     steps:
-      - uses: actions/checkout@v4
-
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - name: Create deployment
-        uses: chrnorm/deployment-action@v2
+        uses: chrnorm/deployment-action@500aa6a23c81ffa1acf71072aee3cfa2cc2e556a # v2.0.8
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           environment: production

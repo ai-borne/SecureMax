@@ -1,0 +1,59 @@
+# Dependency update PRs (MASTER.md S4). Weekly, Monday morning IST. Minor and patch
+# updates arrive as one grouped PR per ecosystem; major versions come one at a time
+# so each gets its own CI run. CI (build, tests, Trivy, gitleaks) is the reviewer.
+#
+# Docker note: Dependabot only recognises a file named `Dockerfile`, so it does NOT
+# see Dockerfile.frontend / Dockerfile.backend. It does read the `image:` lines in
+# docker-compose*.yml (Postgres, Caddy). The Node and Python base images are
+# covered by the weekly scheduled CI scan instead; bump them by hand.
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "08:00"
+      timezone: "Asia/Kolkata"
+    open-pull-requests-limit: 5
+    groups:
+      minor-and-patch:
+        update-types: ["minor", "patch"]
+
+  - package-ecosystem: "pip"
+    directory: "/ai-service"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "08:00"
+      timezone: "Asia/Kolkata"
+    open-pull-requests-limit: 5
+    groups:
+      minor-and-patch:
+        update-types: ["minor", "patch"]
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "08:00"
+      timezone: "Asia/Kolkata"
+    open-pull-requests-limit: 5
+    groups:
+      actions:
+        patterns: ["*"]
+
+  - package-ecosystem: "docker"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "08:00"
+      timezone: "Asia/Kolkata"
+    open-pull-requests-limit: 3
+    ignore:
+      - dependency-name: "node"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "python"
+        update-types: ["version-update:semver-major"]

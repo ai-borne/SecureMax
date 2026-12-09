@@ -46,6 +46,10 @@ describe('Dockerfile.frontend', () => {
     expect(runtime).toMatch(/apk upgrade/);
   });
 
+  it('runtime stage has a cache-busting stamp before the upgrade (CI passes the date)', () => {
+    expect(runtime).toMatch(/ARG OS_UPDATE_STAMP[\s\S]*apk upgrade/);
+  });
+
   it('runtime stage does not install the openssl package (Prisma 7 has no query engine)', () => {
     expect(runtime).not.toMatch(/apk add[^\n]*\bopenssl\b/);
   });
@@ -60,6 +64,10 @@ describe('Dockerfile.backend', () => {
 
   it('upgrades Debian packages in the runtime stage', () => {
     expect(runtimeStage).toMatch(/apt-get upgrade/);
+  });
+
+  it('has a cache-busting stamp before the upgrade (CI passes the date)', () => {
+    expect(runtimeStage).toMatch(/ARG OS_UPDATE_STAMP[\s\S]*apt-get upgrade/);
   });
 
   it('removes setuptools and wheel (vendored copies carry known CVEs; not used at runtime)', () => {
