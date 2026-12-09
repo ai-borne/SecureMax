@@ -509,7 +509,8 @@ jobs:
       - name: Show job results
         env:
           NEEDS: ${{ toJSON(needs) }}
-        run: echo "$NEEDS" | jq -r 'to_entries[] | "\(.key): \(.value.result)"'
+        run: |
+          echo "$NEEDS" | jq -r 'to_entries[] | "\(.key): \(.value.result)"'
 
       # Any failed or cancelled job (scans included) fails the pipeline and
       # blocks the deploy jobs below. Skipped jobs (e.g. e2e on pull requests) pass.
