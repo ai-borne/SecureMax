@@ -1,5 +1,10 @@
 title = "SecureMax Gitleaks Config"
 
+# Without `useDefault`, a custom config REPLACES gitleaks' built-in rules and the
+# scan finds nothing at all (found 2026-12-09, MASTER.md S4). Keep this block.
+[extend]
+useDefault = true
+
 [allowlist]
   description = "Ignore example/documentation strings in tool config directories"
   paths = [

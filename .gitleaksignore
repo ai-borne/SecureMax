@@ -1,0 +1,32 @@
+# Gitleaks findings reviewed 2026-12-09 (MASTER.md S4). One fingerprint per line: commit:file:rule:line.
+# Add an entry only after checking the value is not a live secret, and say why.
+
+# false positive: an identifier name, not a secret
+78e8e51e3955596d23efde43a7eb6c58727981ae:src/__tests__/linkedin-post-service.test.ts:linkedin-client-secret:23
+
+# false positive: an identifier name, not a secret
+78e8e51e3955596d23efde43a7eb6c58727981ae:src/lib/admin/linkedin-post-service.ts:linkedin-client-id:83
+
+# false positive: next variable name in a template
+c4269284e9e7a57a9684797f6f53cfbb2c81cbb8:ai-service/.env.example:generic-api-key:8
+
+# fake test fixture value
+7b7b87cc71de132349c9679a5d37f09f75b877d5:src/__tests__/env-config.test.ts:generic-api-key:19
+
+# placeholder token in a curl example in docs
+c7ed314474930fa5a75d1fbfa55b87f4439fd196:API-KEYS-SETUP-GUIDE.md:curl-auth-header:102
+
+# placeholder token in a curl example in docs
+c7ed314474930fa5a75d1fbfa55b87f4439fd196:API-KEYS-SETUP-GUIDE.md:curl-auth-header:125
+
+# REAL-FORMAT Google API key committed in a doc on 2026-05-12. Must be revoked in Google AI Studio / Cloud Console (MASTER.md S19); remove this line once revoked and history rewritten, or keep if revoked
+4e4ef8577ec18de330905893914d852f863af399:SECURITY-AUDIT-API-KEY.md:gcp-api-key:161
+
+# placeholder token in a curl example in docs
+9faac8849bf999e70293124ce2e07fab2b18d662:SECURITY-SETUP.md:curl-auth-header:33
+
+# placeholder token in a curl example in docs
+9faac8849bf999e70293124ce2e07fab2b18d662:SECURITY-SETUP.md:curl-auth-header:107
+
+# placeholder token in a curl example in docs
+9faac8849bf999e70293124ce2e07fab2b18d662:SECURITY-SETUP.md:curl-auth-header:148

@@ -21,6 +21,10 @@ FROM python:3.11-slim
 
 WORKDIR /app
 
+# CI passes the date here so Docker's layer cache cannot keep serving packages
+# from before a security fix (the upgrade below re-runs when it changes).
+ARG OS_UPDATE_STAMP=none
+
 # Install runtime dependencies only. `apt-get upgrade` picks up fixed Debian
 # packages (e.g. OpenSSL) published since the base image was built.
 RUN apt-get update && apt-get upgrade -y && apt-get install -y --no-install-recommends \

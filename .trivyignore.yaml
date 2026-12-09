@@ -1,0 +1,13 @@
+# Trivy allow-list (MASTER.md S4). For FIXABLE high/critical findings we choose to
+# defer, never for unfixed ones (those are already non-blocking). Every entry needs
+# a `statement` (why it is safe or why it waits) and an `expired_at` date: when it
+# passes the finding blocks CI again, and src/__tests__/ci-security-gates.test.ts
+# rejects an entry without both. Example:
+#
+#   vulnerabilities:
+#     - id: CVE-2026-00000
+#       paths:
+#         - "usr/local/lib/python3.11/site-packages/somepkg/*"
+#       statement: "Not reachable: we never call the vulnerable parser. Fix in next release."
+#       expired_at: 2027-01-15
+vulnerabilities: []
