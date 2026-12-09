@@ -229,7 +229,7 @@ characters. Every ciphertext names the key that wrote it, so the old key keeps w
 
 4. **Dry run.** `dc run --rm reencrypt`. Expect `undecryptable=0` on every table and the number of
    values to move. If any value cannot be decrypted, nothing was written: the log names the table
-   and row ids; fix `ENCRYPTION_KEY_PREVIOUS` and repeat. Exit 3 means a key is not 64 hex chars.
+   and row ids; fix `ENCRYPTION_KEY_PREVIOUS` and repeat. Exit 3 means a bad configuration: a key that is not 64 hex chars, a missing `MIGRATE_DATABASE_URL`, or a database it cannot reach.
 5. **Apply.** `dc run --rm reencrypt python scripts/reencrypt.py --apply | tee ~/rotation-$(date +%F).log`
    (counts and row ids only, no values). Exit 0 and "Done: every value uses the current key" is
    success. Exit 2: something changed while it ran, so run it again. Exit 1: it stopped; read why.
