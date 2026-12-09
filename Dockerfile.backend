@@ -21,8 +21,9 @@ FROM python:3.11-slim
 
 WORKDIR /app
 
-# Install runtime dependencies only
-RUN apt-get update && apt-get install -y --no-install-recommends \
+# Install runtime dependencies only. `apt-get upgrade` picks up fixed Debian
+# packages (e.g. OpenSSL) published since the base image was built.
+RUN apt-get update && apt-get upgrade -y && apt-get install -y --no-install-recommends \
     curl \
     postgresql-client \
     libatomic1 \
@@ -33,7 +34,9 @@ COPY --from=builder /build/wheels /wheels
 COPY --from=builder /build/requirements.txt .
 
 # Install Python dependencies from wheels
-RUN pip install --no-cache-dir /wheels/* && rm -rf /wheels
+# setuptools and wheel are not used at runtime; their vendored copies carry known CVEs.
+RUN pip install --no-cache-dir /wheels/* && rm -rf /wheels && \
+    pip uninstall -y setuptools wheel
 
 # Chromium for Playwright: PDF reports (report/renderer.py), newsletter
 # rendering and the scraper all launch it. Installed to a shared path so the

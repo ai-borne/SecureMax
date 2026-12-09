@@ -1,11 +1,13 @@
 # Multi-stage build for Next.js frontend
 # Stage 1: Build (also used as the one-off `migrate` target — it has the Prisma CLI)
-FROM node:20-alpine AS builder
+FROM node:24-alpine AS builder
 
 WORKDIR /app
 
-# Prisma's query engine needs OpenSSL on Alpine
-RUN apk add --no-cache openssl
+# OpenSSL for Prisma's schema engine, which this stage runs as the one-off
+# `migrate` service (Prisma 7 has no query engine at runtime). Also picks up
+# Alpine security fixes published since the base image was built.
+RUN apk upgrade --no-cache && apk add --no-cache openssl
 
 # Copy package files
 COPY package*.json ./
@@ -37,12 +39,19 @@ RUN DATABASE_URL="$BUILD_DATABASE_URL" npm run build && \
     npm cache clean --force
 
 # Stage 2: Runtime
-FROM node:20-alpine
+FROM node:24-alpine
 
 WORKDIR /app
 
-# dumb-init for proper signal handling; openssl for the Prisma engine
-RUN apk add --no-cache dumb-init openssl
+# dumb-init for proper signal handling. `apk upgrade` picks up fixed Alpine
+# packages. npm, npx, yarn and corepack are removed: the app starts with node
+# directly, and the copy of npm bundled in the base image carries its own
+# vulnerable dependencies (tar, minimatch, cross-spawn, ...) that scanners flag.
+# The builder stage above keeps npm for the one-off migrate service.
+RUN apk upgrade --no-cache && apk add --no-cache dumb-init && \
+    rm -rf /usr/local/lib/node_modules/npm /usr/local/lib/node_modules/corepack \
+           /usr/local/bin/npm /usr/local/bin/npx /usr/local/bin/corepack \
+           /opt/yarn-* /usr/local/bin/yarn /usr/local/bin/yarnpkg
 
 # Create non-root user for security
 RUN addgroup -g 1001 -S nodejs && \
@@ -65,4 +74,4 @@ EXPOSE 3000
 ENTRYPOINT ["dumb-init", "--"]
 
 # Start app
-CMD ["npm", "start"]
+CMD ["node_modules/.bin/next", "start"]
