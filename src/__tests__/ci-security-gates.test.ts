@@ -130,6 +130,17 @@ describe('every other gate', () => {
     expect(buildStep?.text).not.toMatch(/push:\s*\$\{\{/);
   });
 
+  it('pushes the image that was scanned instead of rebuilding it (a second build filled the runner disk)', () => {
+    expect(workflow.match(/docker\/build-push-action@/g)).toHaveLength(1);
+    const push = steps.find((s) => /Push Docker image/.test(s.name));
+    expect(push?.text).toMatch(/docker push/);
+    expect(push?.text).toMatch(/github\.ref == 'refs\/heads\/main'/);
+  });
+
+  it('one failing image does not cancel the scan of the other (fail-fast off)', () => {
+    expect(workflow).toMatch(/fail-fast:\s*false/);
+  });
+
   it('a weekly scheduled run surfaces new CVEs without a commit', () => {
     expect(workflow).toMatch(/schedule:[\s\S]*cron:/);
   });

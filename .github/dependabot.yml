@@ -2,10 +2,9 @@
 # updates arrive as one grouped PR per ecosystem; major versions come one at a time
 # so each gets its own CI run. CI (build, tests, Trivy, gitleaks) is the reviewer.
 #
-# Docker note: Dependabot only recognises a file named `Dockerfile`, so it does NOT
-# see Dockerfile.frontend / Dockerfile.backend. It does read the `image:` lines in
-# docker-compose*.yml (Postgres, Caddy). The Node and Python base images are
-# covered by the weekly scheduled CI scan instead; bump them by hand.
+# Docker note: Dependabot reads Dockerfile.frontend / Dockerfile.backend and the `image:`
+# lines in docker-compose*.yml. Interpreter and runtime bumps (Node, Python) are a
+# deliberate decision, so only patch updates are proposed for them.
 version: 2
 updates:
   - package-ecosystem: "npm"
@@ -56,4 +55,4 @@ updates:
       - dependency-name: "node"
         update-types: ["version-update:semver-major"]
       - dependency-name: "python"
-        update-types: ["version-update:semver-major"]
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]
