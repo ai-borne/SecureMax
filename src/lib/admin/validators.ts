@@ -6,6 +6,7 @@
 import { z } from 'zod';
 import { LEAD_STATUS, ADMIN_ACTION_TYPE, ADMIN_ENTITY_TYPE } from '@/config/admin-strings';
 import { CPP_DOMAINS, VALID_TRACKS } from '@/config/strings';
+import { isPublicHttpUrl } from '@/lib/admin/public-url';
 
 const leadStatusValues = Object.values(LEAD_STATUS) as [string, ...string[]];
 const cppDomainCodes: string[] = Object.values(CPP_DOMAINS).map((d) => d.code);
@@ -37,7 +38,7 @@ export const ReportUnlockSchema = z.object({
 
 export const ThreatIntelAddSchema = z.object({
   title: z.string().min(1).max(500),
-  url: z.string().url().max(2000),
+  url: z.string().max(2000).refine(isPublicHttpUrl, 'Must be a public http(s) URL'),
   summary: z.string().min(10).max(5000),
   domainTags: z
     .array(z.string().refine((v) => cppDomainCodes.includes(v)))
