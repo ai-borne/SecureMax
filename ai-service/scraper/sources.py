@@ -3,6 +3,7 @@ Tiered source fetchers: News API (tier 1), RSS (tier 2), Playwright (tier 3).
 Each fetcher returns a list of RawArticle instances.
 """
 
+import asyncio
 import html as _html_mod
 import logging
 import re
@@ -164,6 +165,7 @@ from scraper.source_loader import get_playwright_targets, get_rss_feeds
 RSS_FEEDS = get_rss_feeds()
 
 PLAYWRIGHT_TARGETS = get_playwright_targets()
+TARGET_BUDGET_SECONDS = 60  # S25: wall-clock limit for scraping one Playwright target
 
 # S7: WebRTC UDP bypasses the proxy; only the "force" variant of the flag stops it.
 BROWSER_ARGS = ["--force-webrtc-ip-handling-policy=disable_non_proxied_udp"]
@@ -180,61 +182,70 @@ async def fetch_playwright_tier() -> list[RawArticle]:
 
     try:
         # S7: all browser traffic goes through the validating proxy; no service workers.
-        async with async_playwright() as p, BrowserProxy() as proxy_url:
+        proxy = BrowserProxy()
+        async with async_playwright() as p, proxy as proxy_url:
             browser = await p.chromium.launch(
                 headless=True, proxy={"server": proxy_url}, args=BROWSER_ARGS
             )
             context = await browser.new_context(service_workers="block")
             for target in PLAYWRIGHT_TARGETS:
+                proxy.new_target()  # S25: each target gets its own byte budget
                 page = await context.new_page()
                 try:
-                    check_url(target["url"])
-                    await page.goto(
-                        target["url"],
-                        timeout=15000,
-                        wait_until="domcontentloaded",
-                    )
-                    containers = await page.query_selector_all(target["selector_article"])
-                    found_before = len(articles)
-                    for el in containers[: target["max_articles"]]:
-                        try:
-                            title_el = await el.query_selector(target["selector_title"])
-                            link_el = await el.query_selector(target["selector_link"])
-                            if not title_el or not link_el:
-                                continue
-                            title = (await title_el.inner_text() or "").strip()
-                            href = await link_el.get_attribute("href") or ""
-                            if not href:
-                                continue
-                            if not href.startswith("http"):
-                                base = target["url"].rstrip("/")
-                                href = f"{base}/{href.lstrip('/')}"
-                            # S2: inner_text skips hidden text; text_content keeps it
-                            content = (await el.inner_text() or "").strip()
-                            if title:
-                                articles.append(
-                                    RawArticle(
-                                        url=href,
-                                        title=title,
-                                        content=content[:500],
-                                        source_name=target["name"],
-                                        source_tier="playwright",
-                                    )
-                                )
-                        except Exception as e:
-                            logger.debug(
-                                "Skipping element in %s: %s",
-                                target["name"],
-                                e,
-                            )
-                    if len(articles) == found_before:
-                        # Rule 12: a silent empty target hides a dead page or stale selectors.
-                        logger.warning(
-                            "Playwright target %s yielded 0 articles "
-                            "(selector_article matched %d containers)",
-                            target["name"],
-                            len(containers),
+                    async with asyncio.timeout(TARGET_BUDGET_SECONDS):  # S25
+                        check_url(target["url"])
+                        await page.goto(
+                            target["url"],
+                            timeout=15000,
+                            wait_until="domcontentloaded",
                         )
+                        containers = await page.query_selector_all(target["selector_article"])
+                        found_before = len(articles)
+                        for el in containers[: target["max_articles"]]:
+                            try:
+                                title_el = await el.query_selector(target["selector_title"])
+                                link_el = await el.query_selector(target["selector_link"])
+                                if not title_el or not link_el:
+                                    continue
+                                title = (await title_el.inner_text() or "").strip()
+                                href = await link_el.get_attribute("href") or ""
+                                if not href:
+                                    continue
+                                if not href.startswith("http"):
+                                    base = target["url"].rstrip("/")
+                                    href = f"{base}/{href.lstrip('/')}"
+                                # S2: inner_text skips hidden text; text_content keeps it
+                                content = (await el.inner_text() or "").strip()
+                                if title:
+                                    articles.append(
+                                        RawArticle(
+                                            url=href,
+                                            title=title,
+                                            content=content[:500],
+                                            source_name=target["name"],
+                                            source_tier="playwright",
+                                        )
+                                    )
+                            except Exception as e:
+                                logger.debug(
+                                    "Skipping element in %s: %s",
+                                    target["name"],
+                                    e,
+                                )
+                        if len(articles) == found_before:
+                            # Rule 12: a silent empty target hides a dead page or stale selectors.
+                            logger.warning(
+                                "Playwright target %s yielded 0 articles "
+                                "(selector_article matched %d containers)",
+                                target["name"],
+                                len(containers),
+                            )
+                except TimeoutError:
+                    logger.warning(
+                        "Playwright target %s exceeded its %ds time budget",
+                        target["name"],
+                        TARGET_BUDGET_SECONDS,
+                    )
                 except Exception as e:
                     logger.warning("Playwright failed for %s: %s", target["name"], e)
                 finally:

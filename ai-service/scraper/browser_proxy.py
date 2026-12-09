@@ -6,6 +6,9 @@ The proxy validates the destination with `url_guard`, resolves it once and
 connects to that checked address, so redirects, sub-resources and DNS
 rebinding cannot reach an internal address. One client connection is bound
 to one validated destination.
+
+S25: each scraped target gets a byte budget shared by all its connections. Once
+it is spent, relays stop and new connections get 503 until `new_target()`.
 """
 
 import asyncio
@@ -21,15 +24,44 @@ logger = logging.getLogger(__name__)
 _HEAD_LIMIT = 64 * 1024
 _HEAD_TIMEOUT = 30
 _HOP_HEADERS = {"proxy-connection", "proxy-authorization", "connection", "keep-alive"}
+MAX_TARGET_BYTES = 50 * 1024 * 1024  # a news page plus its images/scripts is far smaller
+
+
+class ByteBudget:
+    """Bytes the proxy may relay (both directions, all connections) for one target."""
+
+    def __init__(self, limit: int) -> None:
+        self.limit = limit
+        self.used = 0
+        self.exceeded = False
+
+    def charge(self, size: int) -> bool:
+        """Count `size` bytes if they fit; once refused, everything stays refused."""
+        if self.exceeded or self.used + size > self.limit:
+            self.exceeded = True
+            return False
+        self.used += size
+        return True
+
+    def reset(self) -> None:
+        self.used = 0
+        self.exceeded = False
 
 
 def _reply(writer: asyncio.StreamWriter, status: str) -> None:
     writer.write(f"HTTP/1.1 {status}\r\nContent-Length: 0\r\nConnection: close\r\n\r\n".encode())
 
 
-async def _pipe(reader: asyncio.StreamReader, writer: asyncio.StreamWriter) -> None:
+async def _pipe(
+    reader: asyncio.StreamReader, writer: asyncio.StreamWriter, budget: ByteBudget
+) -> None:
     try:
         while data := await reader.read(65536):
+            already = budget.exceeded
+            if not budget.charge(len(data)):
+                if not already:
+                    logger.warning("S25 scraper proxy byte budget spent (%d bytes)", budget.limit)
+                break
             writer.write(data)
             await writer.drain()
     except (ConnectionError, OSError):
@@ -51,12 +83,17 @@ def _destination(method: str, target: str) -> tuple[str, int, str | None]:
     return host, port, path
 
 
-async def _handle(reader: asyncio.StreamReader, writer: asyncio.StreamWriter) -> None:
+async def _handle(
+    reader: asyncio.StreamReader, writer: asyncio.StreamWriter, budget: ByteBudget
+) -> None:
     upstream: asyncio.StreamWriter | None = None
     try:
         head = await asyncio.wait_for(reader.readuntil(b"\r\n\r\n"), _HEAD_TIMEOUT)
         request_line, *header_lines = head.decode("latin-1").split("\r\n")
         method, target, version = request_line.split(" ", 2)
+        if budget.exceeded:
+            _reply(writer, "503 Service Unavailable")
+            return
         host, port, path = _destination(method, target)
         address = await resolve_public(host, port)
         up_reader, upstream = await open_connection(address, port)
@@ -70,7 +107,7 @@ async def _handle(reader: asyncio.StreamReader, writer: asyncio.StreamWriter) ->
             ]
             out = "\r\n".join([f"{method} {path} {version}", *headers, "Connection: close"])
             upstream.write(f"{out}\r\n\r\n".encode("latin-1"))
-        await asyncio.gather(_pipe(reader, upstream), _pipe(up_reader, writer))
+        await asyncio.gather(_pipe(reader, upstream, budget), _pipe(up_reader, writer, budget))
     except BlockedURLError:
         _reply(writer, "403 Forbidden")  # already logged by url_guard
     except (ValueError, asyncio.IncompleteReadError, asyncio.LimitOverrunError, TimeoutError):
@@ -89,16 +126,21 @@ async def _handle(reader: asyncio.StreamReader, writer: asyncio.StreamWriter) ->
 class BrowserProxy:
     """`async with BrowserProxy() as url:` gives the proxy URL for Playwright."""
 
-    def __init__(self) -> None:
+    def __init__(self, max_bytes: int | None = None) -> None:
         self._server: asyncio.Server | None = None
         self._tasks: set[asyncio.Task] = set()
+        self._budget = ByteBudget(MAX_TARGET_BYTES if max_bytes is None else max_bytes)
+
+    def new_target(self) -> None:
+        """Start a fresh byte budget; call before scraping each target."""
+        self._budget.reset()
 
     async def _accept(self, reader: asyncio.StreamReader, writer: asyncio.StreamWriter) -> None:
         task = asyncio.current_task()
         if task is not None:
             self._tasks.add(task)
         try:
-            await _handle(reader, writer)
+            await _handle(reader, writer, self._budget)
         finally:
             self._tasks.discard(task)
 

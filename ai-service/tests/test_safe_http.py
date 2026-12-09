@@ -1,10 +1,13 @@
 """S7: the RSS tier refuses internal destinations, on every redirect, at connect time."""
 
+import gzip
 import logging
+import time
 
 import pytest
 
 from scraper import safe_http, url_guard
+from scraper.safe_http import ResponseTooLargeError
 from scraper.sources import fetch_rss_feed
 from scraper.url_guard import BlockedURLError
 from tests.ssrf_fixtures import (
@@ -126,3 +129,56 @@ async def test_redirect_loop_stops(hostile) -> None:
     with pytest.raises(ConnectionError, match="redirects"):
         await fetch_rss_feed(f"http://{PUBLIC_HOST}/loop", "Test")
     assert len(hostile.hits) == safe_http.MAX_REDIRECTS + 1
+
+
+# --- S25: a hostile or broken feed cannot exhaust memory or stall a run -------------------
+
+
+def _feed_route(body: str | bytes, headers: dict[str, str] | None = None):
+    return lambda srv: (200, {"Content-Type": "application/rss+xml", **(headers or {})}, body)
+
+
+async def test_oversized_feed_is_refused(hostile, monkeypatch) -> None:
+    monkeypatch.setattr(safe_http, "MAX_BODY_BYTES", 1000)
+    hostile.routes["/feed"] = _feed_route(_rss("https://news.example.com/a") + " " * 5000)
+    with pytest.raises(ResponseTooLargeError):
+        await fetch_rss_feed(FEED, "Test")
+
+
+async def test_compressed_bomb_is_capped_after_decoding(hostile, monkeypatch) -> None:
+    """Small on the wire (so Content-Length looks fine), huge once decompressed."""
+    monkeypatch.setattr(safe_http, "MAX_BODY_BYTES", 1000)
+    bomb = gzip.compress((_rss("https://news.example.com/a") + " " * 50_000).encode())
+    assert len(bomb) < 1000
+    hostile.routes["/feed"] = _feed_route(bomb, {"Content-Encoding": "gzip"})
+    with pytest.raises(ResponseTooLargeError):
+        await fetch_rss_feed(FEED, "Test")
+
+
+async def test_feed_exactly_at_the_cap_still_parses(hostile, monkeypatch) -> None:
+    body = _rss("https://news.example.com/a")
+    monkeypatch.setattr(safe_http, "MAX_BODY_BYTES", len(body.encode()))
+    hostile.routes["/feed"] = _feed_route(body)
+    articles = await fetch_rss_feed(FEED, "Test")
+    assert [a.url for a in articles] == ["https://news.example.com/a"]
+
+
+async def test_compressed_feed_under_the_cap_still_parses(hostile) -> None:
+    body = gzip.compress(_rss("https://news.example.com/a").encode())
+    hostile.routes["/feed"] = _feed_route(body, {"Content-Encoding": "gzip"})
+    articles = await fetch_rss_feed(FEED, "Test")
+    assert [a.url for a in articles] == ["https://news.example.com/a"]
+
+
+async def test_slow_feed_hits_the_overall_deadline(hostile, monkeypatch) -> None:
+    monkeypatch.setattr(safe_http, "FETCH_BUDGET_SECONDS", 0.5)
+
+    def slow(srv):
+        time.sleep(3)
+        return 200, {}, _rss("https://news.example.com/a")
+
+    hostile.routes["/feed"] = slow
+    started = time.monotonic()
+    with pytest.raises(TimeoutError):
+        await fetch_rss_feed(FEED, "Test")
+    assert time.monotonic() - started < 2.0

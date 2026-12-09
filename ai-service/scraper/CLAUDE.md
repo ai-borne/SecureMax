@@ -10,6 +10,7 @@ Threat intel ingestion pipeline: 3-tier source fetcher, dedup, Gemini tagging, D
 - **Dedup checks both `url` and `content_hash`** — both must be unique to persist
 - **Use `InMemoryDedupStore` in tests** — never hit DB in unit tests
 - **Every scraper fetch goes through the S7 SSRF guard** (`url_guard.py`): httpx via `safe_http.pinned_client` + `safe_get`, Playwright via `BrowserProxy` with service workers blocked and `BROWSER_ARGS`. Never a bare `httpx.AsyncClient` or an unproxied browser
+- **Every fetch is bounded (S25)**: RSS bodies are capped after decompression and share one deadline with their redirects (`safe_http.py`); each Playwright target has a byte budget in the proxy (`ByteBudget`, reset by `new_target()`) and a wall-clock budget (`TARGET_BUDGET_SECONDS`). Keep new fetch code inside these limits
 - **Scraper must never scrape behind authentication** (Rule 14) — check `sources.yaml` for `requires_auth`
 - **Gemini tagger classifies domain tags**; `_fallback_process()` handles Gemini unavailability — never skip tagging entirely
 
