@@ -92,3 +92,46 @@ def test_apply_is_off_unless_asked() -> None:
 def test_batch_size_must_be_a_positive_number(value) -> None:
     with pytest.raises(SystemExit):
         script.parse_args(["--batch-size", value])
+
+
+# --- production-like environment (found on the first production dry run, 2026-12-09) ---------
+
+_SCRIPT = Path(__file__).resolve().parent.parent / "scripts" / "reencrypt.py"
+
+
+def _run_script(tmp_path, **env):
+    """Run the real script like the compose service does: no ALLOW_INSECURE_LOCAL, no app DB URLs,
+    no .env file (cwd is empty), only what .env.docker plus the service block provide."""
+    import os
+    import subprocess
+    import sys
+
+    keep = {k: v for k, v in os.environ.items() if k in ("PATH", "HOME", "LANG")}
+    return subprocess.run(  # noqa: S603 - our own script and interpreter, fixed arguments
+        [sys.executable, str(_SCRIPT)],
+        env={**keep, "ENCRYPTION_KEY": NEW, **env},
+        cwd=tmp_path,
+        capture_output=True,
+        text=True,
+        timeout=60,
+    )
+
+
+def test_does_not_demand_the_apps_production_settings(tmp_path) -> None:
+    """get_settings() requires DATABASE_URL, ADMIN_DATABASE_URL and a Gemini key in production;
+    this job needs none of them. Without a DSN it must fail on ITS OWN message (exit 3)."""
+    result = _run_script(tmp_path)
+    assert "DATABASE_URL, ADMIN_DATABASE_URL" not in result.stdout + result.stderr
+    assert result.returncode == 3, result.stdout + result.stderr
+    assert "MIGRATE_DATABASE_URL" in result.stdout
+
+
+def test_an_unreachable_database_is_a_config_error_not_a_data_error(tmp_path) -> None:
+    """Exit 1 means 'a value cannot be decrypted'; a connection problem must not look like that,
+    and the DSN (with its password) must never be printed."""
+    dsn = "postgresql://postgres:hunter2-secret@127.0.0.1:1/db"
+    result = _run_script(tmp_path, MIGRATE_DATABASE_URL=dsn)
+    output = result.stdout + result.stderr
+    assert result.returncode == 3, output
+    assert "connect" in output.lower()
+    assert "hunter2-secret" not in output

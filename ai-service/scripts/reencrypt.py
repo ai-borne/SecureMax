@@ -10,7 +10,8 @@ ENCRYPTION_KEY". Engine and guarantees: ai-service/rotation.py.
     docker compose run --rm reencrypt python scripts/reencrypt.py --apply
 
 Exit codes: 0 done (or dry run), 1 a value cannot be decrypted (nothing written),
-2 values changed during the run (run again), 3 bad configuration.
+2 values changed during the run (run again),
+3 bad configuration (keys, DSN, or the database cannot be reached).
 """
 
 import argparse
@@ -26,7 +27,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 import asyncpg  # noqa: E402
 
-from config import get_settings  # noqa: E402
+from config import Settings  # noqa: E402
 from db import clean_database_dsn  # noqa: E402
 from rotation import run  # noqa: E402
 from rotation_targets import build_targets  # noqa: E402
@@ -61,7 +62,11 @@ async def execute(
     except ValueError as exc:  # names the variable, never its value
         logger.error("Bad key configuration: %s", exc)
         return 3
-    conn = await connect(clean_database_dsn(settings.migrate_database_url))
+    try:
+        conn = await connect(clean_database_dsn(settings.migrate_database_url))
+    except Exception as exc:  # exit 1 means "undecryptable data", so never let this look like it
+        logger.error("Cannot connect to the database (%s)", type(exc).__name__)  # never the DSN
+        return 3
     try:
         return await run(conn, targets, apply=args.apply, batch_size=args.batch_size)
     finally:
@@ -73,7 +78,9 @@ def main(argv: list[str]) -> int:
     logging.basicConfig(
         level=logging.INFO, stream=sys.stdout, format="%(asctime)sZ %(levelname)s %(message)s"
     )
-    return asyncio.run(execute(parse_args(argv), get_settings()))
+    # Settings(), not get_settings(): that one enforces the app's production settings (app DB URLs,
+    # Gemini key, AI mode), which this job does not use. execute() checks what the job needs.
+    return asyncio.run(execute(parse_args(argv), Settings()))
 
 
 if __name__ == "__main__":
