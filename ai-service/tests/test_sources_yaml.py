@@ -59,8 +59,10 @@ class TestSourcesYaml:
         Counts as of Sprint 8 (dead-feed purge): 7 NewsAPI + 18 RSS + 5 Playwright.
         7 broken feeds (403/404/HTML-not-RSS) replaced with 6 verified-live feeds.
         Ratchet: adjust upward when sources are added, never downward.
+        Exception (N16, 2026-12-09): Playwright went 5 -> 1 because the 4 removed targets were
+        dead (404, stale, no article list) and had returned 0 articles; the ratchet resumes from 1.
         """
         data = load_sources(_YAML_PATH)
         assert len(data.get("newsapi", [])) >= 7
         assert len(data.get("rss", [])) >= 18  # 18 feeds as of Sprint 8
-        assert len(data.get("playwright", [])) >= 5
+        assert len(data.get("playwright", [])) >= 1

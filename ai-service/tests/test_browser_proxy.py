@@ -211,3 +211,33 @@ class TestProxyDirect:
             reply = await self._send(url, b"GET /plain HTTP/1.1\r\nHost: x\r\n\r\n")
         assert reply.startswith(b"HTTP/1.1 4")
         assert hostile.hits == []
+
+
+async def _scrape_selector(url: str, selector_article: str):
+    target = {
+        "url": url,
+        "name": "Zero Target",
+        "selector_article": selector_article,
+        "selector_title": "h2",
+        "selector_link": "a",
+        "max_articles": 5,
+    }
+    with patch.object(sources, "PLAYWRIGHT_TARGETS", [target]):
+        return await sources.fetch_playwright_tier()
+
+
+async def test_target_with_no_matches_warns_by_name(hostile, caplog) -> None:
+    """N16 / Rule 12: a target that yields nothing must not be silent."""
+    with caplog.at_level(logging.WARNING, logger="scraper.sources"):
+        articles = await _scrape_selector(f"{PUBLIC}/plain", "article.no-such-class")
+    assert articles == []
+    assert "Zero Target" in caplog.text
+    assert "0 articles" in caplog.text
+    assert "matched 0 containers" in caplog.text
+
+
+async def test_target_with_matches_does_not_warn(hostile, caplog) -> None:
+    with caplog.at_level(logging.WARNING, logger="scraper.sources"):
+        articles = await _scrape_selector(f"{PUBLIC}/plain", "article")
+    assert len(articles) == 1
+    assert "0 articles" not in caplog.text
