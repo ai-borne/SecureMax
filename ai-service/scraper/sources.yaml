@@ -111,41 +111,16 @@ rss:
     url: 'https://www.securitylinkindia.com/feed/'
 
 playwright:
-  # Global security blogs
-  - name: 'The Security Company Blog'
-    type: playwright
-    url: 'https://thesecuritycompany.com/the-latest/'
-    selector_article: 'article'
-    selector_title: 'h2'
-    selector_link: 'a'
-    max_articles: 10
-  - name: 'Security Journal Americas'
-    type: playwright
-    url: 'https://www.securityjournalamericas.com/news/'
-    selector_article: 'article.post'
-    selector_title: '.entry-title'
-    selector_link: '.entry-title a'
-    max_articles: 10
-
+  # NOTE: N16 (2026-12-09) — all 5 targets returned 0 articles. Removed 4 that cannot work:
+  #   thesecuritycompany.com/the-latest/ (404), securityjournalamericas.com/news/ (redirects to a
+  #   static "News Archive" page with no articles), ifsecglobal.com/asia/ (stale 2023 event page,
+  #   Cloudflare 403 from servers), capsi.in (static association site, no news list).
+  # A target that yields 0 articles now logs a warning naming it (Rule 12).
   # Indian security & industry portals
   - name: 'Security Today India'
     type: playwright
     url: 'https://www.securitytoday.in/news/'
-    selector_article: 'article'
-    selector_title: 'h2'
-    selector_link: 'a'
-    max_articles: 10
-  - name: 'IFSEC Global — India'
-    type: playwright
-    url: 'https://www.ifsecglobal.com/asia/'
-    selector_article: 'article'
-    selector_title: 'h3'
-    selector_link: 'a'
-    max_articles: 10
-  - name: 'CAPSI — Private Security Industry India'
-    type: playwright
-    url: 'https://www.capsi.in/'
-    selector_article: '.news-item, article, .post'
-    selector_title: 'h2, h3, .title'
-    selector_link: 'a'
+    selector_article: '.td_module_wrap'
+    selector_title: 'h3.entry-title'
+    selector_link: 'h3.entry-title a'
     max_articles: 10

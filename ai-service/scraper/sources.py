@@ -195,6 +195,7 @@ async def fetch_playwright_tier() -> list[RawArticle]:
                         wait_until="domcontentloaded",
                     )
                     containers = await page.query_selector_all(target["selector_article"])
+                    found_before = len(articles)
                     for el in containers[: target["max_articles"]]:
                         try:
                             title_el = await el.query_selector(target["selector_title"])
@@ -226,6 +227,14 @@ async def fetch_playwright_tier() -> list[RawArticle]:
                                 target["name"],
                                 e,
                             )
+                    if len(articles) == found_before:
+                        # Rule 12: a silent empty target hides a dead page or stale selectors.
+                        logger.warning(
+                            "Playwright target %s yielded 0 articles "
+                            "(selector_article matched %d containers)",
+                            target["name"],
+                            len(containers),
+                        )
                 except Exception as e:
                     logger.warning("Playwright failed for %s: %s", target["name"], e)
                 finally:
