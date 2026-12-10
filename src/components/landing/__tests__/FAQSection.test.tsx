@@ -10,8 +10,8 @@ import { FAQSection } from '../FAQSection';
 import { FAQ } from '@/config/strings';
 
 describe('FAQSection', () => {
-  it('defines exactly 7 questions in config', () => {
-    expect(FAQ.ITEMS).toHaveLength(7);
+  it('defines exactly 8 questions in config', () => {
+    expect(FAQ.ITEMS).toHaveLength(8);
   });
 
   it('renders every question and answer', () => {

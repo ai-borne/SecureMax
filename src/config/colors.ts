@@ -74,6 +74,36 @@ export const LANDING_HEADER_STYLES = {
 } as const;
 
 /**
+ * Landing "story" section tokens (hero, gap, scenarios, why RAIVAN, self-check
+ * button). One place to restyle the story to the RAIVAN brief palette later.
+ */
+export const LANDING_STORY_STYLES = {
+  hero: 'relative overflow-hidden bg-gradient-to-b from-slate-900 to-slate-800 text-white py-24 px-6',
+  heroSubline: 'text-lg text-slate-300 max-w-2xl mx-auto',
+  heroNote: 'text-xs text-slate-400',
+  heroLink: 'inline-block text-sm text-slate-300 underline underline-offset-4 hover:text-white',
+  sectionLight: 'py-20 px-6 bg-white dark:bg-slate-800',
+  sectionMuted: 'py-20 px-6 bg-slate-50 dark:bg-slate-900',
+  h2: 'text-2xl sm:text-3xl font-bold text-slate-900 dark:text-slate-100',
+  h3: 'text-xl font-bold text-slate-900 dark:text-slate-100',
+  cardTitle: 'font-semibold text-slate-900 dark:text-slate-100',
+  body: 'text-slate-600 dark:text-slate-300',
+  bodySmall: 'text-sm text-slate-600 dark:text-slate-300',
+  muted: 'text-sm text-slate-500 dark:text-slate-400',
+  question: 'italic text-slate-900 dark:text-slate-100',
+  card: 'rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-6 space-y-2',
+  panel: 'rounded-lg bg-slate-100 dark:bg-slate-700',
+  panelStrong: 'rounded-lg bg-slate-900 dark:bg-slate-950 text-white',
+  accent: 'text-sm font-medium text-emerald-800 dark:text-emerald-300',
+  stat: 'text-6xl font-light text-slate-900 dark:text-slate-100',
+  ctaPrimary:
+    'inline-block rounded-lg bg-emerald-600 px-8 py-4 text-sm font-semibold text-white ' +
+    'shadow-lg shadow-emerald-600/25 hover:bg-emerald-500 transition-colors',
+  ctaSecondary:
+    'rounded-lg border border-slate-500 px-8 py-4 text-sm font-semibold text-white hover:bg-white/10 transition-colors',
+} as const;
+
+/**
  * Auth page shell tokens — used by src/app/auth/layout.tsx (sign-in/error pages).
  */
 export const AUTH_LAYOUT_STYLES = {

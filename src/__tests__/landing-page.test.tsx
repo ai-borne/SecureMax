@@ -3,13 +3,13 @@
  *
  * Phase 8 tests — landing page completeness.
  * Intent: a cold visitor sees every conversion section in order (demo,
- * pricing, sample report, testimonials, FAQ) and the footer exposes
+ * pricing, sample report, engagements, FAQ) and the footer exposes
  * LinkedIn, WhatsApp, and the physical address.
  */
 
 import { render, screen } from '@testing-library/react';
 import LandingPage from '@/app/page';
-import { PRICING, FAQ, FOOTER, SAMPLE_REPORT, DEMO, TESTIMONIALS, PAYMENT } from '@/config/strings';
+import { PRICING, FAQ, FOOTER, SAMPLE_REPORT, DEMO, ENGAGEMENTS, PAYMENT } from '@/config/strings';
 
 describe('Landing page sections', () => {
   beforeEach(() => {
@@ -37,11 +37,23 @@ describe('Landing page sections', () => {
     expect(screen.getByRole('link', { name: SAMPLE_REPORT.CTA })).toBeInTheDocument();
   });
 
-  it('renders three testimonials with the methodology badge', () => {
-    expect(screen.getByText(TESTIMONIALS.TITLE)).toBeInTheDocument();
-    for (const t of TESTIMONIALS.ITEMS) {
-      expect(screen.getByText(t.author)).toBeInTheDocument();
+  it('renders the real engagements in RAIVAN’s voice, with the confidentiality note', () => {
+    expect(screen.getByText(ENGAGEMENTS.TITLE)).toBeInTheDocument();
+    expect(ENGAGEMENTS.ITEMS).toHaveLength(3);
+    for (const e of ENGAGEMENTS.ITEMS) {
+      expect(screen.getByText(e.client)).toBeInTheDocument();
+      expect(screen.getByText(e.summary)).toBeInTheDocument();
     }
+    expect(screen.getByText(ENGAGEMENTS.NOTE)).toBeInTheDocument();
+  });
+
+  it('shows no invented client quotes (L6, decision 2026-12-10)', () => {
+    for (const e of ENGAGEMENTS.ITEMS) {
+      expect(e).not.toHaveProperty('quote');
+      expect(e).not.toHaveProperty('author');
+    }
+    expect(document.querySelector('blockquote')).toBeNull();
+    expect(screen.queryByText(/paid for itself/i)).toBeNull();
   });
 
   it('renders every FAQ question', () => {

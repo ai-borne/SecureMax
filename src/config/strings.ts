@@ -230,7 +230,8 @@ export { AUTH, AUTH_ERROR_MESSAGES, ONBOARDING } from './auth-strings';
 
 // Landing marketing copy (pricing, FAQ, footer, sample report, demo) lives in
 // landing-strings.ts (same 300-line-gate rationale); re-exported here.
-export { PRICING, FAQ, FOOTER, SAMPLE_REPORT, DEMO, TESTIMONIALS } from './landing-strings';
+export { PRICING, FAQ, FOOTER, SAMPLE_REPORT, DEMO, ENGAGEMENTS } from './landing-strings';
+export { STORY_CTA, STORY_HERO, GAP, SCENARIOS, WHY_RAIVAN } from './landing-story-strings';
 
 export const DPDPA = {
   CONSENT_VERSION: 'v1',
@@ -243,7 +244,7 @@ export const DPDPA = {
 export const LANDING = {
   HERO_FREE_SUMMARY: 'Free executive summary',
   HOW_IT_WORKS_TITLE: 'How It Works',
-  HOW_IT_WORKS_SUBTITLE_SUFFIX: 'to a complete security posture assessment',
+  HOW_IT_WORKS_SUBTITLE_SUFFIX: 'to start. Then, if you choose, we take it on site',
   TRUST_TITLE: 'Built on Trust',
   CPP_DOMAINS_TITLE: 'Grounded in 7 CPP Security Domains',
   SIGNAL_ENCRYPTION_TITLE: 'End-to-End Encryption',
@@ -256,25 +257,25 @@ export const LANDING = {
 export const LANDING_STEPS = [
   {
     step: '1',
-    title: 'Answer the Assessment',
-    description:
-      'AI-guided questionnaire based on CPP Seven Precis methodology. Takes about 12 minutes.',
+    title: 'Take the Self-Check',
+    description: 'A 12-minute online self-check grounded in the 7 CPP Seven Precis domains. Free.',
   },
   {
     step: '2',
-    title: 'Get Your Free Summary',
+    title: 'See Where You Stand',
     description:
-      'Instant executive summary with a security posture score and risk radar across 7 domains.',
+      'A free summary with your posture score and risk radar. Unlock the full report for ranked findings and a roadmap.',
   },
   {
     step: '3',
-    title: 'Unlock Full Report',
+    title: 'Strategic Assessment',
     description:
-      'Detailed findings, compliance gaps, remediation roadmap, and current threat intelligence.',
+      'An independent on-site audit, a prioritised improvement plan and a follow-up review after about 90 days.',
   },
   {
     step: '4',
-    title: 'Book Physical Audit',
-    description: 'Priority access to on-site assessment by certified security professionals.',
+    title: 'Partnership or Dedicated Office',
+    description:
+      'A named RAIVAN adviser with half-yearly re-audits, or a former Special Forces professional on site, day to day.',
   },
 ] as const;

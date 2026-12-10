@@ -20,7 +20,13 @@ describe('HeroSection CTAs carry track param', () => {
   );
 
   it('HNI CTA links to /auth/signin with track param via TRACK.HNI', () => {
-    expect(content).toContain('track=${TRACK.HNI}');
+    // The hero's HNI button is the shared SelfCheckCta (landing story, 2026-12-10)
+    const cta = fs.readFileSync(
+      path.join(process.cwd(), 'src', 'components', 'landing', 'SelfCheckCta.tsx'),
+      'utf-8',
+    );
+    expect(content).toContain('<SelfCheckCta />');
+    expect(cta).toContain('track=${TRACK.HNI}');
   });
 
   it('Enterprise CTA links to /auth/signin with track param via TRACK.ENTERPRISE', () => {

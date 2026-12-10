@@ -76,6 +76,21 @@ describe('Landing sections source from SSOT (no hardcoded copy)', () => {
     expect(src).not.toContain('const STEPS');
   });
 
+  it.each([
+    'GapSection',
+    'ThreatScenarios',
+    'WhyRaivan',
+    'SelfCheckCta',
+    'HeroSection',
+    'EngagementsSection',
+  ])('%s takes copy from strings and colours from LANDING_STORY_STYLES', (name) => {
+    const src = stripComments(read('src', 'components', 'landing', `${name}.tsx`));
+    expect(src).toContain('LANDING_STORY_STYLES');
+    // no inline copy between tags, no hardcoded colour utilities
+    expect(src).not.toMatch(/>\s*[A-Z][a-z]+(\s+[a-z]+){2,}/);
+    expect(src).not.toMatch(/\b(bg|text|border)-(slate|emerald|white)\b/);
+  });
+
   it('TrustSignals sources headings + signal titles from LANDING', () => {
     const src = stripComments(read('src', 'components', 'landing', 'TrustSignals.tsx'));
     expect(src).toContain('LANDING.TRUST_TITLE');
