@@ -8,7 +8,7 @@ import { WhyRaivan } from '@/components/landing/WhyRaivan';
 import { DemoWalkthroughSection } from '@/components/landing/DemoWalkthroughSection';
 import { PricingSection } from '@/components/landing/PricingSection';
 import { SampleReportPreview } from '@/components/landing/SampleReportPreview';
-import { TestimonialsSection } from '@/components/landing/TestimonialsSection';
+import { EngagementsSection } from '@/components/landing/EngagementsSection';
 import { FAQSection } from '@/components/landing/FAQSection';
 import { APP, CTA, TRUST_STACK, FOOTER } from '@/config/strings';
 import { LEGAL_LINKS } from '@/config/legal-strings';
@@ -27,7 +27,7 @@ export default function LandingPage() {
         <DemoWalkthroughSection />
         <SampleReportPreview />
         <PricingSection />
-        <TestimonialsSection />
+        <EngagementsSection />
         <FAQSection />
         <TrustSignals />
 

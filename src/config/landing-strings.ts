@@ -78,31 +78,33 @@ export const DEMO = {
   ],
 } as const;
 
-export const TESTIMONIALS = {
-  TITLE: 'Trusted by Security-Conscious Clients',
-  BADGE: 'CPP Seven Precis Methodology',
-  // TODO(launch-blocker): placeholder quotes — replace every item with a real,
-  // consented client quote before any pilot traffic reaches the landing page.
+/**
+ * Real RAIVAN engagements, anonymised and written in RAIVAN's own voice.
+ * Never client quotes: a quote needs the client's written consent (L6).
+ * Only facts confirmed by the founder go here — no invented figures or outcomes.
+ */
+export const ENGAGEMENTS = {
+  TITLE: 'Selected engagements',
   ITEMS: [
     {
-      quote:
-        'The audit surfaced perimeter gaps our agency had missed for years. The roadmap paid for itself in the first week.',
-      author: 'Family Office Principal',
-      context: 'South Mumbai residence',
+      client: 'Automotive component supplier',
+      sector: 'Manufacturing',
+      summary:
+        'Gearbox components were being stolen from a vendor supplying a premier car manufacturer. RAIVAN helped the supplier stop the theft.',
     },
     {
-      quote:
-        'Finally a security report our board could actually read. The compliance mapping made budgeting straightforward.',
-      author: 'VP Operations',
-      context: 'Manufacturing, 4 facilities',
+      client: 'Premier cricketer',
+      sector: 'Sport',
+      summary:
+        'Independent security support for a premier cricketer, working alongside the people already around them.',
     },
     {
-      quote:
-        'Twelve minutes of questions, and the findings were sharper than our last on-site vendor assessment.',
-      author: 'HNI Client',
-      context: 'Farmhouse estate, NCR',
+      client: 'University',
+      sector: 'Education',
+      summary: 'RAIVAN reviewed a university’s security and helped tighten it across the campus.',
     },
   ],
+  NOTE: 'Client names are withheld for confidentiality. These are summaries of our work, not client quotes.',
 } as const;
 
 export const FAQ = {

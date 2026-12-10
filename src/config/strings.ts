@@ -230,7 +230,7 @@ export { AUTH, AUTH_ERROR_MESSAGES, ONBOARDING } from './auth-strings';
 
 // Landing marketing copy (pricing, FAQ, footer, sample report, demo) lives in
 // landing-strings.ts (same 300-line-gate rationale); re-exported here.
-export { PRICING, FAQ, FOOTER, SAMPLE_REPORT, DEMO, TESTIMONIALS } from './landing-strings';
+export { PRICING, FAQ, FOOTER, SAMPLE_REPORT, DEMO, ENGAGEMENTS } from './landing-strings';
 export { STORY_CTA, STORY_HERO, GAP, SCENARIOS, WHY_RAIVAN } from './landing-story-strings';
 
 export const DPDPA = {
