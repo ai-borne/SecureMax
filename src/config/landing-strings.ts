@@ -133,6 +133,10 @@ export const FAQ = {
       a: 'No. We work alongside your existing agency — the report becomes a precise gap brief you can hand to them.',
     },
     {
+      q: 'How is the self-check different from a RAIVAN assessment?',
+      a: 'The self-check is a 12-minute online questionnaire grounded in the 7 CPP Seven Precis domains; it shows where to look. A RAIVAN Strategic Assessment is carried out on site by our team, using our full 4,174-task framework, and tests how your security actually performs.',
+    },
+    {
       q: 'Can I book a physical on-site audit?',
       a: 'Yes. Paid report holders get priority access to on-site assessments by certified security professionals.',
     },

@@ -1,4 +1,5 @@
 import { TRUST_STACK, LANDING, LANDING_STEPS } from '@/config/strings';
+import { SelfCheckCta } from './SelfCheckCta';
 
 export function HowItWorks() {
   return (
@@ -27,6 +28,10 @@ export function HowItWorks() {
               </p>
             </div>
           ))}
+        </div>
+
+        <div className="mt-12 text-center">
+          <SelfCheckCta />
         </div>
       </div>
     </section>

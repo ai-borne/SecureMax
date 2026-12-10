@@ -2,6 +2,9 @@ import { HeroSection } from '@/components/landing/HeroSection';
 import { LandingHeader } from '@/components/landing/LandingHeader';
 import { TrustSignals } from '@/components/landing/TrustSignals';
 import { HowItWorks } from '@/components/landing/HowItWorks';
+import { GapSection } from '@/components/landing/GapSection';
+import { ThreatScenarios } from '@/components/landing/ThreatScenarios';
+import { WhyRaivan } from '@/components/landing/WhyRaivan';
 import { DemoWalkthroughSection } from '@/components/landing/DemoWalkthroughSection';
 import { PricingSection } from '@/components/landing/PricingSection';
 import { SampleReportPreview } from '@/components/landing/SampleReportPreview';
@@ -17,10 +20,13 @@ export default function LandingPage() {
       <LandingHeader />
       <main>
         <HeroSection />
+        <GapSection />
+        <ThreatScenarios />
+        <WhyRaivan />
         <HowItWorks />
         <DemoWalkthroughSection />
-        <PricingSection />
         <SampleReportPreview />
+        <PricingSection />
         <TestimonialsSection />
         <FAQSection />
         <TrustSignals />
