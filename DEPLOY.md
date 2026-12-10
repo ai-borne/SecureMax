@@ -39,8 +39,11 @@ The `ai-borne` org disallows deploy keys, so the server has no GitHub access. Sh
 **committed** tree from your Mac (local `.env*` files and uncommitted work never leave it):
 
 ```bash
-git archive --format=tar HEAD | ssh deploy@<VPS_IP> 'mkdir -p ~/app && tar -x -C ~/app'
+deploy/ship.sh deploy@<VPS_IP>
 ```
+
+`deploy/ship.sh` streams `git archive HEAD` to `~/app` and records the shipped file list in
+`~/app/.shipped-files` (see section 8 for why).
 
 Then on the server:
 
@@ -132,8 +135,32 @@ Develop and run mock audits locally (`AI_MODE=fake`, see `ai-service/scripts/CLA
 Production is for a short check after deploy. Never set `AI_MODE` on the server: only `live`
 starts there.
 
+The server has no GitHub access (section 3), so code goes from your Mac with `deploy/ship.sh`.
+Back up first (`./deploy/backup.sh` on the server), then from the repo on your Mac, on the
+commit you want live:
+
 ```bash
-cd ~/app && git pull
+deploy/ship.sh deploy@<VPS_IP> --dry-run   # lists files deleted from git since the last ship
+deploy/ship.sh deploy@<VPS_IP>
+```
+
+A plain `git archive | tar -x` never deletes anything, so a file removed from git would stay on
+the server, and a stale `.tsx` breaks the type-checked Docker build. `ship.sh` deletes exactly
+the files that were in the last ship's list (`~/app/.shipped-files`) and are no longer in git;
+files git never shipped (`.env.docker`, `secrets/`, `cpp-pdfs/`, backups) are never touched.
+`~/app/.shipped-rev` holds the live commit.
+
+**First ship with the script** (the server has no `.shipped-files` yet): pass the commit that is
+live now, so files deleted since then are removed too. The script refuses to guess.
+
+```bash
+deploy/ship.sh deploy@<VPS_IP> --previous <commit now live> --dry-run
+```
+
+Then on the server:
+
+```bash
+cd ~/app
 # only if prisma/migrations changed. --build matters: without it the old image
 # runs, applies nothing new, and FastAPI then refuses to start on the schema check.
 dc run --rm --build migrate

@@ -34,3 +34,7 @@ cpp-pdfs
 plan
 deploy
 backups
+
+# Deploy bookkeeping written by deploy/ship.sh on the server
+.shipped-files
+.shipped-rev
