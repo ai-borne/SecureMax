@@ -10,7 +10,10 @@ jest.mock('next/headers', () => ({
   headers: async () => new Headers({ 'x-nonce': NONCE }),
 }));
 jest.mock('../app/globals.css', () => ({}));
-jest.mock('next/font/google', () => ({ Inter: () => ({ variable: 'font-inter' }) }));
+jest.mock('next/font/google', () => ({
+  Inter: () => ({ variable: 'font-inter' }),
+  Newsreader: () => ({ variable: 'font-newsreader' }),
+}));
 jest.mock('@/components/SessionProvider', () => ({
   __esModule: true,
   default: ({ children }: { children: React.ReactNode }) => <>{children}</>,

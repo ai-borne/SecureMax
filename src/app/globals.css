@@ -1,7 +1,54 @@
 @import 'tailwindcss';
 
+/* Dark mode follows the OS, except inside `.brand-light` (the homepage keeps the
+   RAIVAN brief's single light look, decision 2026-12-10, N22). Same specificity
+   as Tailwind's default `dark` variant; nothing else in the app uses the class. */
+@custom-variant dark {
+  @media (prefers-color-scheme: dark) {
+    &:not(:where(.brand-light, .brand-light *)) {
+      @slot;
+    }
+  }
+}
+
 @theme inline {
   --font-sans: var(--font-inter);
+  --font-serif: var(--font-newsreader), Georgia, serif;
+}
+
+/* RAIVAN brief palette (homepage). Text pairs are checked for WCAG AA in
+   src/__tests__/landing-palette.test.ts — keep the two in step. */
+@theme {
+  --color-raivan-charcoal: #212221;
+  --color-raivan-graphite: #3a3b38;
+  --color-raivan-ink: #1f201f;
+  --color-raivan-page: #f0efea;
+  --color-raivan-paper: #f9f8f5;
+  --color-raivan-stone: #e2e2dc;
+  --color-raivan-line: #d6d5ce;
+  --color-raivan-muted: #5f5f59;
+  --color-raivan-mist: #b9b9b2;
+}
+
+/* Soft film grain over the charcoal panels (inline SVG noise, no download). */
+.raivan-grain {
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.07'/%3E%3C/svg%3E"),
+    radial-gradient(ellipse at 85% 0%, var(--color-raivan-graphite) 0%, transparent 60%);
+}
+
+/* Swipe rows: scroll without a visible scrollbar (still keyboard/touch scrollable). */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html:has(.brand-light) {
+    scroll-behavior: smooth;
+  }
 }
 
 /* Question card entrance — CSS-only, no animation deps. */

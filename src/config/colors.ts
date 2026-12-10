@@ -62,45 +62,115 @@ export const HEADER_STYLES = {
 } as const;
 
 /**
- * Landing page header style tokens — public-facing, no session context.
- * Separate from HEADER_STYLES (which is for authenticated app pages).
+ * Landing page header tokens — public-facing, no session context, overlaid on
+ * the charcoal hero. Separate from HEADER_STYLES (authenticated app pages).
  */
 export const LANDING_HEADER_STYLES = {
   header: 'absolute inset-x-0 top-0 z-10',
-  nav: 'mx-auto max-w-4xl flex items-center justify-between px-6 py-5',
-  logo: 'text-sm font-bold text-white hover:text-slate-200 transition-colors',
+  nav: 'mx-auto max-w-6xl flex items-center justify-between px-6 py-5 lg:px-10',
+  logo: 'text-sm font-medium tracking-[0.35em] text-raivan-paper hover:text-white transition-colors',
+  navList: 'hidden md:flex items-center gap-7',
+  navLink: 'text-sm text-raivan-mist hover:text-raivan-paper transition-colors',
   signInLink:
-    'rounded-lg border border-white/30 bg-white/10 px-4 py-2 text-sm font-medium text-white hover:bg-white/20 transition-colors',
+    'rounded-full border border-white/25 px-4 py-2 text-sm font-medium text-raivan-paper hover:bg-white/10 transition-colors',
+  menuButton: 'md:hidden rounded-lg p-2.5 text-raivan-paper hover:bg-white/10',
 } as const;
 
+const CTA_BASE =
+  'inline-flex items-center justify-center rounded-full px-7 py-3.5 text-sm font-medium transition-colors ' +
+  'focus-visible:outline-2 focus-visible:outline-offset-2';
+const SECTION_Y = 'py-12 sm:py-24';
+
 /**
- * Landing "story" section tokens (hero, gap, scenarios, why RAIVAN, self-check
- * button). One place to restyle the story to the RAIVAN brief palette later.
+ * Homepage tokens in the RAIVAN brief's look (N22, decision 2026-12-10): one
+ * light brand look with charcoal bookends, deliberately WITHOUT `dark:`
+ * variants (the page wrapper also opts out of dark mode via `.brand-light`).
+ * Colours come from the `raivan-*` theme in globals.css.
  */
 export const LANDING_STORY_STYLES = {
-  hero: 'relative overflow-hidden bg-gradient-to-b from-slate-900 to-slate-800 text-white py-24 px-6',
-  heroSubline: 'text-lg text-slate-300 max-w-2xl mx-auto',
-  heroNote: 'text-xs text-slate-400',
-  heroLink: 'inline-block text-sm text-slate-300 underline underline-offset-4 hover:text-white',
-  sectionLight: 'py-20 px-6 bg-white dark:bg-slate-800',
-  sectionMuted: 'py-20 px-6 bg-slate-50 dark:bg-slate-900',
-  h2: 'text-2xl sm:text-3xl font-bold text-slate-900 dark:text-slate-100',
-  h3: 'text-xl font-bold text-slate-900 dark:text-slate-100',
-  cardTitle: 'font-semibold text-slate-900 dark:text-slate-100',
-  body: 'text-slate-600 dark:text-slate-300',
-  bodySmall: 'text-sm text-slate-600 dark:text-slate-300',
-  muted: 'text-sm text-slate-500 dark:text-slate-400',
-  question: 'italic text-slate-900 dark:text-slate-100',
-  card: 'rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-6 space-y-2',
-  panel: 'rounded-lg bg-slate-100 dark:bg-slate-700',
-  panelStrong: 'rounded-lg bg-slate-900 dark:bg-slate-950 text-white',
-  accent: 'text-sm font-medium text-emerald-800 dark:text-emerald-300',
-  stat: 'text-6xl font-light text-slate-900 dark:text-slate-100',
-  ctaPrimary:
-    'inline-block rounded-lg bg-emerald-600 px-8 py-4 text-sm font-semibold text-white ' +
-    'shadow-lg shadow-emerald-600/25 hover:bg-emerald-500 transition-colors',
-  ctaSecondary:
-    'rounded-lg border border-slate-500 px-8 py-4 text-sm font-semibold text-white hover:bg-white/10 transition-colors',
+  page: 'brand-light flex-1 bg-raivan-page text-raivan-ink [color-scheme:light]',
+  container: 'mx-auto max-w-6xl px-6 lg:px-10',
+  split: 'grid gap-10 lg:grid-cols-[5fr_7fr] lg:gap-16',
+  hero: 'raivan-grain relative bg-raivan-charcoal text-raivan-paper',
+  heroInner:
+    'mx-auto max-w-6xl px-6 lg:px-10 pt-32 pb-14 sm:pt-44 sm:pb-24 min-h-[86svh] flex flex-col justify-end gap-8',
+  h1: 'max-w-4xl text-[2.6rem] leading-[1.02] font-medium tracking-[-0.035em] sm:text-6xl lg:text-7xl',
+  heroSubline: 'max-w-xl text-lg leading-relaxed text-raivan-mist sm:text-xl',
+  heroNote: 'text-xs text-raivan-mist',
+  sectionPage: `bg-raivan-page ${SECTION_Y}`,
+  sectionPaper: `bg-raivan-paper ${SECTION_Y}`,
+  sectionStone: `bg-raivan-stone ${SECTION_Y}`,
+  sectionDark: `raivan-grain bg-raivan-charcoal text-raivan-paper ${SECTION_Y}`,
+  eyebrow: 'text-xs font-medium uppercase tracking-[0.2em] text-raivan-muted',
+  eyebrowOnDark: 'text-xs font-medium uppercase tracking-[0.2em] text-raivan-mist',
+  h2: 'text-3xl leading-[1.08] font-medium tracking-[-0.03em] text-raivan-ink sm:text-4xl lg:text-5xl',
+  h2OnDark:
+    'text-3xl leading-[1.08] font-medium tracking-[-0.03em] text-raivan-paper sm:text-4xl lg:text-5xl',
+  h3: 'text-lg font-semibold tracking-[-0.015em] text-raivan-ink',
+  h3OnDark: 'text-lg font-semibold tracking-[-0.015em] text-raivan-paper',
+  body: 'text-base leading-relaxed text-raivan-muted sm:text-lg',
+  bodyOnDark: 'text-base leading-relaxed text-raivan-mist sm:text-lg',
+  bodySmall: 'text-sm leading-relaxed text-raivan-muted',
+  bodySmallOnDark: 'text-sm leading-relaxed text-raivan-mist',
+  question: 'font-serif italic text-raivan-ink',
+  questionLarge: 'font-serif italic text-2xl leading-snug text-raivan-ink sm:text-3xl',
+  note: 'text-sm text-raivan-muted',
+  tier: ['bg-raivan-paper', 'bg-raivan-stone', 'bg-raivan-charcoal text-raivan-paper'],
+  tierText: ['text-raivan-muted', 'text-raivan-muted', 'text-raivan-mist'],
+  tierBox: 'p-5 sm:p-7 space-y-1',
+  tierTitle: 'text-lg font-semibold tracking-[-0.015em]',
+  card: 'h-full bg-raivan-paper p-5 space-y-2 sm:p-6',
+  cardOnPaper: 'h-full bg-raivan-page p-5 space-y-2 sm:p-6',
+  swipeRow3:
+    'no-scrollbar -mx-6 flex snap-x snap-mandatory gap-3 overflow-x-auto scroll-px-6 px-6 pb-1 ' +
+    'sm:mx-0 sm:grid sm:grid-cols-3 sm:gap-4 sm:overflow-visible sm:px-0',
+  swipeRow4:
+    'no-scrollbar -mx-6 flex snap-x snap-mandatory gap-3 overflow-x-auto scroll-px-6 px-6 pb-1 ' +
+    'sm:mx-0 sm:grid sm:grid-cols-2 sm:gap-4 sm:overflow-visible sm:px-0 lg:grid-cols-4',
+  swipeItem: 'w-[84%] shrink-0 snap-start sm:w-auto',
+  swipeHint: 'mt-3 text-xs text-raivan-muted sm:hidden',
+  independence: 'bg-raivan-paper p-6 space-y-2 text-xl font-medium tracking-[-0.02em] sm:p-8',
+  stat: 'text-7xl font-light leading-none tracking-[-0.05em] text-raivan-ink sm:text-8xl',
+  pillars: 'grid grid-cols-2 gap-2 sm:grid-cols-3',
+  pillar: 'bg-raivan-stone p-3.5 space-y-0.5 sm:p-4',
+  accentOnDark: 'border-l-2 border-raivan-mist pl-4 text-sm text-raivan-paper',
+  steps: 'grid gap-3 md:grid-cols-3',
+  stepNumber: 'font-serif italic text-2xl leading-none text-raivan-muted',
+  tag: 'inline-block rounded-full bg-raivan-stone px-3 py-1 text-xs font-medium text-raivan-ink',
+  thumb: 'relative mt-3 h-28 overflow-hidden border border-raivan-line bg-white',
+  thumbInner:
+    'pointer-events-none select-none w-[200%] origin-top-left scale-50 p-4 blur-[1px] opacity-70',
+  watermark:
+    'absolute inset-0 flex items-center justify-center text-3xl font-black tracking-[0.3em] text-raivan-muted/40 -rotate-12',
+  ctaPrimary: `${CTA_BASE} bg-raivan-charcoal text-raivan-paper hover:bg-raivan-graphite focus-visible:outline-raivan-charcoal`,
+  ctaOnDark: `${CTA_BASE} bg-raivan-paper text-raivan-ink hover:bg-white focus-visible:outline-raivan-paper`,
+  ctaSecondaryOnDark: `${CTA_BASE} border border-white/30 text-raivan-paper hover:bg-white/10 focus-visible:outline-raivan-paper`,
+  ctaRow: 'flex flex-col gap-3 sm:flex-row',
+  link: 'text-sm font-medium text-raivan-ink underline decoration-raivan-line underline-offset-4 hover:decoration-raivan-ink',
+  linkOnDark: 'text-sm text-raivan-mist underline underline-offset-4 hover:text-raivan-paper',
+  trustSection: 'bg-raivan-paper pt-12 sm:pt-24',
+  trustList: 'grid grid-cols-2 gap-x-4 gap-y-4 border-y border-raivan-line py-6 lg:grid-cols-4',
+  trustItem: 'flex items-center gap-2.5 text-sm font-medium text-raivan-ink',
+  trustIcon: 'h-5 w-5 shrink-0 text-raivan-ink',
+  faqList: 'border-t border-raivan-line',
+  faqItem: 'group border-b border-raivan-line',
+  faqSummary:
+    'flex cursor-pointer list-none items-center justify-between gap-4 py-5 text-base font-medium text-raivan-ink',
+  faqIcon: 'text-xl text-raivan-muted transition-transform group-open:rotate-45',
+  faqAnswer: 'pb-5 pr-8 text-sm leading-relaxed text-raivan-muted',
+  closingPoints: 'grid gap-6 sm:grid-cols-3',
+  signOff: 'text-2xl font-medium leading-snug tracking-[-0.02em] text-raivan-paper sm:text-3xl',
+  footer: 'mt-16 border-t border-white/10 pt-8 space-y-4 text-xs text-raivan-mist',
+  footerLinks: 'flex flex-wrap gap-x-5 gap-y-2',
+  footerLink: 'hover:text-raivan-paper transition-colors',
+  stickyBar:
+    'fixed inset-x-0 bottom-0 z-40 flex gap-3 border-t border-white/10 bg-raivan-charcoal px-4 pt-3 md:hidden ' +
+    'pb-[calc(0.75rem+env(safe-area-inset-bottom))] motion-safe:transition-transform motion-safe:duration-300',
+  stickyHidden: 'translate-y-full',
+  stickyShown: 'translate-y-0',
+  stickyCta: `${CTA_BASE} flex-1 bg-raivan-paper text-raivan-ink focus-visible:outline-raivan-paper`,
+  stickyIconButton:
+    'inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-white/25 text-raivan-paper',
 } as const;
 
 /**

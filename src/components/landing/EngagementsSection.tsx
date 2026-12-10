@@ -1,24 +1,25 @@
 import { ENGAGEMENTS } from '@/config/strings';
 import { LANDING_STORY_STYLES as S } from '@/config/colors';
+import { SwipeRow } from './SwipeRow';
 
 /** Real engagements, anonymised, in RAIVAN's voice — never invented client quotes. */
 export function EngagementsSection() {
   return (
-    <section className={S.sectionMuted}>
-      <div className="mx-auto max-w-4xl space-y-10">
-        <h2 className={`${S.h2} text-center`}>{ENGAGEMENTS.TITLE}</h2>
+    <section className={S.sectionPage}>
+      <div className={`${S.container} space-y-8`}>
+        <h2 className={S.h2}>{ENGAGEMENTS.TITLE}</h2>
 
-        <div className="grid sm:grid-cols-3 gap-6">
+        <SwipeRow label={ENGAGEMENTS.TITLE} columns={3}>
           {ENGAGEMENTS.ITEMS.map((e) => (
             <article key={e.client} className={S.card}>
-              <p className={S.muted}>{e.sector}</p>
-              <h3 className={S.cardTitle}>{e.client}</h3>
+              <p className={S.eyebrow}>{e.sector}</p>
+              <h3 className={S.h3}>{e.client}</h3>
               <p className={S.bodySmall}>{e.summary}</p>
             </article>
           ))}
-        </div>
+        </SwipeRow>
 
-        <p className={`${S.muted} text-center`}>{ENGAGEMENTS.NOTE}</p>
+        <p className={S.note}>{ENGAGEMENTS.NOTE}</p>
       </div>
     </section>
   );

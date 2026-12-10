@@ -25,7 +25,7 @@ describe('HeroSection CTAs carry track param', () => {
       path.join(process.cwd(), 'src', 'components', 'landing', 'SelfCheckCta.tsx'),
       'utf-8',
     );
-    expect(content).toContain('<SelfCheckCta />');
+    expect(content).toMatch(/<SelfCheckCta\b/);
     expect(cta).toContain('track=${TRACK.HNI}');
   });
 

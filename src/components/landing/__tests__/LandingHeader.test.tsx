@@ -9,7 +9,7 @@ import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { axe, toHaveNoViolations } from 'jest-axe';
 import { LandingHeader } from '../LandingHeader';
-import { APP, NAV, NAV_DRAWER } from '@/config/strings';
+import { APP, LANDING_NAV, NAV, NAV_DRAWER } from '@/config/strings';
 
 expect.extend(toHaveNoViolations);
 
@@ -49,6 +49,20 @@ describe('LandingHeader', () => {
     const signIn = screen.getAllByRole('link', { name: NAV.SIGN_IN });
     expect(signIn.some((el) => el.getAttribute('href') === '/auth/signin')).toBe(true);
     signIn.forEach((el) => expect(el.getAttribute('href')).not.toContain('track='));
+  });
+
+  it('offers a jump link to every homepage section, on desktop and in the drawer', async () => {
+    const user = userEvent.setup();
+    render(<LandingHeader />);
+    for (const item of LANDING_NAV.ITEMS) {
+      expect(screen.getByRole('link', { name: item.label })).toHaveAttribute('href', `#${item.id}`);
+    }
+    await user.click(screen.getByRole('button', { name: NAV_DRAWER.OPEN }));
+    for (const item of LANDING_NAV.ITEMS) {
+      const links = screen.getAllByRole('link', { name: item.label });
+      expect(links).toHaveLength(2);
+      links.forEach((l) => expect(l).toHaveAttribute('href', `#${item.id}`));
+    }
   });
 
   it('closes the drawer on Escape', async () => {

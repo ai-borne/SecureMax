@@ -1,6 +1,6 @@
 /**
- * SSOT for landing-page marketing copy: pricing, FAQ, footer, sample report
- * preview, and demo walkthrough. Split out of strings.ts (300-line gate),
+ * SSOT for landing-page marketing copy: report price, FAQ, footer, sample
+ * report thumbnail, and engagements. Split out of strings.ts (300-line gate),
  * following the report-strings / auth-strings precedent. Re-exported from
  * strings.ts so `@/config/strings` stays the single import path.
  */
@@ -11,37 +11,12 @@ import { PAYMENT } from './payment';
 const HNI_PRICE_LABEL = `\u20B9${(PAYMENT.AMOUNT_PAISE / 100).toLocaleString('en-IN')}`;
 
 export const PRICING = {
-  TITLE: 'Simple, Transparent Pricing',
-  SUBTITLE: 'Start free. Pay only when you want the full picture.',
   HNI_PRICE: HNI_PRICE_LABEL,
-  HNI_TITLE: 'HNI Residence Audit',
-  HNI_DESC: 'Complete digital security audit of your residence, delivered as a private PDF report.',
-  HNI_FEATURES: [
-    'Free executive summary with posture score',
-    'Full report: findings, severity, remediation roadmap',
-    'Current threat intelligence for your risk profile',
-    'Priority booking for on-site physical audit',
-  ],
-  HNI_CTA: 'Start Free Assessment',
-  ENTERPRISE_TITLE: 'Enterprise Facility Audit',
-  ENTERPRISE_PRICE: 'Custom',
-  ENTERPRISE_DESC: 'Multi-facility assessments with compliance mapping and board-level reporting.',
-  ENTERPRISE_FEATURES: [
-    'Everything in the HNI audit',
-    'ISO 27001 / PSARA compliance gap analysis',
-    'Multi-facility rollout support',
-    'Dedicated consultant and proposal',
-  ],
-  ENTERPRISE_CTA: 'Request a Proposal',
-  ONE_TIME_NOTE: 'One-time payment per audit. No subscription.',
+  ONE_TIME_NOTE: 'One-time payment per report. No subscription.',
 } as const;
 
 export const SAMPLE_REPORT = {
-  TITLE: 'See What You Get',
-  SUBTITLE:
-    'Every audit produces a posture score, a seven-domain risk radar, and prioritised findings — here is a preview.',
   WATERMARK: 'SAMPLE',
-  CTA: 'Get Your Own Report',
   // Static sample data for the preview — illustrative only, never from a real session
   DEMO_URGENCY_SCORE: 64,
   DEMO_SCORES: {
@@ -53,29 +28,6 @@ export const SAMPLE_REPORT = {
     'CPP-06': 62,
     'CPP-07': 70,
   } as Record<string, number>,
-} as const;
-
-export const DEMO = {
-  TITLE: 'From Questions to Action Plan',
-  SUBTITLE: 'What happens after you click start',
-  STEPS: [
-    {
-      title: 'Adaptive questionnaire',
-      description: 'The AI asks only what matters for your property type — about 12 minutes.',
-    },
-    {
-      title: 'Instant scoring',
-      description: 'Watch your security posture build live across the 7 CPP domains.',
-    },
-    {
-      title: 'Findings, ranked',
-      description: 'Critical gaps first, each grounded in CPP Seven Precis methodology.',
-    },
-    {
-      title: 'Roadmap in hand',
-      description: 'A prioritised action checklist you can hand to your security agency.',
-    },
-  ],
 } as const;
 
 /**
@@ -136,7 +88,7 @@ export const FAQ = {
     },
     {
       q: 'How is the self-check different from a RAIVAN assessment?',
-      a: 'The self-check is a 12-minute online questionnaire grounded in the 7 CPP Seven Precis domains; it shows where to look. A RAIVAN Strategic Assessment is carried out on site by our team, using our full 4,174-task framework, and tests how your security actually performs.',
+      a: 'The self-check is a 12-minute online questionnaire grounded in the 7 CPP Seven Precis domains; it shows where to look. A RAIVAN Strategic Assessment is carried out on site by our team, using our full 4,181-task framework, and tests how your security actually performs.',
     },
     {
       q: 'Can I book a physical on-site audit?',

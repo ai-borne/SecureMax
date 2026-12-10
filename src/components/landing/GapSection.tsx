@@ -1,25 +1,26 @@
 import { GAP } from '@/config/strings';
 import { LANDING_STORY_STYLES as S } from '@/config/colors';
 
-/** Security → Effective → Assured: the gap RAIVAN closes. */
+/** Security → Effective → Assured: the gap RAIVAN closes (tiers step light → charcoal). */
 export function GapSection() {
-  const last = GAP.TIERS.length - 1;
   return (
-    <section className={S.sectionLight}>
-      <div className="mx-auto max-w-3xl space-y-8">
+    <section className={S.sectionPage}>
+      <div className={`${S.container} ${S.split}`}>
         <h2 className={S.h2}>{GAP.TITLE}</h2>
 
-        <div className="space-y-3">
-          {GAP.TIERS.map((tier, i) => (
-            <div key={tier.title} className={`${i === last ? S.panelStrong : S.panel} p-6`}>
-              <h3 className="text-lg font-semibold">{tier.title}</h3>
-              <p className="text-sm opacity-80">{tier.text}</p>
-            </div>
-          ))}
-        </div>
+        <div className="space-y-6">
+          <div className="space-y-2">
+            {GAP.TIERS.map((tier, i) => (
+              <div key={tier.title} className={`${S.tier[i]} ${S.tierBox}`}>
+                <h3 className={S.tierTitle}>{tier.title}</h3>
+                <p className={`text-sm leading-relaxed ${S.tierText[i]}`}>{tier.text}</p>
+              </div>
+            ))}
+          </div>
 
-        <p className={`text-xl ${S.question}`}>{GAP.QUESTION}</p>
-        <p className={S.muted}>{GAP.NOTE}</p>
+          <p className={S.questionLarge}>{GAP.QUESTION}</p>
+          <p className={S.note}>{GAP.NOTE}</p>
+        </div>
       </div>
     </section>
   );
