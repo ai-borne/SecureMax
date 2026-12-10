@@ -37,7 +37,7 @@ Last updated: 2026-12-10
 | N15 | RAIVAN "Start here" Doc is ~3 pages; tighten it | Claude | Cosmetic, optional |
 | ~~N16~~ Playwright scraper tier returned 0 articles from all 5 targets: fixed 2026-12-09 (see Done) | Claude | PR #50 |
 | N22 | Restyle the homepage to the RAIVAN brief's look (charcoal and beige palette, serif italics for the questions). The story sections already take their classes from `LANDING_STORY_STYLES` in `src/config/colors.ts`, so most of the change is there; older sections (pricing, FAQ, demo) still hardcode Tailwind colours | Claude | Follow-up to N21, agreed 2026-12-10 as a separate PR |
-| N23 | Colleague to read the homepage copy on the preview before the N21 PR is merged, especially the new training line ("Every RAIVAN officer is trained and assessed on our three-level programme") and the ladder wording | You | Public claims |
+| ~~N23~~ Colleague copy review before merging N21: skipped by you, 2026-12-10 (copy is the brief's own wording) | You | |
 | N17 | On production, Indian Express RSS gets 403 from CloudFront (same with the pre-S7 client, so the site blocks the server's IP). India Today works on production (its local failure is a local certificate issue) | You → Claude | Drop the feed, or find another route. Found in the S7 live check |
 
 ## Before pilot clients (launch blockers)
