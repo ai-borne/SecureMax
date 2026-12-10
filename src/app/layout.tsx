@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Inter } from 'next/font/google';
+import { Inter, Newsreader } from 'next/font/google';
 import './globals.css';
 import { APP } from '@/config/strings';
 import SessionProvider from '@/components/SessionProvider';
@@ -9,6 +9,16 @@ import { NONCE_HEADER } from '@/lib/security/csp';
 const inter = Inter({
   variable: '--font-inter',
   subsets: ['latin'],
+});
+
+// Serif italic for the homepage questions (RAIVAN brief, N22). Not preloaded:
+// only pages that use `font-serif` (the homepage) download it.
+const newsreader = Newsreader({
+  variable: '--font-newsreader',
+  subsets: ['latin'],
+  style: 'italic',
+  weight: '400',
+  preload: false,
 });
 
 export const metadata: Metadata = {
@@ -38,7 +48,7 @@ export default async function RootLayout({
   // request, which the nonce-based CSP requires.
   const nonce = (await headers()).get(NONCE_HEADER) ?? undefined;
   return (
-    <html lang="en" className={`${inter.variable} h-full antialiased`}>
+    <html lang="en" className={`${inter.variable} ${newsreader.variable} h-full antialiased`}>
       <head>
         <meta name="theme-color" content="#047857" media="(prefers-color-scheme: light)" />
         <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)" />

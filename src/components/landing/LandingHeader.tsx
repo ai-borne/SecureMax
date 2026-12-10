@@ -6,46 +6,56 @@
  *
  * Client component (unavoidable): owns the mobile drawer open/close state so it
  * can reuse the presentational MobileNavDrawer (assertion #6). It passes its own
- * `items` (just Sign In — public, no track param) and holds no auth logic itself.
+ * `items` (section jump links + Sign In — public, no track param) and holds no
+ * auth logic itself.
  *
  * Responsibilities (SRP):
  * - Show brand logo linking to /
- * - Desktop: inline "Sign In" link
- * - Mobile: hamburger → MobileNavDrawer with the same Sign In link
+ * - Desktop: section jump links + inline "Sign In" link
+ * - Mobile: hamburger → MobileNavDrawer with the same links
  */
 import { useState } from 'react';
 import Link from 'next/link';
 import { Bars3Icon } from '@heroicons/react/24/outline';
-import { APP, NAV, NAV_DRAWER } from '@/config/strings';
-import { LANDING_HEADER_STYLES } from '@/config/colors';
+import { APP, LANDING_NAV, NAV, NAV_DRAWER } from '@/config/strings';
+import { LANDING_HEADER_STYLES as H } from '@/config/colors';
 import { MobileNavDrawer, type NavDrawerItem } from '@/components/MobileNavDrawer';
+
+const SECTION_LINKS = LANDING_NAV.ITEMS.map((item) => ({ label: item.label, href: `#${item.id}` }));
 
 export function LandingHeader() {
   const [drawerOpen, setDrawerOpen] = useState(false);
 
-  const items: NavDrawerItem[] = [{ label: NAV.SIGN_IN, href: '/auth/signin', emphasis: true }];
+  const items: NavDrawerItem[] = [
+    ...SECTION_LINKS,
+    { label: NAV.SIGN_IN, href: '/auth/signin', emphasis: true },
+  ];
 
   return (
-    <header className={LANDING_HEADER_STYLES.header}>
-      <div className={LANDING_HEADER_STYLES.nav}>
-        <Link href="/" className={LANDING_HEADER_STYLES.logo}>
+    <header className={H.header}>
+      <div className={H.nav}>
+        <Link href="/" className={H.logo}>
           {APP.NAME}
         </Link>
 
-        {/* Desktop sign-in */}
-        <Link
-          href="/auth/signin"
-          className={`hidden md:inline-block ${LANDING_HEADER_STYLES.signInLink}`}
-        >
-          {NAV.SIGN_IN}
-        </Link>
+        {/* Desktop jump links + sign-in */}
+        <nav aria-label={LANDING_NAV.ARIA_LABEL} className={H.navList}>
+          {SECTION_LINKS.map((link) => (
+            <a key={link.href} href={link.href} className={H.navLink}>
+              {link.label}
+            </a>
+          ))}
+          <Link href="/auth/signin" className={H.signInLink}>
+            {NAV.SIGN_IN}
+          </Link>
+        </nav>
 
         {/* Mobile hamburger */}
         <button
           type="button"
           onClick={() => setDrawerOpen(true)}
           aria-label={NAV_DRAWER.OPEN}
-          className="md:hidden rounded-lg p-2.5 text-white hover:bg-white/10"
+          className={H.menuButton}
         >
           <Bars3Icon className="h-6 w-6" aria-hidden="true" />
         </button>

@@ -9,7 +9,7 @@ import * as HeroSectionModule from '@/components/landing/HeroSection';
 import * as TrustSignalsModule from '@/components/landing/TrustSignals';
 import * as HowItWorksModule from '@/components/landing/HowItWorks';
 import * as LandingPageModule from '@/app/page';
-import { LANDING, LANDING_STEPS } from '@/config/strings';
+import { LADDER, LANDING } from '@/config/strings';
 
 const read = (...segments: string[]) =>
   fs.readFileSync(path.join(process.cwd(), ...segments), 'utf-8');
@@ -51,12 +51,12 @@ describe('LANDING SSOT strings (Phase 3)', () => {
     });
   });
 
-  it('LANDING_STEPS has four steps, each with a title and description', () => {
-    expect(LANDING_STEPS).toHaveLength(4);
-    LANDING_STEPS.forEach((s) => {
-      expect(s.step.trim().length).toBeGreaterThan(0);
+  it('LADDER has 3 online steps and the brief’s 3 engagement models, none empty', () => {
+    expect(LADDER.ONLINE_STEPS).toHaveLength(3);
+    expect(LADDER.MODELS).toHaveLength(3);
+    [...LADDER.ONLINE_STEPS, ...LADDER.MODELS].forEach((s) => {
       expect(s.title.trim().length).toBeGreaterThan(0);
-      expect(s.description.trim().length).toBeGreaterThan(0);
+      expect(s.text.trim().length).toBeGreaterThan(0);
     });
   });
 });
@@ -68,11 +68,10 @@ describe('Landing sections source from SSOT (no hardcoded copy)', () => {
     expect(src).not.toContain('Free executive summary');
   });
 
-  it('HowItWorks renders LANDING_STEPS, not an inline STEPS array', () => {
+  it('HowItWorks renders LADDER, not an inline steps array', () => {
     const src = stripComments(read('src', 'components', 'landing', 'HowItWorks.tsx'));
-    expect(src).toContain('LANDING_STEPS');
-    expect(src).toContain('LANDING.HOW_IT_WORKS_TITLE');
-    expect(src).not.toContain('How It Works<');
+    expect(src).toContain('LADDER.ONLINE_STEPS');
+    expect(src).toContain('LADDER.MODELS');
     expect(src).not.toContain('const STEPS');
   });
 
@@ -83,6 +82,13 @@ describe('Landing sections source from SSOT (no hardcoded copy)', () => {
     'SelfCheckCta',
     'HeroSection',
     'EngagementsSection',
+    'HowItWorks',
+    'TrustSignals',
+    'FAQSection',
+    'ClosingSection',
+    'SwipeRow',
+    'StickySelfCheckBar',
+    'SampleReportPreview',
   ])('%s takes copy from strings and colours from LANDING_STORY_STYLES', (name) => {
     const src = stripComments(read('src', 'components', 'landing', `${name}.tsx`));
     expect(src).toContain('LANDING_STORY_STYLES');
@@ -91,12 +97,10 @@ describe('Landing sections source from SSOT (no hardcoded copy)', () => {
     expect(src).not.toMatch(/\b(bg|text|border)-(slate|emerald|white)\b/);
   });
 
-  it('TrustSignals sources headings + signal titles from LANDING', () => {
+  it('TrustSignals sources its label + signal titles from LANDING', () => {
     const src = stripComments(read('src', 'components', 'landing', 'TrustSignals.tsx'));
     expect(src).toContain('LANDING.TRUST_TITLE');
-    expect(src).toContain('LANDING.CPP_DOMAINS_TITLE');
     expect(src).not.toContain('Built on Trust');
-    expect(src).not.toContain('Grounded in 7 CPP Security Domains');
     expect(src).not.toContain("'End-to-End Encryption'");
   });
 });

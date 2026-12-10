@@ -8,10 +8,14 @@ import path from 'path';
 import { EnterpriseProposalSchema } from '@/lib/payment/schemas';
 
 describe('M-7: Landing CTAs include track query params', () => {
+  // The landing buttons live in components since N21/N22: the shared self-check
+  // button carries the HNI track, the hero's enterprise link the enterprise track.
   it('HNI CTA links to /auth/signin?track=hni', () => {
-    const content = fs.readFileSync(path.join(process.cwd(), 'src', 'app', 'page.tsx'), 'utf-8');
-    expect(content).toContain('track=hni');
-    expect(content).toContain('track=enterprise');
+    const landing = path.join(process.cwd(), 'src', 'components', 'landing');
+    const cta = fs.readFileSync(path.join(landing, 'SelfCheckCta.tsx'), 'utf-8');
+    const hero = fs.readFileSync(path.join(landing, 'HeroSection.tsx'), 'utf-8');
+    expect(cta).toContain('track=${TRACK.HNI}');
+    expect(hero).toContain('track=${TRACK.ENTERPRISE}');
   });
 });
 
@@ -38,7 +42,11 @@ describe('L-1: Payment page does not pass empty onFailure callback', () => {
 
 describe('L-2: Footer year element has suppressHydrationWarning', () => {
   it('landing page footer uses suppressHydrationWarning', () => {
-    const content = fs.readFileSync(path.join(process.cwd(), 'src', 'app', 'page.tsx'), 'utf-8');
+    // The footer moved into the closing panel (N22)
+    const content = fs.readFileSync(
+      path.join(process.cwd(), 'src', 'components', 'landing', 'ClosingSection.tsx'),
+      'utf-8',
+    );
     expect(content).toContain('suppressHydrationWarning');
   });
 });

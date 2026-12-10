@@ -1,56 +1,65 @@
-import { WHY_RAIVAN } from '@/config/strings';
+import { SECTION_IDS, WHY_RAIVAN } from '@/config/strings';
 import { LANDING_STORY_STYLES as S } from '@/config/colors';
-import { SelfCheckCta } from './SelfCheckCta';
 
-/** Independence, the Special Forces team, and the methodology behind it. */
+/** Independence, the Special Forces team (dark band, as in the brief), and the methodology. */
 export function WhyRaivan() {
   return (
-    <section className={S.sectionLight}>
-      <div className="mx-auto max-w-4xl space-y-14">
-        <div className="space-y-6">
-          <h2 className={S.h2}>{WHY_RAIVAN.TITLE}</h2>
-          <p className={S.body}>{WHY_RAIVAN.INTRO}</p>
-          <ul className={`${S.panel} p-6 space-y-2 text-lg ${S.cardTitle}`}>
-            {WHY_RAIVAN.INDEPENDENCE.map((line) => (
-              <li key={line}>{line}</li>
-            ))}
-          </ul>
-          <p className={`text-xl ${S.question}`}>{WHY_RAIVAN.INDEPENDENCE_NOTE}</p>
+    <section id={SECTION_IDS.WHY}>
+      <div className={S.sectionPage}>
+        <div className={`${S.container} ${S.split}`}>
+          <div className="space-y-5">
+            <h2 className={S.h2}>{WHY_RAIVAN.TITLE}</h2>
+            <p className={S.body}>{WHY_RAIVAN.INTRO}</p>
+          </div>
+          <div className="space-y-6">
+            <ul className={S.independence}>
+              {WHY_RAIVAN.INDEPENDENCE.map((line) => (
+                <li key={line}>{line}</li>
+              ))}
+            </ul>
+            <p className={S.questionLarge}>{WHY_RAIVAN.INDEPENDENCE_NOTE}</p>
+          </div>
         </div>
+      </div>
 
-        <div className="space-y-6">
-          <h3 className={S.h3}>{WHY_RAIVAN.TEAM_TITLE}</h3>
-          <p className={S.body}>{WHY_RAIVAN.TEAM_INTRO}</p>
-          <div className="grid sm:grid-cols-3 gap-6">
+      <div className={S.sectionDark}>
+        <div className={`${S.container} ${S.split}`}>
+          <div className="space-y-5">
+            <h3 className={S.h2OnDark}>{WHY_RAIVAN.TEAM_TITLE}</h3>
+            <p className={S.bodyOnDark}>{WHY_RAIVAN.TEAM_INTRO}</p>
+          </div>
+          <div className="space-y-6">
             {WHY_RAIVAN.SERVICES.map((s) => (
               <div key={s.title} className="space-y-1">
-                <h4 className={S.cardTitle}>{s.title}</h4>
-                <p className={S.bodySmall}>{s.text}</p>
+                <h4 className={S.h3OnDark}>{s.title}</h4>
+                <p className={S.bodySmallOnDark}>{s.text}</p>
               </div>
             ))}
+            <p className={S.accentOnDark}>{WHY_RAIVAN.TRAINING}</p>
           </div>
-          <p className={S.accent}>{WHY_RAIVAN.TRAINING}</p>
         </div>
+      </div>
 
-        <div className="space-y-6">
-          <h3 className={S.h3}>{WHY_RAIVAN.METHOD_TITLE}</h3>
-          <div>
-            <p className={S.stat}>{WHY_RAIVAN.METHOD_STAT}</p>
-            <p className={S.muted}>{WHY_RAIVAN.METHOD_STAT_LABEL}</p>
+      <div className={S.sectionPage}>
+        <div className={`${S.container} ${S.split}`}>
+          <div className="space-y-5">
+            <h3 className={S.h2}>{WHY_RAIVAN.METHOD_TITLE}</h3>
+            <div className="space-y-2">
+              <p className={S.stat}>{WHY_RAIVAN.METHOD_STAT}</p>
+              <p className={S.note}>{WHY_RAIVAN.METHOD_STAT_LABEL}</p>
+            </div>
           </div>
-          <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
-            {WHY_RAIVAN.PILLARS.map((p) => (
-              <div key={p.title} className={`${S.panel} p-4`}>
-                <h4 className={S.cardTitle}>{p.title}</h4>
-                <p className={`text-xs ${S.body}`}>{p.text}</p>
-              </div>
-            ))}
+          <div className="space-y-6">
+            <div className={S.pillars}>
+              {WHY_RAIVAN.PILLARS.map((p) => (
+                <div key={p.title} className={S.pillar}>
+                  <h4 className={S.h3}>{p.title}</h4>
+                  <p className={S.bodySmall}>{p.text}</p>
+                </div>
+              ))}
+            </div>
+            <p className={S.note}>{WHY_RAIVAN.METHOD_NOTE}</p>
           </div>
-          <p className={S.muted}>{WHY_RAIVAN.METHOD_NOTE}</p>
-        </div>
-
-        <div className="text-center">
-          <SelfCheckCta />
         </div>
       </div>
     </section>

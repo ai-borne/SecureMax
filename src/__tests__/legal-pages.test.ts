@@ -38,7 +38,11 @@ describe('Legal links are reachable', () => {
   });
 
   it('landing footer wires both legal links from the SSOT', () => {
-    const content = fs.readFileSync(path.join(root, 'src', 'app', 'page.tsx'), 'utf-8');
+    // The footer moved into the closing panel (N22)
+    const content = fs.readFileSync(
+      path.join(root, 'src', 'components', 'landing', 'ClosingSection.tsx'),
+      'utf-8',
+    );
     expect(content).toContain('LEGAL_LINKS.PRIVACY');
     expect(content).toContain('LEGAL_LINKS.TERMS');
   });

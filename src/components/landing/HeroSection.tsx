@@ -1,37 +1,44 @@
 import Link from 'next/link';
-import { FOOTER, LANDING, STORY_CTA, STORY_HERO, TRACK, TRUST_STACK } from '@/config/strings';
+import {
+  FOOTER,
+  LANDING,
+  SECTION_IDS,
+  STORY_CTA,
+  STORY_HERO,
+  TRACK,
+  TRUST_STACK,
+} from '@/config/strings';
 import { LANDING_STORY_STYLES as S } from '@/config/colors';
 import { SelfCheckCta } from './SelfCheckCta';
 
 export function HeroSection() {
   return (
-    <section className={S.hero}>
-      <div className="mx-auto max-w-4xl text-center space-y-8">
-        <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-tight">
-          {STORY_HERO.HEADLINE}
-        </h1>
+    <section id={SECTION_IDS.HERO} className={S.hero}>
+      <div className={S.heroInner}>
+        <h1 className={S.h1}>{STORY_HERO.HEADLINE}</h1>
 
         <p className={S.heroSubline}>{STORY_HERO.SUBLINE}</p>
 
-        <div className="flex flex-col sm:flex-row gap-4 justify-center">
-          <SelfCheckCta />
+        <div className={S.ctaRow}>
+          <SelfCheckCta tone="dark" />
           <a
             href={FOOTER.WHATSAPP_CONTACT}
             target="_blank"
             rel="noopener noreferrer"
-            className={S.ctaSecondary}
+            className={S.ctaSecondaryOnDark}
           >
             {STORY_CTA.TALK_TO_US}
           </a>
         </div>
 
-        <p className={S.heroNote}>
-          {TRUST_STACK.ESTIMATED_TIME} &middot; {LANDING.HERO_FREE_SUMMARY}
-        </p>
-
-        <Link href={`/auth/signin?track=${TRACK.ENTERPRISE}`} className={S.heroLink}>
-          {STORY_CTA.ENTERPRISE}
-        </Link>
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-8">
+          <p className={S.heroNote}>
+            {TRUST_STACK.ESTIMATED_TIME} &middot; {LANDING.HERO_FREE_SUMMARY}
+          </p>
+          <Link href={`/auth/signin?track=${TRACK.ENTERPRISE}`} className={S.linkOnDark}>
+            {STORY_CTA.ENTERPRISE}
+          </Link>
+        </div>
       </div>
     </section>
   );

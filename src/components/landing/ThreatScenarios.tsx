@@ -1,33 +1,44 @@
-import { SCENARIOS } from '@/config/strings';
+import { SCENARIOS, SECTION_IDS } from '@/config/strings';
 import { LANDING_STORY_STYLES as S } from '@/config/colors';
 import { SelfCheckCta } from './SelfCheckCta';
+import { SwipeRow } from './SwipeRow';
+
+/** Bands alternate like the brief's pages; cards contrast with their band. */
+const BANDS = [
+  { band: S.sectionPage, card: S.card },
+  { band: S.sectionPaper, card: S.cardOnPaper },
+  { band: S.sectionStone, card: S.card },
+] as const;
 
 /** The brief's three groups of real-life situations, each ending in a question. */
 export function ThreatScenarios() {
+  const last = SCENARIOS.GROUPS.length - 1;
   return (
-    <section className={S.sectionMuted}>
-      <div className="mx-auto max-w-4xl space-y-16">
-        {SCENARIOS.GROUPS.map((group) => (
-          <div key={group.title} className="space-y-8">
-            <h2 className={S.h2}>{group.title}</h2>
+    <section id={SECTION_IDS.SCENARIOS}>
+      {SCENARIOS.GROUPS.map((group, g) => (
+        <div key={group.title} className={BANDS[g % BANDS.length].band}>
+          <div className={`${S.container} space-y-8`}>
+            <h2 className={`${S.h2} max-w-2xl`}>{group.title}</h2>
 
-            <div className="grid sm:grid-cols-2 gap-6">
+            <SwipeRow label={group.title} columns={4}>
               {group.items.map((item) => (
-                <div key={item.title} className={S.card}>
-                  <h3 className={S.cardTitle}>{item.title}</h3>
+                <article key={item.title} className={BANDS[g % BANDS.length].card}>
+                  <h3 className={S.h3}>{item.title}</h3>
                   <p className={S.bodySmall}>{item.text}</p>
-                  <p className={`text-sm ${S.question}`}>{item.question}</p>
-                </div>
+                  <p className={`pt-1 text-lg leading-snug ${S.question}`}>{item.question}</p>
+                </article>
               ))}
-            </div>
+            </SwipeRow>
 
-            <div className="text-center space-y-3">
-              <p className={S.muted}>{SCENARIOS.CTA_LEAD}</p>
-              <SelfCheckCta />
-            </div>
+            {g === last && (
+              <div className="space-y-4">
+                <p className={S.note}>{SCENARIOS.CTA_LEAD}</p>
+                <SelfCheckCta />
+              </div>
+            )}
           </div>
-        ))}
-      </div>
+        </div>
+      ))}
     </section>
   );
 }

@@ -1,40 +1,30 @@
 /**
  * @jest-environment jsdom
  *
- * Phase 8 tests — landing page completeness.
- * Intent: a cold visitor sees every conversion section in order (demo,
- * pricing, sample report, engagements, FAQ) and the footer exposes
- * LinkedIn, WhatsApp, and the physical address.
+ * Landing page completeness.
+ * Intent: a cold visitor sees the ladder with the price derived from the
+ * payment config, the sample summary, the engagements, the FAQ, and a footer
+ * exposing LinkedIn, WhatsApp, and the physical address.
  */
 
 import { render, screen } from '@testing-library/react';
 import LandingPage from '@/app/page';
-import { PRICING, FAQ, FOOTER, SAMPLE_REPORT, DEMO, ENGAGEMENTS, PAYMENT } from '@/config/strings';
+import { PRICING, FAQ, FOOTER, SAMPLE_REPORT, ENGAGEMENTS, PAYMENT } from '@/config/strings';
 
 describe('Landing page sections', () => {
   beforeEach(() => {
     render(<LandingPage />);
   });
 
-  it('renders the demo walkthrough with all steps', () => {
-    expect(screen.getByText(DEMO.TITLE)).toBeInTheDocument();
-    for (const step of DEMO.STEPS) {
-      expect(screen.getByText(step.title)).toBeInTheDocument();
-    }
-  });
-
-  it('renders pricing with the price derived from PAYMENT config', () => {
-    expect(screen.getByText(PRICING.TITLE)).toBeInTheDocument();
-    const expectedPrice = `\u20B9${(PAYMENT.AMOUNT_PAISE / 100).toLocaleString('en-IN')}`;
+  it('shows the report price derived from PAYMENT config, with the one-time note', () => {
+    const expectedPrice = `₹${(PAYMENT.AMOUNT_PAISE / 100).toLocaleString('en-IN')}`;
     expect(PRICING.HNI_PRICE).toBe(expectedPrice);
     expect(screen.getByText(PRICING.HNI_PRICE)).toBeInTheDocument();
-    expect(screen.getByText(PRICING.ENTERPRISE_PRICE)).toBeInTheDocument();
+    expect(screen.getByText(PRICING.ONE_TIME_NOTE)).toBeInTheDocument();
   });
 
-  it('renders the sample report preview with watermark and CTA', () => {
-    expect(screen.getByText(SAMPLE_REPORT.TITLE)).toBeInTheDocument();
+  it('shows the watermarked sample summary', () => {
     expect(screen.getByText(SAMPLE_REPORT.WATERMARK)).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: SAMPLE_REPORT.CTA })).toBeInTheDocument();
   });
 
   it('renders the real engagements in RAIVAN’s voice, with the confidentiality note', () => {
