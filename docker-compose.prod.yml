@@ -23,6 +23,22 @@ services:
       - ssl_key_file=/var/lib/postgresql/tls/server.key
     volumes:
       - ./secrets/pg-tls:/var/lib/postgresql/tls:ro
+    # S6 hardening. Postgres keeps a writable root fs (its entrypoint writes
+    # to /var/run/postgresql and the data dir); it only gets back the
+    # capabilities the entrypoint needs to chown the data dir and drop to the
+    # postgres user.
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    cap_add:
+      - CHOWN
+      - DAC_OVERRIDE
+      - FOWNER
+      - SETGID
+      - SETUID
+    mem_limit: 1g
+    pids_limit: 300
 
   nextjs:
     ports: !reset []
@@ -34,6 +50,18 @@ services:
       ADMIN_DATABASE_URL: 'postgresql://web_admin:${WEB_ADMIN_DB_PASSWORD:?WEB_ADMIN_DB_PASSWORD must be set in .env.docker}@postgres:5432/${POSTGRES_DB:-raivan_global}?schema=public&uselibpqcompat=true&sslmode=require'
       # NextAuth v5 sits behind Caddy; trust its X-Forwarded-Host header.
       AUTH_TRUST_HOST: 'true'
+    # S6 hardening: no privilege gain, no capabilities, read-only image,
+    # writable scratch only where Next.js needs it.
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    read_only: true
+    tmpfs:
+      - /tmp
+      - /app/.next/cache:uid=1001,gid=1001
+    mem_limit: 1g
+    pids_limit: 200
 
   fastapi:
     ports: !reset []
@@ -41,6 +69,19 @@ services:
       DATABASE_URL: 'postgresql+asyncpg://app_user:${APP_USER_DB_PASSWORD}@postgres:5432/${POSTGRES_DB:-raivan_global}?sslmode=require'
       SCRAPER_DATABASE_URL: 'postgresql://scraper_user:${SCRAPER_USER_DB_PASSWORD}@postgres:5432/${POSTGRES_DB:-raivan_global}?sslmode=require'
       ADMIN_DATABASE_URL: 'postgresql://app_admin:${APP_ADMIN_DB_PASSWORD:?APP_ADMIN_DB_PASSWORD must be set in .env.docker}@postgres:5432/${POSTGRES_DB:-raivan_global}?sslmode=require'
+    # S6 hardening. Headless Chromium (PDF reports, scraper) needs a writable
+    # home, /tmp and a larger /dev/shm than Docker's 64 MB default.
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    read_only: true
+    tmpfs:
+      - /tmp
+      - /home/fastapi:uid=1001,gid=1001
+    shm_size: 512m
+    mem_limit: 2g
+    pids_limit: 400
 
   migrate:
     environment:
@@ -76,6 +117,18 @@ services:
       - caddy_config:/config
     depends_on:
       - nextjs
+    # S6 hardening: the only capability Caddy needs is binding 80/443.
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    cap_add:
+      - NET_BIND_SERVICE
+    read_only: true
+    tmpfs:
+      - /tmp
+    mem_limit: 256m
+    pids_limit: 100
 
 volumes:
   caddy_data:
