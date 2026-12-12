@@ -2,7 +2,7 @@
 
 **Read this before any curriculum work.** It records what has been decided, so work in a new chat does not drift. Change a locked decision only when Sunil asks, and log the change at the bottom.
 
-Last updated: 4 Dec 2026
+Last updated: 12 Dec 2026
 
 ---
 
@@ -173,14 +173,31 @@ Core Module (all levels; must be passed first)
 - The trainee receives photos, a floor plan, interview notes and documents for a fictional site.
 - The trainee submits graded findings, an executive summary, and a note explaining which legal limits they would respect and why.
 
-**Google Classroom mapping (planned, to be confirmed when we build):**
+### Google Classroom (built 5–6 Dec 2026)
+
+Owner: founder@ai-borne.in. Three classes: **RAIVAN L1, L2, L3**. Trainees join by invitation only (class codes and invite links off; stream is teachers-only).
 
 | Item | How it is set up |
 |---|---|
-| Each module | A Classroom topic |
-| Each lesson | A material post |
-| Quiz | A Google Forms quiz assignment, auto-graded |
-| Case study | An assignment with a rubric, marked by a RAIVAN assessor |
+| Each module | A Classroom topic ("00 Core Module", "01 Stage 1 Assess" … "07 Case studies") |
+| Each lesson | A material post with a Google Doc attached |
+| Quiz | A Google Forms quiz (closed, verified email, one response), attached to an assignment; Form A first, Form B kept as a draft resit |
+| Case study | An assignment with the Trainee Pack attached view-only; marked by an assessor against the Assessor Pack (never attached) |
+| Catalogue | The trainee copy as a Google Sheet, published in all three classes |
+| Joining note | A "Start here" Google Doc |
+
+**Trainee flow:** join → read lessons in order from C-01 → Core exam → Stage 1 to 6 exams, each after its lessons → case study (L2, L3). Exams are marked by hand and returned in Classroom within 3 working days; the Forms never show a mark.
+
+**Operations live in these files, not here (do not duplicate):**
+
+| Topic | File |
+|---|---|
+| Running a sitting: responders, assign, open and close the form, mark, return, resit with Form B, class settings, case-study marking, CS-05 live tabletop | `source/classroom/Trainer_Checklist.md` |
+| What the trainee is told | `curriculum/Trainee_Joining_Note.md`, `curriculum/Trainee_Invite_Email.md` |
+| Build and release (Apps Script: Setup, Release, StartHere, SyncLessons, SyncD40, CaseStudies; `build.py`) | `source/classroom/` |
+| Current status, invites, open tasks | `MASTER.md` (repo root) |
+
+**Rule:** live Classroom Docs and Sheets are changed in place with Apps Script, never replaced, because replacing breaks every Classroom attachment link.
 
 ---
 
@@ -235,7 +252,7 @@ Core Module (all levels; must be passed first)
 0f. **Catalogue review pass (D41):** all 16 category lessons are drafted, so the review list (`curriculum/Catalogue_Review_List.md`) is ready for the single pass with counsel and the cyber specialist.
 0c. **Cyber specialist (D40):** name the reviewer (e.g. a CERT-In empanelled partner) for the IT/cyber tasks. An in-house pre-review (6 Dec 2026) has already settled the wording and tags; the specialist signs it off.
 
-1. **Google Classroom:** not yet created (Sunil is creating it). Still to confirm: the owning account and how trainees enrol (invite or class code).
+1. ✅ **Google Classroom:** created and published (5–6 Dec 2026), owned by founder@ai-borne.in, invite-only. See §6.
 2. **Product buyers (recommended):** sell only to vetted organisations, under licence terms that forbid unauthorised testing, because the product includes red-team methods. Also settle the product's branding and licence.
 
 ---
@@ -289,3 +306,4 @@ Core Module (all levels; must be passed first)
 | 6 Dec 2026 | D41 India pass applied before counsel: 219 catalogue tasks reworded for Indian law and practice and all section B Legal flags added (task numbers, levels, exams unchanged). Level changes, new tasks, row moves and cyber items still held for counsel and the specialist. See `curriculum/Catalogue_Review_List.md`. |
 | 6 Dec 2026 | Classroom completed for counsel review: trainee catalogue refreshed in the live Sheet and published in L1, L2, L3; case-study assignments published (L2 CS-01; L3 CS-01 to CS-05; Trainee Packs attached view-only, Assessor Packs never attached). D47's rule "released only after the legal review" was overridden by the founder so counsel can review the finished course. `source/classroom/CaseStudies.gs` and `publishCatalogue()` in `Release.gs` do this. |
 | 6 Dec 2026 | D40 cyber pre-review applied before the specialist: 19 catalogue tasks reworded (current practice and CERT-In / DPDP rules), IT/cyber tag rule settled (22 removed, 49 added; 229 to 256), lesson tables, live trainee Sheet and lesson Docs synced. Levels, moves, exams unchanged. The named specialist still signs off (0c). See `curriculum/Catalogue_Review_List.md`. |
+| 12 Dec 2026 | §6 now describes the built Classroom (mapping, trainee flow, pointers to the Trainer Checklist, joining note, Apps Script and MASTER.md); open question 1 closed. |
