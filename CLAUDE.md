@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-SecureMax Security Crawler — a physical security audit SaaS for HNIs and enterprises.
+Raivan Global (raivanglobal.com) — a physical security audit SaaS for HNIs and enterprises.
 Users complete an AI-driven, flowchart-based questionnaire grounded in "CPP Seven Precis" (7 proprietary security PDFs), then receive a PDF audit report that surfaces loopholes and funnels them toward a physical on-site audit.
 Admins run a web scraper that enriches the knowledge base and auto-posts to LinkedIn.
 

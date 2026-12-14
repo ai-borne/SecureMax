@@ -1,4 +1,4 @@
-title = "SecureMax Gitleaks Config"
+title = "Raivan Global Gitleaks Config"
 
 # Without `useDefault`, a custom config REPLACES gitleaks' built-in rules and the
 # scan finds nothing at all (found 2026-12-09, MASTER.md S4). Keep this block.
