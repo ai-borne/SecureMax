@@ -86,7 +86,8 @@ function buildClass_(level, source) {
 
 function titles_(list) {
   const seen = {};
-  (list || []).forEach(function (x) { seen[x.title] = true; });
+  // Classwork titles carry a serial number ("1.2 ", see Renumber.gs); match without it.
+  (list || []).forEach(function (x) { seen[x.title.replace(/^\d+(\.\d+)? /, '')] = true; });
   return seen;
 }
 
