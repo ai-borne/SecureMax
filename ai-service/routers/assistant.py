@@ -24,7 +24,7 @@ _MAX_RESPONSE_CHARS = 2000
 
 _rate_limit_map: dict[str, float] = {}
 
-_SYSTEM_PROMPT = Template("""You are a physical security expert assistant for SecureMax, \
+_SYSTEM_PROMPT = Template("""You are a physical security expert assistant for Raivan Global, \
 grounded in the CPP Seven Precis framework.
 
 Your role:
