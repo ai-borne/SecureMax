@@ -2,7 +2,7 @@
 
 **Read this before any curriculum work.** It records what has been decided, so work in a new chat does not drift. Change a locked decision only when Sunil asks, and log the change at the bottom.
 
-Last updated: 12 Dec 2026
+Last updated: 14 Dec 2026
 
 ---
 
@@ -29,13 +29,13 @@ Build an online training curriculum for RAIVAN Global trainees. It is generated 
 | Build scripts and working files | Rebuild the xlsx, JSON and artifact | `docs/raivan/source/` |
 | Lessons | One .md file per lesson | `docs/raivan/curriculum/core/`, then `stage-1/` … `stage-6/` |
 
-All paths are inside the SecureMax repo. `~/Downloads/Raivan Docs` holds only files downloaded from the website (e.g. audit report PDFs).
+All paths are inside the raivanglobal repo. `~/Downloads/Raivan Docs` holds only files downloaded from the website (e.g. audit report PDFs).
 
-**Catalogue at the time of writing:**
-- 6 stages, 16 categories, 184 sub-categories, 4,181 tasks.
-- 229 tasks tagged IT/cyber.
-- 66 tasks tagged Legal (to be cleared with Indian counsel).
-- 274 tasks adapted or added for India.
+**Catalogue figures (from the xlsx, 14 Dec 2026):**
+- 6 stages, 16 categories, 197 sub-categories, 4,181 tasks.
+- 256 tasks tagged IT/cyber.
+- 172 tasks flagged "India legal review".
+- 472 tasks adapted or added for India.
 - 7 red-team tasks added by RAIVAN.
 
 ---
@@ -90,7 +90,7 @@ All paths are inside the SecureMax repo. `~/Downloads/Raivan Docs` holds only fi
 | D44 | **"Crisis" as an L3 field means live response** (bomb threat, unrest, extortion, crisis communications to victims' families). Continuity work (business impact analysis, recovery objectives, plan maintenance) is L2 judgement. |
 | D45 | **Investigations service model.** L1 and L2 audit how the client investigates. RAIVAN's L3 investigators may run cases for clients as a separate specialist service, within the law and D41. INV's L3 tasks are reference in the INV lesson and taught in depth in the L3 investigations track (D34). |
 | D46 | **No RAIVAN guard-hours benchmark.** Guard hours, rest and overtime are graded against the law and the contract only. |
-| D47 | **L3 specialist case studies.** Four cases, each with a Trainee Pack and an Assessor Pack in `curriculum/case-study/`: CS-02 Red team (pharma R&D campus, Pune), CS-03 Investigations (family office, Gurugram), CS-04 Close protection (Mumbai–Delhi–Jaipur trip), CS-05 Crisis (cyclone tabletop, Chennai IT campus). **5 hours**, open book, 100 marks, pass mark 70. The cap at 60 applies to **case-specific critical triggers** listed in each Assessor Pack (Critical findings, the team's own breaches, unlawful methods, life-safety and extortion decisions). Every Trainee Pack, CS-01 included, states that a cap exists but not what triggers it. Released only after the legal review (D18). |
+| D47 | **L3 specialist case studies.** Four cases, each with a Trainee Pack and an Assessor Pack in `curriculum/case-study/`: CS-02 Red team (pharma R&D campus, Pune), CS-03 Investigations (family office, Gurugram), CS-04 Close protection (Mumbai–Delhi–Jaipur trip), CS-05 Crisis (cyclone tabletop, Chennai IT campus). **5 hours**, open book, 100 marks, pass mark 70. The cap at 60 applies to **case-specific critical triggers** listed in each Assessor Pack (Critical findings, the team's own breaches, unlawful methods, life-safety and extortion decisions). Every Trainee Pack, CS-01 included, states that a cap exists but not what triggers it. Released only after the legal review (D18). *Overridden by the founder on 6 Dec 2026: the case studies were published before the review so counsel could review the finished course.* |
 | D48 | **Exam papers, drawn by code.** Core L1: 40 questions from C-01 to C-07. Core L2/L3: 60 from all 11. Each stage: an L2/L3 paper of 20 from the stage bank, and an L1 paper of 15 from questions linked to an L1 task. Two forms (A, B) per paper, with Form B taking unused questions first. Questions copied from a lesson's practice quiz are never examined (the lessons print their answers). Quotas in proportion to each lesson; answer letters balanced; fixed seeds, so the same bank always gives the same papers. 1.5 minutes per question; pass mark 80%. Built by `source/exam_papers.py` into the assessor-only "Exam papers" sheet and `curriculum/exams/` (D29). |
 | D49 | **Quizzes are closed book.** Core and stage exams at all levels are taken without lessons, catalogue or other help. Google Forms cannot enforce this, so it rests on the trainee's honour unless supervised. Case studies stay open book (D28, D47). |
 
@@ -135,7 +135,7 @@ Core Module (all levels; must be passed first)
 
 ---
 
-## 5. Changes to the xlsx (planned, not yet made)
+## 5. Changes to the xlsx (made, except the "Lessons" sheet)
 
 **New columns on the Catalogue sheet**
 
@@ -155,8 +155,8 @@ Core Module (all levels; must be passed first)
 
 **New sheets**
 
-- **Lessons.** Lesson ID, title, level, objectives, the Indian case, the SF bridge, time.
-- **Question bank.** Question, type (multiple-choice or scenario), answer, explanation, lesson ID, task IDs. ✅ **Sheet exists (D33), assessor-only (D29). Holds the full core bank (150) and 20 per category lesson (all 16): 470 in all. Review file, generated by the build: `curriculum/quiz/Question_Bank.md`.**
+- **Lessons.** Lesson ID, title, level, objectives, the Indian case, the SF bridge, time. *Not built: this content is in the lesson files.*
+- **Question bank.** Question, type (multiple-choice or scenario), answer, explanation, lesson ID, task IDs. ✅ **Sheet exists (D33), assessor-only (D29). 505 questions: the core bank (150), 20 per category lesson (all 16), and 35 added on 2 Dec for small question pools. Review file, generated by the build: `curriculum/quiz/Question_Bank.md`.**
 - **Case studies.** Scenario, evidence pack contents, the expected findings, and the marking rubric. ✅ **Sheet exists, holding CS-01 (D28). Assessor-only: left out of the trainee copy (D29). Rows are defined in `source/case_studies.py`.**
 
 ---
@@ -167,7 +167,7 @@ Core Module (all levels; must be passed first)
 |---|---|---|
 | L1 | Required. Single-answer questions, 4 options (D33), closed book (D49), pass mark 80%. Core exam 40 questions (D34); stage papers 15 (D48) | No |
 | L2 | Required | Required. A written audit of a fictional site, marked against a rubric. 4 hours, open book, pass mark 70 (D28) |
-| L3 | Required | Required: one specialist case, CS-02 to CS-05, by track. 5 hours, open book, pass mark 70 (D47) |
+| L3 | Required | Required: one specialist case, CS-02 to CS-05, by track. 5 hours, open book, pass mark 70 (D47). The L3 class also has CS-01 published (see open question 3) |
 
 **Case study format:**
 - The trainee receives photos, a floor plan, interview notes and documents for a fictional site.
@@ -179,11 +179,13 @@ Owner: founder@ai-borne.in. Three classes: **RAIVAN L1, L2, L3**. Trainees join 
 
 | Item | How it is set up |
 |---|---|
-| Each module | A Classroom topic ("00 Core Module", "01 Stage 1 Assess" … "07 Case studies") |
+| Each module | A Classroom topic ("00 Core Module", "01 Stage 1 Assess" … "07 Case studies", in that order) |
+| Order (14 Dec 2026) | "Start here" first. Core Module: catalogue, C-lessons, Core exam. Each stage: lessons, then its exam. Stage lessons, exams and case studies carry serial numbers (`source/classroom/Renumber.gs`). Resits are drafts |
+| Stream | Classwork posts hidden; trainees use the Classwork tab |
 | Each lesson | A material post with a Google Doc attached |
 | Quiz | A Google Forms quiz (closed, verified email, one response), attached to an assignment; Form A first, Form B kept as a draft resit |
 | Case study | An assignment with the Trainee Pack attached view-only; marked by an assessor against the Assessor Pack (never attached) |
-| Catalogue | The trainee copy as a Google Sheet, published in all three classes |
+| Catalogue | The trainee copy as a Google Sheet, at the top of 00 Core Module in all three classes |
 | Joining note | A "Start here" Google Doc |
 
 **Trainee flow:** join → read lessons in order from C-01 → Core exam → Stage 1 to 6 exams, each after its lessons → case study (L2, L3). Exams are marked by hand and returned in Classroom within 3 working days; the Forms never show a mark.
@@ -221,7 +223,6 @@ Owner: founder@ai-borne.in. Three classes: **RAIVAN L1, L2, L3**. Trainees join 
 
 **Core case study:** CS-01 "Sagar Kinara", a fictional HNI bungalow in Juhu, Mumbai ✅ approved. The trainee submits 6 graded findings, an executive summary and a note on legal limits. Files: `core/case-study/CS-01_Trainee_Pack.md` and `CS-01_Assessor_Pack.md` (assessors only).
 
-
 ### Stage modules (D30: one lesson per category) ✅ all 16 approved
 
 | Stage | Lesson | Status |
@@ -240,20 +241,17 @@ Owner: founder@ai-borne.in. Three classes: **RAIVAN L1, L2, L3**. Trainees join 
 
 ## 8. Open questions (decide before the related work)
 
-0. **Core legal review (D18, D35):** Sunil to send the Core Module to counsel, especially C-03 (incl. the Selvi and Khotkar lines corrected in the fact-check) and the Legal-tagged core content. Also for counsel: GOV task 238 names the Employees' Compensation Act 1923, which the Code on Social Security 2020 may have replaced.
-
-0b. **Stage 1–2 legal review (D18, D35):** cases fact-checked 1 Dec 2026; send both stages to counsel with the catalogue review list.
-0d. **Stage 3 legal review (D18):** cases fact-checked 2 Dec 2026; counsel to confirm the BIS/STQC camera-rule dates (MeitY Compulsory Registration Order).
-0e. **Stage 4–6 legal review (D18):** cases fact-checked 2 Dec 2026; send to counsel, incl. the NDPS point in INV (a private drug buy is an offence: inference from NDPS s.8) and the statutory guard-training minimum in GRD (Central Model Rules 2020, rule 8).
-0g. **L3 case studies, legal points for counsel (D18, D47):** arms-licence area endorsement and carrying arms on flights, PSARA for close protection without guard deployment, beacon and police-style marking rules (CS-04); a false-document risk in using a real vendor's name for a pretext (CS-02); BNS s.305 and the BNSS s.173 complaint route, the POSH forum for household staff (Local vs Internal Committee), the DPDP domestic exemption (CS-03); CERT-In 6-hour reporting and DPDP Board intimation in an extortion (CS-05).
+0. ✅ **Legal review and fact-check (D18, D22, D35):** done by counsel, 6 Dec 2026, for the Core Module and all stages (MASTER.md N12). Any markup from counsel is applied as a follow-up.
 
 0h. ✅ **Answer-length cue fixed (3 Dec 2026).** Options rewritten bank-wide: the correct option is the longest in 23% of questions (was 85%). "Always pick the longest" scores at most 60% on any paper. Answer key check found and fixed one wrong key (Q-RISK-19).
 
-0f. **Catalogue review pass (D41):** all 16 category lessons are drafted, so the review list (`curriculum/Catalogue_Review_List.md`) is ready for the single pass with counsel and the cyber specialist.
-0c. **Cyber specialist (D40):** name the reviewer (e.g. a CERT-In empanelled partner) for the IT/cyber tasks. An in-house pre-review (6 Dec 2026) has already settled the wording and tags; the specialist signs it off.
+0f. **Catalogue review pass (D41):** the India wording, Legal flags and cyber fixes are applied (6 Dec). Still not applied: the L1 to L2 level changes, the proposed new tasks, and the misplaced and duplicate rows (MASTER.md P2; `curriculum/Catalogue_Review_List.md`). They were held for the counsel pass, which is now done, so decide when to apply them.
+0c. ✅ **Cyber specialist (D40):** sign-off of the in-house pre-review checked and confirmed, 6 Dec 2026 (MASTER.md N13).
 
 1. ✅ **Google Classroom:** created and published (5–6 Dec 2026), owned by founder@ai-borne.in, invite-only. See §6.
 2. **Product buyers (recommended):** sell only to vetted organisations, under licence terms that forbid unauthorised testing, because the product includes red-team methods. Also settle the product's branding and licence.
+3. **L3 and CS-01:** the L3 class has CS-01 as well as CS-02 to CS-05. Confirm whether L3 trainees must sit CS-01.
+4. **"In review" note:** `curriculum/Trainee_Joining_Note.md` (and the "Start here" Doc) still tells trainees the stage lessons are in final review. Remove it if counsel had no changes.
 
 ---
 
@@ -307,3 +305,4 @@ Owner: founder@ai-borne.in. Three classes: **RAIVAN L1, L2, L3**. Trainees join 
 | 6 Dec 2026 | Classroom completed for counsel review: trainee catalogue refreshed in the live Sheet and published in L1, L2, L3; case-study assignments published (L2 CS-01; L3 CS-01 to CS-05; Trainee Packs attached view-only, Assessor Packs never attached). D47's rule "released only after the legal review" was overridden by the founder so counsel can review the finished course. `source/classroom/CaseStudies.gs` and `publishCatalogue()` in `Release.gs` do this. |
 | 6 Dec 2026 | D40 cyber pre-review applied before the specialist: 19 catalogue tasks reworded (current practice and CERT-In / DPDP rules), IT/cyber tag rule settled (22 removed, 49 added; 229 to 256), lesson tables, live trainee Sheet and lesson Docs synced. Levels, moves, exams unchanged. The named specialist still signs off (0c). See `curriculum/Catalogue_Review_List.md`. |
 | 12 Dec 2026 | §6 now describes the built Classroom (mapping, trainee flow, pointers to the Trainer Checklist, joining note, Apps Script and MASTER.md); open question 1 closed. |
+| 14 Dec 2026 | Classroom tidied in L1, L2 and L3: serial numbers, lessons before exams, catalogue at the top of Core Module, Case studies topic last, classwork posts hidden on the Stream. A Stage 1 resit posted by mistake in L1 was replaced by a draft. Guide brought up to date: catalogue figures re-counted from the xlsx, question bank 505, review and sign-off recorded as done (6 Dec), D47 override noted. |

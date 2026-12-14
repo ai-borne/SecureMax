@@ -32,6 +32,8 @@ Core exam first (L1: C-01 to C-07; L2/L3: all 11). Then Stage 1 to 6 in order, e
 ## E. Class settings (set 6 Dec 2026, check after any new class)
 - Class code and invite link: **off** (trainees join only by your invitation).
 - Stream: **only teachers can post or comment** (so nobody can post exam questions).
+- Classwork on the stream: **Hide notifications** (all three classes, 14 Dec 2026), so trainees use Classwork only.
+- Classwork titles carry a serial number, lessons first and the exam last in each topic (all three classes, 14 Dec 2026, `Renumber.gs`). Order is set by hand; a newly added or moved item lands at the top of its topic.
 - Open a quiz only while a trainee sits it; close it straight after.
 - If a quiz link opens as the wrong Google account (several accounts in one Chrome), add `?authuser=0` or use a private window. Real trainees with one account are not affected.
 
