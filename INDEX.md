@@ -1,7 +1,7 @@
 # Phase 4-5 Analysis — Quick Navigation Index
 
 **Analysis Date:** May 14, 2026  
-**Project:** Raivan Global Security Crawler (ProSecure)  
+**Project:** Raivan Global  
 **Status:** Phase 4 ✅ 95% | Phase 5 🟡 60% → Ready to Proceed
 
 ---
@@ -186,7 +186,7 @@ All findings must be grounded in CPP domains for credibility. Each finding: **(Q
 
 ## 📁 Files Created Today
 
-### Location: `/Users/sunil/Downloads/Security Crawler/`
+### Location: `/Users/sunil/Downloads/raivanglobal/`
 
 1. **PHASE-4-5-ANALYSIS.md** (17 KB)
    - Complete code walkthrough
@@ -212,7 +212,7 @@ All findings must be grounded in CPP domains for credibility. Each finding: **(Q
 
 ```bash
 # 1. Navigate to project
-cd "/Users/sunil/Downloads/Security Crawler"
+cd "/Users/sunil/Downloads/raivanglobal"
 
 # 2. Create cpp-pdfs directory
 mkdir -p cpp-pdfs

@@ -232,11 +232,11 @@ jobs:
       matrix:
         include:
           - dockerfile: Dockerfile.frontend
-            image-name: security-crawler-frontend
+            image-name: raivanglobal-frontend
             context: .
 
           - dockerfile: Dockerfile.backend
-            image-name: security-crawler-backend
+            image-name: raivanglobal-backend
             context: ./ai-service
 
     steps:

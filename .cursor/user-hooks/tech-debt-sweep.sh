@@ -180,7 +180,7 @@ echo -e "${BLUE}[Report]${NC} Generating debt sweep report..."
 echo ""
 
 cat > "$report_file" << EOF
-# Security Crawler - Tech Debt Sweep Report
+# Raivan Global - Tech Debt Sweep Report
 
 **Generated**: $(date '+%Y-%m-%d %H:%M:%S')
 
