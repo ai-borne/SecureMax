@@ -195,7 +195,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 
 ## 5. Audit checklist (task numbers and wording from the xlsx)
 
-- **Level** = the lowest level that must be able to do the task (D36). **Flag** = the xlsx Legal flag ("India legal review"): clear with counsel before acting.
+- **Level** = the lowest level that must be able to do the task (D36). **"Legal" in the Flag column** = this task touches the law. On a real job, check with counsel before you do it.
 - At least 15 key tasks per sub-category, or all of them where there are 15 or fewer. Every task stays in the product (D17).
 - **L3 rows** (laboratory, scene, undercover and interview technique) are shown so L1 and L2 know what good practice looks like. You check that the client's investigator did them; you do not do them.
 - **IT/cyber tasks:** L1 and L2 check that the control exists and is evidenced (D40).

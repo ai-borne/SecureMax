@@ -34,7 +34,7 @@ All paths are inside the raivanglobal repo. `~/Downloads/Raivan Docs` holds only
 **Catalogue figures (from the xlsx, 15 Dec 2026):**
 - 6 stages, 16 categories, 197 sub-categories, 4,250 tasks.
 - 258 tasks tagged IT/cyber.
-- 191 tasks flagged "India legal review".
+- 190 tasks flagged "Legal: check before acting" (called "India legal review" until 15 Dec 2026). The flag means: check with counsel on that job before doing the task. It does not mean the course is waiting for legal review.
 - 472 tasks adapted or added for India.
 - 7 red-team tasks and 79 tasks from the lesson review (4188–4266) added by RAIVAN.
 
@@ -311,3 +311,4 @@ Owner: founder@ai-borne.in. Three classes: **RAIVAN L1, L2, L3**. Trainees join 
 | 15 Dec 2026 | Catalogue update applied (4,181 to 4,253 tasks; new numbers 4188–4266). Lesson tables, counts and flags regenerated from the xlsx (`source/lesson_tables.py`). Stage 2 and Stage 5 L1 papers redrawn by code; the framework-size question corrected in both Core papers (197 sub-categories, not 184). "Pending counsel" labels removed. No new exam questions. |
 | 15 Dec 2026 | Live Classroom updated in place to the new catalogue: trainee Sheet, 17 lesson Docs, 7 exam Forms. All read back and matched to the repo. The hold on exams is lifted. |
 | 15 Dec 2026 | Three repeated tasks removed after a recheck (4,253 to 4,250 tasks): 2115, 4203, 4250. The task count corrected in C-01, C-11 and both Core papers. |
+| 15 Dec 2026 | Legal flag renamed from "India legal review" to "Legal: check before acting", and explained in plain words in all 16 category lessons, because it read as if the course were still under review. Two leftover review phrases removed (TECH camera-rule dates, METR Indian anchors). No task, level, flag or exam changed. |

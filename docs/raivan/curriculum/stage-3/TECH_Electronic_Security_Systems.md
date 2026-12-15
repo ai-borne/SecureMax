@@ -66,7 +66,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 - **India:** housings for 45°C heat, monsoon rain and dust, with sun shields. Fogged domes after the first rain are a finding.
 - **Privacy (C-03, DPDP):** masks over neighbours' windows and private areas, locked so they cannot drift.
 - **Covert cameras** need a written purpose and counsel's view. Never in washrooms or changing areas.
-- **Procurement (good faith):** network (IP) CCTV cameras sold in India must be BIS-registered and pass STQC security testing under MeitY's Compulsory Registration Order (dates to be confirmed in the legal review, D18). Analogue cameras are exempt from the security tests. Ask for the BIS registration number and the STQC test report for the exact model.
+- **Procurement:** network (IP) CCTV cameras sold in India must be BIS-registered and pass STQC security testing under MeitY's Compulsory Registration Order. Analogue cameras are exempt from the security tests. Ask for the BIS registration number and the STQC test report for the exact model.
 
 ### Digital evidence, device handling & TSCM
 - **Mostly L3 work** (investigations; TSCM, D37). L1 and L2 check that the client has a policy and calls the right people.
@@ -196,7 +196,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 
 ## 5. Audit checklist (task numbers and wording from the xlsx)
 
-- **Level** = the lowest level that must be able to do the task (D36). **Flag** = the xlsx Legal flag ("India legal review"): clear with counsel before acting.
+- **Level** = the lowest level that must be able to do the task (D36). **"Legal" in the Flag column** = this task touches the law. On a real job, check with counsel before you do it.
 - At least 15 key tasks per sub-category, or all of them where there are 15 or fewer. Every task stays in the product (D17).
 - **IT/cyber sub-categories (5.4 to 5.7):** L1 and L2 check that the control exists and is evidenced (D40). Attack tests (e.g. 1532, 1587) are run by a specialist; L1 and L2 check the report and that its findings are closed.
 

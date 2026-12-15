@@ -19,7 +19,7 @@ def catalogue():
     subs = defaultdict(list)
     for r in ws.iter_rows(min_row=2, values_only=True):
         subs[r[2], r[4]].append({"id": r[0], "task": r[5], "it": bool(r[9]), "level": r[11], "core": r[14] == "Core",
-                                 "legal": "India legal review" in (r[10] or "")})
+                                 "legal": "Legal: check before acting" in (r[10] or "")})
     return subs
 
 

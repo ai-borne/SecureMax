@@ -30,6 +30,8 @@ TIER = {"GOV": "1 Assess", "RISK": "1 Assess", "PERS": "2 Anticipate", "INFO": "
         "SITE": "3 Plan", "BLDG": "3 Plan", "ACC": "3 Plan", "TECH": "3 Plan", "CRIS": "4 Prepare",
         "GRD": "5 Train", "TRN": "5 Train", "TEST": "6 Assure", "INV": "6 Assure", "METR": "6 Assure", "MGMT": "6 Assure"}
 ORDER = list(NAMES)
+# Shown to trainees: a check to make on each job, not a review the course is waiting for. base_catalogue.xlsx has the old label.
+LEGAL_FLAG, OLD_LEGAL_FLAG = "Legal: check before acting", "India legal review"
 
 old = load_workbook(S / "india" / "base_catalogue.xlsx", read_only=True)
 base = [r for r in old["Catalogue"].iter_rows(min_row=2, values_only=True)]
@@ -55,14 +57,14 @@ for r in base:
     label = labels[i]
     if i in O:
         task, label, note = O[i]
-    fl = [f for f in (flags or "").split("; ") if f and not f.startswith("US law")]
+    fl = [LEGAL_FLAG if f == OLD_LEGAL_FLAG else f for f in (flags or "").split("; ") if f and not f.startswith("US law")]
     if i in IT_TAG:
         it = "IT/cyber" if IT_TAG[i] else ""
-    if i in LEGAL and "India legal review" not in fl:
-        fl.append("India legal review")
+    if i in LEGAL and LEGAL_FLAG not in fl:
+        fl.append(LEGAL_FLAG)
     rows.append({"id": i, "code": code, "sub": sub, "task": task, "label": label, "source": refs,
                  "india": note, "it": it or "", "flags": "; ".join(fl),
-                 "tag": "Legal" if "India legal review" in fl else ""})
+                 "tag": "Legal" if LEGAL_FLAG in fl else ""})
 nid = max(r[0] for r in base)
 for code, sub, task, label, basis in ADD:
     nid += 1
@@ -73,13 +75,13 @@ for code, sub, task, label, legal in RAIVAN_ADD:
     nid += 1
     rows.append({"id": nid, "code": code, "sub": sub, "task": task, "label": label,
                  "source": "RAIVAN addition: red-team practice", "india": "", "it": "",
-                 "flags": "India legal review" if legal else "", "tag": "Legal" if legal else ""})
+                 "flags": LEGAL_FLAG if legal else "", "tag": "Legal" if legal else ""})
 
 for code, sub, task, label, legal, cyber in NEW:
     nid += 1
     rows.append({"id": nid, "code": code, "sub": sub, "task": task, "label": label,
                  "source": "RAIVAN addition: lesson review", "india": "", "it": "IT/cyber" if cyber else "",
-                 "flags": "India legal review" if legal else "", "tag": "Legal" if legal else ""})
+                 "flags": LEGAL_FLAG if legal else "", "tag": "Legal" if legal else ""})
 
 by_id = {r["id"]: r for r in rows}
 assert set(MOVE2) | set(DUPLICATE) | set(DUPLICATE.values()) <= set(by_id)
