@@ -2,7 +2,7 @@
 
 **Read this before any curriculum work.** It records what has been decided, so work in a new chat does not drift. Change a locked decision only when Sunil asks, and log the change at the bottom.
 
-Last updated: 14 Dec 2026
+Last updated: 15 Dec 2026
 
 ---
 
@@ -53,14 +53,14 @@ All paths are inside the raivanglobal repo. `~/Downloads/Raivan Docs` holds only
 | D7 | **The trainees are ex-SF.** Tactical skills are assumed. The course closes the gaps: corporate security language, Indian law, technology, report writing and client handling. Each lesson includes an "SF bridge" linking a familiar military concept to its corporate counterpart. |
 | D8 | **Format:** an online course, followed by an exam. |
 | D9 | **The exam:** a quiz for all levels, plus a **case-study audit for L2 and L3**. |
-| D10 | **Dual use:** the course is also a training-and-audit manual and a saleable product. |
+| D10 | **Dual use:** the course is also a training-and-audit manual and a saleable product. *Sale on hold (15 Dec 2026): see §8, item 2.* |
 | D11 | **Platform:** Google Classroom, reached through raivanglobal.com. |
 | D12 | **Severity scale:** Critical / High / Medium / Low. |
 | D13 | **Core case-study site:** a fictional HNI residence in Mumbai. |
 | D14 | **Commercial lesson** (C-11) added to the core module. |
 | D15 | **Core module outline locked:** the 11 lessons in §7. The lesson content is still drafted and approved one lesson at a time. |
 | D16 | **Lesson format:** written documents. Each heading, sub-heading or point gets one short, crisp piece of text. No long prose. |
-| D17 | **The product version is complete.** Nothing is removed: every task in the xlsx, and every lesson including C-11, goes into the curriculum that is sold. |
+| D17 | **The product version is complete.** Nothing is removed: every task in the xlsx, and every lesson including C-11, goes into the curriculum that is sold. *Sale on hold (15 Dec 2026): see §8, item 2.* |
 | D18 | **Legal review at the end.** The whole curriculum goes to Indian counsel or a legal expert once drafting is finished. Lessons cite statute sections in good faith until then. *Amended by D35: the Core Module goes now; each stage module goes when finished.* |
 | D19 | **Weapons policy.** An auditor with a valid personal arms licence may carry the weapon on audits, within the licence's terms and area (Arms Act 1959). Any use must stay within private defence (BNS ss.34–44). Two limits apply: **(a) no weapons during covert entry, pretext or red-team tests**; **(b) carry only with the client's knowledge, and within the site's own rules.** |
 | D20 | **RAIVAN PSARA licence.** To be obtained within about a year (target: Nov 2027). Lessons describe it as "being obtained". |
@@ -90,9 +90,10 @@ All paths are inside the raivanglobal repo. `~/Downloads/Raivan Docs` holds only
 | D44 | **"Crisis" as an L3 field means live response** (bomb threat, unrest, extortion, crisis communications to victims' families). Continuity work (business impact analysis, recovery objectives, plan maintenance) is L2 judgement. |
 | D45 | **Investigations service model.** L1 and L2 audit how the client investigates. RAIVAN's L3 investigators may run cases for clients as a separate specialist service, within the law and D41. INV's L3 tasks are reference in the INV lesson and taught in depth in the L3 investigations track (D34). |
 | D46 | **No RAIVAN guard-hours benchmark.** Guard hours, rest and overtime are graded against the law and the contract only. |
-| D47 | **L3 specialist case studies.** Four cases, each with a Trainee Pack and an Assessor Pack in `curriculum/case-study/`: CS-02 Red team (pharma R&D campus, Pune), CS-03 Investigations (family office, Gurugram), CS-04 Close protection (Mumbai–Delhi–Jaipur trip), CS-05 Crisis (cyclone tabletop, Chennai IT campus). **5 hours**, open book, 100 marks, pass mark 70. The cap at 60 applies to **case-specific critical triggers** listed in each Assessor Pack (Critical findings, the team's own breaches, unlawful methods, life-safety and extortion decisions). Every Trainee Pack, CS-01 included, states that a cap exists but not what triggers it. Released only after the legal review (D18). *Overridden by the founder on 6 Dec 2026: the case studies were published before the review so counsel could review the finished course.* |
+| D47 | **L3 specialist case studies.** Four cases, each with a Trainee Pack and an Assessor Pack in `curriculum/case-study/`: CS-02 Red team (pharma R&D campus, Pune), CS-03 Investigations (family office, Gurugram), CS-04 Close protection (Mumbai–Delhi–Jaipur trip), CS-05 Crisis (cyclone tabletop, Chennai IT campus). **5 hours**, open book, 100 marks, pass mark 70. The cap at 60 applies to **case-specific critical triggers** listed in each Assessor Pack (Critical findings, the team's own breaches, unlawful methods, life-safety and extortion decisions). Every Trainee Pack, CS-01 included, states that a cap exists but not what triggers it. Released only after the legal review (D18). *Overridden by the founder on 6 Dec 2026: the case studies were published before the review so counsel could review the finished course.* *CS-01 is not part of L3: every L3 trainee has already passed it at L2 (D50).* |
 | D48 | **Exam papers, drawn by code.** Core L1: 40 questions from C-01 to C-07. Core L2/L3: 60 from all 11. Each stage: an L2/L3 paper of 20 from the stage bank, and an L1 paper of 15 from questions linked to an L1 task. Two forms (A, B) per paper, with Form B taking unused questions first. Questions copied from a lesson's practice quiz are never examined (the lessons print their answers). Quotas in proportion to each lesson; answer letters balanced; fixed seeds, so the same bank always gives the same papers. 1.5 minutes per question; pass mark 80%. Built by `source/exam_papers.py` into the assessor-only "Exam papers" sheet and `curriculum/exams/` (D29). |
 | D49 | **Quizzes are closed book.** Core and stage exams at all levels are taken without lessons, catalogue or other help. Google Forms cannot enforce this, so it rests on the trainee's honour unless supervised. Case studies stay open book (D28, D47). |
+| D50 | **Strict level progression.** Every trainee starts at L1 and moves to L2, then L3. Direct entry to L2 or L3 is not allowed, whatever the trainee's background. A level is passed only when the Core exam and all six stage exams for that level are passed, plus CS-01 at L2 and one specialist case at L3 (D47). Trainees are invited to one Classroom class at a time, the next one only after a pass. |
 
 ### Standing rules from earlier work (still apply)
 
@@ -167,7 +168,7 @@ Core Module (all levels; must be passed first)
 |---|---|---|
 | L1 | Required. Single-answer questions, 4 options (D33), closed book (D49), pass mark 80%. Core exam 40 questions (D34); stage papers 15 (D48) | No |
 | L2 | Required | Required. A written audit of a fictional site, marked against a rubric. 4 hours, open book, pass mark 70 (D28) |
-| L3 | Required | Required: one specialist case, CS-02 to CS-05, by track. 5 hours, open book, pass mark 70 (D47). The L3 class also has CS-01 published (see open question 3) |
+| L3 | Required | Required: one specialist case, CS-02 to CS-05, by track. 5 hours, open book, pass mark 70 (D47). |
 
 **Case study format:**
 - The trainee receives photos, a floor plan, interview notes and documents for a fictional site.
@@ -241,17 +242,17 @@ Owner: founder@ai-borne.in. Three classes: **RAIVAN L1, L2, L3**. Trainees join 
 
 ## 8. Open questions (decide before the related work)
 
-0. ✅ **Legal review and fact-check (D18, D22, D35):** done by counsel, 6 Dec 2026, for the Core Module and all stages (MASTER.md N12). Any markup from counsel is applied as a follow-up.
+0. ✅ **Legal review and fact-check (D18, D22, D35):** done by counsel, 6 Dec 2026, for the Core Module and all stages (MASTER.md N12). Cleared in full with no changes (confirmed by Sunil, 15 Dec 2026).
 
 0h. ✅ **Answer-length cue fixed (3 Dec 2026).** Options rewritten bank-wide: the correct option is the longest in 23% of questions (was 85%). "Always pick the longest" scores at most 60% on any paper. Answer key check found and fixed one wrong key (Q-RISK-19).
 
-0f. **Catalogue review pass (D41):** the India wording, Legal flags and cyber fixes are applied (6 Dec). Still not applied: the L1 to L2 level changes, the proposed new tasks, and the misplaced and duplicate rows (MASTER.md P2; `curriculum/Catalogue_Review_List.md`). They were held for the counsel pass, which is now done, so decide when to apply them.
+0f. **Catalogue review pass (D41):** the India wording, Legal flags and cyber fixes are applied (6 Dec). The L1 to L2 level changes, the proposed new tasks, and the misplaced and duplicate rows are to be applied in one update, after Sunil approves the list. Terms and status: MASTER.md N25.
 0c. ✅ **Cyber specialist (D40):** sign-off of the in-house pre-review checked and confirmed, 6 Dec 2026 (MASTER.md N13).
 
 1. ✅ **Google Classroom:** created and published (5–6 Dec 2026), owned by founder@ai-borne.in, invite-only. See §6.
-2. **Product buyers (recommended):** sell only to vetted organisations, under licence terms that forbid unauthorised testing, because the product includes red-team methods. Also settle the product's branding and licence.
-3. **L3 and CS-01:** the L3 class has CS-01 as well as CS-02 to CS-05. Confirm whether L3 trainees must sit CS-01.
-4. **"In review" note:** `curriculum/Trainee_Joining_Note.md` (and the "Start here" Doc) still tells trainees the stage lessons are in final review. Remove it if counsel had no changes.
+2. **Sale of the course: on hold (15 Dec 2026).** Internal training only for now. If it is sold later: to vetted organisations only, under licence terms that forbid unauthorised testing (it includes red-team methods), and only after the first trainees have completed the course. Price, branding and licence are settled then.
+3. ✅ **L3 and CS-01:** CS-01 is L2 only (15 Dec 2026, D50).
+4. ✅ **"In review" note:** removed from the joining note after counsel's clearance (15 Dec 2026).
 
 ---
 
@@ -306,3 +307,4 @@ Owner: founder@ai-borne.in. Three classes: **RAIVAN L1, L2, L3**. Trainees join 
 | 6 Dec 2026 | D40 cyber pre-review applied before the specialist: 19 catalogue tasks reworded (current practice and CERT-In / DPDP rules), IT/cyber tag rule settled (22 removed, 49 added; 229 to 256), lesson tables, live trainee Sheet and lesson Docs synced. Levels, moves, exams unchanged. The named specialist still signs off (0c). See `curriculum/Catalogue_Review_List.md`. |
 | 12 Dec 2026 | §6 now describes the built Classroom (mapping, trainee flow, pointers to the Trainer Checklist, joining note, Apps Script and MASTER.md); open question 1 closed. |
 | 14 Dec 2026 | Classroom tidied in L1, L2 and L3: serial numbers, lessons before exams, catalogue at the top of Core Module, Case studies topic last, classwork posts hidden on the Stream. A Stage 1 resit posted by mistake in L1 was replaced by a draft. Guide brought up to date: catalogue figures re-counted from the xlsx, question bank 505, review and sign-off recorded as done (6 Dec), D47 override noted. |
+| 15 Dec 2026 | D50 locked: strict L1 → L2 → L3 progression, one class invitation at a time. CS-01 is L2 only. Counsel's clearance recorded (no changes), so the "in final review" note is removed. Sale of the course on hold, with conditions (D10, D17). Catalogue update approved to go ahead in one pass; exams held until it is live (MASTER.md N25). |

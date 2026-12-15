@@ -5,13 +5,12 @@ Your trainer: founder@ai-borne.in
 ## 1. Join your class
 - Open the invitation email from Google Classroom (it goes to the Gmail address you gave us).
 - Press **Join**. Use that same Gmail account for everything below.
-- You will see one class: RAIVAN L1, L2 or L3, depending on your level.
+- Everyone starts in RAIVAN L1. We invite you to L2 after you pass L1, and to L3 after you pass L2.
 
 ## 2. Read
 - Open **Classwork**. Lessons appear as we release them. Start with C-01 and go in order.
 - Read each lesson fully and do its practice quiz. The practice answers are printed in the lesson.
 - The lessons are the only study material you need.
-- The Stage lessons (after the Core module) are in final review. Wording may be refined; your trainer will tell you if anything changes that affects an exam.
 
 ## 3. Sit the exam
 - Each exam is a Classroom assignment. The exam link is in the assignment instructions.

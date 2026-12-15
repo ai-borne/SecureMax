@@ -11,13 +11,12 @@ Your trainer: founder@ai-borne.in
 ## 1. Join your class
 - Open the invitation email from Google Classroom (it goes to the Gmail address you gave us).
 - Press **Join**. Use that same Gmail account for everything below.
-- You will see one class: RAIVAN L1, L2 or L3, depending on your level.
+- Everyone starts in RAIVAN L1. We invite you to L2 after you pass L1, and to L3 after you pass L2.
 
 ## 2. Read
 - Open **Classwork**. Lessons appear as we release them. Start with C-01 and go in order.
 - Read each lesson fully and do its practice quiz. The practice answers are printed in the lesson.
 - The lessons are the only study material you need.
-- The Stage lessons (after the Core module) are in final review. Wording may be refined; your trainer will tell you if anything changes that affects an exam.
 
 ## 3. Sit the exam
 - Each exam is a Classroom assignment. The exam link is in the assignment instructions.
@@ -69,6 +68,17 @@ function createStartHere() {
     Logger.log('%s: draft added', c.name);
   });
   Logger.log('Doc: %s', file.getUrl());
+}
+
+// Rewrites the live Doc from START_NOTE in place, so the Classroom links keep working.
+function updateStartHere() {
+  const root = only_(DriveApp.getFoldersByName('RAIVAN Training (private)'), 'training folder');
+  const found = files_(root).filter(function (f) { return f.getName() === START_TITLE; });
+  if (found.length !== 1) throw new Error('Expected one Start here Doc, found ' + found.length);
+  const doc = DocumentApp.openById(found[0].getId());
+  fillStart_(doc.getBody());
+  doc.saveAndClose();
+  Logger.log('Updated: %s', found[0].getUrl());
 }
 
 function fillStart_(body) {
