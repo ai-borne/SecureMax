@@ -1,4 +1,4 @@
-# Trainee invite email (send from founder@ai-borne.in, one per trainee, after the list is approved)
+# Trainee invite email (send from founder@ai-borne.in, one per trainee, after the list is approved; L1 first, the next level only after a pass, D50)
 
 **Subject:** Your RAIVAN training: join your class on Google Classroom
 

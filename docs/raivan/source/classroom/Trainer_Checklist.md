@@ -1,5 +1,10 @@
 # Trainer checklist (assessors only; never share with trainees)
 
+## Who may join which class (D50)
+- Everyone starts at L1. Invite to L2 only after L1 is passed, and to L3 only after L2 is passed. No direct entry.
+- A level is passed when the Core exam and all six stage exams are passed, plus CS-01 at L2 and one specialist case at L3.
+- Never invite a trainee to two levels at once.
+
 ## A. Before the exam
 1. Trainee is in the class and added as **responder** on the quiz (Forms > Share).
 2. The lessons for that exam are posted and the trainee has had time to read them.
@@ -38,7 +43,7 @@ Core exam first (L1: C-01 to C-07; L2/L3: all 11). Then Stage 1 to 6 in order, e
 - If a quiz link opens as the wrong Google account (several accounts in one Chrome), add `?authuser=0` or use a private window. Real trainees with one account are not affected.
 
 ## F. Case studies (topic "07 Case studies", published 6 Dec 2026)
-- L2 has CS-01. L3 has CS-01 and CS-02 to CS-05 (tell each L3 trainee which one to sit, by track).
+- L2 has CS-01. L3 has CS-02 to CS-05 (tell each L3 trainee which one to sit, by track).
 - Each is a 100-mark assignment (pass mark 70). The Trainee Pack (a Google Doc) is attached; the trainee writes the answer in one Google Doc and presses Turn in. CS-01 is 4 hours, CS-02 to CS-05 are 5 hours, open book.
 - Mark against the Assessor Pack (never attach or share it) and apply the cap on case-specific triggers. Enter the mark in the grade box and press Return.
 - CS-05 is a live tabletop: the assessor releases each inject at its exam time, so sit it with an assessor present.

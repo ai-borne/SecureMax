@@ -1,12 +1,12 @@
 /**
  * Case-study assignments (run from the "RAIVAN classroom builder" project, after Setup.gs; it reuses LEVELS and titles_).
- * addCaseStudies(): L2 gets the core case CS-01; L3 gets CS-01 and the four specialist cases CS-02 to CS-05
+ * addCaseStudies(): L2 gets the core case CS-01; L3 gets the four specialist cases CS-02 to CS-05 (D50)
  * (the trainer tells each L3 trainee which one to sit). Each is a PUBLISHED assignment under topic
  * "07 Case studies", 100 points, with the Trainee Pack (a Google Doc in the training folder) attached view-only.
  * Assessor Packs are never attached. Safe to run again: a title that already exists is skipped.
  */
 const CASE_TOPIC = '07 Case studies';
-const CASES_BY_LEVEL = { 'RAIVAN L2': ['CS-01'], 'RAIVAN L3': ['CS-01', 'CS-02', 'CS-03', 'CS-04', 'CS-05'] };
+const CASES_BY_LEVEL = { 'RAIVAN L2': ['CS-01'], 'RAIVAN L3': ['CS-02', 'CS-03', 'CS-04', 'CS-05'] };
 const CASE_INFO = {
   'CS-01': { title: 'RAIVAN · Core case study (CS-01 Sagar Kinara)', hours: 4, own: '' },
   'CS-02': { title: 'RAIVAN · L3 case study CS-02 (Red team)', hours: 5, own: 'Sit only the case your trainer names for your track. ' },
@@ -52,4 +52,20 @@ function addCaseStudies() {
     });
     Logger.log('%s: %s case-study assignments added', levelName, added);
   });
+}
+
+// One-off (15 Dec 2026, D50): CS-01 is L2 only. Deletes the L3 assignment; stops if any work was handed in or started.
+function removeCs01FromL3() {
+  const course = (Classroom.Courses.list({ teacherId: 'me', courseStates: ['ACTIVE'] }).courses || [])
+    .filter(function (c) { return c.name === 'RAIVAN L3'; })[0];
+  const hits = (Classroom.Courses.CourseWork.list(course.id, { courseWorkStates: ['DRAFT', 'PUBLISHED'], pageSize: 100 })
+    .courseWork || []).filter(function (x) { return x.title.indexOf(CASE_INFO['CS-01'].title) >= 0; });
+  if (hits.length !== 1) throw new Error('Expected one CS-01 in L3, found ' + hits.length);
+  const subs = Classroom.Courses.CourseWork.StudentSubmissions.list(course.id, hits[0].id).studentSubmissions || [];
+  if (subs.some(function (s) {
+    return s.state === 'TURNED_IN' || s.state === 'RETURNED' || s.state === 'RECLAIMED_BY_STUDENT' ||
+      ((s.assignmentSubmission || {}).attachments || []).length;
+  })) throw new Error('CS-01 in L3 has trainee work; not removing it');
+  Classroom.Courses.CourseWork.remove(course.id, hits[0].id);
+  Logger.log('%s: removed "%s" (%s empty submissions)', course.name, hits[0].title, subs.length);
 }
