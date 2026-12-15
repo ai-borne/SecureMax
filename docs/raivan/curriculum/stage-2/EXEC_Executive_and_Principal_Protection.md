@@ -1,8 +1,8 @@
 # EXEC · Executive / Principal Protection
 
 **Stage 2 Anticipate · All levels · 180 min**
-*Why 180: HNIs and their families are RAIVAN's core market, and a gap here ends in kidnap or death, not a fine. It is also where ex-SF trainees are most likely to run the detail instead of auditing it. The xlsx has only 51 tasks, so the concepts below carry more of the teaching (Guide §4).*
-Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35). Legal content: stage legal review (D18). Legal flag for tasks 1072 and 1089 pending the catalogue review list.*
+*Why 180: HNIs and their families are RAIVAN's core market, and a gap here ends in kidnap or death, not a fine. It is also where ex-SF trainees are most likely to run the detail instead of auditing it. The xlsx has only 67 tasks, so the concepts below carry more of the teaching (Guide §4).*
+Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35). Legal content: stage legal review (D18), cleared 6 Dec 2026. Legal flag: 4. IT/cyber tag: 1 (D40).*
 
 ---
 
@@ -34,7 +34,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 - **Neighbours in the catalogue (reference, not re-teach):**
   - RISK: the principal's threat and vulnerability assessment (tasks 291, 299) and police response times (310)
   - INFO: OSINT on home address and family itineraries (940), family schedules on social media (4168), home networks and SIM-swap (871, 872)
-  - GRD 4171: arms licences for armed guards and PSOs; TRN 2598: protective personnel training
+  - GRD 4171: arms licences for armed guards and PSOs
   - CRIS 4175, 4176: extortion calls and firing threats
   - TEST 4185: a hostile-surveillance exercise on the principal's routine (Legal flag)
 - **CS-01 (Sagar Kinara)** already showed the residential basics: an unvetted school-run driver, the same route at 0715, a public Instagram and a travel plan on a staff WhatsApp group with ex-staff in it.
@@ -42,13 +42,13 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 | # | Sub-category | Tasks | Key tasks |
 |---|---|---|---|
 | 5.1 | Advance work, venue & site surveys | 9 | 9 |
-| 5.2 | Close-protection posture & protective operations | 9 | 9 |
+| 5.2 | Close-protection posture & protective operations | 18 | 18 |
 | 5.3 | Meeting, event & attendee security | 2 | 2 |
-| 5.4 | Motorcade, vehicles & security drivers | 10 | 10 |
-| 5.5 | Protective intelligence & digital threat monitoring | 6 | 6 |
-| 5.6 | Residential & executive site protection | 2 | 2 |
-| 5.7 | Travel security | 13 | 13 |
-| | **Total** | **51** | **51** |
+| 5.4 | Motorcade, vehicles & security drivers | 12 | 12 |
+| 5.5 | Protective intelligence & digital threat monitoring | 9 | 9 |
+| 5.6 | Residential & executive site protection | 3 | 3 |
+| 5.7 | Travel security | 14 | 14 |
+| | **Total** | **67** | **67** |
 
 ### Evidence in EXEC
 - **Paper:** advance reports, route cards, run-of-show, itinerary distribution lists, SOC check-in logs, vehicle search logs, driver and CP training records, the PSO order.
@@ -160,8 +160,8 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 
 ## 5. Audit checklist (task numbers and wording from the xlsx)
 
-- **Level** = the lowest level that must be able to do the task (D36). Close protection is a specialist field: tasks that need the specialist to judge them are L3. **Flag** = the xlsx Legal flag ("India legal review"): clear with counsel before acting. No EXEC task carries it.
-- All 51 tasks are shown: no sub-category exceeds 15. Every task stays in the product (D17).
+- **Level** = the lowest level that must be able to do the task (D36). Close protection is a specialist field: tasks that need the specialist to judge them are L3. **Flag** = the xlsx Legal flag ("India legal review"): clear with counsel before acting.
+- All 67 tasks are shown. Every task stays in the product (D17).
 
 ### 5.1 Advance work, venue & site surveys (9 of 9)
 
@@ -177,7 +177,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 | 1051 | Review run-of-show and trip itinerary for security coverage, contacts and manifests | L2 |  |
 | 1052 | Deploy explosive detection dog sweeps of perimeters, docks, backstages and arrival corridors before principal arrives | L3 |  |
 
-### 5.2 Close-protection posture & protective operations (9 of 9)
+### 5.2 Close-protection posture & protective operations (18 of 18)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -189,7 +189,16 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 | 1058 | Use discreet management of public approaches to preserve principal privacy | L3 |  |
 | 1059 | Apply cover-and-evacuate conditioned response; use armour and alarms only to buy defensive time | L3 |  |
 | 1060 | Apply the core protective mandate: avoid putting the principal in harm's way through advance planning; flee and evacuate when threatened | L2 |  |
+| 2598 | Verify protective personnel are trained in PSO, defensive driving, firearms and medical care | L1 |  |
+| 2599 | Verify EP personnel are trained in de-escalation, professional report writing and business alignment | L1 |  |
+| 4103 | Set executive-protection manager duties: use-of-force and firearms policy input, training, event and residence security, TSCM sweeps, advance work, vendor management | L3 |  |
+| 4150 | Select EP operating model: proprietary, outsourced or hybrid | L2 |  |
 | 4169 | Apply to the state police for a Personal Security Officer (PSO) where the threat assessment justifies it | L2 |  |
+| 4188 | Verify the principal's and family's fixed movements (office run, school run, gym, place of worship) vary in route and timing, as shown in the logs | L1 |  |
+| 4189 | Verify itineraries and movement plans go only to a named need-to-know list through a controlled channel, and leavers are removed the day they leave | L1 |  |
+| 4190 | Verify an agreed principal-compliance rule: any movement without the detail or the protected vehicle is agreed in advance, logged and reviewed | L2 |  |
+| 4191 | Verify that a reduction or withdrawal of protection (including a state PSO) is kept confidential and the plan is re-briefed the same day | L2 |  |
+| 4192 | Verify the detail carries a trauma kit and a confidential medical card for the principal (blood group, allergies, medicines, nearest trauma centre) | L1 |  |
 
 ### 5.3 Meeting, event & attendee security (2 of 2)
 
@@ -198,7 +207,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 | 1061 | Verify secure meeting rooms are provided for sensitive discussions | L1 |  |
 | 1062 | Profile high-risk attendees (key researchers, developers, executives) and give personalised security briefings | L2 |  |
 
-### 5.4 Motorcade, vehicles & security drivers (10 of 10)
+### 5.4 Motorcade, vehicles & security drivers (12 of 12)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -211,27 +220,33 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 | 1069 | Specify armoured vehicle features (ballistic glass, run-flat tyres, protected fuel tanks, dual batteries) and blend with corporate fleet | L3 |  |
 | 1070 | Initiate coded routing check-ins with the SOC when the vehicle moves; escalate missed check-ins | L2 |  |
 | 1071 | Verify vehicle sterility: locked, alarmed garage, and a systematic search after any unattended period | L1 |  |
+| 1728 | Verify armoured vehicles include secure GPS telemetry and direct-link emergency assistance | L1 |  |
 | 4170 | Verify any vehicle armouring or modification is approved and endorsed by the RTO | L1 |  |
+| 4196 | Verify protective vehicles carry no beacons, sirens or police-style markings, and CP officers' dress does not resemble police or armed-forces uniform | L1 | Legal |
 
-### 5.5 Protective intelligence & digital threat monitoring (6 of 6)
+### 5.5 Protective intelligence & digital threat monitoring (9 of 9)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
-| 1072 | Conduct executive lifestyle and financial inquiries as part of protection and integrity checks | L3 |  |
+| 1072 | Conduct executive lifestyle and financial inquiries as part of protection and integrity checks | L3 | Legal |
 | 1073 | Apply intelligence analysis to executive protection operations (static, local movement and travel) | L3 |  |
 | 1074 | Integrate protective-intelligence monitoring of social media, fan mail and digital communications for fixated persons | L2 |  |
 | 1075 | Plan protection against fixated, delusional or hostile persons targeting faith or high-profile leaders | L3 |  |
 | 1076 | Apply integrated brand, digital and protective-intelligence management to hybrid high-profile executives | L2 |  |
 | 1077 | Deploy EP specialist resources: digital protection, doxing and dark-web monitoring, TSCM sweeps, explosive detection K9, secure driving and route vetting | L2 |  |
+| 4193 | Verify a kidnap and extortion plan for the principal and family: duress words, securely held proof-of-life questions, a named crisis team and police contact first | L2 |  |
+| 4194 | Verify surveillance detection around the residence, office and routine: repeated faces and vehicles near the gate or school are logged and reported | L2 |  |
+| 4195 | Verify vehicle telematics, FASTag, ride-app and family-locator accounts that show the principal's location are access-controlled and not shared with staff or vendors | L1 |  |
 
-### 5.6 Residential & executive site protection (2 of 2)
+### 5.6 Residential & executive site protection (3 of 3)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
 | 1078 | Verify executive corridors and areas are hardened | L2 |  |
 | 1079 | Design residential defence-in-depth: CPTED perimeter, electronic middle layer, physical inner core with panic room | L2 |  |
+| 2597 | Verify property-specific orientation for new residential agents: alarms, log and CCTV custody, duress codes, responder times, access points | L1 |  |
 
-### 5.7 Travel security (13 of 13)
+### 5.7 Travel security (14 of 14)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -244,12 +259,13 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 | 1086 | Report any security issue, suspicious activity or targeting encountered during travel immediately | L1 |  |
 | 1087 | Coordinate travel logistics: flight manifests, general-aviation terminal transfers, hotel security audits and local medical contingencies | L2 |  |
 | 1088 | Verify general-aviation terminal access control, apron security and passenger screening before flights (BCAS rules) | L2 |  |
-| 1089 | Make all lodging, transport and venue reservations discreetly, using non-descript names | L1 |  |
+| 1089 | Make all lodging, transport and venue reservations discreetly, using non-descript names | L2 | Legal |
 | 1090 | Complete international advance: advisories, time-zone shifts, tier-one trauma centres, secure transport, vaccination compliance and embassy contacts | L2 |  |
 | 1091 | Coordinate host-nation liaison with embassies, vetted regional drivers and local authorities | L2 |  |
 | 1092 | Set low-profile travel parameters and avoid high-density Western gathering places in high-risk zones | L2 |  |
+| 4197 | Verify armed CP officers' licences are valid in every state on the route, and that arms on flights follow BCAS and airline rules | L2 | Legal |
 
-**Full list: trainee xlsx, filter Lesson ID = EXEC** (51 tasks, all shown above and all Quiz weight "Core").
+**Full list: trainee xlsx, filter Lesson ID = EXEC** (67 tasks, all shown above and all Quiz weight "Core").
 
 ## 6. Quiz questions
 

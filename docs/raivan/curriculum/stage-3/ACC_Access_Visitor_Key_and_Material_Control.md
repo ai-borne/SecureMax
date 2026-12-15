@@ -2,7 +2,7 @@
 
 **Stage 3 Plan · All levels · 120 min**
 *Why 120: who gets in, who holds which key and what leaves by the gate produce the commonest findings at every HNI home and plant, and the fixes are cheap and fast, which wins the client's trust early. Not 150, because C-06 already teaches the register-against-CCTV and key-register checks, PERS teaches separations, and TECH teaches the electronic access hardware.*
-Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). No ACC task carries the Legal flag; none is tagged IT/cyber.*
+Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18), cleared 6 Dec 2026. Legal flag: 5. IT/cyber tag: 0 (D40).*
 
 ---
 
@@ -42,20 +42,20 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 
 | # | Sub-category | Tasks | Key tasks |
 |---|---|---|---|
-| 5.1 | Asset removal, segregation of duties & authorisation | 5 | 5 |
+| 5.1 | Asset removal, segregation of duties & authorisation | 6 | 6 |
 | 5.2 | Cash, ATM & cash-handling access | 3 | 3 |
 | 5.3 | Credentials, badges & identity verification | 11 | 11 |
 | 5.4 | Cross-filed from other categories | 5 | 5 |
 | 5.5 | Deliveries, mail, logistics & supply-chain control | 16 | 15 |
-| 5.6 | Emergency & pandemic access restrictions | 3 | 3 |
-| 5.7 | Entry screening & contraband control | 7 | 7 |
+| 5.6 | Emergency & pandemic access restrictions | 2 | 2 |
+| 5.7 | Entry screening & contraband control | 8 | 8 |
 | 5.8 | Information & restricted-data access rights | 8 | 8 |
-| 5.9 | Key & lock control | 17 | 15 |
+| 5.9 | Key & lock control | 18 | 15 |
 | 5.10 | Personnel termination & access removal | 4 | 4 |
-| 5.11 | Vehicle & pedestrian entry points | 10 | 10 |
-| 5.12 | Visitor, contractor & pass control | 8 | 8 |
-| 5.13 | Zoning & entry-point access rules | 18 | 15 |
-| | **Total** | **115** | **109** |
+| 5.11 | Vehicle & pedestrian entry points | 11 | 11 |
+| 5.12 | Visitor, contractor & pass control | 10 | 10 |
+| 5.13 | Zoning & entry-point access rules | 20 | 15 |
+| | **Total** | **122** | **113** |
 
 ### Asset removal, segregation of duties & authorisation
 - **Nothing leaves without a signed pass:** equipment, drawings, photographs, documents (1327). In Indian plants this is the **material gate pass**, returnable or non-returnable.
@@ -125,7 +125,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 - **Safes and combinations:** changed when a holder leaves, never the factory setting (1387, 1390).
 - **Locksmiths approved and police-verified** (1388). The market key-cutter copies any standard key in minutes.
 - **Fire-service key box** where the fire authority requires it, alarmed (1389).
-- **Evidence stores:** a few named key-holders and a logged chain of custody (1393, 1394).
+- **Evidence stores:** a few named key-holders and a logged chain of custody (INV 1393, 1394).
 - **Common gap:** "the cook has one"; spare keys in the drivers' room; keys lent to a contractor and never returned.
 
 ### Personnel termination & access removal
@@ -196,18 +196,19 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 
 ## 5. Audit checklist (task numbers and wording from the xlsx)
 
-- **Level** = the lowest level that must be able to do the task (D36). **Flag** = the xlsx Legal flag ("India legal review"): clear with counsel before acting. No ACC task carries it.
+- **Level** = the lowest level that must be able to do the task (D36). **Flag** = the xlsx Legal flag ("India legal review"): clear with counsel before acting.
 - 15 key tasks per sub-category (all tasks where there are 15 or fewer). Every task stays in the product (D17).
 
-### 5.1 Asset removal, segregation of duties & authorisation (5 of 5)
+### 5.1 Asset removal, segregation of duties & authorisation (6 of 6)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
 | 1325 | Verify asset removal controls for sensitive assets | L1 |  |
-| 1326 | Verify officers question persons removing company property and require administrative authorisation | L1 |  |
+| 1326 | Verify officers question persons removing company property and require administrative authorisation | L1 | Legal |
 | 1327 | Verify no company property, blueprints, photographs or proprietary documents leave without a valid signed material gate pass (returnable or non-returnable) | L1 |  |
 | 1328 | Verify shipping, receiving, ordering and warehousing duties are segregated so no single person both orders and receives goods | L1 |  |
 | 1329 | Verify dual-authorisation limits and physical locks are implemented per loss analysis, without excessive bureaucracy | L2 |  |
+| 4210 | Verify material gate passes are serially numbered, signed by named authorisers, checked against the goods at the gate, and that returnable passes are closed out on return, with an ageing report of open passes | L1 |  |
 
 ### 5.2 Cash, ATM & cash-handling access (3 of 3)
 
@@ -251,37 +252,37 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1345 | Verify mailroom layout and controls | L2 |  |
 | 1346 | Verify suspicious-package procedures, inspection equipment and sterile receiving (scan, audit, sweep) are in place | L1 |  |
 | 1347 | Verify package spot checks and receipt audits are performed | L1 |  |
-| 1348 | Verify parcels, bags and mail entering or leaving the facility are checked | L1 |  |
+| 1348 | Verify parcels, bags and mail entering or leaving the facility are checked | L1 | Legal |
 | 1349 | Verify shipping and receiving uses physical observation of shipments against the invoice, e-way bill, delivery challan or GRN | L1 |  |
 | 1350 | Verify incoming and outgoing cargo is physically segregated to prevent theft and errors | L1 |  |
 | 1351 | Verify high-value goods are kept in locked cages | L1 |  |
 | 1352 | Verify trash removal and compactor access routes are controlled | L1 |  |
 | 1353 | Verify A/V intercoms at delivery docks and secondary doors require ID before remote access | L1 |  |
-| 1354 | Cancel, postpone or reroute deliveries and shipments before severe weather or flooding | L1 |  |
 | 1355 | Assess security of inbound and outbound logistics and supply routes against theft, diversion and tampering | L2 |  |
 | 1356 | Verify security controls on direct-to-store and third-party carrier deliveries that bypass distribution centres | L1 |  |
 | 1357 | Assess security impact of suppliers co-locating facilities adjacent to company sites, including access, perimeter and goods control | L2 |  |
 | 1358 | Verify security of exported goods across transit, tariff and transhipment points | L2 |  |
+| 4214 | Verify app-based delivery riders and couriers hand over at the gate or lobby and do not reach the residence door or lift unescorted | L1 |  |
 
-### 5.6 Emergency & pandemic access restrictions (3 of 3)
+### 5.6 Emergency & pandemic access restrictions (2 of 2)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
-| 1360 | Establish touchless pickup and delivery procedures and alternate supply vendors for pandemic | L2 |  |
 | 1361 | Notify external visitors of access restrictions and strictly restrict visitor access during pandemic | L1 |  |
-| 1362 | Verify officers screen access points for symptoms, body temperature and clothing during public health emergencies where tasked by Disaster Management Act 2005 or Epidemic Diseases Act 1897 orders | L1 |  |
+| 1362 | Verify officers screen access points for symptoms, body temperature and clothing during public health emergencies where tasked by Disaster Management Act 2005 or Epidemic Diseases Act 1897 orders | L2 | Legal |
 
-### 5.7 Entry screening & contraband control (7 of 7)
+### 5.7 Entry screening & contraband control (8 of 8)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
-| 1363 | Verify contraband interdiction at entry points for weapons, explosives and other contraband | L1 |  |
+| 1363 | Verify contraband interdiction at entry points for weapons, explosives and other contraband | L1 | Legal |
 | 1364 | Verify officers report persons attempting to bring contraband, weapons or unauthorised substances onto premises | L1 |  |
 | 1365 | Verify school main entrances are few and obvious, with weapon detection integrated where used | L1 |  |
 | 1366 | Assess CT and dual-energy X-ray nuisance alarm rates and capital cost before procurement | L2 |  |
 | 1367 | Verify explosives trace detection method suits sampling (swipe vs vapour), sensitivity (LOD) and selectivity | L2 |  |
 | 1368 | Assess trace portal footprint and cost before deployment | L2 |  |
 | 1369 | Verify chemical agent point sensors at perimeters and a biological detection plan for post-exposure response | L2 |  |
+| 1821 | Verify package and cargo X-ray screening type matches the contraband threat and operator training | L2 |  |
 
 ### 5.8 Information & restricted-data access rights (8 of 8)
 
@@ -296,7 +297,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1376 | Review Highly Restricted access lists quarterly | L1 |  |
 | 1377 | Verify access rights reflect role-based operational requirements and are reviewed | L2 |  |
 
-### 5.9 Key & lock control (15 of 17)
+### 5.9 Key & lock control (15 of 18)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -313,19 +314,19 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1390 | Verify safe and container combination and key control | L1 |  |
 | 1391 | Assess lock types, quality, security level, adequacy and maintenance | L2 |  |
 | 1392 | Verify a single master key set is never duplicated or removed, and rekeying costs are recovered after loss or unauthorised copy | L1 |  |
-| 1393 | Restrict keys, lock combinations and ciphers for evidence storage to a few named individuals | L1 |  |
-| 1394 | Maintain chain of custody through access control to evidence storage areas | L1 |  |
+| 4212 | Verify alarm, door, safe and locker codes are changed when a holder leaves or a code is compromised, and that each change is logged | L1 |  |
+| 4213 | Verify keys issued to contractors and vendors are signed out to a named person with a return date, and chased on the due date | L1 |  |
 
 ### 5.10 Personnel termination & access removal (4 of 4)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
-| 1395 | Maintain a terminated-employee register (photos, vehicle details) with DPDP-compliant notice and retention, and enforce a written no-entry instruction, without written authorisation and escort, backed by criminal trespass (BNS) | L1 |  |
+| 1395 | Maintain a terminated-employee register (photos, vehicle details) with DPDP-compliant notice and retention, and enforce a written no-entry instruction, without written authorisation and escort, backed by criminal trespass (BNS) | L2 | Legal |
 | 1396 | Recover keys, ID badges, parking permits, corporate cards, laptops and mobile devices during termination | L1 |  |
 | 1397 | Verify terminated-employee access is blocked at gates and entry posts using current rosters | L1 |  |
 | 1398 | Verify notebooks and records are returned on termination or transferred with ongoing research | L1 |  |
 
-### 5.11 Vehicle & pedestrian entry points (10 of 10)
+### 5.11 Vehicle & pedestrian entry points (11 of 11)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -339,8 +340,9 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1406 | Verify tailgating and piggybacking controls are in place at access points | L1 |  |
 | 1407 | Verify attendant booth has 360-degree view, security glazing, duress alarm and drop safe with signage | L1 |  |
 | 1408 | Verify parking entries and exits capture licence plates and use roll-down gates after hours | L1 |  |
+| 4215 | Verify housing-society vehicle stickers, RFID tags and gate remotes are registered to named holders and cancelled when a vehicle is sold or a holder leaves | L1 |  |
 
-### 5.12 Visitor, contractor & pass control (8 of 8)
+### 5.12 Visitor, contractor & pass control (10 of 10)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -352,8 +354,10 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1414 | Coordinate consultant site access, security badges and travel logistics in advance | L2 |  |
 | 1415 | Verify reception desk has eye-level CCTV monitors and an under-counter door-release switch | L1 |  |
 | 4178 | Verify domestic help, delivery staff and drivers are logged with photo ID at the residence gate, aligned with RWA gate controls | L1 |  |
+| 4211 | Verify every visitor pass names a host who knows the visitor and answers for the visit, and that the bearer's ID is checked against the pass at entry | L1 |  |
+| 4216 | Verify the client reconciles its visitor register or VMS against the CCTV on a set schedule, and acts on mismatches | L1 |  |
 
-### 5.13 Zoning & entry-point access rules (15 of 18)
+### 5.13 Zoning & entry-point access rules (15 of 20)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -373,7 +377,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1432 | Prohibit or strictly control mobile devices with embedded cameras in R&D, manufacturing and restricted meeting areas | L2 |  |
 | 1433 | Restrict meeting-room access and post officers for round-the-clock protection if required | L1 |  |
 
-**Full list: trainee xlsx, filter Lesson ID = ACC** (115 tasks; the 6 not shown above are Quiz weight "Supporting").
+**Full list: trainee xlsx, filter Lesson ID = ACC** (122 tasks; the 9 not shown above are Quiz weight "Supporting").
 
 ## 6. Quiz questions
 

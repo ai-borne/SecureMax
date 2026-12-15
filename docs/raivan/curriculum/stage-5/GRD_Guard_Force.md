@@ -2,7 +2,7 @@
 
 **Stage 5 Train · All levels · 180 min**
 *Why 180: the guard force is the commonest RAIVAN finding and, at most clients, the largest recurring line in the security budget. The fixes (rosters, night checks, post orders, a fair wage that reaches the guard) are cheap, and they change what the client gets every night. Not more, because C-03 teaches the law, GOV 5.2 the agency contract, ACC the gate duties and TRN staff awareness.*
-Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). 3 GRD tasks carry the Legal flag; 1 is tagged IT/cyber.*
+Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18), cleared 6 Dec 2026. Legal flag: 17. IT/cyber tag: 2 (D40).*
 
 ---
 
@@ -36,20 +36,20 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 
 | # | Sub-category | Tasks | Key tasks |
 |---|---|---|---|
-| 5.1 | Contracts & procurement | 9 | 9 |
-| 5.2 | Cross-filed from other categories | 14 | 14 |
-| 5.3 | Force model, staffing, scheduling & fatigue | 26 | 15 |
+| 5.1 | Contracts & procurement | 10 | 10 |
+| 5.2 | Cross-filed from other categories | 13 | 13 |
+| 5.3 | Force model, staffing, scheduling & fatigue | 29 | 17 |
 | 5.4 | Logs, records & reporting | 12 | 12 |
 | 5.5 | Observation, access & screening duties | 12 | 12 |
-| 5.6 | Patrols & inspections | 18 | 15 |
-| 5.7 | Post & general orders | 9 | 9 |
-| 5.8 | Response & emergency duties | 11 | 11 |
-| 5.9 | Selection, screening & fitness | 15 | 15 |
+| 5.6 | Patrols & inspections | 19 | 15 |
+| 5.7 | Post & general orders | 10 | 10 |
+| 5.8 | Response & emergency duties | 12 | 12 |
+| 5.9 | Selection, screening & fitness | 16 | 16 |
 | 5.10 | Supervision, QA & performance | 24 | 15 |
-| 5.11 | Training & certification | 77 | 15 |
-| 5.12 | Uniform, equipment & conduct | 11 | 11 |
+| 5.11 | Training & certification | 78 | 16 |
+| 5.12 | Uniform, equipment & conduct | 12 | 12 |
 | 5.13 | Use of force, weapons & less-lethal | 19 | 15 |
-| | **Total** | **257** | **168** |
+| | **Total** | **266** | **175** |
 
 ### Contracts & procurement
 - **The bill rate is not the wage.** Ask for the hourly wage in the bid, not just the rate per guard (2230), and minimum wages, benefits and training written into the specification (2229).
@@ -207,9 +207,9 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 ## 5. Audit checklist (task numbers and wording from the xlsx)
 
 - **Level** = the lowest level that must be able to do the task (D36). **Flag** = the xlsx Legal flag ("India legal review"): clear with counsel before acting.
-- 15 key tasks per sub-category (all tasks where there are 15 or fewer). Every task stays in the product (D17).
+- At least 15 key tasks per sub-category, or all of them where there are 15 or fewer. Every task stays in the product (D17).
 
-### 5.1 Contracts & procurement (9 of 9)
+### 5.1 Contracts & procurement (10 of 10)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -222,8 +222,9 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2235 | Verify contractor deploys a nonresident roving supervisor to inspect all posts unannounced at least nightly and files an Officer's Daily Report | L1 |  |
 | 2236 | Verify contractor guarantees 100% post coverage through strikes, unrest and emergencies, with client right to hire backup at contractor cost | L2 |  |
 | 2237 | Verify contract relief guards are familiar with the facility and periodically rotated to site | L1 |  |
+| 4231 | Verify guards receive at least the state minimum wage by bank transfer, with PF and ESIC deposited, by checking payslips, the wage register and challans against the contract, and that the client makes this check every month before paying the agency's invoice | L2 | Legal |
 
-### 5.2 Cross-filed from other categories (14 of 14)
+### 5.2 Cross-filed from other categories (13 of 13)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -240,9 +241,8 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2481 | Conduct residential post audits with physical roving patrols and activity tracking | L1 |  |
 | 2482 | Verify command-centre lighting and climate support alertness during evening hours | L1 |  |
 | 2483 | Identify operational hazards on patrol: unsecured valuables, lights, machinery, doors/windows, temperature, pressure, fluid levels | L1 |  |
-| 2484 | Verify officers notify the contract supervisor or client representative of any emergency not covered by orders | L1 |  |
 
-### 5.3 Force model, staffing, scheduling & fatigue (15 of 26)
+### 5.3 Force model, staffing, scheduling & fatigue (17 of 29)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -253,14 +253,16 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2243 | Determine officer numbers from risk profile, layout, occupancy, operating hours, access points, asset value and escort frequency | L2 |  |
 | 2244 | Calculate post staffing from weekly hours for the applicable working week (48 hours under the OSH Code gives 168/48 = 3.5 FTE per 24/7 post before leave, rest days and training) and verify the plan adds cover for leave and training | L2 |  |
 | 2247 | Verify guard staffing and skills match post requirements (static vs SOC dispatch) and surge needs, avoiding mismatches that cause failed response | L2 |  |
-| 2251 | Schedule to keep overtime within OSH Code and state-rule caps and paid at twice the ordinary rate (Code on Wages); track overtime against fatigue and poor judgement | L2 |  |
+| 2251 | Schedule to keep overtime within OSH Code and state-rule caps and paid at twice the ordinary rate (Code on Wages); track overtime against fatigue and poor judgement | L2 | Legal |
 | 2252 | Verify rotating shifts give officers at least three consecutive days off | L1 |  |
 | 2254 | Verify planned shift overlaps at peak periods and log meal periods to confirm officer location | L1 |  |
 | 2255 | Verify contract post schedule and weekly hours reconcile to staffing counts | L1 |  |
-| 2257 | Verify officers do not work concurrent contractor accounts or exceed 12 continuous hours, the weekly hours and overtime caps in the OSH Code and state rules, or two double shifts per week | L1 |  |
+| 2257 | Verify officers do not work concurrent contractor accounts or exceed 12 continuous hours, the weekly hours and overtime caps in the OSH Code and state rules, or two double shifts per week | L2 | Legal |
 | 2258 | Verify night-shift fatigue controls: at least two full nights' sleep between rotations and limited consecutive workdays | L1 |  |
 | 2259 | Apply vigilance countermeasures: scheduled rest or naps, duty rotation, status check-ins, environmental control of control rooms | L2 |  |
 | 2262 | Assess work-area conditions (seating, ergonomics, climate) and their effect on officer vigilance | L2 |  |
+| 4232 | Verify every guard has a weekly day off and that no guard works more than a set number of consecutive 12-hour nights, from the attendance register | L2 | Legal |
+| 4236 | Verify guards are not posted alone where the post holds cash, valuables or keys to high-value areas, or that compensating controls (two-person rule, tracking, check-ins) exist | L2 |  |
 
 ### 5.4 Logs, records & reporting (12 of 12)
 
@@ -287,16 +289,16 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2277 | Verify traffic control duties: pedestrian and vehicle flow, dock arrivals, parking enforcement and gate arms | L1 |  |
 | 2278 | Verify screening points are staffed by trained operators in pairs, with same-sex screeners for intrusive searches | L1 |  |
 | 2279 | Verify entry guards are trained for secondary pedestrian containment when vehicle gates open | L1 |  |
-| 2280 | Verify officers detect and report unauthorised persons and detain only where legally authorised | L1 |  |
-| 2281 | Verify access-control officers check body temperature and clothing and spot erratic behaviour during public-health emergencies | L1 |  |
+| 2280 | Verify officers detect and report unauthorised persons and detain only where legally authorised | L1 | Legal |
+| 2281 | Verify access-control officers check body temperature and clothing and spot erratic behaviour during public-health emergencies | L2 | Legal |
 | 2282 | Verify officers are tasked to detect subtle concerning behaviour that may indicate an emerging threat, not only infractions | L1 |  |
-| 2283 | Verify officers observe, document and photograph suspicious behaviour and pre-attack indicators and hostile surveillance per policy | L1 |  |
+| 2283 | Verify officers observe, document and photograph suspicious behaviour and pre-attack indicators and hostile surveillance per policy | L2 | Legal |
 | 2284 | Verify officers report and document safety hazards and suspicious packages | L1 |  |
 | 2285 | Verify specially trained officers escort only high-value cash, property or documents, staff to parking at night, and persons needing assistance | L1 |  |
 | 2286 | Verify escort services for visitors, valuables in transport and employees to parking in high-risk hours | L1 |  |
 | 2287 | Verify officers are not used to escort visitors routinely; the host employee escorts visitors (CONFLICT with M01 L3705, see NOTES) | L1 |  |
 
-### 5.6 Patrols & inspections (15 of 18)
+### 5.6 Patrols & inspections (15 of 19)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -316,7 +318,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2304 | Verify daily checks of physical protection systems: fire alarms, locks, lighting lux levels, CCTV fields of view | L1 |  |
 | 2305 | Verify inspections look for fire hazards, unlocked safes and safety concerns, and that extinguishers are pressurised and unobstructed | L1 |  |
 
-### 5.7 Post & general orders (9 of 9)
+### 5.7 Post & general orders (10 of 10)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -329,8 +331,9 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2312 | Verify officers notify the contract supervisor or client representative for any emergency not covered by general or special orders | L1 |  |
 | 2313 | Verify post, desk and booth are kept clean and free of personal items, loiterers and off-duty personnel | L1 |  |
 | 2314 | Verify telephone protocol: officer states post, rank and name and confirms caller identity | L1 |  |
+| 4233 | Verify post orders are written in a language each guard on that post reads, and that the guard can explain them | L1 |  |
 
-### 5.8 Response & emergency duties (11 of 11)
+### 5.8 Response & emergency duties (12 of 12)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -343,19 +346,20 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2321 | Coordinate officers with process, technology and law-enforcement liaison; verify officer competency monitoring and training | L2 |  |
 | 2322 | Train officers to take authoritative charge in initial emergency response | L2 |  |
 | 2323 | Train specialised security personnel in complex tactical incidents such as active assailants | L2 |  |
-| 2324 | Instruct officers on de-escalation, low-profile defensive posture, and no arrest or suppression of protesters | L2 |  |
+| 2324 | Instruct officers on de-escalation, low-profile defensive posture, and no arrest or suppression of protesters | L2 | Legal |
 | 2325 | Maintain canine explosives detection teams with rest and handler training | L2 |  |
+| 4234 | Verify the agency's QRT claim is tested at least twice a year, at night, and the measured time is recorded against the contract | L1 |  |
 
-### 5.9 Selection, screening & fitness (15 of 15)
+### 5.9 Selection, screening & fitness (16 of 16)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
 | 2326 | Verify guard screening, licensing, initial training and recurring emergency exercises meet PSARA and state rules | L1 |  |
 | 2327 | Verify officer pre-employment background checks: employment, military, education and references | L1 |  |
 | 2328 | Verify police verification of officers under PSARA and state rules (private employers cannot run fingerprint checks) | L1 |  |
-| 2329 | Verify officer pre-employment and ongoing drug testing is consent-based and limited to safety-sensitive roles, as for GOV 136 (NDPS Act) | L1 |  |
+| 2329 | Verify officer pre-employment and ongoing drug testing is consent-based and limited to safety-sensitive roles, as for GOV 136 (NDPS Act) | L2 | Legal |
 | 2330 | Verify each officer passes criminal, licence and drug screens and is interviewed and approved by the security manager before deployment | L1 |  |
-| 2331 | Verify armed and high-risk officers undergo psychological evaluation or profiling | L1 |  |
+| 2331 | Verify armed and high-risk officers undergo psychological evaluation or profiling | L2 | Legal |
 | 2332 | Verify officers meet the physical standards in the state PSAR Rules, read with the RPwD Act 2016, for patrol and evacuation: vision, hearing, stamina and lifting ability | L1 |  |
 | 2333 | Verify the medical examination before deployment and the annual re-certification follow the state PSAR Rules and the contract | L1 |  |
 | 2334 | Conduct a standardised physical demands inventory for each post for fair, disability-inclusive screening under the RPwD Act 2016 | L2 |  |
@@ -365,6 +369,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2338 | Match candidate personality and cognitive traits to post demands using structured assessments | L2 |  |
 | 2339 | Match introverts to monitoring posts and extroverts to roving patrol through detailed job analysis | L2 |  |
 | 2340 | Verify pre-employment vetting and screening tiers apply to all security staff before access | L1 |  |
+| 4235 | Verify no guard is deployed before police verification is complete, and that "verification applied for" cases are tracked to closure | L1 | Legal |
 
 ### 5.10 Supervision, QA & performance (15 of 24)
 
@@ -386,7 +391,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2360 | Track guard turnover and recruitment cost against loss trends, and verify guard force is adequately trained, paid and retained | L2 |  |
 | 2364 | Conduct formal performance appraisals at least annually, with a mid-year review of task performance and general-order compliance | L1 |  |
 
-### 5.11 Training & certification (15 of 77)
+### 5.11 Training & certification (16 of 78)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -405,8 +410,9 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2402 | Confirm training is the right fix for a documented knowledge or skill gap, not job design, equipment, wage or morale | L2 |  |
 | 2438 | Engage external specialists for restraint techniques, pepper spray and verbal de-escalation, where lawful | L2 | Legal |
 | 2439 | Maintain legally defensible training records: signed rosters, lesson plans, signed test papers, tamper-proof database, OJT checklists, refresher records | L1 |  |
+| 2547 | Train officers and managers in the contractor-academy and e-learning channels to deliver certified instruction | L2 |  |
 
-### 5.12 Uniform, equipment & conduct (11 of 11)
+### 5.12 Uniform, equipment & conduct (12 of 12)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -421,6 +427,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2450 | Verify courteous public-relations conduct, with no arguments with employees or visitors and disputes reported to a supervisor | L1 |  |
 | 2451 | Verify attention to duty: no reading, television, personal music or non-official personal mobile use on duty | L1 |  |
 | 2452 | Verify officers report personal criminal convictions to the employer as the PSARA and state rules or the contract require | L1 |  |
+| 4237 | Verify guard cabins have shade, a fan or cooling, light, drinking water and access to a toilet, so the guard need not leave the post | L1 |  |
 
 ### 5.13 Use of force, weapons & less-lethal (15 of 19)
 
@@ -433,16 +440,16 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2459 | Verify officers do not carry unauthorised weapons on company or client property | L1 |  |
 | 2460 | Verify less-than-lethal devices are used only in self-defence, never offensively, to intimidate or to apprehend | L1 |  |
 | 2461 | Conduct a multidisciplinary legal and operational risk-benefit analysis before equipping less-than-lethal devices | L2 |  |
-| 2462 | Verify stun guns, CEDs and batons are used only where stand-off and risk are assessed, and secondary fall injury is considered | L2 |  |
+| 2462 | Verify stun guns, CEDs and batons are used only where stand-off and risk are assessed, and secondary fall injury is considered | L2 | Legal |
 | 2465 | Verify non-lethal tools (batons, pepper spray) are lawful and issued only with training; electric-shock weapons and handcuff use by private guards need legal review | L2 | Legal |
 | 2466 | Verify a use-of-force policy defines force boundaries, complies with statute, applies a minimum-necessary continuum and is backed by documented training | L2 |  |
 | 2467 | Verify force is applied only within the right of private defence (BNS ss.34-44): presence, verbal, then the minimum physical control needed, scaling down as the threat reduces, with any equipment used only where lawful and trained | L2 |  |
 | 2468 | Verify immediate aftercare and medical attention is provided to any subject subjected to force | L1 |  |
-| 2469 | Verify handcuffs are carried or used only after formal initial and recurring training and applied safely to avoid positional asphyxia | L1 |  |
-| 2470 | Verify officers follow the deadly-force restriction: drawn or discharged only in self-defence or to protect others from imminent grave harm | L1 |  |
+| 2469 | Verify handcuffs are carried or used only after formal initial and recurring training and applied safely to avoid positional asphyxia | L2 | Legal |
+| 2470 | Verify officers follow the deadly-force restriction: drawn or discharged only in self-defence or to protect others from imminent grave harm | L1 | Legal |
 | 4171 | Verify Arms Act licences, retainer licences and ammunition registers for armed guards and PSOs | L1 |  |
 
-**Full list: trainee xlsx, filter Lesson ID = GRD** (257 tasks; the 89 not shown above are Quiz weight "Supporting").
+**Full list: trainee xlsx, filter Lesson ID = GRD** (266 tasks; the 91 not shown above are Quiz weight "Supporting").
 
 ## 6. Quiz questions
 

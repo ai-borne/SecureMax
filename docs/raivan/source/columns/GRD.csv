@@ -27,7 +27,7 @@ task_id,level,task_type,lesson_id,quiz_weight
 2254,L1,Do,GRD,Core
 2255,L1,Do,GRD,Core
 2256,L1,Do,GRD,Supporting
-2257,L1,Do,GRD,Core
+2257,L2,Do,GRD,Core
 2258,L1,Do,GRD,Core
 2259,L2,Know,GRD,Core
 2260,L2,Do,GRD,Supporting
@@ -51,9 +51,9 @@ task_id,level,task_type,lesson_id,quiz_weight
 2278,L1,Do,GRD,Core
 2279,L1,Do,GRD,Core
 2280,L1,Do,GRD,Core
-2281,L1,Do,GRD,Core
+2281,L2,Do,GRD,Core
 2282,L1,Do,GRD,Core
-2283,L1,Do,GRD,Core
+2283,L2,Do,GRD,Core
 2284,L1,Do,GRD,Core
 2285,L1,Do,GRD,Core
 2286,L1,Do,GRD,Core
@@ -99,9 +99,9 @@ task_id,level,task_type,lesson_id,quiz_weight
 2326,L1,Do,GRD,Core
 2327,L1,Do,GRD,Core
 2328,L1,Do,GRD,Core
-2329,L1,Do,GRD,Core
+2329,L2,Do,GRD,Core
 2330,L1,Do,GRD,Core
-2331,L1,Do,GRD,Core
+2331,L2,Do,GRD,Core
 2332,L1,Do,GRD,Core
 2333,L1,Do,GRD,Core
 2334,L2,Do,GRD,Core
@@ -239,7 +239,7 @@ task_id,level,task_type,lesson_id,quiz_weight
 2466,L2,Do,GRD,Core
 2467,L2,Do,GRD,Core
 2468,L1,Do,GRD,Core
-2469,L1,Do,GRD,Core
+2469,L2,Do,GRD,Core
 2470,L1,Do,GRD,Core
 2471,L2,Do,GRD,Core
 2472,L2,Know,GRD,Core
@@ -254,5 +254,14 @@ task_id,level,task_type,lesson_id,quiz_weight
 2481,L1,Do,GRD,Core
 2482,L1,Do,GRD,Core
 2483,L1,Know,GRD,Core
-2484,L1,Do,GRD,Core
 4171,L1,Do,GRD,Core
+1646,L1,Do,GRD,Supporting
+1713,L1,Do,GRD,Supporting
+2547,L2,Teach,GRD,Core
+4231,L2,Do,GRD,Core
+4232,L2,Do,GRD,Core
+4233,L1,Do,GRD,Core
+4234,L1,Do,GRD,Core
+4235,L1,Do,GRD,Core
+4236,L2,Do,GRD,Core
+4237,L1,Do,GRD,Core

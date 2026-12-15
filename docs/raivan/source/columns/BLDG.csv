@@ -22,7 +22,7 @@ task_id,level,task_type,lesson_id,quiz_weight
 1244,L1,Do,BLDG,Core
 1245,L1,Do,BLDG,Core
 1246,L1,Do,BLDG,Core
-1247,L1,Do,BLDG,Core
+1247,L2,Do,BLDG,Core
 1248,L2,Do,BLDG,Core
 1249,L1,Do,BLDG,Core
 1250,L1,Do,BLDG,Core
@@ -80,7 +80,7 @@ task_id,level,task_type,lesson_id,quiz_weight
 1302,L2,Design,BLDG,Core
 1303,L1,Do,BLDG,Core
 1304,L1,Do,BLDG,Core
-1305,L1,Do,BLDG,Core
+1305,L2,Do,BLDG,Core
 1306,L1,Do,BLDG,Core
 1307,L2,Design,BLDG,Supporting
 1308,L1,Do,BLDG,Core
@@ -98,6 +98,13 @@ task_id,level,task_type,lesson_id,quiz_weight
 1320,L2,Do,BLDG,Core
 1321,L2,Do,BLDG,Core
 1322,L1,Do,BLDG,Core
-1323,L2,Teach,BLDG,Core
 1324,L2,Do,BLDG,Core
 4179,L1,Do,BLDG,Core
+1196,L1,Do,BLDG,Core
+4203,L1,Do,BLDG,Core
+4204,L1,Do,BLDG,Core
+4205,L2,Do,BLDG,Core
+4206,L1,Do,BLDG,Core
+4207,L1,Do,BLDG,Core
+4208,L2,Do,BLDG,Core
+4209,L2,Do,BLDG,Core

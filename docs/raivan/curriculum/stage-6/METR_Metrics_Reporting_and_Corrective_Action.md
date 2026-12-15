@@ -2,7 +2,7 @@
 
 **Stage 6 Assure · All levels · 120 min**
 *Why 120: METR decides whether the client's leadership sees its security risk in ₹, funds the fixes and closes them, and the Assure engagement models sell exactly this. Not more, because C-02 (cost-justified controls), C-08 (grading), C-09 (the report) and C-10 (the tracker) already teach RAIVAN's side.*
-Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). No METR task carries the Legal flag; 2 are tagged IT/cyber (D40).*
+Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18), cleared 6 Dec 2026. Legal flag: 6. IT/cyber tag: 2 (D40).*
 
 ---
 
@@ -41,18 +41,18 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 |---|---|---|---|
 | 5.1 | Benchmarking & maturity assessment | 4 | 4 |
 | 5.2 | Budget & cost control | 23 | 15 |
-| 5.3 | Business cases, budget justification & executive reporting | 18 | 15 |
+| 5.3 | Business cases, budget justification & executive reporting | 20 | 17 |
 | 5.4 | Consultant & project performance tracking | 3 | 3 |
-| 5.5 | Corrective action & post-incident follow-up | 8 | 8 |
+| 5.5 | Corrective action & post-incident follow-up | 10 | 10 |
 | 5.6 | Cross-filed from other categories | 2 | 2 |
 | 5.7 | Investigations unit performance | 10 | 10 |
-| 5.8 | Investment appraisal & cost-effectiveness | 17 | 15 |
-| 5.9 | Loss, incident & theft analytics | 9 | 9 |
-| 5.10 | Security KPIs & operational metrics | 33 | 15 |
+| 5.8 | Investment appraisal & cost-effectiveness | 18 | 15 |
+| 5.9 | Loss, incident & theft analytics | 10 | 10 |
+| 5.10 | Security KPIs & operational metrics | 33 | 16 |
 | 5.11 | Strategy & objective tracking | 10 | 10 |
 | 5.12 | Survey & assessment findings quality | 6 | 6 |
 | 5.13 | Training & staff performance metrics | 6 | 6 |
-| | **Total** | **149** | **118** |
+| | **Total** | **155** | **124** |
 
 ### Benchmarking & maturity assessment
 - **Benchmark like with like:** peer programmes on cost and performance (cost per post, per employee, response times). "Industry average" with no source is not a benchmark.
@@ -194,8 +194,8 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 
 ## 5. Audit checklist (task numbers and wording from the xlsx)
 
-- **Level** = the lowest level that must be able to do the task (D36). **Flag** = the xlsx Legal flag ("India legal review"): clear with counsel before acting. No METR task carries it.
-- 15 key tasks per sub-category (all tasks where there are 15 or fewer). Every task stays in the product (D17).
+- **Level** = the lowest level that must be able to do the task (D36). **Flag** = the xlsx Legal flag ("India legal review"): clear with counsel before acting.
+- At least 15 key tasks per sub-category, or all of them where there are 15 or fewer. Every task stays in the product (D17).
 
 ### 5.1 Benchmarking & maturity assessment (4 of 4)
 
@@ -220,13 +220,13 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3567 | Evaluate all security spending requests and staff time for efficiency and effectiveness against stated goals | L2 |  |
 | 3569 | Assess whether security cost reductions have degraded control effectiveness (over-zealous cost cutting) | L2 |  |
 | 3570 | Verify security management control systems set quantitative cost goals and track guard labour and inventory costs against them | L1 |  |
-| 3571 | Evaluate make-versus-buy and in-house versus contracted guard and security services on cost, quality, control and specialist capability | L2 |  |
+| 3571 | Evaluate make-versus-buy and in-house versus contracted guard and security services on cost, quality, control and specialist capability | L2 | Legal |
 | 3573 | Audit security technology and vendor services for supplier performance, quality and inflated cost | L2 |  |
 | 3575 | Test security headcount and budget growth requests against documented risk need to detect empire-building | L2 |  |
 | 3578 | Track security cost per square foot and cost per employee | L1 |  |
 | 3581 | Classify incident costs into hard and soft costs (productivity, response time, fines, wear, injury, frustration) | L2 |  |
 
-### 5.3 Business cases, budget justification & executive reporting (15 of 18)
+### 5.3 Business cases, budget justification & executive reporting (17 of 20)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -240,11 +240,13 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3589 | Include non-financial benefits (culture, morale, awareness, workflow, productivity, safety) in business cases | L2 |  |
 | 3590 | Set realistic implementation timelines, risk delays and continuous-improvement provisions in project plans | L2 |  |
 | 3593 | Justify the IAP programme as a business enabler: fiduciary oversight, insurance leverage, regulatory reporting, asset identification | L2 |  |
-| 3594 | Report information-compromise impact objectively to executive leadership and the board, and deliver comprehensive compromise impact reports | L2 |  |
+| 3594 | Report information-compromise impact objectively to executive leadership and the board, and deliver comprehensive compromise impact reports | L2 | Legal |
 | 3595 | Issue regular written reports on security progress, staff performance, spend and IAP risk metrics to all management levels | L2 |  |
 | 3596 | Present risk and solution options to executives with balanced probabilities and options, not a single framing | L2 |  |
 | 3598 | Quantify productivity loss and breach cost per compromised record (DPDP intimation to each affected person, Board penalties, CERT-In reporting), using current published India breach-cost figures, to build the ISS business case | L2 |  |
 | 3599 | Assess the financial exposure of cyber-fraud and breach liabilities (DPDP penalties; for banks, RBI rules on customer liability in unauthorised electronic transactions) to inform the ISS budget | L2 |  |
+| 4259 | Verify the board or its audit or risk committee has reviewed security risk at least yearly, including open Critical and High actions and accepted risks, and its minutes record the decisions | L2 | Legal |
+| 4260 | Verify the principal or family office receives a short periodic security report: incidents, open actions, staff changes, and spend against budget | L2 |  |
 
 ### 5.4 Consultant & project performance tracking (3 of 3)
 
@@ -254,7 +256,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3601 | Track consultant project progress with milestone charts and progress meetings; record minutes with decisions and action deadlines | L1 |  |
 | 3602 | Require a final consulting report with executive summary, methodology, assessment and analysis, and prioritised cost-justified recommendations; each project concludes with actionable guidelines | L2 |  |
 
-### 5.5 Corrective action & post-incident follow-up (8 of 8)
+### 5.5 Corrective action & post-incident follow-up (10 of 10)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -266,6 +268,8 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3608 | Use the closing report for corrective-action follow-up on systemic causes | L2 |  |
 | 3609 | Check whether corrective actions after an investigation were implemented and effective | L2 |  |
 | 3610 | Assign a unique sequential number to each recommendation to track implementation and approve individual projects | L2 |  |
+| 4257 | Verify the client keeps one corrective-action register for audits (including past external ones), tests, incidents and exercises, with an owner, a due date set by severity, overdue items escalated, and closure only on evidence (for a failed test, a passed retest) | L1 |  |
+| 4262 | Verify repeat findings (the same finding in consecutive audits or incidents) are flagged and escalated one level above the action owner | L1 |  |
 
 ### 5.6 Cross-filed from other categories (2 of 2)
 
@@ -289,7 +293,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3619 | Verify each closed case is evaluated for other ways its findings can benefit the organisation | L1 |  |
 | 3620 | Check investigation outcomes against established objectives and analyse results | L2 |  |
 
-### 5.8 Investment appraisal & cost-effectiveness (15 of 17)
+### 5.8 Investment appraisal & cost-effectiveness (15 of 18)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -303,13 +307,13 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3629 | Weigh the cost of asset protection against risk, like insurance | L2 |  |
 | 3630 | Calculate losses avoided (with vs without programme) and ROI as (avoided loss minus investment cost) divided by investment cost | L2 |  |
 | 3632 | Evaluate consolidation proposals (e.g. surveillance centres) on deterrence, displacement, design, install, operate, IT, maintenance and replacement costs | L2 |  |
-| 3633 | Pilot-test new protection measures against an unprotected control group, and discontinue or extend countermeasures enterprise-wide based on loss results | L2 |  |
+| 3633 | Pilot-test new protection measures against an unprotected control group, and discontinue or extend countermeasures enterprise-wide based on loss results | L2 | Legal |
 | 3634 | Record incidental cost avoidances and asset recoveries as part of cost-effectiveness reporting | L1 |  |
 | 3635 | Calculate the ROI of each investigation's options, and the time and money cost of each investigation, before committing | L2 |  |
 | 3636 | Track CPTED and security cost savings (officers, CCTV scope, insurance) | L1 |  |
 | 3637 | Verify the security system is cost-effective and reduces incidents over time, and document reduced insurance premiums, claims and retention | L2 |  |
 
-### 5.9 Loss, incident & theft analytics (9 of 9)
+### 5.9 Loss, incident & theft analytics (10 of 10)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -322,8 +326,9 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3644 | Track asset losses, security breaches and IP leaks before and after programme changes | L1 |  |
 | 3645 | Maintain an enterprise-wide loss-reporting database to support ROI reporting | L1 |  |
 | 3646 | Quantify the immediate and long-term business impacts of a compromise (direct losses, R&D delay, disruption, brand, shareholder, legal) | L2 |  |
+| 4261 | Verify a fall in reported incidents is checked against reporting activity (near-miss reports, patrol logs, staff surveys) before it is reported as an improvement | L2 |  |
 
-### 5.10 Security KPIs & operational metrics (15 of 33)
+### 5.10 Security KPIs & operational metrics (16 of 33)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -342,6 +347,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3671 | Establish measurable security metrics: losses, recoveries, incidents by location, cost per sq ft, doors unsecured, investigations, risk assessments | L2 |  |
 | 3673 | Maintain baseline metrics and use them to fine-tune protection measures and test their effectiveness | L2 |  |
 | 3675 | Review incident classification and create new categories when more than 20% of monthly reports are 'other' | L1 |  |
+| 4258 | Verify figures reported to leadership (incidents, uptime, response times, losses) can be traced to source logs on a recorded selection | L1 |  |
 
 ### 5.11 Strategy & objective tracking (10 of 10)
 
@@ -354,7 +360,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3684 | Test whether security meets its performance targets, has a competent strategy and executes it effectively; analyse whether poor results stem from strategy or execution | L2 |  |
 | 3685 | Assess security performance against triple-bottom-line (financial, social, environmental) criteria, including SEBI BRSR disclosures for top listed companies | L2 |  |
 | 3686 | Demonstrate security creates a comparative advantage by reducing losses or liabilities at lower operating cost | L2 |  |
-| 3687 | Verify security and data-privacy compliance is documented as a client-facing differentiator where premium pricing depends on it | L2 |  |
+| 3687 | Verify security and data-privacy compliance is documented as a client-facing differentiator where premium pricing depends on it | L2 | Legal |
 | 3688 | Evaluate strategic plans for what to pursue and avoid, with competitive-advantage justification | L2 |  |
 | 3689 | Evaluate international expansion resources against VRIO (valuable, rare, costly to imitate) before committing | L2 |  |
 
@@ -380,7 +386,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3700 | Track completion of training for customer-facing staff against a 100% target | L1 |  |
 | 3701 | Evaluate whether recommended training and corrective measures give the highest return on investment | L2 |  |
 
-**Full list: trainee xlsx, filter Lesson ID = METR** (149 tasks; the 31 not shown above are Quiz weight "Supporting").
+**Full list: trainee xlsx, filter Lesson ID = METR** (155 tasks; the 31 not shown above are Quiz weight "Supporting").
 
 ## 6. Quiz questions
 

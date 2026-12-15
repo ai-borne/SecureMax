@@ -2,7 +2,7 @@
 
 **Stage 4 Prepare · All levels · 150 min**
 *Why 150: this is where the client's plan meets a real day of flood, fire, bomb threat, unrest or breach, and people live or die by decisions taken in the first hour. Indian sites face that day every monsoon and every heatwave, and HNI families face extortion calls. Not 180, because C-08 already grades life-safety findings, BLDG and GOV 5.12 cover egress and the fire NOC, RISK covers the hazard picture and asset values, and running a live crisis is L3 work.*
-Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). No CRIS task carries the Legal flag; 25 are tagged IT/cyber (D40).*
+Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18), cleared 6 Dec 2026. Legal flag: 8. IT/cyber tag: 28 (D40).*
 
 ---
 
@@ -51,24 +51,24 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 - **L1** checks that plans, rosters, kits, stocks and drill records exist, are current and match the site.
 - **L2** judges adequacy: BIA and recovery objectives, triggers, multi-site governance, legal duties, and every Design or Teach task (D36).
 - **L3 (crisis specialist, D1, D36)** judges live-response craft: bomb-threat credibility, search and standoff (1850, 1854, 1856); unrest posture and protest liaison (1878, 1880, 1888); the extortion protocol (4175); communications with victims' families (1977); cyber root cause with forensic experts (1913).
-- **Cyber tasks** (25 tagged IT/cyber): L1 and L2 check that the control exists and is evidenced; the cyber specialist judges it (D40).
+- **Cyber tasks** (28 tagged IT/cyber): L1 and L2 check that the control exists and is evidenced; the cyber specialist judges it (D40).
 
 | # | Sub-category | Tasks | Key tasks |
 |---|---|---|---|
-| 5.1 | Active threat & bomb threat | 38 | 15 |
+| 5.1 | Active threat & bomb threat | 41 | 17 |
 | 5.2 | Business impact analysis & recovery objectives | 20 | 15 |
 | 5.3 | Civil unrest & cyber-physical attack | 38 | 15 |
-| 5.4 | Continuity plans, recovery & vital records | 41 | 15 |
-| 5.5 | Crisis communications, media & people support | 45 | 15 |
+| 5.4 | Continuity plans, recovery & vital records | 44 | 16 |
+| 5.5 | Crisis communications, media & people support | 47 | 16 |
 | 5.6 | Crisis team, command & activation | 28 | 15 |
-| 5.7 | Cross-filed from other categories | 25 | 15 |
-| 5.8 | Emergency operations, incident command & liaison | 32 | 15 |
-| 5.9 | Evacuation, shelter & life safety | 19 | 15 |
-| 5.10 | Natural hazards, utilities, HAZMAT, medical & pandemic | 56 | 15 |
+| 5.7 | Cross-filed from other categories | 24 | 15 |
+| 5.8 | Emergency operations, incident command & liaison | 33 | 16 |
+| 5.9 | Evacuation, shelter & life safety | 21 | 17 |
+| 5.10 | Natural hazards, utilities, HAZMAT, medical & pandemic | 81 | 19 |
 | 5.11 | Programme governance, reviews & plan maintenance | 33 | 15 |
 | 5.12 | Resources, stockpiles & logistics | 27 | 15 |
-| 5.13 | Training, drills & exercises | 10 | 10 |
-| | **Total** | **412** | **190** |
+| 5.13 | Training, drills & exercises | 11 | 11 |
+| | **Total** | **448** | **202** |
 
 ### Active threat & bomb threat
 - **Active assailant:** an options-based flowchart (run, hide, fight, police arrival), documented and trained (1822). 112 and the internal ERT called; police SOPs followed (1823, 1839).
@@ -217,13 +217,14 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 
 ## 5. Audit checklist (task numbers and wording from the xlsx)
 
-- **Level** = the lowest level that must be able to do the task (D36). Crisis is a specialist field: tasks that need the crisis specialist to judge them are L3. **Flag** = the xlsx Legal flag ("India legal review"): clear with counsel before acting. No CRIS task carries it, so the core-taught exception does not arise.
-- 15 key tasks per sub-category (all 10 for Training). Every task stays in the product (D17).
+- **Level** = the lowest level that must be able to do the task (D36). Crisis is a specialist field: tasks that need the crisis specialist to judge them are L3. **Flag** = the xlsx Legal flag ("India legal review"): clear with counsel before acting.
+- At least 15 key tasks per sub-category, or all of them where there are 15 or fewer. Every task stays in the product (D17).
 
-### 5.1 Active threat & bomb threat (15 of 38)
+### 5.1 Active threat & bomb threat (17 of 41)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
+| 1220 | Deploy rigorous physical barriers and emergency response plans against asymmetric attacks (vehicle ramming, IEDs, active shooter) | L2 |  |
 | 1822 | Verify the active-assailant options-based flowchart (run, hide, fight, police arrival) is documented and trained | L1 |  |
 | 1823 | Respond to an armed attack or assault: escape, hide, and defend only as a last resort; call 112 and the internal ERT; cooperate with police | L1 |  |
 | 1831 | Verify roles, responsibilities and decision authority are defined for all active-threat response personnel | L1 |  |
@@ -237,6 +238,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1850 | Evaluate bomb-threat credibility against the Low/Medium/High matrix and decide between search, partial evacuation and full evacuation | L3 |  |
 | 1853 | High-credibility bomb threat: full evacuation, call 112, police and the bomb disposal squad (BDDS), external command post at standoff, shut HVAC, activate BCP | L2 |  |
 | 1855 | On finding a suspicious object: do not touch, evacuate and cordon at the distance the police and BDDS advise (about 100 m as a default), call police and the bomb disposal squad, do not open windows or doors to vent unless the BDDS instructs, coordinate evacuation | L1 |  |
+| 4144 | Audit reporting protocols, supervisor training and liaison with police and mental-health services as preparedness | L2 |  |
 | 4175 | Agree an extortion-call protocol: record details, preserve evidence, inform police, no direct negotiation without police advice | L3 |  |
 | 4176 | Coordinate with police after extortion or firing threats: FIR registration and request for police protection | L2 |  |
 
@@ -265,7 +267,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | # | Task | Level | Flag |
 |---|---|---|---|
 | 1878 | Assess civil unrest nature, size, timeline and crowd mood to select the protective strategy | L3 |  |
-| 1881 | Analyse legal differences between civil unrest, bandhs, illegal strikes and lawful union protests | L2 |  |
+| 1881 | Analyse legal differences between civil unrest, bandhs, illegal strikes and lawful union protests | L2 | Legal |
 | 1882 | Maintain transparent workforce communication on unrest, curfews and road closures | L1 |  |
 | 1885 | Establish direct channels with police, bomb disposal squads and fire services to share intelligence and coordinate perimeters | L2 |  |
 | 1886 | Define decision authority for evacuation, official spokesperson (PIO) and protest-leader liaison | L2 |  |
@@ -278,9 +280,9 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1904 | Verify a CISO and Director of Physical Security operational partnership exists for cyber-physical resilience | L1 |  |
 | 1907 | Convene the CIRT and CMT immediately when a cyber breach is detected | L2 |  |
 | 1909 | Switch compromised HVAC, power and access control to local manual control modes | L2 |  |
-| 1912 | Notify within the legal windows: CERT-In within 6 hours of noticing a reportable incident (CERT-In Directions 2022); the Data Protection Board and affected persons without delay, with a detailed report to the Board within 72 hours, once the DPDP Rules 2025 breach provisions apply; sector regulators (RBI, SEBI, IRDAI) as their rules require | L2 |  |
+| 1912 | Notify within the legal windows: CERT-In within 6 hours of noticing a reportable incident (CERT-In Directions 2022); the Data Protection Board and affected persons without delay, with a detailed report to the Board within 72 hours, once the DPDP Rules 2025 breach provisions apply; sector regulators (RBI, SEBI, IRDAI) as their rules require | L2 | Legal |
 
-### 5.4 Continuity plans, recovery & vital records (15 of 41)
+### 5.4 Continuity plans, recovery & vital records (16 of 44)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -299,8 +301,9 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1947 | Verify relocation facility has emergency power generators with adequate fuel storage | L1 |  |
 | 1950 | Establish and maintain a pre-approved salvage priority list for critical-path equipment and unique intellectual property | L2 |  |
 | 1953 | Verify structural inspection, hazmat cleanup and re-occupancy are completed, and operations resume in phases only after formal certification | L1 |  |
+| 4230 | Verify generators, fuel, UPS and main electrical panels are above the recorded flood level or protected, so back-up power survives the flood that cuts the mains | L1 |  |
 
-### 5.5 Crisis communications, media & people support (15 of 45)
+### 5.5 Crisis communications, media & people support (16 of 47)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -316,9 +319,10 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1979 | Coordinate the family and victim support plan with police, the Indian Red Cross Society and the district disaster management authority | L2 |  |
 | 1981 | Establish a dedicated family support centre isolated from media briefings and response operations, away from the active scene | L2 |  |
 | 1983 | Deploy trauma counsellors, psychologists, CISD specialists and EAP for employees, responders and families | L2 |  |
-| 1985 | Make structured family notifications and file statutory accident reports under the Factories Act, the OSH Code 2020 or whichever labour law is in force | L2 |  |
+| 1985 | Make structured family notifications and file statutory accident reports under the Factories Act, the OSH Code 2020 or whichever labour law is in force | L2 | Legal |
 | 1987 | Maintain communication trees and pre-approved messaging templates, with pre-scripted statements for each pathway | L1 |  |
 | 1995 | Provide welfare supplies (cots, blankets, food, water, hygiene kits) to employees stranded at the facility | L2 |  |
+| 4225 | Verify a staff-in-transit welfare check after any major event: a list of staff on the road or travelling, a way to reach each when mobile networks fail, and a named owner who closes it out | L1 |  |
 
 ### 5.6 Crisis team, command & activation (15 of 28)
 
@@ -340,16 +344,15 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2023 | Verify all potentially disruptive events are reported and escalated to the CMT immediately | L1 |  |
 | 2025 | Verify at least two alternates are designated, trained and tested for each critical emergency role and the primary decision-maker | L1 |  |
 
-### 5.7 Cross-filed from other categories (15 of 25)
+### 5.7 Cross-filed from other categories (15 of 24)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
 | 2204 | Verify interoperability of physical equipment, networks and emergency protocols with external first responders (GOV) | L2 |  |
-| 2206 | Verify off-site data backups and warm/hot recovery sites exist within the business continuity plan | L1 |  |
 | 2207 | Audit building access control and stockpile PPE, sanitiser, disinfectants and tissues before pandemic shortages | L1 |  |
 | 2209 | Conduct a structural safety sweep, rope off damaged zones, and bar re-entry until a certified engineer completes inspection | L1 |  |
 | 2210 | Verify the post-incident structural survey includes a qualified professional for structural, hazmat and electrical hazards before re-entry | L1 |  |
-| 2212 | Restrict non-critical corporate travel, track employees in travel status, and prepare repatriation and recall protocols | L2 |  |
+| 2212 | Restrict non-critical corporate travel, track employees in travel status, and prepare repatriation and recall protocols | L2 | Legal |
 | 2213 | Strap servers, computers and lab instruments to desks or seismic-rated racks; base-isolate heavy machinery | L2 |  |
 | 2214 | Train CMT and response teams on tactical execution, communication tools and decision authority | L2 |  |
 | 2215 | Train occupants in indoor earthquake response: drop, cover and hold, move away from windows, do not run outside | L2 |  |
@@ -357,10 +360,11 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2220 | Coordinate joint physical and logical incident response teams (CSIRT) | L2 |  |
 | 2221 | Establish a CSIRT following CERT-In guidance and a structured set-up process: stakeholders, sponsorship, plan, constituency, mission, funding, services, reporting, roles, workflows, phased rollout, metrics | L2 |  |
 | 2224 | Verify incident response policy includes management commitment, purpose, scope, incident definitions and severity classes | L1 |  |
+| 2226 | Define incident prioritisation, severity rating and containment priority criteria | L2 |  |
 | 2227 | Define incident reporting protocols to internal functions, CERT-In (within 6 hours), sector regulators and law enforcement | L2 |  |
 | 2228 | Maintain an incident response capability to detect incidents, minimise loss, mitigate exploited weaknesses and restore services | L2 |  |
 
-### 5.8 Emergency operations, incident command & liaison (15 of 32)
+### 5.8 Emergency operations, incident command & liaison (16 of 33)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -379,8 +383,9 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2052 | Identify and train a dedicated Building Emergency Response Team (BERT) per facility | L2 |  |
 | 2053 | Define BERT duties: initiate life safety, evacuation or shelter-in-place; execute notifications; escalate to CMT; interface with public responders | L2 |  |
 | 4174 | Pre-register contacts with the local police station, fire station, bomb squad, hospital and district administration; use 112 as the emergency number | L2 |  |
+| 4228 | Verify the CMT acts on official alerts (IMD, state disaster authority, NDMA Sachet, police) and checks messages forwarded on social media against them before acting or passing them on | L1 |  |
 
-### 5.9 Evacuation, shelter & life safety (15 of 19)
+### 5.9 Evacuation, shelter & life safety (17 of 21)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -399,11 +404,15 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2076 | Maintain a central contact point to track evacuees during floods | L1 |  |
 | 2078 | Identify and eliminate facility conditions (blocked exits, poor lighting) that increase injury risk in an emergency | L1 |  |
 | 2079 | Verify pre-planned rescue, extraction and first-aid capabilities exist | L1 |  |
+| 4227 | Verify a lift-rescue arrangement for power cuts and floods: automatic rescue devices where fitted, trained staff, and the lift contractor's 24-hour number at the security desk | L2 | Legal |
+| 4229 | Verify crowd safety for events and festival or religious gatherings on the client's premises: capacity, entry and exit flow, barricades, stewards, police and fire permissions | L2 | Legal |
 
-### 5.10 Natural hazards, utilities, HAZMAT, medical & pandemic (15 of 56)
+### 5.10 Natural hazards, utilities, HAZMAT, medical & pandemic (19 of 81)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
+| 1354 | Cancel, postpone or reroute deliveries and shipments before severe weather or flooding | L1 |  |
+| 1360 | Establish touchless pickup and delivery procedures and alternate supply vendors for pandemic | L2 |  |
 | 2084 | Maintain a geographically tailored Weather Response Plan developed with HR, Communications, Operations and Facilities | L1 |  |
 | 2085 | Issue employee alerts and weather advisories with specific safety instructions when severe weather is forecast | L2 |  |
 | 2086 | Account for on-site personnel and verify critical-path shift coverage before severe weather | L1 |  |
@@ -419,6 +428,8 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2123 | Plan minimum viable operations under up to 40% workforce absenteeism, using flexible staffing and remote-work models | L2 |  |
 | 4172 | Prepare for monsoon flooding, cyclones and heatwaves: drainage, raised critical equipment, cooling and water reserves | L2 |  |
 | 4173 | Verify on-site emergency plans and six-monthly mock drills at hazardous-chemical sites | L1 |  |
+| 4224 | Verify a written dismiss-or-shelter rule for heavy rain and flood warnings: who decides, the IMD warning or rainfall trigger, the latest safe release time for staff routes, and the stay-put provisions (food, water, bedding, phone charging) once that time has passed | L2 |  |
+| 4226 | Verify a heat plan for guards and outdoor staff, triggered by IMD heat warnings: shaded posts, drinking water, rest cycles, shift changes and first aid for heat illness | L1 |  |
 
 ### 5.11 Programme governance, reviews & plan maintenance (15 of 33)
 
@@ -460,10 +471,11 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2190 | Verify hard-copy contact lists, local maps, cash and backup keys or access cards are held | L1 |  |
 | 2192 | Put emergency backup vendors (fuel, generator rental, HVAC, UPS) on standby | L2 |  |
 
-### 5.13 Training, drills & exercises (10 of 10)
+### 5.13 Training, drills & exercises (11 of 11)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
+| 1323 | Train security and facility personnel in utility shut-off locations and operation | L2 |  |
 | 2194 | Verify BCM and emergency response personnel are trained on the most likely scenarios by site and on facility-specific construction and function | L2 |  |
 | 2195 | Verify situation-specific training and equipment exist for the unique hazards affecting the facility | L2 |  |
 | 2196 | Verify BCM team members are fully trained on roles, responsibilities and decision authority | L1 |  |
@@ -475,7 +487,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2202 | Recognise emergency planning exercises as a chance to build liaison and review plans | L1 |  |
 | 2203 | Maintain preparedness through training, communication protocols and systems before incidents | L1 |  |
 
-**Full list: trainee xlsx, filter Lesson ID = CRIS** (412 tasks; the 222 not shown above are Quiz weight "Supporting").
+**Full list: trainee xlsx, filter Lesson ID = CRIS** (448 tasks; the 246 not shown above are Quiz weight "Supporting").
 
 ## 6. Quiz questions
 

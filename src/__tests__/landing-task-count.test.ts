@@ -1,7 +1,7 @@
 /**
  * The homepage methodology figure must equal the audit task catalogue
- * (decision 2026-12-10: the catalogue is the SSOT — 4,181, not the WhatsApp
- * brief's older 4,174). Intent: when the catalogue grows or shrinks, the
+ * (decision 2026-12-10: the catalogue is the SSOT, not the WhatsApp brief's
+ * older 4,174). Intent: when the catalogue grows or shrinks, the
  * homepage stat and the FAQ answer must be updated with it, or this goes red.
  */
 import fs from 'fs';

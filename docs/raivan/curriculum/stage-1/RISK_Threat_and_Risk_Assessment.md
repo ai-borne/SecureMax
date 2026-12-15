@@ -2,7 +2,7 @@
 
 **Stage 1 Assess · All levels · 150 min**
 *Why 150: every grade, recommendation and rupee RAIVAN advises rests on the client's risk picture, and the Assessment & Strategic Plan engagement sells exactly this judgement. Not 180, because C-02 already teaches the risk formula and ESRM, and C-08 the grading matrix.*
-Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35). Legal content: stage legal review (D18). 3 RISK tasks carry the Legal flag.*
+Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35). Legal content: stage legal review (D18), cleared 6 Dec 2026. Legal flag: 3. IT/cyber tag: 28 (D40).*
 
 ---
 

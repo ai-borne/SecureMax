@@ -20,7 +20,7 @@ Status: ✅ Approved 30 Nov 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35)
 ### What we offer
 - **Independent assurance, not hardware or guards** (C-04). We gain nothing from what the client buys (D21).
 - **A team that is 100% ex-SF.** Never claim CPP or ASIS status (D6).
-- **India-adapted method:** 4,181 tasks across 6 stages (C-01).
+- **India-adapted method:** 4,253 tasks across 6 stages (C-01).
 - **PSARA licence: being obtained** (D20).
 
 ### Scoping: listen first

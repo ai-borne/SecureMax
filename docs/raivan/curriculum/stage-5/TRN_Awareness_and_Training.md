@@ -2,7 +2,7 @@
 
 **Stage 5 Train · All levels · 120 min**
 *Why 120: every control in the catalogue runs on people knowing their part, and the cheapest attacks on an Indian HNI family today (the "digital arrest" call, the fake courier, the fake official at the gate) go round the guards and straight to an untrained person. Not more, because C-06 and C-07 already teach how to test knowledge, INFO owns family OPSEC, CRIS owns drills and GRD owns guard training.*
-Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). 1 TRN task carries the Legal flag; 11 are tagged IT/cyber (cyber specialist review, D40).*
+Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18), cleared 6 Dec 2026. Legal flag: 6. IT/cyber tag: 11 (D40).*
 
 ---
 
@@ -47,19 +47,19 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | # | Sub-category | Tasks | Key tasks |
 |---|---|---|---|
 | 5.1 | Community & public-agency partnerships | 2 | 2 |
-| 5.2 | Cross-filed from other categories | 14 | 13 |
+| 5.2 | Cross-filed from other categories | 8 | 8 |
 | 5.3 | Customer & public awareness | 3 | 3 |
 | 5.4 | Emergency, evacuation & active-threat response training | 16 | 15 |
-| 5.5 | Family, household & personal security | 8 | 8 |
-| 5.6 | Fraud, ethics & misconduct awareness | 4 | 4 |
+| 5.5 | Family, household & personal security | 10 | 10 |
+| 5.6 | Fraud, ethics & misconduct awareness | 5 | 5 |
 | 5.7 | Information, cyber & travel security awareness | 22 | 15 |
-| 5.8 | Management & supervisor development | 9 | 9 |
-| 5.9 | Physical access, tailgating & visitor awareness | 7 | 7 |
+| 5.8 | Management & supervisor development | 8 | 8 |
+| 5.9 | Physical access, tailgating & visitor awareness | 8 | 8 |
 | 5.10 | Reporting & workplace-violence awareness | 12 | 12 |
-| 5.11 | Security awareness for all staff | 10 | 10 |
+| 5.11 | Security awareness for all staff | 12 | 12 |
 | 5.12 | Substance-abuse & wellbeing training | 5 | 5 |
-| 5.13 | Training programme delivery & tracking | 6 | 6 |
-| | **Total** | **118** | **109** |
+| 5.13 | Training programme delivery & tracking | 7 | 7 |
+| | **Total** | **118** | **110** |
 
 ### Community & public-agency partnerships
 - **Free and credible:** NDMA and NIDM courses, Civil Defence, St John Ambulance first aid.
@@ -67,7 +67,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 - **Check:** used, recorded and refreshed; not a one-off photo opportunity.
 
 ### Cross-filed from other categories
-- **Tasks filed here from other categories.** The useful core:
+- **Tasks filed here from other categories,** with EXEC for residential staff and protection teams. The useful core:
   - a training budget that covers cover-staff overtime and trainer fees, justified against liability
   - a shared framework, so the programme does not die when one trainer leaves
   - training outcomes tested by someone outside the trainer's own chain
@@ -191,23 +191,18 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2485 | Use free public training programmes (NDMA and NIDM courses, Civil Defence, St John Ambulance first aid) for staff | L2 |  |
 | 2486 | Develop business watch and community-security training with beat officers, RWAs and city police community schemes | L2 |  |
 
-### 5.2 Cross-filed from other categories (13 of 14)
+### 5.2 Cross-filed from other categories (8 of 8)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
-| 2588 | Maintain training budgets and time allocations for investigators | L2 |  |
 | 2589 | Build a shared training framework so the programme does not depend on a single individual | L2 |  |
 | 2590 | Justify training budgets with direct costs and contrast with long-term liability of inaction | L2 |  |
 | 2591 | Calculate direct and strategic ROI of training to justify budget | L2 |  |
 | 2592 | Identify and budget all direct and indirect training costs including overtime cover and instructor fees | L2 |  |
 | 2593 | Pursue cost controls: off-the-shelf programmes, academic partnerships, grant funding, association discounts, shared resources, in-house SMEs | L2 |  |
-| 2594 | Evaluate selling certified training to external parties to fund internal programmes | L2 |  |
+| 2595 | Adopt recognised training standards (PSARA Central Model Rules curriculum; international guidelines for reference only) where regulation is weak or background-only | L2 |  |
 | 2596 | Verify written and check-off tests of training outcomes using external experts or commercial programmes | L1 |  |
-| 2597 | Verify property-specific orientation for new residential agents: alarms, log and CCTV custody, duress codes, responder times, access points | L1 |  |
-| 2598 | Verify protective personnel are trained in PSO, defensive driving, firearms and medical care | L1 |  |
-| 2599 | Verify EP personnel are trained in de-escalation, professional report writing and business alignment | L1 |  |
 | 2600 | Maintain an awareness programme for internal reporting channels | L2 |  |
-| 2601 | Assess and respond to social-engineering attempts against console operators, including refusing credential requests from callers posing as IT | L2 |  |
 
 ### 5.3 Customer & public awareness (3 of 3)
 
@@ -231,13 +226,13 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2498 | Train staff in HIDE response: lock and barricade doors with heavy furniture, move out of sight of doors and windows | L2 |  |
 | 2499 | Train staff to silence all mobile devices (not vibrate) and turn off lights during lockdown | L2 |  |
 | 2500 | Train staff to distinguish cover from concealment and prioritise hard cover | L2 |  |
-| 2501 | Train staff in FIGHT as a last resort: maximum aggression, improvised weapons, swarming, noise | L2 |  |
-| 2502 | Train staff to secure a disarmed attacker's weapon and not point it at arriving police | L2 |  |
+| 2501 | Train staff in FIGHT as a last resort: maximum aggression, improvised weapons, swarming, noise | L2 | Legal |
+| 2502 | Train staff to secure a disarmed attacker's weapon and not point it at arriving police | L2 | Legal |
 | 2503 | Train staff on conduct when law enforcement arrives: hands visible, drop items, no sudden movement, expect detention | L2 |  |
 | 2504 | Train all staff in armed-attack protocols (escape, hide, last-resort defence), including evacuation and barricade tactics | L2 |  |
 | 2505 | Train employees in workplace safety: violence prevention, bullying and emergency response paths | L2 |  |
 
-### 5.5 Family, household & personal security (8 of 8)
+### 5.5 Family, household & personal security (10 of 10)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -246,11 +241,13 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2508 | Train personal and household staff in conversational OPSEC | L2 |  |
 | 2509 | Explain to employees how cyber and physical hygiene protects their own finances and families | L2 |  |
 | 2510 | Verify training on family and personal cyber safety for staff families | L1 |  |
-| 2511 | Sponsor family outreach: home security clinics and family cybersecurity | L2 |  |
-| 2512 | Run family-oriented security engagement programmes: home security clinics and cyber for families | L2 |  |
+| 2511 | Sponsor family outreach: home security clinics and family cybersecurity | L2 | Legal |
+| 2512 | Run family-oriented security engagement programmes: home security clinics and cyber for families | L2 | Legal |
 | 4177 | Brief family and elders on 'digital arrest', KYC and courier scam calls; verify through official channels and report on 1930 | L2 |  |
+| 4242 | Verify drivers are briefed on security: discretion about routes and timings, no sharing of family movements, vehicle checks, what to do if followed or stopped, and a duress signal | L1 |  |
+| 4244 | Verify children of the family receive age-appropriate security briefings agreed with the parents: safe-pickup password, not sharing location or school details, what to do if approached | L1 |  |
 
-### 5.6 Fraud, ethics & misconduct awareness (4 of 4)
+### 5.6 Fraud, ethics & misconduct awareness (5 of 5)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -258,6 +255,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2514 | Deliver periodic employee communications using anonymised case histories of caught violators | L2 |  |
 | 2515 | Train employees to recognise code violations and know whom to report them to | L2 |  |
 | 2516 | Train staff in loss prevention, asset protection, employee theft prevention and workplace violence prevention | L2 |  |
+| 4240 | Verify payment, PA and family-office staff are trained to confirm urgent money or data requests from executives or family members by calling back on a known number, whatever the channel (WhatsApp, email, voice or video) | L1 |  |
 
 ### 5.7 Information, cyber & travel security awareness (15 of 22)
 
@@ -271,7 +269,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2525 | Verify employees and contractors receive regular training on security policies and social-engineering threats | L1 |  |
 | 2527 | Educate travellers on public Wi-Fi hotspot risks and verify laptops disable auto-connection to unsecured access points | L2 |  |
 | 2529 | Train console operators to recognise and refuse credential-phishing and pretext-based technician calls | L2 | Legal |
-| 2530 | Provide training to counter insider and phishing risks; phishing tests are run by the client's IT or the cyber specialist under written authorisation, and RAIVAN checks the results | L2 |  |
+| 2530 | Provide training to counter insider and phishing risks; phishing tests are run by the client's IT or the cyber specialist under written authorisation, and RAIVAN checks the results | L2 | Legal |
 | 2531 | Deliver continuous cyber hygiene training on social engineering, spear-phishing, ransomware lures, with a suspicious-email reporting mechanism | L2 |  |
 | 2532 | Train employees in information security: social engineering, phishing and clean-desk practice | L2 |  |
 | 2533 | Adapt awareness to remote work: home-office cyber hardening, VPN and remote device hygiene | L2 |  |
@@ -279,7 +277,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2535 | Integrate IAP scenarios into onboarding, annual refreshers and leadership development | L2 |  |
 | 2536 | Assess employee security behaviour (knowledge, attitudes, instincts), not only training completion, to close the policy-behaviour gap | L2 |  |
 
-### 5.8 Management & supervisor development (9 of 9)
+### 5.8 Management & supervisor development (8 of 8)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -291,9 +289,8 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2544 | Train supervisors in basic supervision and people management | L2 |  |
 | 2545 | Train managers and supervisors in WVPI: identify performance slippage, document changes, handle disclosures, make mandatory TMT reports | L2 |  |
 | 2546 | Train first-line supervisors to escalate security reports immediately | L2 |  |
-| 2547 | Train officers and managers in the contractor-academy and e-learning channels to deliver certified instruction | L2 |  |
 
-### 5.9 Physical access, tailgating & visitor awareness (7 of 7)
+### 5.9 Physical access, tailgating & visitor awareness (8 of 8)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -304,6 +301,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2552 | Train employees to resist tailgating and piggybacking and to protect passwords | L2 |  |
 | 2553 | Train all employees and visitors on the purpose of guest badges and escorts to improve compliance | L2 |  |
 | 2554 | Deliver awareness on tailgating and piggybacking, social engineering, cyber hygiene and visitor guidelines | L2 |  |
+| 4241 | Verify household staff and guards are trained to verify anyone claiming to be police, tax, utility or courier officials by calling the office or police station on a known number before entry, and to inform the family first | L1 |  |
 
 ### 5.10 Reporting & workplace-violence awareness (12 of 12)
 
@@ -322,7 +320,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2565 | Deliver tiered WVPI training: general employees, managers and supervisors, specialised TMT training from qualified experts (e.g. RCI-registered clinical psychologists, where available) | L2 |  |
 | 2566 | Train intake personnel (receptionists, operators, customer service, supervisors) in 24/7 intake procedures | L2 |  |
 
-### 5.11 Security awareness for all staff (10 of 10)
+### 5.11 Security awareness for all staff (12 of 12)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -336,6 +334,8 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2574 | Train employees on situational crime prevention | L2 |  |
 | 2575 | Train employees on human trafficking risks (Immoral Traffic (Prevention) Act 1956; BNS s.143) and provide awareness | L2 |  |
 | 2576 | Train personnel on scenario-based refresher training of front-line policies | L2 |  |
+| 4238 | Verify awareness and training for household staff, guards, drivers and contract workers is given in a language they understand and at their literacy level, and that understanding is checked by "show me" questions, not signatures alone | L1 |  |
+| 4239 | Verify every new or relief household staff member, driver and contract worker receives a security induction (house rules, alarm, who may enter, how to raise the alarm) before receiving keys, codes or the family's schedule | L1 |  |
 
 ### 5.12 Substance-abuse & wellbeing training (5 of 5)
 
@@ -347,7 +347,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2580 | Provide recurring supervisor training to recognise impairment indicators | L2 |  |
 | 2581 | Provide regular employee education on drug and alcohol dangers, the policy and EAP access, including confidential help-seeking channels | L2 |  |
 
-### 5.13 Training programme delivery & tracking (6 of 6)
+### 5.13 Training programme delivery & tracking (7 of 7)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -357,6 +357,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2585 | Provide periodic internal training sessions to review policies, procedures, protocols and issues | L2 |  |
 | 2586 | Verify healthcare staff are trained and audited on patient-data protection under the DPDP Act | L1 |  |
 | 2587 | Deliver personalised policy and procedure training using scenario questions on misconduct | L2 |  |
+| 4243 | Verify awareness content is updated after incidents, near-misses and new local scam patterns (police and I4C advisories) within a set period, with the change recorded | L1 |  |
 **Full list: trainee xlsx, filter Lesson ID = TRN** (118 tasks; the 8 not shown above are Quiz weight "Supporting").
 
 ## 6. Quiz questions
