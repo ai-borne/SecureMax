@@ -197,7 +197,7 @@ Owner: founder@ai-borne.in. Three classes: **RAIVAN L1, L2, L3**. Trainees join 
 |---|---|
 | Running a sitting: responders, assign, open and close the form, mark, return, resit with Form B, class settings, case-study marking, CS-05 live tabletop | `source/classroom/Trainer_Checklist.md` |
 | What the trainee is told | `curriculum/Trainee_Joining_Note.md`, `curriculum/Trainee_Invite_Email.md` |
-| Build and release (Apps Script: Setup, Release, StartHere, SyncLessons, SyncD40, CaseStudies; `build.py`) | `source/classroom/` |
+| Build and release (Apps Script: Setup, Release, StartHere, Renumber, SyncLessons, SyncD40, SyncUpdate, SyncForms, CaseStudies; `build.py`, `sync_payload.py`) | `source/classroom/` |
 | Current status, invites, open tasks | `MASTER.md` (repo root) |
 
 **Rule:** live Classroom Docs and Sheets are changed in place with Apps Script, never replaced, because replacing breaks every Classroom attachment link.
@@ -309,3 +309,4 @@ Owner: founder@ai-borne.in. Three classes: **RAIVAN L1, L2, L3**. Trainees join 
 | 14 Dec 2026 | Classroom tidied in L1, L2 and L3: serial numbers, lessons before exams, catalogue at the top of Core Module, Case studies topic last, classwork posts hidden on the Stream. A Stage 1 resit posted by mistake in L1 was replaced by a draft. Guide brought up to date: catalogue figures re-counted from the xlsx, question bank 505, review and sign-off recorded as done (6 Dec), D47 override noted. |
 | 15 Dec 2026 | D50 locked: strict L1 → L2 → L3 progression, one class invitation at a time. CS-01 is L2 only. Counsel's clearance recorded (no changes), so the "in final review" note is removed. Sale of the course on hold, with conditions (D10, D17). Catalogue update approved to go ahead in one pass; exams held until it is live (MASTER.md N25). |
 | 15 Dec 2026 | Catalogue update applied (4,181 to 4,253 tasks; new numbers 4188–4266). Lesson tables, counts and flags regenerated from the xlsx (`source/lesson_tables.py`). Stage 2 and Stage 5 L1 papers redrawn by code; the framework-size question corrected in both Core papers (197 sub-categories, not 184). "Pending counsel" labels removed. No new exam questions. |
+| 15 Dec 2026 | Live Classroom updated in place to the new catalogue: trainee Sheet, 17 lesson Docs, 7 exam Forms. All read back and matched to the repo. The hold on exams is lifted. |
