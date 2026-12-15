@@ -2,7 +2,7 @@
 
 **Stage 6 Assure · All levels · 150 min**
 *Why 150: this is the verdict a board or family head actually buys: is security run as a managed programme, with an owner, a budget tied to risk and a loop that closes its own gaps? Not 180, because C-02 and GOV 5.5 already teach ESRM and governance, RISK the risk register, and METR the metrics and corrective-action tracking.*
-Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). No MGMT task carries the Legal flag; 6 are tagged IT/cyber (cyber specialist review, D40).*
+Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18), cleared 6 Dec 2026. Legal flag: 7. IT/cyber tag: 6 (D40).*
 
 ---
 
@@ -43,20 +43,20 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 
 | # | Sub-category | Tasks | Key tasks |
 |---|---|---|---|
-| 5.1 | Budget, business case and ROI | 13 | 13 |
+| 5.1 | Budget, business case and ROI | 14 | 14 |
 | 5.2 | Continuous improvement, audit and PDCA | 29 | 15 |
-| 5.3 | Cross-filed from other categories | 8 | 8 |
+| 5.3 | Cross-filed from other categories | 5 | 5 |
 | 5.4 | Culture, ethics and leadership | 34 | 15 |
 | 5.5 | Decision-making quality and assurance | 17 | 15 |
-| 5.6 | ESRM governance, risk ownership and escalation | 39 | 15 |
+| 5.6 | ESRM governance, risk ownership and escalation | 40 | 16 |
 | 5.7 | Information security governance, ISMS and convergence | 50 | 15 |
 | 5.8 | Investigation unit structure, charter and caseload control | 35 | 15 |
-| 5.9 | Procurement, contracts, vendors and consultants | 87 | 15 |
-| 5.10 | Projects, design and site planning | 38 | 15 |
+| 5.9 | Procurement, contracts, vendors and consultants | 88 | 16 |
+| 5.10 | Projects, design and site planning | 33 | 15 |
 | 5.11 | Risk register, reporting and compliance mapping | 18 | 15 |
-| 5.12 | Security strategy, structure and programme planning | 41 | 15 |
+| 5.12 | Security strategy, structure and programme planning | 40 | 17 |
 | 5.13 | Stakeholders, communication and liaison | 39 | 15 |
-| | **Total** | **448** | **186** |
+| | **Total** | **442** | **188** |
 
 ### Budget, business case and ROI
 - **Security competes for money with everything else.** A budget line needs a business case: the risk it treats, the cost of loss avoided, the alternative.
@@ -79,7 +79,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
   - the move from "quick-fix purchases" to risk-owner decisions
   - management information systems that capture incident, access, patrol and guard data
   - supervision of purchasing, payroll and receiving
-- **Executive protection model** (4150): in-house, outsourced or hybrid is a management choice. EXEC covers the detail.
+- **Executive protection model** (EXEC 4150): in-house, outsourced or hybrid is a management choice. EXEC covers the detail.
 
 ### Culture, ethics and leadership
 - **Culture beats policy.** Watch how leaders behave, not what the code says.
@@ -212,13 +212,14 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 
 ## 5. Audit checklist (task numbers and wording from the xlsx)
 
-- **Level** = the lowest level that must be able to do the task (D36). **Flag** = the xlsx Legal flag ("India legal review"): clear with counsel before acting. No MGMT task carries it today.
-- 15 key tasks per sub-category (all 13 for Budget, all 8 for Cross-filed). Every task stays in the product (D17).
+- **Level** = the lowest level that must be able to do the task (D36). **Flag** = the xlsx Legal flag ("India legal review"): clear with counsel before acting.
+- At least 15 key tasks per sub-category, or all of them where there are 15 or fewer. Every task stays in the product (D17).
 
-### 5.1 Budget, business case and ROI (13 of 13)
+### 5.1 Budget, business case and ROI (14 of 14)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
+| 2594 | Evaluate selling certified training to external parties to fund internal programmes | L2 |  |
 | 3704 | Define the business case and ROI for security funding | L2 |  |
 | 3705 | Verify security budgets are supported by ROI analysis | L2 |  |
 | 3706 | Verify security risk is managed dynamically, balancing countermeasure cost against asset value and criticality | L2 |  |
@@ -253,17 +254,14 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3744 | Draft a methodical remediation plan to close identified information security gaps, and assess capacity (budget, time, staffing, culture) | L2 |  |
 | 3745 | Verify the organisation sustains ongoing security improvement to counter evolving threats | L2 |  |
 
-### 5.3 Cross-filed from other categories (8 of 8)
+### 5.3 Cross-filed from other categories (5 of 5)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
-| 4144 | Audit reporting protocols, supervisor training and liaison with police and mental-health services as preparedness | L2 |  |
 | 4145 | Audit programme outcomes against the strategic plan in the Check phase | L2 |  |
 | 4146 | Shift physical security from standalone programmes to ESRM risk-owner framing; avoid "quick fix" purchases without asset valuation | L2 |  |
-| 4147 | Vet regional suppliers for raw-material quality and labour-standards compliance, and audit local facilities against corporate operating blueprints | L2 |  |
 | 4148 | Verify security information systems capture real-time incident, access, patrol and guard-performance data for management | L1 |  |
 | 4149 | Verify reports are captured in digital, searchable systems that show measurable value to clients | L1 |  |
-| 4150 | Select EP operating model: proprietary, outsourced or hybrid | L2 |  |
 | 4151 | Verify supervision and operational processes exist for purchasing, payroll and shipping/receiving | L1 |  |
 
 ### 5.4 Culture, ethics and leadership (15 of 34)
@@ -306,7 +304,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3795 | Verify critical decisions are not driven by panic after an incident | L2 |  |
 | 3796 | Verify security decisions on expensive or high-impact controls (e.g. arming officers) weigh insurance, legal exposure and public scrutiny | L2 |  |
 
-### 5.6 ESRM governance, risk ownership and escalation (15 of 39)
+### 5.6 ESRM governance, risk ownership and escalation (16 of 40)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -325,6 +323,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3830 | Verify security governance documentation exists as policies (shall/must), standards, guidelines (should/may) and procedures | L1 |  |
 | 3833 | Verify management demonstrates visible resolve to handle offenders at all levels | L2 |  |
 | 3834 | Verify isolation of responsibility so no employee acts as their own check and balance | L2 |  |
+| 4263 | Verify that any cut to a security or safety control (post, contract, system, staff or training) is approved in writing by the asset owner on a risk paper before it takes effect | L2 |  |
 
 ### 5.7 Information security governance, ISMS and convergence (15 of 50)
 
@@ -338,7 +337,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3852 | Verify policy implementation changes actual employee behaviour, not just the existence of policies | L2 |  |
 | 3855 | Conduct formal policy reviews at least annually and modify for emerging threats, business shifts and regulatory change | L1 |  |
 | 3858 | Verify the IAP policy is communicated to all employees and business partners | L1 |  |
-| 3860 | Require disciplinary, administrative, criminal or civil action for policy violations, whether intentional or negligent | L2 |  |
+| 3860 | Require disciplinary, administrative, criminal or civil action for policy violations, whether intentional or negligent | L2 | Legal |
 | 3861 | Verify the organisation complies with its own IAP policy as a policy-enforcement control | L2 |  |
 | 3868 | Verify IAP-related outsourcing decisions transfer accountability but retain risk oversight | L2 |  |
 | 3876 | Ensure the Audit Committee (with CFO and senior security managers) reviews IT controls and remediates weaknesses in internal financial controls (Companies Act s.177, s.134(5)(e), s.143(3)(i); CFO certification under SEBI LODR Reg 17(8)) | L2 |  |
@@ -366,7 +365,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3917 | Designate responsibility for each case file's custody | L2 |  |
 | 3918 | Ensure investigators are neither overloaded nor left with too little work | L2 |  |
 
-### 5.9 Procurement, contracts, vendors and consultants (15 of 87)
+### 5.9 Procurement, contracts, vendors and consultants (16 of 88)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -377,16 +376,17 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3933 | Assess the financial health and debt exposure of security vendors (liquidity ratios) before awarding long-term contracts | L2 |  |
 | 3936 | Define the RFP scope from building design, facility layout, business processes and local risk, including cultural fit (armed versus low-profile) | L2 |  |
 | 3939 | Define the scope of work with exact tasks, hours and weekly post schedule | L2 |  |
-| 3943 | Score bids on billing rates, statutory add-ons (EPF, ESI, bonus, gratuity) and supplemental rates, rejecting any below statutory wage cost; lowest compliant total wins, validated by estimated annual labour cost | L2 |  |
+| 3943 | Score bids on billing rates, statutory add-ons (EPF, ESI, bonus, gratuity) and supplemental rates, rejecting any below statutory wage cost; lowest compliant total wins, validated by estimated annual labour cost | L2 | Legal |
 | 3948 | Set enforceable penalties for unmanned posts, unqualified officers, negligence damage and short shifts | L2 |  |
-| 3949 | Mandate a dedicated site supervisor where contract hours exceed a threshold set in the contract (RAIVAN benchmark: 400 hours per week), routing directives through the agency to limit principal-employer liability (Contract Labour Act / OSH Code) | L2 |  |
+| 3949 | Mandate a dedicated site supervisor where contract hours exceed a threshold set in the contract (RAIVAN benchmark: 400 hours per week), routing directives through the agency to limit principal-employer liability (Contract Labour Act / OSH Code) | L2 | Legal |
 | 3953 | Verify billing rates are itemised into officer wage, overhead, G&A and profit, and audit invoices regularly | L1 |  |
 | 3978 | Ensure contract terms pass through to subcontractors on evidence handling, information protection, public release, licensing, testimony and liability | L2 |  |
 | 3986 | Verify consultant independence: no commissions or product sales tied to recommendations | L1 |  |
 | 3994 | Execute the consulting agreement, NDA, conflict-of-interest declaration and IP clauses before work starts | L2 |  |
 | 4007 | Evaluate proprietary, contract and hybrid guard-force options on control, cost, flexibility, liability and training quality | L2 |  |
+| 4265 | Verify security is consulted on, and signs off, guard and security-system purchases before Purchase awards them on price | L2 |  |
 
-### 5.10 Projects, design and site planning (15 of 38)
+### 5.10 Projects, design and site planning (15 of 33)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -426,7 +426,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 4062 | Verify security is involved in strategic business areas beyond traditional security tasks | L2 |  |
 | 4063 | Verify assessors have trained asset-protection knowledge and use a credible, reproducible process, not software alone | L2 |  |
 
-### 5.12 Security strategy, structure and programme planning (15 of 41)
+### 5.12 Security strategy, structure and programme planning (17 of 40)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -445,6 +445,8 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 4091 | Verify the CEO-signed security policy is funded, staffed and authorised for audit | L1 |  |
 | 4096 | Balance electronic, structural, human and procedural measures; avoid over-reliance on technology | L2 |  |
 | 4098 | Integrate physical security with personnel screening, insider threat, cyber, information assets, TSCM, training, executive protection, product security and police liaison | L2 |  |
+| 4264 | Verify the security head has direct access to the MD, the family head or the board's risk or audit committee, and meets them at least once a year without the reporting manager | L2 |  |
+| 4266 | Verify a family office or promoter group runs one security programme across homes, offices, factories and family members, with one accountable head | L2 |  |
 
 ### 5.13 Stakeholders, communication and liaison (15 of 39)
 
@@ -463,9 +465,9 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 4128 | Coordinate early with general counsel and HR on rare cases (large-scale fraud, cyberattacks, workplace violence, executive misconduct) | L2 |  |
 | 4132 | Make courtesy visits to senior officials of police, fire, emergency services, utilities, local civic bodies and hospital security | L1 |  |
 | 4134 | Establish formal, communicated channels for information sharing, case briefings, support requests and resource allocation, including crisis situations | L2 |  |
-| 4138 | Keep liaison relationships mutually beneficial, never violate liaison trust, and follow legal and agency limits on gifts | L1 |  |
+| 4138 | Keep liaison relationships mutually beneficial, never violate liaison trust, and follow legal and agency limits on gifts | L2 | Legal |
 | 4142 | Work with industry and government information-sharing groups (CERT-In, NCIIPC, sectoral CSIRTs; MEA and mission advisories for overseas operations) | L2 |  |
-**Full list: trainee xlsx, filter Lesson ID = MGMT** (448 tasks; the 262 not shown above are Quiz weight "Supporting").
+**Full list: trainee xlsx, filter Lesson ID = MGMT** (442 tasks; the 254 not shown above are Quiz weight "Supporting").
 
 ## 6. Quiz questions
 

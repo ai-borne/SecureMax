@@ -2,7 +2,7 @@
 
 **Stage 6 Assure · All levels · 150 min**
 *Why 150: clients lose more to fraud, theft and insiders than to break-ins, and a badly run enquiry turns a loss into a lawsuit. Not 180, because C-03, C-07 and GOV 5.8 already teach evidence, interviewing and the law, and the hands-on technique belongs to the L3 investigator track (D34).*
-Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). 37 INV tasks carry the Legal flag; 6 are tagged IT/cyber (cyber specialist review, D40).*
+Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18), cleared 6 Dec 2026. Legal flag: 80. IT/cyber tag: 16 (D40).*
 
 ---
 
@@ -37,25 +37,25 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
   - **L1:** fixed checks of the client's records (case file, incident form, custody log, evidence store) and the rules every auditor applies (C-03, C-07).
   - **L2:** judging the programme: policy, referral rules, due-diligence scope, undercover decisions, outside agencies.
   - **L3:** running investigations: scene work, laboratory submission, surveillance, undercover, suspect interviews, testimony. The L3 investigator track and RAIVAN's specialist service.
-- **Why 855 tasks:** the source manual was the largest (§4). Over half are L3 technique. The audit core is the 195 key tasks below.
+- **Why 893 tasks:** the source manual was the largest (§4). Over half are L3 technique. The audit core is the 218 key tasks below.
 - **India:** no national detective licence and no private police powers. A private investigator has what any citizen has: BNSS s.40 arrest, consent, and lawful public sources.
 
 | # | Sub-category | Tasks | Key tasks |
 |---|---|---|---|
-| 5.1 | Case intake, opening & case management | 51 | 15 |
+| 5.1 | Case intake, opening & case management | 56 | 19 |
 | 5.2 | Due diligence on transactions, counterparties & corporate records | 80 | 15 |
-| 5.3 | Forensic examination requests & laboratory submission | 116 | 15 |
-| 5.4 | Fraud, theft, misconduct & threat investigations | 23 | 15 |
-| 5.5 | Incident reports & initial response triage | 32 | 15 |
-| 5.6 | Information compromise & cyber-incident investigations | 23 | 15 |
-| 5.7 | Investigation method, analysis & open-source intelligence | 94 | 15 |
+| 5.3 | Forensic examination requests & laboratory submission | 117 | 16 |
+| 5.4 | Fraud, theft, misconduct & threat investigations | 25 | 17 |
+| 5.5 | Incident reports & initial response triage | 33 | 16 |
+| 5.6 | Information compromise & cyber-incident investigations | 33 | 20 |
+| 5.7 | Investigation method, analysis & open-source intelligence | 95 | 15 |
 | 5.8 | Reporting, testimony & legal use of findings | 56 | 15 |
-| 5.9 | Scene processing & evidence collection | 62 | 15 |
-| 5.10 | Surveillance, undercover & covert operations | 99 | 15 |
+| 5.9 | Scene processing & evidence collection | 78 | 24 |
+| 5.10 | Surveillance, undercover & covert operations | 100 | 15 |
 | 5.11 | Suspect interviews, behaviour analysis & confessions | 42 | 15 |
 | 5.12 | Witness & victim interviews | 84 | 15 |
-| 5.13 | Cross-filed from other categories | 93 | 15 |
-| | **Total** | **855** | **195** |
+| 5.13 | Cross-filed from other categories | 94 | 16 |
+| | **Total** | **893** | **218** |
 
 ### Case intake, opening & case management
 - **No case without a request and an authorisation** on file (2602, 2603).
@@ -75,7 +75,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 - **Links:** GOV 5.11 (M&A), PERS 677 (partners).
 
 ### Forensic examination requests & laboratory submission
-- **Mostly L3, or referred out.** 106 of the 116 tasks are laboratory technique.
+- **Mostly L3, or referred out.** 106 of the 117 tasks are laboratory technique.
 - **The auditor checks** that the client knows when to call experts (a forensic audit for fraud, a document examiner for a disputed signature) and has vetted a laboratory before it needs one (3362).
 - **India:** State FSLs and the CFSLs work mainly through police and courts. Private laboratories serve internal and civil cases. Electronic evidence: examiners notified under IT Act s.79A.
 - **Rules for everyone:** documents kept as found (no staples, folds or ink); originals, not copies; sealed, labelled and logged at every hand-over.
@@ -127,7 +127,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 - **Detention** only within BNSS s.40, with hand-over to the police at once (C-03).
 - **Preserve before it disappears:** CCTV before overwrite, access logs, phone metadata, the bomb-threat checklist (3120).
 - **Chain of custody:** few handlers, every transfer logged, gaps explained, tamper-evident seals, a double-locked store (3131–3135).
-- **The evidence room is a RAIVAN check:** access control, individual lockers, its own alarm zone (3115; ACC 1393, 1394).
+- **The evidence room is a RAIVAN check:** access control, individual lockers, its own alarm zone (3115, 1393, 1394).
 - **Search, photograph, sketch:** L3 craft. Your own audit photographs follow the same rules (C-06: 3096, 3099).
 
 ### Surveillance, undercover & covert operations
@@ -196,11 +196,11 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 ## 5. Audit checklist (task numbers and wording from the xlsx)
 
 - **Level** = the lowest level that must be able to do the task (D36). **Flag** = the xlsx Legal flag ("India legal review"): clear with counsel before acting.
-- 15 key tasks per sub-category. Every task stays in the product (D17).
+- At least 15 key tasks per sub-category, or all of them where there are 15 or fewer. Every task stays in the product (D17).
 - **L3 rows** (laboratory, scene, undercover and interview technique) are shown so L1 and L2 know what good practice looks like. You check that the client's investigator did them; you do not do them.
 - **IT/cyber tasks:** L1 and L2 check that the control exists and is evidenced (D40).
 
-### 5.1 Case intake, opening & case management (15 of 51)
+### 5.1 Case intake, opening & case management (19 of 56)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -219,6 +219,10 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2647 | Retain all notes, reports, summaries and evidence from an operation at case close, including originals where duplicates are deleted | L1 |  |
 | 2649 | Retain investigative files and evidence in original format until all legal action, including appeals, is complete | L1 |  |
 | 2652 | Verify investigative reports are archived as highly confidential | L1 |  |
+| 4251 | Verify a written referral rule names who decides a police, EOW or CBI complaint, the loss thresholds and the time limit, including regulator-mandated reporting (e.g. RBI fraud reporting for banks), and that recent cases followed it | L2 | Legal |
+| 4252 | Verify outside detective agencies are contracted with written limits (no pretexting, impersonation, call-detail records, bank or telecom data, or covert recording) and that their methods are checked on each report | L2 | Legal |
+| 4253 | Verify a written preservation hold is issued when a case opens, suspending overwrite or deletion of relevant CCTV, access logs, email and chat until the case closes | L2 |  |
+| 4254 | Verify investigation files and evidence hold no personal data beyond the case purpose, and are deleted or anonymised at the end of the retention period (DPDP) | L2 | Legal |
 
 ### 5.2 Due diligence on transactions, counterparties & corporate records (15 of 80)
 
@@ -240,10 +244,11 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2730 | Obtain written consent before accessing credit information reports (CIBIL and other CICs under CICRA 2005), and confirm credit data against primary sources | L1 |  |
 | 4165 | Search eCourts and NJDG for pending civil and criminal cases against candidates and counterparties | L1 |  |
 
-### 5.3 Forensic examination requests & laboratory submission (15 of 116)
+### 5.3 Forensic examination requests & laboratory submission (16 of 117)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
+| 1525 | Commission computer forensic examination when digital evidence is involved | L2 |  |
 | 2731 | Submit written examination requests on letterhead with submitter, case references, facts, persons, evidence list, examinations required, return and report addresses, prior exams, controversy and urgency | L3 |  |
 | 2736 | Commission forensic audit of financial records where fraud or defalcation is suspected | L2 |  |
 | 2738 | Commission forensic psychology support; polygraph or narco analysis only through police and with consent (Selvi, 2010) | L1 | Legal |
@@ -260,7 +265,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2840 | Leave muzzle-distance test-firing to the State Forensic Science Laboratory via police | L1 | Legal |
 | 2843 | Write-protect original audio and video recordings and never use pause on original video | L1 |  |
 
-### 5.4 Fraud, theft, misconduct & threat investigations (15 of 23)
+### 5.4 Fraud, theft, misconduct & threat investigations (17 of 25)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -279,8 +284,10 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2865 | Investigate and document all reported threats, safety concerns and incidents of violence | L3 |  |
 | 2866 | Investigate the identity of anonymous threat authors with police while escalating physical safeguards | L3 |  |
 | 2869 | Lead workplace-violence fact-finding with a trained multidisciplinary team, separated from the disciplinary decision body | L3 |  |
+| 4250 | Verify sexual-harassment complaints go to the POSH Internal Committee, and that security only preserves evidence (CCTV, access logs) at the committee's written request | L1 | Legal |
+| 4255 | Verify an HNI household has a written routine for theft by staff: no detention, search or questioning by guards or family; prompt police complaint; CCTV and records preserved; staff searched only with consent | L1 | Legal |
 
-### 5.5 Incident reports & initial response triage (15 of 32)
+### 5.5 Incident reports & initial response triage (16 of 33)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -299,11 +306,17 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2896 | Maintain a secure central database of all security incidents, anomalies and near-misses to identify trends | L1 |  |
 | 2897 | Analyse root causes of recurring incidents, such as nuisance alarms caused by equipment, training or contractor communication | L2 |  |
 | 2898 | Perform post-incident reviews to identify procedural, control and physical gaps and feed policy, training and safeguards | L2 |  |
+| 4256 | Verify high-value household items (jewellery, watches, art, cash) are on an inventory with photographs, descriptions and serial numbers, kept off-site, so a loss can be proven and reported | L1 |  |
 
-### 5.6 Information compromise & cyber-incident investigations (15 of 23)
+### 5.6 Information compromise & cyber-incident investigations (20 of 33)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
+| 1506 | Use bit-stream backups and sterile forensic copies to preserve the integrity of computer media | L3 |  |
+| 1510 | Refer networked computer systems to a computer crimes investigator | L1 |  |
+| 1516 | Extract data from mobile devices and examine interception-of-communication devices for operating characteristics and modifications | L3 | Legal |
+| 1627 | Acquire, preserve, retrieve and present electronically stored data using forensically sound methods | L3 |  |
+| 1632 | Collect electronic evidence (email, access requests, logons, file downloads, remote sessions) in misconduct cases | L3 | Legal |
 | 2902 | Investigate known or suspected information loss, compromise, theft, manipulation, denial of access, fraud or conflict of interest | L3 |  |
 | 2903 | Involve law enforcement authorities in information-loss cases as appropriate | L2 |  |
 | 2904 | Engage trusted external investigative or forensic experts, or mobilise internal investigators, where specialised expertise is needed | L2 |  |
@@ -315,12 +328,12 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2912 | Maintain chain of custody for seized physical servers, hard drives and network logs with IT during breach response | L1 |  |
 | 2913 | Investigate unauthorised NEFT, RTGS, UPI and card transactions to establish whether bank security procedures were adequate, reporting within RBI timelines | L3 |  |
 | 2914 | Verify the breach-notification procedure notifies affected individuals and the Data Protection Board (and media where appropriate) for large health-data breaches | L1 |  |
-| 2915 | Notify affected individuals of a personal data breach as the DPDP Rules 2025 require once in force (the law gives no exemption for encrypted data), and earlier where a contract or sector rule requires | L1 |  |
+| 2915 | Notify affected individuals of a personal data breach as the DPDP Rules 2025 require once in force (the law gives no exemption for encrypted data), and earlier where a contract or sector rule requires | L1 | Legal |
 | 2916 | Verify the sensitivity of stolen or compromised personal records is assessed against business and privacy impact | L2 |  |
 | 2919 | Investigate information compromises thoroughly under counsel direction, establishing root cause, data scope and containment | L3 |  |
 | 2921 | Maintain liaison with local police, state cyber cells, CERT-In and international agencies on information compromises | L1 |  |
 
-### 5.7 Investigation method, analysis & open-source intelligence (15 of 94)
+### 5.7 Investigation method, analysis & open-source intelligence (15 of 95)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -338,7 +351,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2986 | Gather competitive or threat intelligence only through legal and ethical open-source means | L1 |  |
 | 2987 | Search surface, deep and dark web sources only where lawful, with approved tools on isolated systems, without buying data or engaging sellers, and with counsel's approval | L2 |  |
 | 3007 | Corroborate information from secondary internet sources against the original source | L1 |  |
-| 3013 | Limit social media investigations to violence, unlawful activity, sexually explicit material and criminal or hostile associations, under counsel guidance | L3 |  |
+| 3013 | Limit social media investigations to violence, unlawful activity, sexually explicit material and criminal or hostile associations, under counsel guidance | L3 | Legal |
 
 ### 5.8 Reporting, testimony & legal use of findings (15 of 56)
 
@@ -357,15 +370,24 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3064 | Coordinate release of sensitive investigative information with the investigations unit manager, releasing it only as counsel directs where work product applies | L2 |  |
 | 3066 | Protect informant identity in reports using confidential source designations | L1 |  |
 | 3067 | Verify security logs and incident reports meet evidentiary criteria under the Bharatiya Sakshya Adhiniyam (entries in the ordinary course of business, the s.63 certificate for electronic records, and direct personal knowledge) | L2 |  |
-| 3071 | Obtain legal counsel before publishing incident outcomes to avoid defamation and civil exposure | L2 |  |
+| 3071 | Obtain legal counsel before publishing incident outcomes to avoid defamation and civil exposure | L2 | Legal |
 | 3073 | Restrict investigative report distribution to documented need-to-know recipients | L1 |  |
 
-### 5.9 Scene processing & evidence collection (15 of 62)
+### 5.9 Scene processing & evidence collection (24 of 78)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
+| 1393 | Restrict keys, lock combinations and ciphers for evidence storage to a few named individuals | L1 |  |
+| 1394 | Maintain chain of custody through access control to evidence storage areas | L1 |  |
+| 1503 | Decide whether to seize computers and media or examine them on site | L3 |  |
+| 1507 | Photograph, label and document computer and cable connections as found before disconnecting; check for data erasure or physical traps | L3 |  |
+| 1508 | Leave computers off if found off; do not touch keyboards of active computers; note applications and open no files | L1 |  |
+| 1512 | Apply tamper-evident tape across drive entrances and case, initialled and dated, until imaging | L3 |  |
+| 1513 | Seize other storage devices, mobile phones, PDAs, pagers and caller-ID devices found with a computer | L3 | Legal |
+| 1517 | Apply a computer seizure policy to every computer evidence seizure | L3 |  |
+| 1522 | Pre-set procedures for marking, logging and storing audio, video, electronic and removable-media evidence | L3 |  |
 | 3076 | Preserve and document the scene, secure it, calm victims and attend to injured persons first | L1 |  |
-| 3077 | Identify and detain perpetrators still at the scene and broadcast updated descriptions of persons and vehicles | L1 |  |
+| 3077 | Identify and detain perpetrators still at the scene and broadcast updated descriptions of persons and vehicles | L1 | Legal |
 | 3078 | Secure a serious-crime or death scene, avoid disturbing bodies, and control access until police and senior management arrive | L1 |  |
 | 3090 | Secure the scene and log everyone who enters and leaves | L1 |  |
 | 3096 | Photograph key evidence twice (medium and close with scale), recording photographer name and date, with 360-degree coverage | L1 |  |
@@ -380,7 +402,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3134 | Verify and document any chain-of-custody gap and explain it | L1 |  |
 | 3135 | Package and label evidence in tamper-evident containers, log every transfer and store it in double-locked restricted storage | L1 |  |
 
-### 5.10 Surveillance, undercover & covert operations (15 of 99)
+### 5.10 Surveillance, undercover & covert operations (15 of 100)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -398,7 +420,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3167 | Evaluate agencies on licensing, training curriculum, operative training files, pre-employment screening and drug testing, experience, references, litigation history, sample reports and police references | L2 | Legal |
 | 3206 | Prohibit weapons in investigations and keep operatives out of unlawful or unsafe acts | L2 | Legal |
 | 3218 | Do not use undercover to collect personal or confidential information or intrude on reasonable privacy expectations | L2 | Legal |
-| 3235 | Use covert operations only as a last resort, with documented triggers and no intrusion into privacy or protected activity | L2 |  |
+| 3235 | Use covert operations only as a last resort, with documented triggers and no intrusion into privacy or protected activity | L2 | Legal |
 
 ### 5.11 Suspect interviews, behaviour analysis & confessions (15 of 42)
 
@@ -408,7 +430,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3237 | Reserve confrontational interviews for persons whose involvement is reasonably certain | L3 |  |
 | 3239 | Set interview objectives: obtain facts, eliminate the innocent, identify the guilty, and obtain admissions where appropriate | L3 |  |
 | 3240 | Evaluate the veracity of information obtained in each interview | L3 |  |
-| 3247 | Ensure the interviewee has a clear path to the exit | L1 |  |
+| 3247 | Ensure the interviewee has a clear path to the exit | L1 | Legal |
 | 3252 | Do not conclude deception from a single word or gesture; assess overall pattern, timing and consistency | L1 |  |
 | 3253 | Account for intelligence, maturity, social responsibility, fear, anger and mistrust before reading behaviour as deception | L3 |  |
 | 3254 | Account for cultural differences in eye contact and gestures before reading them as evasiveness | L1 |  |
@@ -418,7 +440,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3270 | Verify the confession and gather the supporting evidence needed for trial | L3 |  |
 | 3271 | Apply the PEACE model (preparation, engage, account, closure, evaluate) for fairness-based interviewing | L1 |  |
 | 3274 | Test suspected false confessors with fabricated details, and avoid suggesting details to the suspect early | L3 |  |
-| 3276 | Conduct suspect interrogation only where lawful and within law-enforcement remit | L1 |  |
+| 3276 | Conduct suspect interrogation only where lawful and within law-enforcement remit | L1 | Legal |
 
 ### 5.12 Witness & victim interviews (15 of 84)
 
@@ -433,17 +455,18 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3298 | Limit interview length to avoid duress allegations | L1 |  |
 | 3302 | Limit persons in the interview room to one or two interviewers and the interviewee | L1 |  |
 | 3305 | Include a same-gender witness where interviewer and interviewee are of different sexes, or keep the door open | L1 |  |
-| 3308 | Audio or video record interviews with consent, announced openly, after testing the equipment | L1 |  |
+| 3308 | Audio or video record interviews with consent, announced openly, after testing the equipment | L1 | Legal |
 | 3309 | Capture in each recording: consent, date, time, place, identities, persons present, purpose of use, entries and exits with times, start and stop of breaks, and reaffirmed consent before closing | L1 |  |
 | 3337 | Verify witness identities and separate witnesses so they do not hear each other's accounts | L1 |  |
 | 3344 | Instruct witnesses not to discuss the incident with other witnesses | L1 |  |
 | 3357 | Make no promise or reward to a witness to obtain a statement | L1 |  |
 | 3361 | Conduct every interview so it can withstand judicial scrutiny | L3 |  |
 
-### 5.13 Cross-filed from other categories (15 of 93)
+### 5.13 Cross-filed from other categories (16 of 94)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
+| 2588 | Maintain training budgets and time allocations for investigators | L2 |  |
 | 3362 | Vet crime laboratories and forensic vendors for credibility, reputation and specialty well before any incident, using accrediting professional bodies | L2 |  |
 | 3367 | Hand over information to the client representative only, so that confidentiality is protected | L1 |  |
 | 3369 | Ship and receive evidence and high-value material under documented custody controls | L1 |  |
@@ -454,12 +477,12 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3392 | Avoid coercive interview techniques and unfounded promises of leniency that can produce false confessions | L1 |  |
 | 3393 | Protect personal and confidential information during misconduct investigations | L1 |  |
 | 3396 | Investigate conflict-of-interest allegations, using independent resources where an investigator's conflict is perceived | L3 |  |
-| 3408 | Verify harassment and sexual harassment allegations go to the Internal Committee under the POSH Act 2013, with security preserving evidence on request | L3 |  |
+| 3408 | Verify harassment and sexual harassment allegations go to the Internal Committee under the POSH Act 2013, with security preserving evidence on request | L3 | Legal |
 | 3418 | Assess whether managers ignored earlier warnings or failed to take corrective action | L2 |  |
 | 3422 | Initiate workplace violence investigations as soon as warning signs are reported | L2 |  |
 | 3429 | Verify investigator candidates have appropriate education, training and certification for the unit's investigation types | L1 |  |
 | 3442 | Train security officers on investigation protocols and sensitive-information handling | L2 |  |
-**Full list: trainee xlsx, filter Lesson ID = INV** (855 tasks; the 660 not shown above are Quiz weight "Supporting").
+**Full list: trainee xlsx, filter Lesson ID = INV** (893 tasks; the 675 not shown above are Quiz weight "Supporting").
 
 ## 6. Quiz questions
 

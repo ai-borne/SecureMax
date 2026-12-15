@@ -2,7 +2,7 @@
 
 **Stage 6 Assure · All levels · 150 min**
 *Why 150: testing turns a RAIVAN finding from opinion into proof, and red-team work is a premium service clients buy on its own. Not 180, because C-06 already teaches on-site testing and TECH the system checks; red-team depth goes to the L3 specialist case study (D34).*
-Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). 2 TEST tasks carry the Legal flag; 5 are tagged IT/cyber (cyber specialist review, D40).*
+Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18), cleared 6 Dec 2026. Legal flag: 14. IT/cyber tag: 5 (D40).*
 
 ---
 
@@ -40,15 +40,15 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 5.2 | Alarm, access & door-hardware functional tests | 14 | 14 |
 | 5.3 | BCM & exercise programme design | 11 | 11 |
 | 5.4 | Camera, video & lighting performance tests | 5 | 5 |
-| 5.5 | Compliance, policy & security audits | 19 | 15 |
+| 5.5 | Compliance, policy & security audits | 18 | 15 |
 | 5.6 | Cyber & ISS testing | 3 | 3 |
 | 5.7 | Emergency drills & live response exercises | 13 | 13 |
 | 5.8 | Hardware, barrier & structural rating verification | 8 | 8 |
 | 5.9 | Investigation & business-record verification | 2 | 2 |
-| 5.10 | Red teaming & adversary simulation | 14 | 14 |
+| 5.10 | Red teaming & adversary simulation | 18 | 18 |
 | 5.11 | Sensor, perimeter & detection performance tests | 6 | 6 |
-| 5.12 | Survey, programme & system-effectiveness verification | 6 | 6 |
-| | **Total** | **108** | **104** |
+| 5.12 | Survey, programme & system-effectiveness verification | 7 | 7 |
+| | **Total** | **112** | **109** |
 
 ### Acceptance, commissioning & reliability testing
 - **Acceptance is the client's last free fix.** After it, every fault is a new bill.
@@ -183,7 +183,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 ## 5. Audit checklist (task numbers and wording from the xlsx)
 
 - **Level** = the lowest level that must be able to do the task (D36). **Flag** = the xlsx Legal flag ("India legal review"): clear with counsel before acting.
-- 15 key tasks for Compliance, policy & security audits (of 19); all tasks for the other 11 sub-categories. Every task stays in the product (D17).
+- At least 15 key tasks per sub-category, or all of them where there are 15 or fewer. Every task stays in the product (D17).
 - **Red-team and covert tasks (5.10, and 3464):** L3 specialist work, only under signed written authorisation (C-03), with no weapons (D19) and never posing as police or officials. 4183 (pretext tests) is L3 too: C-03 teaches every level the limits, but running the test is red-team work (D43).
 - **Cyber tests (3511, 3512, 3513, 3522, 4186):** run by the cyber specialist (D40, D42). L1 and L2 check the report and that its findings are closed.
 
@@ -205,7 +205,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 |---|---|---|---|
 | 3462 | Test shipping and receiving controls by observing shipments against invoices, e-way bills, delivery challans or GRNs | L1 |  |
 | 3463 | Test intrusion alarm response: activate alarm and evaluate monitoring, officer and occupant reaction | L1 |  |
-| 3464 | Test server room access by attempting unauthorised entry in working and non-working hours | L3 |  |
+| 3464 | Test server room access by attempting unauthorised entry in working and non-working hours | L3 | Legal |
 | 3466 | Verify alarm and response drills for guard force response (silent duress trigger) | L1 |  |
 | 3467 | Run random silent test alarms and measure officer transmission and response times against the SOC log | L1 |  |
 | 3468 | Conduct monthly or quarterly operational tests (e.g. trigger alarm by opening a door) | L1 |  |
@@ -244,7 +244,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3491 | Test alarm reporting speed (under 1 second), camera switching latency and hard-drive write speed | L1 |  |
 | 3492 | Measure illuminance against recommended levels per area (perimeter, walkways, entrances, parking, loading docks, gatehouse, control room, bank lobby/teller/ATM) | L1 |  |
 
-### 5.5 Compliance, policy & security audits (15 of 19)
+### 5.5 Compliance, policy & security audits (15 of 18)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -252,13 +252,13 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3494 | Conduct random security audits of employee adherence to trade-secret policies | L1 |  |
 | 3495 | Conduct regular privacy programme audits to confirm privacy policies are implemented | L2 |  |
 | 3497 | Audit whether the organisation's operating policy and actual work practices match, where routine auditing is impossible | L1 |  |
-| 3498 | Verify vendor QA and performance-feedback mechanisms | L1 |  |
 | 3500 | Conduct on-site physical and logical security audits of outsourcing provider facilities before contract signing and periodically | L2 |  |
 | 3501 | Conduct independent comprehensive audits of technical controls and management processes at least annually | L2 |  |
 | 3502 | Engage independent third-party security auditors to assess and certify security programmes biennially or as the regulator requires (CERT-In empanelled auditors; RBI, SEBI and IRDAI audit directions) | L2 |  |
 | 3503 | Conduct regular internal audits and independent third-party ISMS assessments | L2 |  |
 | 3504 | Verify ISMS controls are audited for operating effectiveness and results fed back to management | L1 |  |
 | 3505 | Implement continuous monitoring and quarterly testing of IT controls for Companies Act internal financial controls | L2 |  |
+| 3506 | Conduct periodic compliance audits: expense account reviews, surprise inventory counts, internal and physical security reviews | L1 |  |
 | 3507 | Conduct post-incident audit of all responses and vulnerabilities | L2 |  |
 | 3508 | Conduct annual WVPI programme audit of physical and electronic safeguards | L2 |  |
 | 3510 | Conduct unannounced joint and independent site inspections of contract operations on day and night shifts | L1 |  |
@@ -268,7 +268,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 
 | # | Task | Level | Flag |
 |---|---|---|---|
-| 3511 | Conduct periodic testing of physical security systems for network compromise | L3 |  |
+| 3511 | Conduct periodic testing of physical security systems for network compromise | L3 | Legal |
 | 3514 | Conduct management ISS assessment through structured interviews, baseline document review and formal compliance audits | L2 |  |
 | 3515 | Conduct ISS risk and vulnerability assessment against PCI DSS, ISO 27001 and DPDP requirements as applicable | L2 |  |
 
@@ -279,9 +279,9 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3516 | Verify evacuation drills are realistic (blocked exits, practice to alternates) and continue until full accountability headcount is complete | L1 |  |
 | 3517 | Verify bomb threat and HAZMAT drills practise the actual extended standoff distances defined in plans | L1 |  |
 | 3518 | Test mass notification systems periodically when the facility is occupied to confirm employees recognise signals | L1 |  |
-| 3520 | Control and monitor simulated use of force by armed personnel or role-players under non-hazardous conditions | L2 |  |
+| 3520 | Control and monitor simulated use of force by armed personnel or role-players under non-hazardous conditions | L2 | Legal |
 | 3521 | Notify the local police station, fire station and 108 ambulance service of drill date, time and scope even if they do not participate, and tell 112 (ERSS) not to dispatch for a drill | L1 |  |
-| 3522 | Run simulated phishing exercises (with the cyber specialist, under written client authorisation) and physical egress drills | L3 |  |
+| 3522 | Run simulated phishing exercises (with the cyber specialist, under written client authorisation) and physical egress drills | L3 | Legal |
 | 3523 | Run safe, realistic scenario drills during shifts to test individual and team response | L1 |  |
 | 3524 | Conduct after-action reviews of real and drilled responses and adjust training to correct deficiencies | L2 |  |
 | 3525 | Conduct joint armed-attack drills with police, fire and ambulance services | L2 |  |
@@ -294,8 +294,8 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 
 | # | Task | Level | Flag |
 |---|---|---|---|
-| 3530 | Test stud walls and metal-deck roofs for hand-tool attack resistance | L2 |  |
-| 3531 | Test concrete wall penetration delay | L2 |  |
+| 3530 | Test stud walls and metal-deck roofs for hand-tool attack resistance | L2 | Legal |
+| 3531 | Test concrete wall penetration delay | L2 | Legal |
 | 3532 | Verify door, lock and frame assemblies against prying, cutting and thermal tests | L1 |  |
 | 3533 | Verify vehicle barrier crash ratings against IWA 14-1 (international) and, where cited, DoS, ASTM F2656 or PAS 68 ratings (India has no national crash standard) | L1 |  |
 | 3534 | Verify safe and container ratings through EN 1143-1 burglary and EN 1047 / EN 15659 fire testing (UL as reference) | L1 |  |
@@ -310,14 +310,14 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3538 | Verify the reliability of informant information through consistency and contradiction tests | L3 |  |
 | 3539 | Run frequent verification tests on business records (accuracy, timeliness, completeness), as in financial auditing | L1 |  |
 
-### 5.10 Red teaming & adversary simulation (14 of 14)
+### 5.10 Red teaming & adversary simulation (18 of 18)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
-| 3465 | Test general facility access by attempting unauthorised entry in working and non-working hours, recording challenges | L3 |  |
-| 3512 | Verify a target's cyber resilience by penetration testing and network vulnerability assessment | L3 |  |
-| 3513 | Conduct ISS risk and vulnerability assessment by vulnerability scanning, penetration testing and configuration reviews | L3 |  |
-| 3519 | Conduct unannounced drills, subject to safety controls, to evaluate readiness | L2 |  |
+| 3465 | Test general facility access by attempting unauthorised entry in working and non-working hours, recording challenges | L3 | Legal |
+| 3512 | Verify a target's cyber resilience by penetration testing and network vulnerability assessment | L3 | Legal |
+| 3513 | Conduct ISS risk and vulnerability assessment by vulnerability scanning, penetration testing and configuration reviews | L3 | Legal |
+| 3519 | Conduct unannounced drills, subject to safety controls, to evaluate readiness | L2 | Legal |
 | 3541 | Test sensors against bypass, path exploitation and spoofing | L3 |  |
 | 3546 | Test whether layered defence is effective, requiring adversary to defeat each layer in sequence | L2 |  |
 | 3548 | Test whether security controls can be easily replicated or bypassed by adversaries, eroding any protection advantage | L2 |  |
@@ -328,6 +328,10 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 4185 | Conduct a hostile-surveillance exercise on the principal's routine to show what a watcher could learn | L3 | Legal |
 | 4186 | Run a combined physical and cyber exercise: physical access used to reach networks, devices or control rooms | L3 |  |
 | 4187 | Debrief findings to the client alone, with evidence, severity and fixes, and retest after corrective action | L2 |  |
+| 4245 | Obtain signed red-team authorisation and rules of engagement before any covert, pretext or insider test: scope, dates, named testers, methods, exclusions, stop conditions, the police-notification decision and a 24-hour client contact; each tester carries a copy | L2 | Legal |
+| 4246 | Verify testers carry no weapons, use no force, cause no damage beyond agreed limits, and on challenge stop, identify and call the client contact | L1 |  |
+| 4247 | Verify red-team evidence (photos, recordings, captured credentials or documents) is logged, held securely and returned or destroyed after the debrief, with no third-party personal data kept | L2 | Legal |
+| 4248 | Verify staff caught out by a test are not disciplined on the test alone; results go to training and are reported by role | L2 |  |
 
 ### 5.11 Sensor, perimeter & detection performance tests (6 of 6)
 
@@ -340,7 +344,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3545 | Test survey coverage of physical security measures against deter, detect, delay, deny and respond functions | L1 |  |
 | 3547 | Verify design-level performance (balanced delay and detection across all entry paths) by design review | L2 |  |
 
-### 5.12 Survey, programme & system-effectiveness verification (6 of 6)
+### 5.12 Survey, programme & system-effectiveness verification (7 of 7)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -350,7 +354,8 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3552 | Verify security measures are tested against the design objectives under the Check phase of PDCA | L1 |  |
 | 3553 | Select survey methodology: outside-inward adversary, inside-outward defender, functional discipline, or SWOT | L2 |  |
 | 3554 | Evaluate real-world effectiveness of existing security controls through risk monitoring | L2 |  |
-**Full list: trainee xlsx, filter Lesson ID = TEST** (108 tasks; the 4 not shown above are Quiz weight "Supporting").
+| 4249 | Verify a test register for every critical control (alarms, doors, cameras, generator, drills): owner, frequency, last result and open failures | L1 |  |
+**Full list: trainee xlsx, filter Lesson ID = TEST** (112 tasks; the 3 not shown above are Quiz weight "Supporting").
 
 ## 6. Quiz questions
 

@@ -107,11 +107,10 @@ task_id,level,task_type,lesson_id,quiz_weight
 3660,L1,Do,METR,Core
 3661,L2,Do,METR,Supporting
 3662,L1,Do,METR,Supporting
-3663,L1,Do,METR,Supporting
+3663,L2,Do,METR,Supporting
 3664,L2,Do,METR,Core
 3665,L1,Do,METR,Supporting
 3666,L1,Do,METR,Core
-3667,L1,Do,METR,Supporting
 3668,L2,Do,METR,Core
 3669,L2,Do,METR,Supporting
 3670,L1,Do,METR,Supporting
@@ -148,3 +147,10 @@ task_id,level,task_type,lesson_id,quiz_weight
 3701,L2,Do,METR,Core
 3702,L2,Do,METR,Core
 3703,L1,Do,METR,Core
+1775,L2,Do,METR,Supporting
+4257,L1,Do,METR,Core
+4258,L1,Do,METR,Core
+4259,L2,Do,METR,Core
+4260,L2,Do,METR,Core
+4261,L2,Do,METR,Core
+4262,L1,Do,METR,Core

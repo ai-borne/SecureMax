@@ -2,7 +2,7 @@
 
 **Stage 3 Plan · All levels · 180 min**
 *Why 180: cameras, alarms and access control are where clients spend most, and where audits find most (CS-01: two cameras offline for six weeks, a zone bypassed for months). Not more, because C-06 already teaches testing on site, and the cyber depth goes to the specialist (D40).*
-Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). 2 TECH tasks carry the Legal flag; 131 are tagged IT/cyber (cyber specialist review, D40).*
+Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18), cleared 6 Dec 2026. Legal flag: 14. IT/cyber tag: 113 (D40).*
 
 ---
 
@@ -34,20 +34,20 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 
 | # | Sub-category | Tasks | Key tasks |
 |---|---|---|---|
-| 5.1 | Alarm monitoring, transmission & control room (SOC) | 34 | 15 |
+| 5.1 | Alarm monitoring, transmission & control room (SOC) | 36 | 17 |
 | 5.2 | CCTV design & camera specification | 30 | 15 |
-| 5.3 | Digital evidence, device handling & TSCM | 24 | 15 |
+| 5.3 | Digital evidence, device handling & TSCM | 4 | 4 |
 | 5.4 | IT/cyber — Authentication, credentials & encryption | 40 | 15 |
 | 5.5 | IT/cyber — Hardening, patching, configuration & change control | 44 | 15 |
-| 5.6 | IT/cyber — Logs, audit trails, forensics & cyber due diligence | 37 | 15 |
-| 5.7 | IT/cyber — Security network & server rooms | 44 | 15 |
-| 5.8 | Maintenance, lifecycle, procurement & emerging technology | 39 | 15 |
+| 5.6 | IT/cyber — Logs, audit trails, forensics & cyber due diligence | 19 | 15 |
+| 5.7 | IT/cyber — Security network & server rooms | 42 | 16 |
+| 5.8 | Maintenance, lifecycle, procurement & emerging technology | 39 | 17 |
 | 5.9 | PACS hardware, door wiring & access alarms | 16 | 15 |
-| 5.10 | Perimeter & intrusion sensors (PIDS, interior and exterior) | 29 | 15 |
-| 5.11 | Power, resilience, fire & building integration | 20 | 15 |
-| 5.12 | Video operations, recording & evidence | 13 | 13 |
-| 5.13 | Cross-filed from other categories | 13 | 13 |
-| | **Total** | **383** | **191** |
+| 5.10 | Perimeter & intrusion sensors (PIDS, interior and exterior) | 28 | 15 |
+| 5.11 | Power, resilience, fire & building integration | 21 | 16 |
+| 5.12 | Video operations, recording & evidence | 14 | 14 |
+| 5.13 | Cross-filed from other categories | 11 | 11 |
+| | **Total** | **344** | **185** |
 
 ### Alarm monitoring, transmission & control room (SOC)
 - **An alarm is worth only its response.** Each step (detect, assess, respond) has an owner and a time. C-06 taught you to time it.
@@ -71,6 +71,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 ### Digital evidence, device handling & TSCM
 - **Mostly L3 work** (investigations; TSCM, D37). L1 and L2 check that the client has a policy and calls the right people.
 - **First rule for everyone:** found off, leave it off; found on, touch nothing. Photograph, then call the specialist (INFO 877).
+- **Device-seizure and forensic tasks** are listed in INV 5.6 and 5.9.
 - **Chain of custody:** sealed, labelled, tamper-evident tape, logged at every hand-over.
 - **Work on a forensic copy,** never the original.
 - **Personal phones:** no private power to seize. Consent and counsel first (C-03).
@@ -100,7 +101,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 - **India (C-03):** reportable cyber incidents to CERT-In within 6 hours; logs kept 180 days.
 - **Cloud video and SECaaS:** where the data sits, who can reach it, and the processor contract (GOV 5.4).
 - **Forensic collection is L3 work.** Check that the client commissions it, not "IT had a look".
-- **Cyber due diligence (M&A):** cyber experts in from the start.
+- **Cyber due diligence (M&A):** cyber experts in from the start (tasks in GOV 5.11).
 - **Incident software:** officer login, timestamps and sequential numbers: an occurrence book nobody can rewrite.
 
 ### IT/cyber — Security network & server rooms
@@ -196,16 +197,16 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 ## 5. Audit checklist (task numbers and wording from the xlsx)
 
 - **Level** = the lowest level that must be able to do the task (D36). **Flag** = the xlsx Legal flag ("India legal review"): clear with counsel before acting.
-- 15 key tasks per sub-category (all 13 for Video operations, all 13 cross-filed). Every task stays in the product (D17).
+- At least 15 key tasks per sub-category, or all of them where there are 15 or fewer. Every task stays in the product (D17).
 - **IT/cyber sub-categories (5.4 to 5.7):** L1 and L2 check that the control exists and is evidenced (D40). Attack tests (e.g. 1532, 1587) are run by a specialist; L1 and L2 check the report and that its findings are closed.
 
-### 5.1 Alarm monitoring, transmission & control room (SOC) (15 of 34)
+### 5.1 Alarm monitoring, transmission & control room (SOC) (17 of 36)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
 | 1443 | Verify alarm monitoring topology (proprietary, central station or hybrid) and its response protocols | L2 |  |
 | 1444 | Verify multiplexed alarm trunks have redundant paths (alternate copper, backup dialler, RF) | L1 |  |
-| 1447 | Verify microwave links are licensed by the WPC Wing (DoT) and laser or fibre path interruption triggers an alarm | L1 |  |
+| 1447 | Verify microwave links are licensed by the WPC Wing (DoT) and laser or fibre path interruption triggers an alarm | L2 | Legal |
 | 1450 | Verify the operator console and NVR link to all door and alarm controllers in the control centre | L1 |  |
 | 1457 | Verify incoming alarms do not override an active assessment screen | L1 |  |
 | 1458 | Verify video assessment links captured video to triggered sensors for rapid verification | L1 |  |
@@ -218,13 +219,15 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1469 | Verify watch tour monitoring is configured | L1 |  |
 | 1470 | Verify detection capability: CCTV, intrusion detection, motion sensors, patrols and transactional audit flags | L2 |  |
 | 1472 | Verify PACS, VSS and IDS interoperate: a door-forced alert triggers camera preset, SOC display and event logging | L1 |  |
+| 4218 | Verify bypassed or isolated alarm zones are logged with a reason, an approver and an end time, and are reviewed daily until restored | L1 |  |
+| 4220 | Verify alarms are armed and monitored off-site, with a call-out list, through weekly closures, festivals and long holidays | L1 |  |
 
 ### 5.2 CCTV design & camera specification (15 of 30)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
 | 1473 | Define written VSS purpose and enforce security primacy so secondary business uses do not degrade security | L2 |  |
-| 1474 | Define the purpose and job description of each camera, including visible vs covert placement within privacy law | L2 |  |
+| 1474 | Define the purpose and job description of each camera, including visible vs covert placement within privacy law | L2 | Legal |
 | 1475 | Document each camera's mounting height, angle, bearing and view on floor plans and site drawings | L2 |  |
 | 1476 | Verify camera resolution at the target plane meets the required level (general, monitor, detect, observe, recognise, subject ID, licence plate, facial) | L2 |  |
 | 1478 | Verify lens focal length and type suit working distance; refocus varifocal lenses after any change | L2 |  |
@@ -239,24 +242,13 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1501 | Assess video surveillance purpose and drive design from the site-wide risk assessment | L2 |  |
 | 1502 | Select camera style, lens, transmission medium and recording/SOC infrastructure against defined requirements | L2 |  |
 
-### 5.3 Digital evidence, device handling & TSCM (15 of 24)
+### 5.3 Digital evidence, device handling & TSCM (4 of 4)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
-| 1503 | Decide whether to seize computers and media or examine them on site | L3 |  |
-| 1506 | Use bit-stream backups and sterile forensic copies to preserve the integrity of computer media | L3 |  |
-| 1507 | Photograph, label and document computer and cable connections as found before disconnecting; check for data erasure or physical traps | L3 |  |
-| 1508 | Leave computers off if found off; do not touch keyboards of active computers; note applications and open no files | L1 |  |
-| 1510 | Refer networked computer systems to a computer crimes investigator | L1 |  |
-| 1512 | Apply tamper-evident tape across drive entrances and case, initialled and dated, until imaging | L3 |  |
-| 1513 | Seize other storage devices, mobile phones, PDAs, pagers and caller-ID devices found with a computer | L3 |  |
-| 1516 | Extract data from mobile devices and examine interception-of-communication devices for operating characteristics and modifications | L3 | Legal |
-| 1517 | Apply a computer seizure policy to every computer evidence seizure | L3 |  |
-| 1519 | Segregate investigative data from personal content on any mobile device used for investigations | L1 |  |
 | 1520 | Protect audio-visual and digital evidence from duplication or enhancement that could compromise the originals | L1 |  |
-| 1522 | Pre-set procedures for marking, logging and storing audio, video, electronic and removable-media evidence | L3 |  |
+| 1523 | Verify that any device used to capture evidence cannot be confused with personal use or lost to the investigation | L1 |  |
 | 1524 | Verify surveillance and recording equipment is maintained and tested before deployment | L1 |  |
-| 1525 | Commission computer forensic examination when digital evidence is involved | L2 |  |
 | 1526 | Conduct technical surveillance and countersurveillance (TSCM) sweeps as a deterrent, including regular unannounced sweeps of boardrooms, offices, aircraft cabins, hotel suites and residences | L3 |  |
 
 ### 5.4 IT/cyber — Authentication, credentials & encryption (15 of 40)
@@ -299,7 +291,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1606 | Verify security devices are hardened against becoming cyber entry points into the corporate network | L2 |  |
 | 1610 | Use the CVE dictionary, NVD and CERT-In vulnerability notes and advisories to drive systematic vulnerability and patch management | L2 |  |
 
-### 5.6 IT/cyber — Logs, audit trails, forensics & cyber due diligence (15 of 37)
+### 5.6 IT/cyber — Logs, audit trails, forensics & cyber due diligence (15 of 19)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -309,17 +301,17 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1615 | Record video and log evidence so forensic examiners can correlate physical and logical events | L2 |  |
 | 1616 | Verify video and log evidence chain of custody is maintained during breach response | L1 |  |
 | 1617 | Verify physical access log monitoring is performed during a logical intrusion | L2 |  |
+| 1618 | Track and monitor all access to network resources and cardholder data | L2 |  |
 | 1619 | Review data storage, identity management and access controls of cloud and third-party backup, warehousing and archival services | L2 |  |
+| 1620 | Verify company-owned computers and devices are monitored and reviewed under written policy and notice (DPDP, Puttaswamy proportionality) and staff are told monitoring applies | L2 | Legal |
+| 1621 | Verify acquisition, development and upgrade of security systems does not compromise confidentiality, integrity and availability of data streams | L2 |  |
 | 1623 | Evaluate cloud and SECaaS providers for access control, video monitoring, guard tours and disaster recovery | L2 |  |
+| 1624 | Verify vendor's information security and data-protection procedures for screening data | L2 |  |
 | 1625 | Verify vendor and provider controls for video, VoIP and web-collaboration: transit paths, password policies and security controls | L2 |  |
 | 1626 | Store electronic case-file copies securely and back them up off-site | L1 |  |
-| 1627 | Acquire, preserve, retrieve and present electronically stored data using forensically sound methods | L3 |  |
-| 1632 | Collect electronic evidence (email, access requests, logons, file downloads, remote sessions) in misconduct cases | L3 |  |
-| 1641 | Commission threat-intelligence, dark-web, leaked-data, penetration-test and network-vulnerability assessments in cyber due diligence | L2 |  |
-| 1643 | Include cyber experts early and throughout due diligence | L2 |  |
 | 1647 | Verify incident-management software authenticates officers, timestamps entries, assigns sequential event numbers and provides real-time visibility | L1 |  |
 
-### 5.7 IT/cyber — Security network & server rooms (15 of 44)
+### 5.7 IT/cyber — Security network & server rooms (16 of 42)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -338,8 +330,9 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1688 | Review SCADA and networked control systems, ensuring internet-exposed control backbones are assessed | L2 |  |
 | 1690 | Verify security systems run on a dedicated independent network rather than a shared enterprise network | L1 |  |
 | 1691 | Verify residential electronic systems (IR sensors, smart IP cameras, biometric portals) have automated power backup and secondary network paths | L1 |  |
+| 4222 | Verify vendor and installer remote access to recorders, panels and PACS (cloud apps, remote-desktop tools) is listed, approved, time-bound and removed when the job ends | L1 |  |
 
-### 5.8 Maintenance, lifecycle, procurement & emerging technology (15 of 39)
+### 5.8 Maintenance, lifecycle, procurement & emerging technology (17 of 39)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -354,10 +347,12 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1711 | Specify independently certified products (e.g. blast-rated glazing, crash-tested bollards) and verify installation matches the tested configuration | L2 |  |
 | 1712 | Verify electronic systems are robust to environmental extremes and humidity at exterior placements | L1 |  |
 | 1716 | Verify system components are ONVIF or open-standard interoperable | L1 |  |
-| 1719 | Verify alarm monitoring agreements and hold-harmless clauses are reviewed | L2 |  |
+| 1719 | Verify alarm monitoring agreements and hold-harmless clauses are reviewed | L2 | Legal |
 | 1720 | Verify the intrusion alarm monitoring company's registration, staffing, response procedures and access-authorisation protocols (India has no national monitoring certification) | L1 |  |
 | 1723 | Assess security vendor lock-in and substitute options for critical electronic security systems before contract renewal | L2 |  |
-| 1730 | Use drones or overhead photography for surveillance and assessment support where lawful | L2 |  |
+| 1730 | Use drones or overhead photography for surveillance and assessment support where lawful | L2 | Legal |
+| 4217 | Verify a daily health check of every camera and sensor (video loss, recording status, disk health), logged, with video-loss and disk-failure alerts reaching a monitored point | L1 |  |
+| 4221 | Verify IP cameras and recorders bought for the site are BIS-registered and tested to the MeitY/STQC CCTV security requirements | L2 | Legal |
 
 ### 5.9 PACS hardware, door wiring & access alarms (15 of 16)
 
@@ -379,7 +374,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1745 | Verify alarm events from access control can be verified immediately so officers do not learn to ignore them | L1 |  |
 | 1746 | Verify silent duress alarms dial police and alert the central station, and let a threatened person call for help discreetly | L1 |  |
 
-### 5.10 Perimeter & intrusion sensors (PIDS, interior and exterior) (15 of 29)
+### 5.10 Perimeter & intrusion sensors (PIDS, interior and exterior) (15 of 28)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -399,7 +394,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1772 | Verify dual-technology (microwave plus PIR, AND-gate) motion sensors are used to reduce nuisance and false alarms | L1 |  |
 | 1774 | Verify magnetic door-position switches and glass-break sensors on secondary exits and windows trigger silent alarms at the central station | L1 |  |
 
-### 5.11 Power, resilience, fire & building integration (15 of 20)
+### 5.11 Power, resilience, fire & building integration (16 of 21)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -418,26 +413,28 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1793 | Verify physical security measures are integrated with technical protective measures as one converged approach | L2 |  |
 | 1794 | Design integrated access control, CCTV, intrusion and SOC systems, and integrate barriers, ballistic glass and vestibules in construction | L2 |  |
 | 1795 | Audit and test existing cables and signal lines before integration; no disconnection without written customer authorisation | L1 |  |
+| 4223 | Verify surge and lightning protection and earthing for outdoor cameras, poles and panels, checked before the monsoon | L1 |  |
 
-### 5.12 Video operations, recording & evidence (13 of 13)
+### 5.12 Video operations, recording & evidence (14 of 14)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
 | 1796 | Verify video is monitored in real time, digitally recorded and recordings archived | L1 |  |
 | 1797 | Assess CCTV camera layouts, recording systems and digital storage management | L2 |  |
 | 1798 | Verify CCTV in schools runs continuously with archived recordings | L1 |  |
-| 1799 | Verify video analytics (event detection, face and plate search) are assessed and configured | L2 |  |
+| 1799 | Verify video analytics (event detection, face and plate search) are assessed and configured | L2 | Legal |
 | 1800 | Verify camera focus is set at night under operating light, and remote focus calibration is available | L1 |  |
 | 1801 | Verify contingency plans for VSS failure: officers to blind spots or portable temporary cameras | L1 |  |
-| 1802 | Verify video evidence is original, continuous, unaltered and legally admissible, with retention, integrity and chain of custody; commission authenticity examinations where needed | L2 |  |
+| 1802 | Verify video evidence is original, continuous, unaltered and legally admissible, with retention, integrity and chain of custody; commission authenticity examinations where needed | L2 | Legal |
 | 1803 | Verify surveillance video retention periods are known and video is secured before overwrite | L1 |  |
 | 1804 | Commission audio or video enhancement of recordings | L3 |  |
 | 1805 | Identify and describe the locations of relevant images on original video when submitting for analysis | L3 |  |
 | 1806 | Verify camera recording and video archive integrity are protected by secure data repositories | L2 |  |
 | 1807 | Verify residential CCTV and alarm log custody: named owner for updating, maintaining and auditing logs and video archives | L1 |  |
-| 1808 | Set body-worn camera deployment protocols that define when filming is mandated and who may view footage | L2 |  |
+| 1808 | Set body-worn camera deployment protocols that define when filming is mandated and who may view footage | L2 | Legal |
+| 4219 | Verify the recorder sits in a locked, alarmed enclosure away from the area it watches, or footage is copied off-site, so taking the recorder does not take the evidence | L1 |  |
 
-### 5.13 Cross-filed from other categories (13 of 13)
+### 5.13 Cross-filed from other categories (11 of 11)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -448,13 +445,11 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1813 | Establish IT and physical security coordination so IT upgrades do not break physical security applications | L2 |  |
 | 1814 | Deliver manufacturer-certified operator and technical training at least 30 days before site acceptance testing | L2 |  |
 | 1815 | Provide operator manuals, lesson agendas, architectures and admin guides to trainees | L2 |  |
-| 1816 | Verify VSS and alarm contingency plans, with officers covering blind spots and portable cameras as backup | L1 |  |
 | 1817 | Verify UPS, emergency power and backup generators keep critical systems and physical-security servers running during power failure | L1 |  |
 | 1818 | Verify camera feeds and door-controller software fail over to a secure alternate site, with redundant off-site servers able to take over recording and access control | L2 |  |
 | 1819 | Verify backup and restore procedures exist for video and access-control data to meet regulatory retention after drive failure | L2 |  |
 | 1820 | Verify removed security hardware is reused or disposed of, avoiding duplicated cost during tenant transition | L1 |  |
-| 1821 | Verify package and cargo X-ray screening type matches the contraband threat and operator training | L2 |  |
-**Full list: trainee xlsx, filter Lesson ID = TECH** (383 tasks; the 192 not shown above are Quiz weight "Supporting").
+**Full list: trainee xlsx, filter Lesson ID = TECH** (344 tasks; the 159 not shown above are Quiz weight "Supporting").
 
 ## 6. Quiz questions
 

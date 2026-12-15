@@ -2,7 +2,7 @@
 
 **Stage 1 Assess · All levels · 150 min**
 *Why 150: every engagement opens here, and the gaps found here (an unlicensed guard agency, a lapsed fire NOC, an unreported data breach) put the client in court, not just at risk. Not 180, because C-03 and C-04 already teach the basics.*
-Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35). Legal content: stage legal review (D18). 12 GOV tasks carry the Legal flag.*
+Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35). Legal content: stage legal review (D18), cleared 6 Dec 2026. Legal flag: 12. IT/cyber tag: 10 (D40).*
 
 ---
 
@@ -34,7 +34,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 | # | Sub-category | Tasks | Key tasks |
 |---|---|---|---|
 | 5.1 | Confidentiality, NDAs & information-protection agreements | 17 | 15 |
-| 5.2 | Contracts, consultants & third-party engagement | 41 | 15 |
+| 5.2 | Contracts, consultants & third-party engagement | 42 | 16 |
 | 5.3 | Corporate ethics, conduct & regulatory compliance | 19 | 15 |
 | 5.4 | Data privacy, breach notification & information-law compliance | 31 | 15 |
 | 5.5 | ESRM governance & strategic mandate | 17 | 15 |
@@ -43,9 +43,9 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 | 5.8 | Investigations: legal conduct & evidence | 34 | 15 |
 | 5.9 | Legal & regulatory obligations | 34 | 15 |
 | 5.10 | Liability, duty of care & insurance | 20 | 15 |
-| 5.11 | Mergers, acquisitions & international expansion | 7 | 7 |
+| 5.11 | Mergers, acquisitions & international expansion | 14 | 14 |
 | 5.12 | Standards, codes & certification compliance | 23 | 15 |
-| | **Total** | **284** | **172** |
+| | **Total** | **292** | **180** |
 
 ### Confidentiality, NDAs & information-protection agreements
 - **An NDA before access, for every outsider:** vendors, caterers, AV crews, consultants, JV partners.
@@ -145,6 +145,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 ### Mergers, acquisitions & international expansion
 - **Security joins due diligence before the deal,** not after closing.
 - **Check:** the target's licences and compliance; an independent review of security liabilities; an integration plan for policies, systems and reporting lines.
+- **Cyber due diligence:** cyber experts in from the start (1638–1644).
 - **Document each step** to show due care.
 
 ### Standards, codes & certification compliance
@@ -184,7 +185,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 ## 5. Audit checklist (task numbers and wording from the xlsx)
 
 - **Level** = the lowest level that must be able to do the task (D36). **Flag** = the xlsx Legal flag ("India legal review"): clear with counsel before acting.
-- 15 key tasks per sub-category (all 7 for M&A). Every task stays in the product (D17).
+- At least 15 key tasks per sub-category, or all of them where there are 15 or fewer. Every task stays in the product (D17).
 
 ### 5.1 Confidentiality, NDAs & information-protection agreements (15 of 17)
 
@@ -206,7 +207,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 | 16 | Document all IAP awareness, training and policy acknowledgements and archive them | L1 |  |
 | 4157 | Do not rely on post-employment non-compete clauses; protect know-how through NDAs and confidentiality terms | L2 |  |
 
-### 5.2 Contracts, consultants & third-party engagement (15 of 41)
+### 5.2 Contracts, consultants & third-party engagement (16 of 42)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -225,6 +226,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 | 52 | Verify company registration, GST, insurance and track record of any outside investigation agency, as India has no statutory detective licence | L1 |  |
 | 55 | Verify retained security management competence and oversight of any outsourced security service provider | L2 |  |
 | 56 | Verify security roles, standards and liability allocation are written into joint-venture or strategic-alliance agreements | L2 |  |
+| 4147 | Vet regional suppliers for raw-material quality and labour-standards compliance, and audit local facilities against corporate operating blueprints | L2 |  |
 
 ### 5.3 Corporate ethics, conduct & regulatory compliance (15 of 19)
 
@@ -386,7 +388,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 | 247 | Verify insurance covers each exposure, and audit policy forms, exclusions and deductibles for hidden gaps | L2 |  |
 | 249 | Verify insurers are IRDAI-registered, and that any foreign or reinsurance placements are lawful | L1 |  |
 
-### 5.11 Mergers, acquisitions & international expansion (7 of 7)
+### 5.11 Mergers, acquisitions & international expansion (14 of 14)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -397,6 +399,13 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 | 254 | Verify the target complies with applicable regulatory and licensing requirements during due diligence | L2 |  |
 | 255 | Establish the due-care standard a prudent person would apply when evaluating transaction risks | L2 |  |
 | 256 | Document due diligence steps to demonstrate due care | L2 |  |
+| 1638 | Review IT policies, electronic record-retention policies and cyber security history of a target | L2 |  |
+| 1639 | Assess IT infrastructure, data security and cyber preparedness of a target in due diligence | L2 |  |
+| 1640 | Check for internal investigations, cyber-breach history and data-security weaknesses of a target | L2 |  |
+| 1641 | Commission threat-intelligence, dark-web, leaked-data, penetration-test and network-vulnerability assessments in cyber due diligence | L2 |  |
+| 1642 | Build a cyber risk profile with forensic auditors and IT experts | L2 |  |
+| 1643 | Include cyber experts early and throughout due diligence | L2 |  |
+| 1644 | Identify sensitive, proprietary, trade-secret and financial information vulnerable in a target's systems | L2 |  |
 
 ### 5.12 Standards, codes & certification compliance (15 of 23)
 
@@ -418,7 +427,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 | 276 | Verify the employer meets its OSH Code 2020 duty to keep the workplace free from recognised hazards, including violence | L2 |  |
 | 4158 | Verify the fire NOC from the state fire service is valid and renewed, with NBC 2016 Part 4 compliance | L1 |  |
 
-**Full list: trainee xlsx, filter Lesson ID = GOV** (284 tasks; the 112 not shown above are Quiz weight "Supporting").
+**Full list: trainee xlsx, filter Lesson ID = GOV** (292 tasks; the 112 not shown above are Quiz weight "Supporting").
 
 ## 6. Quiz questions
 

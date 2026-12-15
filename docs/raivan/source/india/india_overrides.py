@@ -427,7 +427,7 @@ RAIVAN_ADD = [  # (code, sub, task, label, legal_review)
 ]
 
 
-# ---- D41 pass (6 Dec 2026): India wording fixes and Legal flags from Catalogue_Review_List.md; pending counsel (D18).
+# ---- D41 pass (6 Dec 2026): India wording fixes and Legal flags from Catalogue_Review_List.md; cleared by counsel (D18).
 from india_overrides_d41a import N as _N41, P as _P41a  # noqa: E402
 from india_overrides_d41b import EXTRA_LEGAL as _L41, P as _P41b  # noqa: E402
 

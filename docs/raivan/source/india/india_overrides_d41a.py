@@ -1,6 +1,6 @@
-"""D41 India-wording pass, part A (GOV to TECH). id -> (task, label, note). Pending counsel review (D18)."""
+"""D41 India-wording pass, part A (GOV to TECH). id -> (task, label, note). Cleared by counsel (D18)."""
 
-N = "D41 India wording (pending counsel)"
+N = "India wording aligned to Indian law"
 
 P = {
     238: ("Verify the contractor covers its staff under ESIC or employees' compensation law as in force (Employees' Compensation Act 1923 or its successor under the Code on Social Security 2020), with employer's liability insurance", "Contractor ESIC and compensation cover"),

@@ -2,7 +2,7 @@
 
 **Stage 3 Plan · All levels · 120 min**
 *Why 120: the perimeter is the first layer every client owns, the first thing an intruder tests, and where the cheapest fixes sit (a tree, a dark stretch, a drain grille). Not more, because C-02 already teaches layered defence and C-06 lux readings, most SITE tasks are fixed L1 checks, and sensors, doors and entry procedures belong to TECH, BLDG and ACC.*
-Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). No SITE task carries the Legal flag or the IT/cyber tag; proposed additions are on the catalogue review list.*
+Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18), cleared 6 Dec 2026. Legal flag: 5. IT/cyber tag: 0 (D40).*
 
 ---
 
@@ -46,19 +46,19 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 
 | # | Sub-category | Tasks | Key tasks |
 |---|---|---|---|
-| 5.1 | CPTED & layered defence | 14 | 14 |
+| 5.1 | CPTED & layered defence | 16 | 15 |
 | 5.2 | Cross-filed from other categories | 3 | 3 |
-| 5.3 | Fencing & perimeter barriers | 21 | 15 |
+| 5.3 | Fencing & perimeter barriers | 22 | 16 |
 | 5.4 | Landscaping & vegetation | 8 | 8 |
 | 5.5 | Lighting design & levels | 19 | 15 |
-| 5.6 | Parking & vehicle access | 11 | 11 |
-| 5.7 | Perimeter layout, detection & ingress | 23 | 15 |
+| 5.6 | Parking & vehicle access | 12 | 12 |
+| 5.7 | Perimeter layout, detection & ingress | 25 | 17 |
 | 5.8 | School & ATM special sites | 5 | 5 |
 | 5.9 | Sightlines & natural surveillance | 4 | 4 |
 | 5.10 | Signage & markers | 3 | 3 |
 | 5.11 | Utilities & services | 6 | 6 |
-| 5.12 | Vehicle barriers & blast standoff | 14 | 14 |
-| | **Total** | **131** | **113** |
+| 5.12 | Vehicle barriers & blast standoff | 15 | 15 |
+| | **Total** | **138** | **119** |
 
 ### CPTED & layered defence
 - **CPTED** (crime prevention through environmental design): the layout itself decides who goes where, who is seen and whose space it is.
@@ -188,10 +188,10 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 
 ## 5. Audit checklist (task numbers and wording from the xlsx)
 
-- **Level** = the lowest level that must be able to do the task (D36). **Flag** = the xlsx Legal flag ("India legal review"): clear with counsel before acting. No SITE task carries it.
-- 15 key tasks per sub-category (all tasks where there are 15 or fewer). Every task stays in the product (D17).
+- **Level** = the lowest level that must be able to do the task (D36). **Flag** = the xlsx Legal flag ("India legal review"): clear with counsel before acting.
+- At least 15 key tasks per sub-category, or all of them where there are 15 or fewer. Every task stays in the product (D17).
 
-### 5.1 CPTED & layered defence (14 of 14)
+### 5.1 CPTED & layered defence (15 of 16)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -209,6 +209,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1104 | Design all physical security measures around Deter, Detect, Delay and Deny | L2 |  |
 | 1105 | Engineer layered defence: each layer must be independent yet mutually supporting (perimeter, doors, sensors, CCTV, response) | L2 |  |
 | 1106 | Apply CPTED: territoriality, natural surveillance and natural access control via landscape, lighting, layout and organisational measures | L2 |  |
+| 4038 | Maintain property (lighting, paint, signage, fencing, walkways, broken items) to prevent perceived abandonment | L1 |  |
 
 ### 5.2 Cross-filed from other categories (3 of 3)
 
@@ -218,7 +219,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1222 | Identify and evaluate single points of failure and collocation of critical systems in surveys (METR) | L2 |  |
 | 1223 | Verify deterrence is swift, certain and severe in monitored areas, with overt cameras and signage in high-risk areas | L2 |  |
 
-### 5.3 Fencing & perimeter barriers (15 of 21)
+### 5.3 Fencing & perimeter barriers (16 of 22)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -231,12 +232,13 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1118 | Verify gate construction (welded tubular frame, fabric tie spacing, lock type) | L1 |  |
 | 1119 | Verify fence coating and privacy screening meet environmental and visual needs | L1 |  |
 | 1120 | Assess decorative fencing and masonry walls for delay, visibility, blind spots and camera integration | L2 |  |
-| 1121 | Select fence type (cable, expanded metal, welded wire, wood, electric, chain link) to match threat | L2 |  |
+| 1121 | Select fence type (cable, expanded metal, welded wire, wood, electric, chain link) to match threat | L2 | Legal |
 | 1123 | Verify no-cut/no-climb fencing is specified where high security and delay are required | L2 |  |
 | 1124 | Verify fence-line and camera towers are positioned to avoid climbing bridges (camera towers 1-2 m inside outer fence) | L1 |  |
 | 1125 | Verify the clear isolation zone between parallel fences (about 10-35 m) balances sensor and camera needs | L2 |  |
 | 1126 | Verify culvert and drainage openings are secured without blocking water flow | L1 |  |
 | 1127 | Verify fencing is integrated with a perimeter intrusion detection system (vibration, fibre-optic, infrared, laser/LiDAR) | L1 |  |
+| 4200 | Verify structures outside the boundary that could serve as climbing aids (neighbours' sheds, water tanks, hoardings, scaffolding, parked trucks) are recorded and mitigated by height, top guard or detection | L1 |  |
 
 ### 5.4 Landscaping & vegetation (8 of 8)
 
@@ -271,7 +273,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1151 | Assess lighting for deterrence, detection and CCTV support, and for public/private space and liability | L2 |  |
 | 1152 | Verify exterior and interior lighting balance so interior is not visible from outside | L1 |  |
 
-### 5.6 Parking & vehicle access (11 of 11)
+### 5.6 Parking & vehicle access (12 of 12)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -286,8 +288,9 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1163 | Verify parking signage is lit with letters at least 200 mm tall and graffiti removed promptly | L1 |  |
 | 1164 | Assess mixed-use parking (retail frontage) to increase territoriality | L2 |  |
 | 1165 | Assess CPTED behaviour and place factors in car parks and public areas (open structures, call boxes, shadow-free lighting) | L2 |  |
+| 4040 | Confirm parking user profile, turnover, hours and lines of sight before designing controls | L1 |  |
 
-### 5.7 Perimeter layout, detection & ingress (15 of 23)
+### 5.7 Perimeter layout, detection & ingress (17 of 25)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -302,10 +305,12 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1177 | Confirm physical protection system can assess detected events before initiating emergency response | L1 |  |
 | 1179 | Reassess site controls when nearby changes (e.g. new rail station) increase pedestrian cut-throughs; add walls, signage or staffed portals | L2 |  |
 | 1181 | Verify exterior sensors are sited on flat terrain and clear of obstructions (active IR, microwave) | L1 |  |
-| 1185 | Maintain clear physical, symbolic (signage) and verbal indicators of unauthorised boundaries to support criminal trespass action (BNS) and civil injunctions | L2 |  |
+| 1185 | Maintain clear physical, symbolic (signage) and verbal indicators of unauthorised boundaries to support criminal trespass action (BNS) and civil injunctions | L2 | Legal |
 | 1186 | Verify residential outer perimeter: natural barriers, defensive landscaping, clear zones, warning signage and specialised perimeter lighting | L1 |  |
 | 1187 | Conduct regular physical security surveys and CPTED audits | L1 |  |
-| 1188 | Verify outer perimeter has clear zones, warning signage, fencing, gates and LPR CCTV | L1 |  |
+| 1188 | Verify outer perimeter has clear zones, warning signage, fencing, gates and LPR CCTV | L2 | Legal |
+| 4198 | Verify a patrol path runs along the inside of the whole perimeter and stays clear and usable in all seasons | L1 |  |
+| 4199 | Verify drains, nullahs and culverts crossing the perimeter are inspected before and after the monsoon and after each heavy rain, and grilles removed for flow are replaced the same day | L1 |  |
 
 ### 5.8 School & ATM special sites (5 of 5)
 
@@ -314,7 +319,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1189 | Verify school campus boundaries, gathering areas, bus and car conflicts, and blind spots are assessed | L1 |  |
 | 1190 | Verify school parking and traffic calming: few long runs, speed and stop signs maintained | L1 |  |
 | 1191 | Verify school sightlines from classrooms and admin offices to entry roads and parking | L1 |  |
-| 1192 | Verify school walls do not create hiding places and perimeter walls are at least 2.1 m with a barbed top guard | L1 |  |
+| 1192 | Verify school walls do not create hiding places and perimeter walls are at least 2.1 m with a barbed top guard | L2 | Legal |
 | 1193 | Verify ATM sites are not in high-risk locations and have clear sightlines, in line with RBI and bank ATM security directions | L2 |  |
 
 ### 5.9 Sightlines & natural surveillance (4 of 4)
@@ -323,8 +328,8 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 |---|---|---|---|
 | 1194 | Verify site entrances and pedestrian entries are visible from the street and direct | L1 |  |
 | 1195 | Verify natural surveillance: unobstructed views, windows, lighting and activity areas | L1 |  |
-| 1196 | Verify natural surveillance and receptionist sightlines across lobbies and suites | L1 |  |
 | 1197 | Verify guard booths and shacks give clear sightlines and hearing, with cooling, shade, ventilation and drinking water (heating only at northern and hill sites) | L1 |  |
+| 4201 | Verify views into the site from neighbouring high-rises and public vantage points are mapped, and sensitive areas (principal's routine, vehicle line-up, safe room approach) are screened | L1 |  |
 
 ### 5.10 Signage & markers (3 of 3)
 
@@ -345,7 +350,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1205 | Verify telecom and data backbone conduits are secured, monitored and protected | L1 |  |
 | 1206 | Verify trash and compactor access does not require leaving the building | L1 |  |
 
-### 5.12 Vehicle barriers & blast standoff (14 of 14)
+### 5.12 Vehicle barriers & blast standoff (15 of 15)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -362,9 +367,10 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1217 | Verify hazardous materials are stored away from evacuation routes and key roads | L1 |  |
 | 1218 | Verify bombing standoff distance (e.g. 30 m where achievable) or compensating hardening where standoff cannot be achieved, and eliminate lines of vehicular approach perpendicular to the building | L1 |  |
 | 1219 | Verify the blast, standoff and hardening design is appropriate for the site and reviewed as threats change | L2 |  |
-| 1220 | Deploy rigorous physical barriers and emergency response plans against asymmetric attacks (vehicle ramming, IEDs, active shooter) | L2 |  |
+| 4037 | Assess retractable bollard maintenance burden, debris exposure and accidental-activation risk | L2 |  |
+| 4202 | Verify vehicle barriers, gates and serpentine approaches keep the fire-tender access width and headroom required by NBC 2016 and the local fire authority | L2 | Legal |
 
-**Full list: trainee xlsx, filter Lesson ID = SITE** (131 tasks; the 18 not shown above are Quiz weight "Supporting").
+**Full list: trainee xlsx, filter Lesson ID = SITE** (138 tasks; the 19 not shown above are Quiz weight "Supporting").
 
 ## 6. Quiz questions
 

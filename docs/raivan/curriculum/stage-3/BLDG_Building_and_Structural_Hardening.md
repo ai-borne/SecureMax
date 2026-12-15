@@ -2,7 +2,7 @@
 
 **Stage 3 Plan · All levels · 120 min**
 *Why 120: the building is the delay that stands between detection and the asset, and the clash between locking and escape is where Indian sites both fail audits and lose lives. Not more, because C-02 already teaches delay against response, C-06 how to test doors and alarms, and GOV 5.12 the NBC 2016, fire NOC and egress law; much of the rest is checked against drawings and certificates.*
-Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18). No BLDG task carries the Legal flag; 2 are tagged IT/cyber (D40).*
+Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35). Legal content: stage legal review (D18), cleared 6 Dec 2026. Legal flag: 4. IT/cyber tag: 2 (D40).*
 
 ---
 
@@ -48,22 +48,22 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 
 | # | Sub-category | Tasks | Key tasks |
 |---|---|---|---|
-| 5.1 | Cross-filed from other categories | 2 | 2 |
+| 5.1 | Cross-filed from other categories | 1 | 1 |
 | 5.2 | Design standards & new builds | 2 | 2 |
 | 5.3 | Doors & frames | 9 | 9 |
-| 5.4 | Hardening & safe rooms | 6 | 6 |
-| 5.5 | High-rise & stairwell egress | 7 | 7 |
+| 5.4 | Hardening & safe rooms | 7 | 7 |
+| 5.5 | High-rise & stairwell egress | 8 | 8 |
 | 5.6 | Locks, electrified hardware & egress | 7 | 7 |
-| 5.7 | Openings, shafts, HVAC & services | 14 | 14 |
-| 5.8 | Seismic, storm & structural retrofit | 5 | 5 |
-| 5.9 | Vaults, safes & sensitive rooms | 11 | 11 |
-| 5.10 | Walls, floors, roofs & structural resistance | 11 | 11 |
-| 5.11 | Windows, glazing & storm protection | 12 | 12 |
-| 5.12 | Zoning, lobby & interior access layering | 16 | 15 |
-| | **Total** | **102** | **101** |
+| 5.7 | Openings, shafts, HVAC & services | 15 | 15 |
+| 5.8 | Seismic, storm & structural retrofit | 6 | 6 |
+| 5.9 | Vaults, safes & sensitive rooms | 12 | 12 |
+| 5.10 | Walls, floors, roofs & structural resistance | 12 | 12 |
+| 5.11 | Windows, glazing & storm protection | 13 | 13 |
+| 5.12 | Zoning, lobby & interior access layering | 17 | 16 |
+| | **Total** | **109** | **108** |
 
 ### Cross-filed from other categories
-- **Two tasks filed here because they touch the building.**
+- **Two tasks that touch the building.** The first is filed under CRIS.
 - **Utility shut-offs:** security and facility staff know where the gas, water, power and HVAC shut-offs are, and have been trained to work them (1323).
 - **Fire engineers sign off the conflicts.** Every point where a security measure meets life safety (locks, shutters, smoke control) is resolved with the fire engineer and recorded (1324).
 
@@ -189,14 +189,13 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 
 ## 5. Audit checklist (task numbers and wording from the xlsx)
 
-- **Level** = the lowest level that must be able to do the task (D36). **Flag** = the xlsx Legal flag ("India legal review"): clear with counsel before acting. No BLDG task carries it.
-- 15 key tasks per sub-category (all tasks where there are 15 or fewer). Every task stays in the product (D17).
+- **Level** = the lowest level that must be able to do the task (D36). **Flag** = the xlsx Legal flag ("India legal review"): clear with counsel before acting.
+- At least 15 key tasks per sub-category, or all of them where there are 15 or fewer. Every task stays in the product (D17).
 
-### 5.1 Cross-filed from other categories (2 of 2)
+### 5.1 Cross-filed from other categories (1 of 1)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
-| 1323 | Train security and facility personnel in utility shut-off locations and operation | L2 |  |
 | 1324 | Verify fire and life-safety conflicts are resolved and coordinated with fire engineers | L2 |  |
 
 ### 5.2 Design standards & new builds (2 of 2)
@@ -220,7 +219,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1233 | Verify panic-bar and crash-bar protection: drill-resistant shield, exterior knobs and cylinders removed on exit-only doors | L1 |  |
 | 1234 | Assess door construction, swing direction, frames, astragals, hinges, hinge pins, locks and lock throws | L1 |  |
 
-### 5.4 Hardening & safe rooms (6 of 6)
+### 5.4 Hardening & safe rooms (7 of 7)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -230,8 +229,9 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1238 | Provide secure shelter-in-place rooms with emergency communications and life-support where ambulance response is slower than the site's risk assessment allows | L2 |  |
 | 1239 | Verify target hardening/delay measures (reinforced doors, security glass, delay-rated barriers) buy response time | L2 |  |
 | 1240 | Verify exterior building has reinforced doors/locks, glass-break and vibration sensors and outer badge readers | L1 |  |
+| 4208 | Verify hardening works (grilles, enclosed balconies, safe rooms, strongrooms, added walls) have the society's NOC, municipal approval and a structural engineer's check, and do not breach fire NOC conditions | L2 | Legal |
 
-### 5.5 High-rise & stairwell egress (7 of 7)
+### 5.5 High-rise & stairwell egress (8 of 8)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -242,12 +242,13 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1245 | Verify elevator hardening: elevator access requires credentials, freight elevators locked at sensitive floors | L1 |  |
 | 1246 | Verify elevators: separate freight and personnel cars; elevator lobby and shafts designed for access control | L1 |  |
 | 4179 | Verify high-rise compliance with NBC 2016 Part 4: refuge areas, fire lifts and pressurised staircases | L1 |  |
+| 4206 | Verify terrace and roof doors in residential buildings are not padlocked against escape: a fail-safe lock tied to the fire alarm, or a break-glass key box | L1 |  |
 
 ### 5.6 Locks, electrified hardware & egress (7 of 7)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
-| 1247 | Verify delayed-egress hardware is installed only where NBC 2016 Part 4 and state fire rules permit it (typically 15-30 s delay, local alarm, release on fire or power loss) | L1 |  |
+| 1247 | Verify delayed-egress hardware is installed only where NBC 2016 Part 4 and state fire rules permit it (typically 15-30 s delay, local alarm, release on fire or power loss) | L2 | Legal |
 | 1248 | Verify electrified door locks are fail-safe or fail-secure per egress code and asset need | L2 |  |
 | 1249 | Verify no battery backup on electromagnetic locks along emergency egress paths | L1 |  |
 | 1250 | Verify electric deadbolts are not used on emergency egress doors | L1 |  |
@@ -255,7 +256,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1252 | Verify electromagnetic locks have bond sensors and shear-lock or multi-magnet holding force | L1 |  |
 | 1253 | Verify structural balance: premium locks are not fitted to flimsy doors, frames, gypsum-board partitions or open ceiling tiles over doors | L1 |  |
 
-### 5.7 Openings, shafts, HVAC & services (14 of 14)
+### 5.7 Openings, shafts, HVAC & services (15 of 15)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -273,8 +274,9 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1265 | Verify dock is inside the building with driver waiting area | L1 |  |
 | 1266 | Verify separation of shipping and receiving areas and locked valuables cages on dock | L1 |  |
 | 1267 | Verify R&D and sensitive activities are located away from normal circulation | L1 |  |
+| 4207 | Verify AC outdoor-unit ledges, duct shafts, drain pipes and adjoining roofs cannot be climbed to reach upper-floor windows and balconies | L1 |  |
 
-### 5.8 Seismic, storm & structural retrofit (5 of 5)
+### 5.8 Seismic, storm & structural retrofit (6 of 6)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -283,8 +285,9 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1270 | Verify seismic sway bracing on sprinkler and suppression lines per IS 15105 and NBC Part 4 (NFPA 13 as reference) | L2 |  |
 | 1271 | Verify heavy bookcases, file cabinets, racks, industrial shelving and chemical cabinets are bolted to slabs or wall studs | L2 |  |
 | 1272 | Verify water heaters are strapped to structural walls and have flexible gas connections | L2 |  |
+| 4209 | Verify a structural audit is held where the municipality requires one (e.g. older buildings in Mumbai), and that its findings cover any added security loads | L2 | Legal |
 
-### 5.9 Vaults, safes & sensitive rooms (11 of 11)
+### 5.9 Vaults, safes & sensitive rooms (12 of 12)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -299,8 +302,9 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1281 | Verify vault wall construction: 300 mm reinforced concrete, 12 mm or larger bars at 150 mm centres, tied and centred | L1 |  |
 | 1282 | Verify information of different classifications is stored in separate rooms, cabinets or vaults | L1 |  |
 | 1283 | Verify interior high-value spaces have biometric PACS on server/vault doors, interior motion sensors and locked enclosures | L1 |  |
+| 4204 | Verify vault and strongroom detection covers all six faces (vibration or seismic sensors on floor, ceiling and shared walls) and alarms reach a 24×7 responder over weekends and holidays | L1 |  |
 
-### 5.10 Walls, floors, roofs & structural resistance (11 of 11)
+### 5.10 Walls, floors, roofs & structural resistance (12 of 12)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -315,8 +319,9 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1292 | Verify building façade geometry is considered for blast reflection and loading | L2 |  |
 | 1293 | Verify progressive-collapse risk for multi-storey buildings (international guidance starts at three storeys) using NBC 2016 Part 6 and the structural engineer's assessment (IS 4991 for blast loads), with redundant load paths | L2 |  |
 | 1294 | Verify equipment and ceilings are anchored against blast and seismic loads | L1 |  |
+| 4205 | Verify shared walls, floors and ceilings with neighbouring premises (shops, basements, flats) are treated as attack faces, and changes of neighbouring tenant are noticed | L2 |  |
 
-### 5.11 Windows, glazing & storm protection (12 of 12)
+### 5.11 Windows, glazing & storm protection (13 of 13)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -330,13 +335,15 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1302 | Specify central catch bars for retrofit window projects | L2 |  |
 | 1303 | Verify glazing and window film for blast and storm risk in executive or high-risk areas | L1 |  |
 | 1304 | Assess window accessibility from ground, glazing, locks, frames and protection (bars, screens, grilles) | L1 |  |
-| 1305 | Verify school windows have self-engaging locks and are sized to prevent crawl-through while still allowing escape under NBC 2016 Part 4 and school-safety directions | L1 |  |
+| 1305 | Verify school windows have self-engaging locks and are sized to prevent crawl-through while still allowing escape under NBC 2016 Part 4 and school-safety directions | L2 | Legal |
 | 1306 | Verify ground-floor doors and windows receive extra protection | L1 |  |
+| 4203 | Verify every sleeping floor of a residence has an escape route through window grilles (an openable grille released from inside), and the family knows it | L1 |  |
 
-### 5.12 Zoning, lobby & interior access layering (15 of 16)
+### 5.12 Zoning, lobby & interior access layering (16 of 17)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
+| 1196 | Verify natural surveillance and receptionist sightlines across lobbies and suites | L1 |  |
 | 1308 | Verify high-security zones are central and mailrooms or high-risk areas are on reinforced exterior walls or off site | L1 |  |
 | 1309 | Verify open-plan versus compartmentalised layout trade-off for sightlines, cover, shelter-in-place and egress | L2 |  |
 | 1310 | Verify lobby compartmentation: meeting areas outside check desk, elevator lobby behind desk | L1 |  |
@@ -353,7 +360,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1321 | Verify concentric trust-level access applied to physical spaces and server directories | L2 |  |
 | 1322 | Verify physical and environmental security establishes secure perimeters, barriers and hardware controls, and protects servers, network closets, power supplies and utility lines | L1 |  |
 
-**Full list: trainee xlsx, filter Lesson ID = BLDG** (102 tasks; the 1 not shown above is Quiz weight "Supporting").
+**Full list: trainee xlsx, filter Lesson ID = BLDG** (109 tasks; the 1 not shown above is Quiz weight "Supporting").
 
 ## 6. Quiz questions
 

@@ -1,4 +1,4 @@
-"""D41 India-wording pass, part B (GRD to MGMT). id -> (task, label). Pending counsel review (D18)."""
+"""D41 India-wording pass, part B (GRD to MGMT). id -> (task, label). Cleared by counsel (D18)."""
 
 P = {
     2244: ("Calculate post staffing from weekly hours for the applicable working week (48 hours under the OSH Code gives 168/48 = 3.5 FTE per 24/7 post before leave, rest days and training) and verify the plan adds cover for leave and training", "FTE calculation for 24/7 posts"),

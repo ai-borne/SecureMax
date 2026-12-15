@@ -163,7 +163,7 @@ export const WHY_RAIVAN = {
   ],
   TRAINING: 'Every RAIVAN officer is trained and assessed on our three-level programme.',
   METHOD_TITLE: 'Experience backed by a structured methodology.',
-  METHOD_STAT: '4,181',
+  METHOD_STAT: '4,253',
   METHOD_STAT_LABEL: 'Audit task entries across 16 categories',
   PILLARS: [
     { title: 'Assess', text: 'Understand exposure' },

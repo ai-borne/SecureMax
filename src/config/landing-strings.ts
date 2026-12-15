@@ -88,7 +88,7 @@ export const FAQ = {
     },
     {
       q: 'How is the self-check different from a RAIVAN assessment?',
-      a: 'The self-check is a 12-minute online questionnaire grounded in the 7 CPP Seven Precis domains; it shows where to look. A RAIVAN Strategic Assessment is carried out on site by our team, using our full 4,181-task framework, and tests how your security actually performs.',
+      a: 'The self-check is a 12-minute online questionnaire grounded in the 7 CPP Seven Precis domains; it shows where to look. A RAIVAN Strategic Assessment is carried out on site by our team, using our full 4,253-task framework, and tests how your security actually performs.',
     },
     {
       q: 'Can I book a physical on-site audit?',

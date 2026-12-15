@@ -2,7 +2,7 @@
 
 **Stage 2 Anticipate · All levels · 150 min**
 *Why 150: for an HNI family this is the biggest exposure. Schedules, homes and children are shown online, and staff phones carry the week's movements. For an enterprise it guards trade secrets and deal papers. Not 180, because C-03, C-04 and GOV already teach the law, NDAs and privacy, and the deep cyber tasks need a specialist.*
-Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35). Legal content: stage legal review (D18). 2 INFO tasks carry the Legal flag; 34 are tagged IT/cyber (specialist review, guide §4).*
+Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35). Legal content: stage legal review (D18), cleared 6 Dec 2026. Legal flag: 2. IT/cyber tag: 34 (D40).*
 
 ---
 
@@ -39,7 +39,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 | 5.3 | Destruction, retention & disposal | 17 | 15 |
 | 5.4 | Governance, policy & risk assessment | 20 | 15 |
 | 5.5 | Handling, storage, transport & travel | 34 | 15 |
-| 5.6 | IT, cyber & electronic-media safeguards | 26 | 15 |
+| 5.6 | IT, cyber & electronic-media safeguards | 27 | 16 |
 | 5.7 | Investigation information & case files | 25 | 15 |
 | 5.8 | OPSEC, publications & meetings | 18 | 15 |
 | 5.9 | Privacy & personal data | 19 | 15 |
@@ -47,7 +47,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 | 5.11 | TSCM & eavesdropping countermeasures | 6 | 6 |
 | 5.12 | Third parties, partners & NDAs | 15 | 15 |
 | 5.13 | Cross-filed from other categories | 14 | 14 |
-| | **Total** | **275** | **181** |
+| | **Total** | **276** | **182** |
 
 ### Access, need-to-know & insider threat
 - **Access by role, not by rank.** A director has no automatic right to every file.
@@ -180,7 +180,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 ## 5. Audit checklist (task numbers and wording from the xlsx)
 
 - **Level** = the lowest level that must be able to do the task (D36). **Flag** = the xlsx Legal flag ("India legal review"): clear with counsel before acting.
-- 15 key tasks per sub-category (all 11 for Access, all 6 for TSCM, all 14 cross-filed). Every task stays in the product (D17).
+- At least 15 key tasks per sub-category, or all of them where there are 15 or fewer. Every task stays in the product (D17).
 
 ### 5.1 Access, need-to-know & insider threat (11 of 11)
 
@@ -278,7 +278,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 | 871 | Audit home networks of principal, family and household staff against remote hijacking | L2 |  |
 | 872 | Verify SIM-swap, account-hijack and smishing defences for principal and household staff devices and accounts | L2 |  |
 
-### 5.6 IT, cyber & electronic-media safeguards (15 of 26)
+### 5.6 IT, cyber & electronic-media safeguards (16 of 27)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -297,6 +297,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 | 896 | Assess social engineering and OSINT-driven phishing exposure of staff, including impersonation of repair technicians | L2 |  |
 | 897 | Assess business email compromise and deepfake voice/face fraud exposure of payment processes | L2 |  |
 | 898 | Verify remote-worker policies: company-managed VPN and no unencrypted public Wi-Fi | L1 |  |
+| 2601 | Assess and respond to social-engineering attempts against console operators, including refusing credential requests from callers posing as IT | L2 |  |
 
 ### 5.7 Investigation information & case files (15 of 25)
 
@@ -427,7 +428,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 | 1041 | Verify delay, detect and deter layers protect information assets | L2 |  |
 | 1042 | Enforce burner device mandates for high-threat foreign travel | L2 |  |
 | 1043 | Remove the employee's name, email and phone from public corporate directories and website | L1 |  |
-**Full list: trainee xlsx, filter Lesson ID = INFO** (275 tasks; the 94 not shown above are Quiz weight "Supporting").
+**Full list: trainee xlsx, filter Lesson ID = INFO** (276 tasks; the 94 not shown above are Quiz weight "Supporting").
 
 ## 6. Quiz questions
 

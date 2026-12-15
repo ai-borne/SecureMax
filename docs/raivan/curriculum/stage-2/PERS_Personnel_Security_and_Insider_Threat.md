@@ -2,7 +2,7 @@
 
 **Stage 2 Anticipate · All levels · 150 min**
 *Why 150: in an Indian HNI home or plant, the person who harms the client usually already holds a key: the driver, the cook, the guard, the contract housekeeper. Screening, insider signs and safe separations are what clients pay RAIVAN to get right. Not 180, because C-03, C-07 and GOV 5.6 already teach consent, interviewing and screening law.*
-Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35). Legal content: stage legal review (D18). 4 PERS tasks carry the Legal flag.*
+Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35). Legal content: stage legal review (D18), cleared 6 Dec 2026. Legal flag: 4. IT/cyber tag: 0 (D40).*
 
 ---
 
@@ -34,7 +34,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 |---|---|---|---|
 | 5.1 | Application form & candidate data | 17 | 15 |
 | 5.2 | Criminal, licence & background checks | 20 | 15 |
-| 5.3 | Cross-filed from other categories | 47 | 15 |
+| 5.3 | Cross-filed from other categories | 25 | 15 |
 | 5.4 | Domestic violence & employee protection | 6 | 6 |
 | 5.5 | Employment, education & credential verification | 18 | 15 |
 | 5.6 | Honesty, aptitude & medical testing (pre-hire) | 7 | 7 |
@@ -45,7 +45,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 | 5.11 | Substance abuse: policy, testing & support | 56 | 15 |
 | 5.12 | Third-party vetting, NDAs & separations | 14 | 14 |
 | 5.13 | Workplace violence & threat management | 33 | 15 |
-| | **Total** | **294** | **176** |
+| | **Total** | **272** | **176** |
 
 ### Application form & candidate data
 - **The company's own form, always.** A CV is a sales document; the form is a signed statement.
@@ -70,7 +70,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
   - a standing threat management team, and a "noticed-it, reported-it" duty
   - victim protection when a protection order exists
   - periodic audit of the contractor's hiring and training records
-- **Also here:** scene-safety rows (gloves, sharps, confined spaces). Know them as basic safety rules; they are not key tasks.
+- **Scene-safety rows** (gloves, sharps, confined spaces) are filed under CRIS 5.10. Know them as basic safety rules; they are not key tasks.
 
 ### Domestic violence & employee protection
 - **Domestic violence comes to work.** The abuser knows where she parks and when she leaves.
@@ -227,7 +227,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 | 4159 | Verify police verification of domestic staff, drivers, cooks and tenants is completed and registered with the local police | L1 |  |
 | 4160 | Obtain police clearance certificates for guards, drivers and staff in sensitive roles | L1 |  |
 
-### 5.3 Cross-filed from other categories (15 of 47)
+### 5.3 Cross-filed from other categories (15 of 25)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -428,7 +428,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 | 718 | Verify employees know how, when and to whom to report concerning behaviour, with multiple channels including an anonymous hotline | L1 |  |
 | 723 | Require immediate escalation to Security or HR of any terminated former coworker sighted on or near premises | L2 |  |
 
-**Full list: trainee xlsx, filter Lesson ID = PERS** (294 tasks; the 118 not shown above are Quiz weight "Supporting").
+**Full list: trainee xlsx, filter Lesson ID = PERS** (272 tasks; the 96 not shown above are Quiz weight "Supporting").
 
 ## 6. Quiz questions
 

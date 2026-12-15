@@ -1,7 +1,7 @@
 """RAIVAN Core Method tasks: how a RAIVAN auditor runs an audit.
 
 These rows are RAIVAN additions and do not come from the source manuals.
-They sit on their own "Core method" sheet, so they never change the 4,181 client audit-task count.
+They sit on their own "Core method" sheet, so they never change the 4,253 client audit-task count.
 
 Add a row only after its lesson has been approved (see curriculum/RAIVAN_Curriculum_Guide.md).
 Each row is (id, task, lesson, level, related catalogue task ids).

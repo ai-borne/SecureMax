@@ -42,7 +42,6 @@ task_id,level,task_type,lesson_id,quiz_weight
 3495,L2,Do,TEST,Core
 3496,L1,Do,TEST,Supporting
 3497,L1,Do,TEST,Core
-3498,L1,Do,TEST,Core
 3499,L1,Do,TEST,Supporting
 3500,L2,Do,TEST,Core
 3501,L2,Do,TEST,Core
@@ -50,7 +49,7 @@ task_id,level,task_type,lesson_id,quiz_weight
 3503,L2,Do,TEST,Core
 3504,L1,Do,TEST,Core
 3505,L2,Design,TEST,Core
-3506,L1,Do,TEST,Supporting
+3506,L1,Do,TEST,Core
 3507,L2,Do,TEST,Core
 3508,L2,Do,TEST,Core
 3509,L2,Do,TEST,Supporting
@@ -107,3 +106,8 @@ task_id,level,task_type,lesson_id,quiz_weight
 4185,L3,Do,TEST,Core
 4186,L3,Do,TEST,Core
 4187,L2,Do,TEST,Core
+4245,L2,Do,TEST,Core
+4246,L1,Do,TEST,Core
+4247,L2,Do,TEST,Core
+4248,L2,Do,TEST,Core
+4249,L1,Do,TEST,Core
