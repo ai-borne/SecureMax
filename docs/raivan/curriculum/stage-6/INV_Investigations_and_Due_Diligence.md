@@ -45,7 +45,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 5.1 | Case intake, opening & case management | 56 | 19 |
 | 5.2 | Due diligence on transactions, counterparties & corporate records | 80 | 15 |
 | 5.3 | Forensic examination requests & laboratory submission | 117 | 16 |
-| 5.4 | Fraud, theft, misconduct & threat investigations | 25 | 17 |
+| 5.4 | Fraud, theft, misconduct & threat investigations | 24 | 16 |
 | 5.5 | Incident reports & initial response triage | 33 | 16 |
 | 5.6 | Information compromise & cyber-incident investigations | 33 | 20 |
 | 5.7 | Investigation method, analysis & open-source intelligence | 95 | 15 |
@@ -55,7 +55,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 5.11 | Suspect interviews, behaviour analysis & confessions | 42 | 15 |
 | 5.12 | Witness & victim interviews | 84 | 15 |
 | 5.13 | Cross-filed from other categories | 94 | 16 |
-| | **Total** | **893** | **218** |
+| | **Total** | **892** | **217** |
 
 ### Case intake, opening & case management
 - **No case without a request and an authorisation** on file (2602, 2603).
@@ -265,7 +265,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2840 | Leave muzzle-distance test-firing to the State Forensic Science Laboratory via police | L1 | Legal |
 | 2843 | Write-protect original audio and video recordings and never use pause on original video | L1 |  |
 
-### 5.4 Fraud, theft, misconduct & threat investigations (17 of 25)
+### 5.4 Fraud, theft, misconduct & threat investigations (16 of 24)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -284,7 +284,6 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2865 | Investigate and document all reported threats, safety concerns and incidents of violence | L3 |  |
 | 2866 | Investigate the identity of anonymous threat authors with police while escalating physical safeguards | L3 |  |
 | 2869 | Lead workplace-violence fact-finding with a trained multidisciplinary team, separated from the disciplinary decision body | L3 |  |
-| 4250 | Verify sexual-harassment complaints go to the POSH Internal Committee, and that security only preserves evidence (CCTV, access logs) at the committee's written request | L1 | Legal |
 | 4255 | Verify an HNI household has a written routine for theft by staff: no detention, search or questioning by guards or family; prompt police complaint; CCTV and records preserved; staff searched only with consent | L1 | Legal |
 
 ### 5.5 Incident reports & initial response triage (16 of 33)
@@ -482,7 +481,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 3422 | Initiate workplace violence investigations as soon as warning signs are reported | L2 |  |
 | 3429 | Verify investigator candidates have appropriate education, training and certification for the unit's investigation types | L1 |  |
 | 3442 | Train security officers on investigation protocols and sensitive-information handling | L2 |  |
-**Full list: trainee xlsx, filter Lesson ID = INV** (893 tasks; the 675 not shown above are Quiz weight "Supporting").
+**Full list: trainee xlsx, filter Lesson ID = INV** (892 tasks; the 675 not shown above are Quiz weight "Supporting").
 
 ## 6. Quiz questions
 

@@ -23,7 +23,7 @@ Run the adversary's recce before the adversary does, then close every gap it fin
 - **We sell no equipment, and we are not a guard agency.** We are the client's independent, accountable layer of oversight.
 - **Ex-SF in every task,** from senior leadership to the executive on the ground.
 
-### The framework: 6 stages, 16 categories, 197 sub-categories, 4,253 tasks
+### The framework: 6 stages, 16 categories, 197 sub-categories, 4,250 tasks
 
 | Stage | Question it answers | Categories |
 |---|---|---|
@@ -62,7 +62,7 @@ Every model runs all six stages. They differ in how often the framework is re-ru
 |---|---|
 | **Assessment & Strategic Plan** (one-time) | All 16 categories are audited once. The result is a security plan for the client. |
 | **Comprehensive Assurance with a Dedicated RAIVAN Executive** (annual) | An ex-SF executive on site runs Train and Assure day to day. The senior team re-runs Assess and Anticipate periodically. |
-| **Comprehensive Assurance with Periodic Independent Reviews** (annual) | Quarterly or half-yearly re-audits against all 4,253 tasks. Each one finds new gaps and confirms the old ones were closed. |
+| **Comprehensive Assurance with Periodic Independent Reviews** (annual) | Quarterly or half-yearly re-audits against all 4,250 tasks. Each one finds new gaps and confirms the old ones were closed. |
 
 ## 3. SF bridge
 
