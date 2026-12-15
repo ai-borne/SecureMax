@@ -181,7 +181,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 
 ## 5. Audit checklist (task numbers and wording from the xlsx)
 
-- **Level** = the lowest level that must be able to do the task (D36). **Flag** = the xlsx Legal flag ("India legal review"): clear with counsel before acting.
+- **Level** = the lowest level that must be able to do the task (D36). **"Legal" in the Flag column** = this task touches the law. On a real job, check with counsel before you do it.
 - 15 key tasks per sub-category (all tasks where a sub-category has 15 or fewer). Every task stays in the product (D17).
 
 ### 5.1 Community & public-agency partnerships (2 of 2)

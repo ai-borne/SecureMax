@@ -76,7 +76,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 - **Objective, not exaggerated** (3584, 3596): balanced options and probabilities. Fear-selling fails here too (C-11).
 - **Non-financial benefits** count: safety, morale, productivity.
 - **Board reporting:** a quarterly dashboard against targets to the CEO and board (3586); short, graphical, statistically sound, on time (3585).
-- **Indian anchors** (good faith, for counsel): the board's report states the risk-management policy (Companies Act s.134); the audit committee evaluates internal financial controls and risk-management systems (s.177); top listed companies have a Risk Management Committee (SEBI LODR Reg 21).
+- **Indian anchors:** the board's report states the risk-management policy (Companies Act s.134); the audit committee evaluates internal financial controls and risk-management systems (s.177); top listed companies have a Risk Management Committee (SEBI LODR Reg 21).
 - **HNI clients:** the same discipline in a short quarterly note to the principal or family office.
 - **Common gap:** security reports stop at the Admin head; nobody above sees the risk.
 
@@ -194,7 +194,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 
 ## 5. Audit checklist (task numbers and wording from the xlsx)
 
-- **Level** = the lowest level that must be able to do the task (D36). **Flag** = the xlsx Legal flag ("India legal review"): clear with counsel before acting.
+- **Level** = the lowest level that must be able to do the task (D36). **"Legal" in the Flag column** = this task touches the law. On a real job, check with counsel before you do it.
 - At least 15 key tasks per sub-category, or all of them where there are 15 or fewer. Every task stays in the product (D17).
 
 ### 5.1 Benchmarking & maturity assessment (4 of 4)

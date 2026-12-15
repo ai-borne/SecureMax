@@ -136,7 +136,7 @@
 
 ## Part 2. Law-touching new tasks
 
-These go in now, flagged "India legal review", and counsel gets this list. Under D36 a Legal-flagged task is L2 unless the Core Module already teaches the rule, so 4 move up from L1. GRD-P5, INV-P1, INV-P6, P9 stay at L1 as rules the core teaches.
+These go in now, flagged "India legal review" (renamed "Legal: check before acting" the same day), and counsel gets this list. Under D36 a Legal-flagged task is L2 unless the Core Module already teaches the rule, so 4 move up from L1. GRD-P5, INV-P1, INV-P6, P9 stay at L1 as rules the core teaches.
 
 | # | Task | Level | Why it is needed |
 |---|---|---|---|

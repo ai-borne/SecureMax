@@ -160,7 +160,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 1 Dec 2026 (D22, D35).
 
 ## 5. Audit checklist (task numbers and wording from the xlsx)
 
-- **Level** = the lowest level that must be able to do the task (D36). Close protection is a specialist field: tasks that need the specialist to judge them are L3. **Flag** = the xlsx Legal flag ("India legal review"): clear with counsel before acting.
+- **Level** = the lowest level that must be able to do the task (D36). Close protection is a specialist field: tasks that need the specialist to judge them are L3. **"Legal" in the Flag column** = this task touches the law. On a real job, check with counsel before you do it.
 - All 67 tasks are shown. Every task stays in the product (D17).
 
 ### 5.1 Advance work, venue & site surveys (9 of 9)

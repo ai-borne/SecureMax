@@ -182,7 +182,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 
 ## 5. Audit checklist (task numbers and wording from the xlsx)
 
-- **Level** = the lowest level that must be able to do the task (D36). **Flag** = the xlsx Legal flag ("India legal review"): clear with counsel before acting.
+- **Level** = the lowest level that must be able to do the task (D36). **"Legal" in the Flag column** = this task touches the law. On a real job, check with counsel before you do it.
 - At least 15 key tasks per sub-category, or all of them where there are 15 or fewer. Every task stays in the product (D17).
 - **Red-team and covert tasks (5.10, and 3464):** L3 specialist work, only under signed written authorisation (C-03), with no weapons (D19) and never posing as police or officials. 4183 (pretext tests) is L3 too: C-03 teaches every level the limits, but running the test is red-team work (D43).
 - **Cyber tests (3511, 3512, 3513, 3522, 4186):** run by the cyber specialist (D40, D42). L1 and L2 check the report and that its findings are closed.
