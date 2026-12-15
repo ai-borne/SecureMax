@@ -32,7 +32,7 @@ Build an online training curriculum for RAIVAN Global trainees. It is generated 
 All paths are inside the raivanglobal repo. `~/Downloads/Raivan Docs` holds only files downloaded from the website (e.g. audit report PDFs).
 
 **Catalogue figures (from the xlsx, 15 Dec 2026):**
-- 6 stages, 16 categories, 197 sub-categories, 4,253 tasks.
+- 6 stages, 16 categories, 197 sub-categories, 4,250 tasks.
 - 258 tasks tagged IT/cyber.
 - 191 tasks flagged "India legal review".
 - 472 tasks adapted or added for India.
@@ -60,7 +60,7 @@ All paths are inside the raivanglobal repo. `~/Downloads/Raivan Docs` holds only
 | D14 | **Commercial lesson** (C-11) added to the core module. |
 | D15 | **Core module outline locked:** the 11 lessons in §7. The lesson content is still drafted and approved one lesson at a time. |
 | D16 | **Lesson format:** written documents. Each heading, sub-heading or point gets one short, crisp piece of text. No long prose. |
-| D17 | **The product version is complete.** Nothing is removed: every task in the xlsx, and every lesson including C-11, goes into the curriculum that is sold. *Sale on hold (15 Dec 2026): see §8, item 2.* *One exception, approved 15 Dec 2026: 7 exact duplicate rows removed; the same checks stay under their other number.* |
+| D17 | **The product version is complete.** Nothing is removed: every task in the xlsx, and every lesson including C-11, goes into the curriculum that is sold. *Sale on hold (15 Dec 2026): see §8, item 2.* *One exception, approved 15 Dec 2026: 10 duplicate rows removed; the same checks stay under their other number.* |
 | D18 | **Legal review at the end.** The whole curriculum goes to Indian counsel or a legal expert once drafting is finished. Lessons cite statute sections in good faith until then. *Amended by D35: the Core Module goes now; each stage module goes when finished.* |
 | D19 | **Weapons policy.** An auditor with a valid personal arms licence may carry the weapon on audits, within the licence's terms and area (Arms Act 1959). Any use must stay within private defence (BNS ss.34–44). Two limits apply: **(a) no weapons during covert entry, pretext or red-team tests**; **(b) carry only with the client's knowledge, and within the site's own rules.** |
 | D20 | **RAIVAN PSARA licence.** To be obtained within about a year (target: Nov 2027). Lessons describe it as "being obtained". |
@@ -246,7 +246,7 @@ Owner: founder@ai-borne.in. Three classes: **RAIVAN L1, L2, L3**. Trainees join 
 
 0h. ✅ **Answer-length cue fixed (3 Dec 2026).** Options rewritten bank-wide: the correct option is the longest in 23% of questions (was 85%). "Always pick the longest" scores at most 60% on any paper. Answer key check found and fixed one wrong key (Q-RISK-19).
 
-0f. ✅ **Catalogue review pass (D41):** applied 15 Dec 2026, approved by Sunil: 79 new tasks, 90 moved to the right category, 17 raised from L1 to L2, 7 exact duplicates removed. Near-duplicates stay. One proposal (TEST-P7, carrying inert test items through screening) waits for counsel, who also gets the 19 new Legal-flagged tasks (MASTER.md N26).
+0f. ✅ **Catalogue review pass (D41):** applied 15 Dec 2026, approved by Sunil: 79 new tasks, 90 moved to the right category, 17 raised from L1 to L2, 7 exact duplicates removed. A recheck the same day removed 3 more: 2115 (same as 377) and the new 4203 and 4250 (repeats of 1298 and 3408), so 77 new tasks stay. Near-duplicates stay. One proposal (TEST-P7, carrying inert test items through screening) waits for counsel, who also gets the 18 new Legal-flagged tasks (MASTER.md N26).
 0c. ✅ **Cyber specialist (D40):** sign-off of the in-house pre-review checked and confirmed, 6 Dec 2026 (MASTER.md N13).
 
 1. ✅ **Google Classroom:** created and published (5–6 Dec 2026), owned by founder@ai-borne.in, invite-only. See §6.
@@ -310,3 +310,4 @@ Owner: founder@ai-borne.in. Three classes: **RAIVAN L1, L2, L3**. Trainees join 
 | 15 Dec 2026 | D50 locked: strict L1 → L2 → L3 progression, one class invitation at a time. CS-01 is L2 only. Counsel's clearance recorded (no changes), so the "in final review" note is removed. Sale of the course on hold, with conditions (D10, D17). Catalogue update approved to go ahead in one pass; exams held until it is live (MASTER.md N25). |
 | 15 Dec 2026 | Catalogue update applied (4,181 to 4,253 tasks; new numbers 4188–4266). Lesson tables, counts and flags regenerated from the xlsx (`source/lesson_tables.py`). Stage 2 and Stage 5 L1 papers redrawn by code; the framework-size question corrected in both Core papers (197 sub-categories, not 184). "Pending counsel" labels removed. No new exam questions. |
 | 15 Dec 2026 | Live Classroom updated in place to the new catalogue: trainee Sheet, 17 lesson Docs, 7 exam Forms. All read back and matched to the repo. The hold on exams is lifted. |
+| 15 Dec 2026 | Three repeated tasks removed after a recheck (4,253 to 4,250 tasks): 2115, 4203, 4250. The task count corrected in C-01, C-11 and both Core papers. |

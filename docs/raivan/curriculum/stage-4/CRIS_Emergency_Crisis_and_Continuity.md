@@ -64,11 +64,11 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 5.7 | Cross-filed from other categories | 24 | 15 |
 | 5.8 | Emergency operations, incident command & liaison | 33 | 16 |
 | 5.9 | Evacuation, shelter & life safety | 21 | 17 |
-| 5.10 | Natural hazards, utilities, HAZMAT, medical & pandemic | 81 | 19 |
+| 5.10 | Natural hazards, utilities, HAZMAT, medical & pandemic | 80 | 18 |
 | 5.11 | Programme governance, reviews & plan maintenance | 33 | 15 |
 | 5.12 | Resources, stockpiles & logistics | 27 | 15 |
 | 5.13 | Training, drills & exercises | 11 | 11 |
-| | **Total** | **448** | **202** |
+| | **Total** | **447** | **201** |
 
 ### Active threat & bomb threat
 - **Active assailant:** an options-based flowchart (run, hide, fight, police arrival), documented and trained (1822). 112 and the internal ERT called; police SOPs followed (1823, 1839).
@@ -154,7 +154,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 - **Watch the official warnings:** IMD colour-coded alerts, the state disaster authority, NDMA's Sachet alerts (2085, 2188).
 - **Before the storm:** generators load-tested and fuelled (2088); sandbags and barriers (2091); shut-offs mapped (2109).
 - **In the flood:** evacuate on advisories (2102); dismiss staff before the roads go (2103); lifts raised and locked off (2104).
-- **HAZMAT:** risk-assessed (2115); a response drill by SDS (2116). Hazardous-chemical sites keep an on-site emergency plan with six-monthly mock drills (4173).
+- **HAZMAT:** risk-assessed (377, RISK); a response drill by SDS (2116). Hazardous-chemical sites keep an on-site emergency plan with six-monthly mock drills (4173).
 - **Medical:** the steps from the call to the AED (2120); 108 or 112.
 - **Pandemic:** operations with up to 40% absent (2123), guard staffing included.
 - **Common gap:** the generator, the diesel and the main panel sit in the basement that floods first.
@@ -407,7 +407,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 4227 | Verify a lift-rescue arrangement for power cuts and floods: automatic rescue devices where fitted, trained staff, and the lift contractor's 24-hour number at the security desk | L2 | Legal |
 | 4229 | Verify crowd safety for events and festival or religious gatherings on the client's premises: capacity, entry and exit flow, barricades, stewards, police and fire permissions | L2 | Legal |
 
-### 5.10 Natural hazards, utilities, HAZMAT, medical & pandemic (19 of 81)
+### 5.10 Natural hazards, utilities, HAZMAT, medical & pandemic (18 of 80)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -422,7 +422,6 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2103 | Dismiss non-essential personnel before local roads flood | L2 |  |
 | 2104 | Raise elevators to at least one floor above the expected flood level and lock them out of service during floods | L2 |  |
 | 2109 | Verify main electrical and gas shut-offs are mapped and secured, and ground fuel tanks are anchored against flotation | L1 |  |
-| 2115 | Conduct regular risk assessments of all hazardous materials stored or used on site | L2 |  |
 | 2116 | Execute structured HAZMAT response: identify via SDS, contain, assess, notify occupants and community, decontaminate | L2 |  |
 | 2120 | Verify medical emergency steps: call 108 or 112, give dispatch details, maintain the call, escort responders, avoid moving the victim, administer first aid or AED | L1 |  |
 | 2123 | Plan minimum viable operations under up to 40% workforce absenteeism, using flexible staffing and remote-work models | L2 |  |
@@ -487,7 +486,7 @@ Status: ✅ Approved 2 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 2202 | Recognise emergency planning exercises as a chance to build liaison and review plans | L1 |  |
 | 2203 | Maintain preparedness through training, communication protocols and systems before incidents | L1 |  |
 
-**Full list: trainee xlsx, filter Lesson ID = CRIS** (448 tasks; the 246 not shown above are Quiz weight "Supporting").
+**Full list: trainee xlsx, filter Lesson ID = CRIS** (447 tasks; the 246 not shown above are Quiz weight "Supporting").
 
 ## 6. Quiz questions
 

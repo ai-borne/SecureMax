@@ -204,5 +204,7 @@ MOVE2 = {
     **dict.fromkeys([4147], ('GOV', 'Contracts, consultants & third-party engagement')),
 }
 
-# Exact duplicates: removed task -> the copy that stays (an exception to D17).
-DUPLICATE = {733: 731, 1519: 913, 1816: 1801, 2206: 1925, 2484: 2312, 3498: 3971, 3667: 2271}
+# Duplicates: removed task -> the copy that stays (an exception to D17). The last three were found in the recheck the
+# same day: 2115 is word for word 377; 4203 and 4250 were new but repeat 1298 and 3408. NEW keeps them so numbers hold.
+DUPLICATE = {733: 731, 1519: 913, 1816: 1801, 2206: 1925, 2484: 2312, 3498: 3971, 3667: 2271,
+             2115: 377, 4203: 1298, 4250: 3408}

@@ -58,9 +58,9 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 5.8 | Seismic, storm & structural retrofit | 6 | 6 |
 | 5.9 | Vaults, safes & sensitive rooms | 12 | 12 |
 | 5.10 | Walls, floors, roofs & structural resistance | 12 | 12 |
-| 5.11 | Windows, glazing & storm protection | 13 | 13 |
+| 5.11 | Windows, glazing & storm protection | 12 | 12 |
 | 5.12 | Zoning, lobby & interior access layering | 17 | 16 |
-| | **Total** | **109** | **108** |
+| | **Total** | **108** | **107** |
 
 ### Cross-filed from other categories
 - **Two tasks that touch the building.** The first is filed under CRIS.
@@ -321,7 +321,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1294 | Verify equipment and ceilings are anchored against blast and seismic loads | L1 |  |
 | 4205 | Verify shared walls, floors and ceilings with neighbouring premises (shops, basements, flats) are treated as attack faces, and changes of neighbouring tenant are noticed | L2 |  |
 
-### 5.11 Windows, glazing & storm protection (13 of 13)
+### 5.11 Windows, glazing & storm protection (12 of 12)
 
 | # | Task | Level | Flag |
 |---|---|---|---|
@@ -337,7 +337,6 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1304 | Assess window accessibility from ground, glazing, locks, frames and protection (bars, screens, grilles) | L1 |  |
 | 1305 | Verify school windows have self-engaging locks and are sized to prevent crawl-through while still allowing escape under NBC 2016 Part 4 and school-safety directions | L2 | Legal |
 | 1306 | Verify ground-floor doors and windows receive extra protection | L1 |  |
-| 4203 | Verify every sleeping floor of a residence has an escape route through window grilles (an openable grille released from inside), and the family knows it | L1 |  |
 
 ### 5.12 Zoning, lobby & interior access layering (16 of 17)
 
@@ -360,7 +359,7 @@ Status: ✅ Approved 1 Dec 2026. *Case facts fact-checked 2 Dec 2026 (D22, D35).
 | 1321 | Verify concentric trust-level access applied to physical spaces and server directories | L2 |  |
 | 1322 | Verify physical and environmental security establishes secure perimeters, barriers and hardware controls, and protects servers, network closets, power supplies and utility lines | L1 |  |
 
-**Full list: trainee xlsx, filter Lesson ID = BLDG** (109 tasks; the 1 not shown above is Quiz weight "Supporting").
+**Full list: trainee xlsx, filter Lesson ID = BLDG** (108 tasks; the 1 not shown above is Quiz weight "Supporting").
 
 ## 6. Quiz questions
 

@@ -47,4 +47,4 @@ Core exam first (L1: C-01 to C-07; L2/L3: all 11). Then Stage 1 to 6 in order, e
 - Each is a 100-mark assignment (pass mark 70). The Trainee Pack (a Google Doc) is attached; the trainee writes the answer in one Google Doc and presses Turn in. CS-01 is 4 hours, CS-02 to CS-05 are 5 hours, open book.
 - Mark against the Assessor Pack (never attach or share it) and apply the cap on case-specific triggers. Enter the mark in the grade box and press Return.
 - CS-05 is a live tabletop: the assessor releases each inject at its exam time, so sit it with an assessor present.
-- The trainee catalogue (Google Sheet) is published in all three classes. It was last refreshed on 15 Dec 2026 (4,253 tasks). To refresh it again, use `sync_payload.py` and `SyncUpdate.gs`, which edit that same Sheet (never replace the file, or the Classroom link breaks).
+- The trainee catalogue (Google Sheet) is published in all three classes. It was last refreshed on 15 Dec 2026 (4,250 tasks). To refresh it again, use `sync_payload.py` and `SyncUpdate.gs`, which edit that same Sheet (never replace the file, or the Classroom link breaks).

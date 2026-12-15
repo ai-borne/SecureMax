@@ -26,7 +26,7 @@ a) When the agency confirms it in writing on its own letterhead · b) When the c
 
 **4. Q-C01-06** · MC  
 What is the shape of the RAIVAN framework?  
-a) 6 stages, 16 categories, 197 sub-categories, 4,253 tasks · b) 7 domains, 16 categories, 197 sub-categories, 4,253 tasks · c) 6 stages, 18 categories, 200 sub-categories, 4,000 tasks · d) 4 stages, 16 categories, 197 sub-categories, 4,253 tasks  
+a) 6 stages, 16 categories, 197 sub-categories, 4,250 tasks · b) 7 domains, 16 categories, 197 sub-categories, 4,250 tasks · c) 6 stages, 18 categories, 200 sub-categories, 4,000 tasks · d) 4 stages, 16 categories, 197 sub-categories, 4,250 tasks  
 ✅ **a**
 
 **5. Q-C01-09** · Scenario  
@@ -338,7 +338,7 @@ a) To whoever is free on the day · b) To the client's staff · c) To the Lead A
 
 **5. Q-C01-05** · Scenario  
 The client has two days and asks you to "just check the cameras". What do you do?  
-a) Check the cameras as asked and report nothing about the other stages, so that the client is not alarmed by the gaps · b) Refuse the engagement, because two days is too short for any audit worth putting the RAIVAN name to · c) Audit the Electronic security systems tasks, tell the client in writing which stages stay unaudited, and record the exclusions · d) Try to cover all 4,253 tasks in two days by splitting the team across every stage, category and site area  
+a) Check the cameras as asked and report nothing about the other stages, so that the client is not alarmed by the gaps · b) Refuse the engagement, because two days is too short for any audit worth putting the RAIVAN name to · c) Audit the Electronic security systems tasks, tell the client in writing which stages stay unaudited, and record the exclusions · d) Try to cover all 4,250 tasks in two days by splitting the team across every stage, category and site area  
 ✅ **c**
 
 **6. Q-C01-08** · MC  

@@ -4,11 +4,13 @@
 
 | | Count |
 |---|---|
-| New tasks added | 79 (60 in part 1, 19 law-touching in part 2) |
+| New tasks added | 77 (59 in part 1, 18 law-touching in part 2) |
 | Merged into another new task | 4 |
 | Held for counsel | 1 |
-| Exact duplicates removed | 7 |
-| **Catalogue total** | **4,181 + 79 − 7 = 4,253** |
+| Old duplicates removed | 8 |
+| **Catalogue total** | **4,181 + 77 − 8 = 4,250** |
+
+**Recheck, 15 Dec 2026.** The first version had 4,253 tasks. Three were repeats and were removed, approved by Sunil: 4203 and 4250 (new, but 1298 and 3408 already covered them after the 6 Dec India rewording) and 2115 (word for word the same as 377). Their numbers are not reused. The reason given for 4238 was also wrong and is corrected below.
 
 ## Part 1. New tasks
 
@@ -38,7 +40,7 @@
 
 | # | Task | Level | Why it is needed |
 |---|---|---|---|
-| 4203 (BLDG-P1) | Verify every sleeping floor of a residence has an escape route through window grilles (an openable grille released from inside), and the family knows it | L1 | Fixed MS grilles on every window are the norm in Indian homes; 1298 cites "codes" that rarely address homes |
+| ~~4203~~ (BLDG-P1) **Removed** | Verify every sleeping floor of a residence has an escape route through window grilles (an openable grille released from inside), and the family knows it | L1 | Fixed MS grilles on every window are the norm in Indian homes; ~~1298 cites "codes" that rarely address homes~~ Wrong: 1298 already asks for an openable grille in each sleeping area |
 | 4204 (BLDG-P2) | Verify vault and strongroom detection covers all six faces (vibration or seismic sensors on floor, ceiling and shared walls) and alarms reach a 24×7 responder over weekends and holidays | L1 | The case (Juinagar 2017); 1276 covers balanced delay, not detection on every face |
 | 4205 (BLDG-P3) | Verify shared walls, floors and ceilings with neighbouring premises (shops, basements, flats) are treated as attack faces, and changes of neighbouring tenant are noticed | L2 | The case: the attack came from a rented shop; RISK 456 covers hazardous neighbours, not adjacent attack routes |
 | 4206 (BLDG-P4) | Verify terrace and roof doors in residential buildings are not padlocked against escape: a fail-safe lock tied to the fire alarm, or a break-glass key box | L1 | Padlocked terrace doors are common in Indian housing societies (CS-01); 1242 secures roof exits but says nothing of escape |
@@ -90,7 +92,7 @@
 
 | # | Task | Level | Why it is needed |
 |---|---|---|---|
-| 4238 (TRN-P1) | Verify awareness and training for household staff, guards, drivers and contract workers is given in a language they understand and at their literacy level, and that understanding is checked by "show me" questions, not signatures alone | L1 | No task covers language or literacy; multilingual, low-literacy workforces are the norm in India |
+| 4238 (TRN-P1) | Verify awareness and training for household staff, guards, drivers and contract workers is given in a language they understand and at their literacy level, and that understanding is checked by "show me" questions, not signatures alone | L1 | 2572 covers adapting content to language and literacy; this adds checking that people understood ("show me"), not only signed |
 | 4239 (TRN-P2) | Verify every new or relief household staff member, driver and contract worker receives a security induction (house rules, alarm, who may enter, how to raise the alarm) before receiving keys, codes or the family's schedule | L1 | 2567 covers corporate orientation; 2597 covers residential agents only; GRD 2237 covers relief guards only |
 | 4240 (TRN-P3) | Verify payment, PA and family-office staff are trained to confirm urgent money or data requests from executives or family members by calling back on a known number, whatever the channel (WhatsApp, email, voice or video) | L1 | INFO 897 assesses BEC and deepfake exposure, but no task trains staff (backup case: Pune 2022) |
 | 4241 (TRN-P4) | Verify household staff and guards are trained to verify anyone claiming to be police, tax, utility or courier officials by calling the office or police station on a known number before entry, and to inform the family first | L1 | Fake-official raids on homes and jewellers are reported in India; TEST 4183 tests this, but no task trains for it |
@@ -151,7 +153,7 @@ These go in now, flagged "India legal review", and counsel gets this list. Under
 | 4235 (GRD-P5) | Verify no guard is deployed before police verification is complete, and that "verification applied for" cases are tracked to closure | L1 | The commonest Indian screening gap; 2330 does not name pending verification |
 | 4245 (TEST-P1) | Obtain signed red-team authorisation and rules of engagement before any covert, pretext or insider test: scope, dates, named testers, methods, exclusions, stop conditions, the police-notification decision and a 24-hour client contact; each tester carries a copy | L2 | No task holds the authorisation itself; 4182 only says "within agreed scope" |
 | 4247 (TEST-P3) | Verify red-team evidence (photos, recordings, captured credentials or documents) is logged, held securely and returned or destroyed after the debrief, with no third-party personal data kept | L2 | DPDP; 4187 covers the debrief, not the evidence |
-| 4250 (INV-P1) | Verify sexual-harassment complaints go to the POSH Internal Committee, and that security only preserves evidence (CCTV, access logs) at the committee's written request | L1 | 3408 has security investigating harassment; the POSH Act gives the inquiry to the IC |
+| ~~4250~~ (INV-P1) **Removed** | Verify sexual-harassment complaints go to the POSH Internal Committee, and that security only preserves evidence (CCTV, access logs) at the committee's written request | L1 | ~~3408 has security investigating harassment~~ Wrong: 3408 already sends it to the Internal Committee |
 | 4251 (INV-P2) | Verify a written referral rule names who decides a police, EOW or CBI complaint, the loss thresholds and the time limit, including regulator-mandated reporting (e.g. RBI fraud reporting for banks), and that recent cases followed it | L2 | The case: the referral came after the suspects left. 2878 and GOV 196 cover the matrix and override, not the time limit or sector reporting |
 | 4252 (INV-P3) | Verify outside detective agencies are contracted with written limits (no pretexting, impersonation, call-detail records, bank or telecom data, or covert recording) and that their methods are checked on each report | L2 | Illegal data buying by private detectives is a known Indian risk; 3152 and 3167 cover selection, not methods |
 | 4254 (INV-P5) | Verify investigation files and evidence hold no personal data beyond the case purpose, and are deleted or anonymised at the end of the retention period (DPDP) | L2 (was L1) | 2648–2650 cover retention, not minimisation and deletion |
@@ -204,7 +206,7 @@ These go in now, flagged "India legal review", and counsel gets this list. Under
 | MGMT → CRIS | 4099, 4144 |
 | MGMT → GOV | 4147 |
 
-**7 exact duplicates are removed** to the "Dropped" sheet, keeping the other copy: 733 (keeps 731), 1519 (keeps 913), 1816 (keeps 1801), 2206 (keeps 1925), 2484 (keeps 2312), 3498 (keeps 3971), 3667 (keeps 2271). This is a small exception to D17 ("nothing is removed"): the check itself stays in the catalogue. The many near-duplicates in the review list stay, because each differs in scope or source.
+**7 exact duplicates are removed** to the "Dropped" sheet, keeping the other copy: 733 (keeps 731), 1519 (keeps 913), 1816 (keeps 1801), 2206 (keeps 1925), 2484 (keeps 2312), 3498 (keeps 3971), 3667 (keeps 2271). The recheck added an eighth: 2115 (keeps 377). This is a small exception to D17 ("nothing is removed"): the check itself stays in the catalogue. The many near-duplicates in the review list stay, because each differs in scope or source.
 
 **Not changed:** the investigation-management rows in MGMT stay there, and no task is renumbered.
 
