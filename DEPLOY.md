@@ -251,6 +251,19 @@ dc up -d
 To rotate: make `k2`, set `SERVICE_TOKEN_PUBLIC_KEYS` to `k1=…,k2=…`, restart FastAPI, then switch the web
 app's `SERVICE_TOKEN_KID` + private key to `k2`, restart, and drop `k1` from the public list.
 
+### One-time: report-ready callback secret (S8)
+
+FastAPI signs its "report finished" call to the web app with its own secret, not the service key.
+Add `INTERNAL_CALLBACK_SECRET=CHANGE_ME` to `.env.docker` if it is not there, then:
+
+```bash
+./deploy/set-env.sh INTERNAL_CALLBACK_SECRET     # paste the output of: openssl rand -hex 32
+dc up -d
+```
+
+The same value is used by both services (compose passes it to each). Set it **before** deploying the
+code that requires it. `AI_SERVICE_KEY` is no longer used in production and can be removed from `.env.docker`.
+
 ### Rotating ENCRYPTION_KEY (S5)
 
 Do it at once if the key may have leaked; otherwise on a schedule. One key string protects answers

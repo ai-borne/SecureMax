@@ -1,6 +1,6 @@
 /**
  * "Report finished" emails: sent once, to the owner, with no findings in them,
- * and only on a call that carries the service key.
+ * and only on a call signed with the callback secret.
  */
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
@@ -22,6 +22,8 @@ jest.mock('@/lib/admin/email', () => ({ sendLeadEmail: (...a: unknown[]) => mock
 jest.mock('@/lib/logger', () => ({
   logger: { error: jest.fn(), info: jest.fn(), warn: jest.fn() },
 }));
+
+import { createHmac } from 'crypto';
 
 import { notifyReportFinished } from '@/lib/report/notify-service';
 import { POST } from '@/app/api/internal/report-notify/route';
@@ -92,32 +94,82 @@ describe('notifyReportFinished', () => {
 });
 
 describe('POST /api/internal/report-notify', () => {
-  const call = (key: string | null, body: unknown = { job_id: JOB_ID }) =>
-    POST(
+  const SECRET = 'callback-secret-value-0123456789';
+  const sig = (ts: string, raw: string, secret = SECRET) =>
+    createHmac('sha256', secret).update(`${ts}.${raw}`).digest('hex');
+  const nowSec = () => String(Math.floor(Date.now() / 1000));
+
+  const call = (
+    opts: { ts?: string | null; signature?: string | null; secret?: string; body?: unknown } = {},
+  ) => {
+    const raw = JSON.stringify(opts.body ?? { job_id: JOB_ID });
+    const ts = opts.ts === undefined ? nowSec() : opts.ts;
+    const signature =
+      opts.signature === undefined ? sig(ts ?? '', raw, opts.secret) : opts.signature;
+    const headers: Record<string, string> = {};
+    if (ts !== null) headers['X-Callback-Timestamp'] = ts;
+    if (signature !== null) headers['X-Callback-Signature'] = signature;
+    return POST(
       new Request('http://nextjs:3000/api/internal/report-notify', {
         method: 'POST',
-        headers: key === null ? {} : { 'X-Service-Key': key },
-        body: JSON.stringify(body),
+        headers,
+        body: raw,
       }) as any,
     );
+  };
 
-  it.each([null, '', 'wrong-key!!'])('rejects the key %p without sending', async (key) => {
-    expect((await call(key)).status).toBe(401);
+  beforeEach(() => {
+    process.env.INTERNAL_CALLBACK_SECRET = SECRET;
+  });
+
+  it('accepts a correctly signed call and reports delivery failure as 502', async () => {
+    expect((await call()).status).toBe(200);
+    mockSend.mockResolvedValue({ success: false });
+    expect((await call()).status).toBe(502);
+  });
+
+  it.each([
+    ['no signature', { signature: null }],
+    ['no timestamp', { ts: null }],
+    ['an empty signature', { signature: '' }],
+    ['a wrong signature', { signature: 'ab'.repeat(32) }],
+    ['a signature made with another secret', { secret: 'some-other-secret-value-xxxxxxxx' }],
+    ['a stale timestamp', { ts: String(Math.floor(Date.now() / 1000) - 600) }],
+    ['a future timestamp', { ts: String(Math.floor(Date.now() / 1000) + 600) }],
+    ['a non-numeric timestamp', { ts: 'abc' }],
+  ])('rejects %s without sending', async (_name, opts) => {
+    expect((await call(opts as any)).status).toBe(401);
     expect(mockSend).not.toHaveBeenCalled();
   });
 
-  it('rejects everything when no service key is configured', async () => {
-    process.env.AI_SERVICE_KEY = '';
-    expect((await call('')).status).toBe(401);
+  it('rejects a body changed after signing', async () => {
+    const ts = nowSec();
+    const signed = sig(ts, JSON.stringify({ job_id: JOB_ID }));
+    const res = await call({
+      ts,
+      signature: signed,
+      body: { job_id: 'b8f2c812-daeb-43d1-ab05-dc75ab10a520' },
+    });
+    expect(res.status).toBe(401);
+  });
+
+  it('rejects everything when no callback secret is configured', async () => {
+    process.env.INTERNAL_CALLBACK_SECRET = '';
+    expect((await call({ secret: '' })).status).toBe(401);
+  });
+
+  it('does not accept the old shared service key any more', async () => {
+    const res = await POST(
+      new Request('http://nextjs:3000/api/internal/report-notify', {
+        method: 'POST',
+        headers: { 'X-Service-Key': 'service-key' },
+        body: JSON.stringify({ job_id: JOB_ID }),
+      }) as any,
+    );
+    expect(res.status).toBe(401);
   });
 
   it('rejects a malformed job id', async () => {
-    expect((await call('service-key', { job_id: '../x' })).status).toBe(400);
-  });
-
-  it('sends with a valid key, and reports delivery failure as 502', async () => {
-    expect((await call('service-key')).status).toBe(200);
-    mockSend.mockResolvedValue({ success: false });
-    expect((await call('service-key')).status).toBe(502);
+    expect((await call({ body: { job_id: '../x' } })).status).toBe(400);
   });
 });

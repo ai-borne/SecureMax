@@ -19,7 +19,7 @@ const REAL_ENV = {
   NEXTAUTH_URL: 'https://raivanglobal.com',
   NEXTAUTH_SECRET: 'Zm9vYmFyYmF6cXV4MTIzNDU2Nzg5MGFiY2RlZg==',
   AI_SERVICE_URL: 'https://ai.internal:8000',
-  AI_SERVICE_KEY: 'a-real-strong-service-key-value',
+  INTERNAL_CALLBACK_SECRET: 'a-real-callback-secret-0123456789abcdef',
   SERVICE_TOKEN_PRIVATE_KEY: 'MC4CAQAwBQYDK2VwBCIEIGJ1c2gtdGVzdC1rZXktbm90LXJlYWwtMTIzNDU2Nzg5MA==',
   SERVICE_TOKEN_KID: 'k1',
   ENCRYPTION_KEY: 'a'.repeat(64),
@@ -50,9 +50,9 @@ describe('validateServerEnv', () => {
   });
 
   it('throws in production when a var holds a "your-" placeholder', () => {
-    expect(() => validateServerEnv({ ...REAL_ENV, AI_SERVICE_KEY: 'your-service-key' })).toThrow(
-      /AI_SERVICE_KEY/,
-    );
+    expect(() =>
+      validateServerEnv({ ...REAL_ENV, INTERNAL_CALLBACK_SECRET: 'your-secret' }),
+    ).toThrow(/INTERNAL_CALLBACK_SECRET/);
   });
 
   it('passes in production when all required vars are real', () => {
@@ -92,7 +92,7 @@ describe('validateServerEnv', () => {
     }
     expect(message).toContain('DATABASE_URL');
     expect(message).toContain('ENCRYPTION_KEY');
-    expect(message).toContain('AI_SERVICE_KEY');
+    expect(message).toContain('INTERNAL_CALLBACK_SECRET');
   });
 });
 
@@ -117,7 +117,7 @@ describe('env typed accessor', () => {
 });
 
 describe('S8 service-token signing key', () => {
-  it.each(['SERVICE_TOKEN_PRIVATE_KEY', 'SERVICE_TOKEN_KID'])(
+  it.each(['SERVICE_TOKEN_PRIVATE_KEY', 'SERVICE_TOKEN_KID', 'INTERNAL_CALLBACK_SECRET'])(
     'refuses to boot in production without %s',
     (name) => {
       const src: Record<string, string> = { ...REAL_ENV };

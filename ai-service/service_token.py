@@ -7,6 +7,7 @@ problem raises ServiceTokenError and the caller answers 401.
 
 import base64
 import binascii
+import os
 import threading
 import time
 from dataclasses import dataclass
@@ -56,6 +57,24 @@ class ServiceClaims:
 
 _seen_jti: dict[str, float] = {}
 _lock = threading.Lock()
+
+
+def assert_single_worker(environ: dict[str, str] | os._Environ) -> None:
+    """The one-time-id check keeps its memory inside this process. With several workers a
+    captured token could be replayed once per worker, so refuse to start with more than one
+    (uvicorn reads WEB_CONCURRENCY). To scale out, move `_seen_jti` to a shared store first."""
+    raw = (environ.get("WEB_CONCURRENCY") or "").strip()
+    if not raw:
+        return
+    try:
+        workers = int(raw)
+    except ValueError:
+        raise RuntimeError(f"WEB_CONCURRENCY={raw!r} is not a number") from None
+    if workers > 1:
+        raise RuntimeError(
+            f"WEB_CONCURRENCY={workers}: service-token replay protection is per process, "
+            "so the AI service must run one worker until it uses a shared store."
+        )
 
 
 def _now() -> float:
