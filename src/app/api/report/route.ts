@@ -12,6 +12,7 @@ import { env } from '@/lib/env';
 import { prisma } from '@/lib/prisma';
 import { withUserContext } from '@/lib/db/with-user-context';
 import { logger } from '@/lib/logger';
+import { serviceAuthHeaders } from '@/lib/service-token';
 import { sendReportDownloadAlert } from '@/lib/admin/alert-service';
 import { REPORT_STRINGS } from '@/config/strings';
 import { FOLLOW_UP_DAYS } from '@/config/admin-strings';
@@ -150,14 +151,11 @@ export async function GET(request: NextRequest) {
       case 'full': {
         const mode = request.nextUrl.searchParams.get('mode') ?? 'complete';
         const AI_SERVICE_URL = env.AI_SERVICE_URL || 'http://localhost:8000';
-        const AI_SERVICE_KEY = env.AI_SERVICE_KEY;
         const modeParam = mode === 'executive' || mode === 'technical' ? `?mode=${mode}` : '';
-        const pdfRes = await fetch(`${AI_SERVICE_URL}/report/${reportId}/full${modeParam}`, {
+        const fullPath = `/report/${reportId}/full${modeParam}`;
+        const pdfRes = await fetch(`${AI_SERVICE_URL}${fullPath}`, {
           method: 'GET',
-          headers: {
-            'X-Service-Key': AI_SERVICE_KEY,
-            'X-User-Id': session.user.id,
-          },
+          headers: serviceAuthHeaders({ method: 'GET', path: fullPath, userId: session.user.id }),
         });
         if (!pdfRes.ok) {
           return apiError('Failed to retrieve report', pdfRes.status);

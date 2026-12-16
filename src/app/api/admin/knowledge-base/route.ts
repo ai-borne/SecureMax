@@ -9,6 +9,7 @@ import { verifyAdmin, forbiddenResponse } from '@/lib/admin/auth';
 import { apiSuccess, apiError } from '@/lib/api';
 import { env } from '@/lib/env';
 import { logger } from '@/lib/logger';
+import { serviceAuthHeaders } from '@/lib/service-token';
 
 const SERVICE_TIMEOUT_MS = 60_000;
 
@@ -17,8 +18,8 @@ function serviceUrl(path: string): string {
   return `${base}${path}`;
 }
 
-function serviceHeaders(): Record<string, string> {
-  return { 'X-Service-Key': env.AI_SERVICE_KEY };
+function serviceHeaders(method: string, path: string): Record<string, string> {
+  return serviceAuthHeaders({ method, path });
 }
 
 export async function GET() {
@@ -30,7 +31,7 @@ export async function GET() {
     const timer = setTimeout(() => controller.abort(), SERVICE_TIMEOUT_MS);
     const res = await fetch(serviceUrl('/admin/cpp/stats'), {
       method: 'GET',
-      headers: serviceHeaders(),
+      headers: serviceHeaders('GET', '/admin/cpp/stats'),
       signal: controller.signal,
     });
     clearTimeout(timer);
@@ -69,7 +70,7 @@ export async function POST(request: NextRequest) {
     const timer = setTimeout(() => controller.abort(), SERVICE_TIMEOUT_MS);
     const res = await fetch(serviceUrl('/admin/cpp/ingest'), {
       method: 'POST',
-      headers: serviceHeaders(),
+      headers: serviceHeaders('POST', '/admin/cpp/ingest'),
       body: upstreamForm,
       signal: controller.signal,
     });

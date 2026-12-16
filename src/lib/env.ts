@@ -99,6 +99,14 @@ export const env = {
   get AI_SERVICE_KEY(): string {
     return read('AI_SERVICE_KEY');
   },
+  // S8: Ed25519 signing key for FastAPI service tokens (base64 PKCS8 DER) and its key id.
+  // Optional until part 3; empty means "send only the legacy service key".
+  get SERVICE_TOKEN_PRIVATE_KEY(): string {
+    return read('SERVICE_TOKEN_PRIVATE_KEY');
+  },
+  get SERVICE_TOKEN_KID(): string {
+    return read('SERVICE_TOKEN_KID');
+  },
   get ENCRYPTION_KEY(): string {
     return read('ENCRYPTION_KEY');
   },
