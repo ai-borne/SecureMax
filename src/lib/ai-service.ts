@@ -4,6 +4,7 @@
  */
 
 import { env } from '@/lib/env';
+import { serviceAuthHeaders } from '@/lib/service-token';
 
 const AI_SERVICE_URL = env.AI_SERVICE_URL;
 const AI_SERVICE_KEY = env.AI_SERVICE_KEY;
@@ -41,12 +42,9 @@ export async function aiServiceFetch<T>(path: string, options: FetchOptions = {}
 
   const reqHeaders: Record<string, string> = {
     'Content-Type': 'application/json',
-    'X-Service-Key': AI_SERVICE_KEY,
+    ...serviceAuthHeaders({ method, path, userId }),
     ...extraHeaders,
   };
-  if (userId) {
-    reqHeaders['X-User-Id'] = userId;
-  }
 
   const controller = new AbortController();
   const timerId = setTimeout(() => controller.abort(), timeoutMs);

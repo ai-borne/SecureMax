@@ -230,6 +230,23 @@ Copy the four placeholder lines from `.env.docker.example` into `.env.docker`, t
 with `./deploy/set-env.sh <KEY>` and run `dc up -d` (FastAPI reads the job URLs at start;
 `backup.sh` reads its URL on every run).
 
+### One-time: service tokens (S8)
+
+The web app signs a short-lived token for every FastAPI call; FastAPI holds only the public key.
+
+```bash
+node scripts/generate-service-token-key.mjs k1 ~/k1.private     # prints the PUBLIC entry only
+./deploy/set-env.sh SERVICE_TOKEN_PUBLIC_KEYS                   # paste: k1=<public base64>
+./deploy/set-env.sh SERVICE_TOKEN_KID                           # paste: k1
+./deploy/set-env.sh SERVICE_TOKEN_PRIVATE_KEY                   # paste the contents of ~/k1.private
+shred -u ~/k1.private 2>/dev/null || rm -P ~/k1.private         # then delete the file
+dc up -d
+```
+
+Check: FastAPI logs no `service token rejected` lines and a questionnaire start still works.
+To rotate: make `k2`, set `SERVICE_TOKEN_PUBLIC_KEYS` to `k1=…,k2=…`, restart FastAPI, then switch the web
+app's `SERVICE_TOKEN_KID` + private key to `k2`, restart, and drop `k1` from the public list.
+
 ### Rotating ENCRYPTION_KEY (S5)
 
 Do it at once if the key may have leaked; otherwise on a schedule. One key string protects answers
