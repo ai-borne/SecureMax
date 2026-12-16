@@ -14,7 +14,7 @@ report PDFs are sensitive: they describe weaknesses in real people's homes and c
 | ------------- | ------------------------------------------------------------------------------- |
 | Web app       | Next.js 16 (App Router): pages, API routes, sign-in, payments, admin panel      |
 | AI service    | Python FastAPI, internal only (not reachable from the internet)                 |
-| Database      | PostgreSQL 16 with row-level security and six least-privilege application roles            |
+| Database      | PostgreSQL 16 with row-level security and six least-privilege application roles |
 | Edge          | Caddy (HTTPS) on one VPS in India; Cloudflare DNS                               |
 | Third parties | Google and Microsoft sign-in, Razorpay payments, Gemini, Resend email, LinkedIn |
 
