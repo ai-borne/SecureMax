@@ -93,3 +93,15 @@ export const SESSION_SECURITY = {
 export const ADMIN_SESSION = {
   MAX_AGE_SECONDS: 8 * 60 * 60,
 } as const;
+
+/**
+ * S10a: /.well-known/security.txt (RFC 9116).
+ * EXPIRES must be renewed before it passes (RFC max: one year ahead); the test in
+ * src/__tests__/security-txt.test.ts fails once it is stale. Renewal date is tracked in MASTER.md.
+ * CONTACT_EMAIL is the verified support mailbox until a dedicated security@ alias exists.
+ */
+export const SECURITY_TXT = {
+  CONTACT_EMAIL: 'support@raivanglobal.com',
+  EXPIRES: '2027-06-01T00:00:00.000Z',
+  LANGUAGES: 'en',
+} as const;
