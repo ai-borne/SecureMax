@@ -40,8 +40,21 @@ class TestText:
     def test_module_functions_still_accept_a_raw_key_and_stay_untagged(self) -> None:
         raw = derive_key(OLD)
         token = encrypt("x", raw)
-        assert not token.startswith("k")
+        # Untagged means "not in the `k<8 hex>:` form". A bare startswith("k") check is wrong:
+        # the token is base64 of a random nonce, so about 1 in 64 start with "k" by chance.
+        assert crypto._TEXT_TAG.match(token) is None
         assert decrypt(token, raw) == "x"
+
+    def test_untagged_stays_untagged_even_when_the_nonce_makes_it_start_with_k(
+        self, monkeypatch: pytest.MonkeyPatch
+    ) -> None:
+        # First nonce byte 0x90 encodes to base64 "k": the case that made the test above flaky.
+        monkeypatch.setattr(crypto.os, "urandom", lambda n: b"\x90" * n)
+        raw = derive_key(OLD)
+        token = encrypt("x", raw)
+        assert token.startswith("k")
+        assert crypto._TEXT_TAG.match(token) is None
+        assert KeyRing(OLD).decrypt(token) == "x"
 
     def test_legacy_untagged_decrypts_with_the_current_key(self) -> None:
         legacy = encrypt("old answer", derive_key(OLD))
