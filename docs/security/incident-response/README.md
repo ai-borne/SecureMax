@@ -4,16 +4,19 @@ Written for whoever is on call at 2am: follow it top to bottom, don't improvise.
 Crisis Management (assess, contain, communicate, recover, review). Server steps assume the `dc`
 alias from `DEPLOY.md` and the `~/app` directory on the VPS.
 
-**Status:** Phase 2 of S10b (playbooks). Still to come: DPDP notification and client templates
-(Phase 3), and a tabletop drill that proves these steps (Phase 4). **Until the drill is done, treat
-every step marked _untested_ as a draft and say so in the incident log.**
+**Status:** Phases 2 and 3 of S10b written (playbooks, notification duties and templates). Still to
+come: a tabletop drill that proves the steps (Phase 4). **Until the drill is done, treat every step
+marked _untested_ as a draft and say so in the incident log.** The notification pages carry a
+**legal flag**: they are an engineer's reading of the rules and need a lawyer's check before pilot clients.
 
-| Playbook                                                | Use when                                                        |
-| ------------------------------------------------------- | --------------------------------------------------------------- |
-| [01 Leaked secret](01-leaked-secret.md)                 | A key, token, password or `.env.docker` content may have leaked |
-| [02 Stolen admin or user session](02-stolen-session.md) | An admin or client account is being used by someone else        |
-| [03 Server compromise](03-server-compromise.md)         | Someone may have shell access to the VPS or a container         |
-| [04 Poisoned scraper content](04-scraper-poisoning.md)  | Bad content reached a report, the knowledge base or LinkedIn    |
+| Playbook                                                      | Use when                                                        |
+| ------------------------------------------------------------- | --------------------------------------------------------------- |
+| [01 Leaked secret](01-leaked-secret.md)                       | A key, token, password or `.env.docker` content may have leaked |
+| [02 Stolen admin or user session](02-stolen-session.md)       | An admin or client account is being used by someone else        |
+| [03 Server compromise](03-server-compromise.md)               | Someone may have shell access to the VPS or a container         |
+| [04 Poisoned scraper content](04-scraper-poisoning.md)        | Bad content reached a report, the knowledge base or LinkedIn    |
+| [05 Who must be told, and by when](05-notification-duties.md) | Personal data may be involved: start the clocks                 |
+| [06 Notification templates](06-templates.md)                  | Writing to users, the Board, enterprise clients, CERT-In        |
 
 ## 1. Severity
 
@@ -79,9 +82,9 @@ Read the DB with the `ai_readonly` role when you only need to look (Rule 16).
 
 ## 5. Communication
 
-- Client-facing and regulator notices: **Phase 3** (DPDP deadlines and templates). Until then,
-  do not email clients or authorities from improvised text; log the decision and the time you
-  became aware, because notification clocks run from awareness.
+- Notification duties and deadlines: `05-notification-duties.md`. Templates: `06-templates.md`.
+  The strictest clock is CERT-In's 6 hours, and it runs from when you became aware: write that time
+  down first.
 - Do not discuss the incident in public channels, LinkedIn or the newsletter. Pause the
   scheduled LinkedIn post and newsletter jobs if their content could be affected.
 
