@@ -234,6 +234,10 @@ with `./deploy/set-env.sh <KEY>` and run `dc up -d` (FastAPI reads the job URLs 
 
 The web app signs a short-lived token for every FastAPI call; FastAPI holds only the public key.
 
+`set-env.sh` only edits existing keys, so first append the three placeholder lines from
+`.env.docker.example` to `.env.docker` on the server (`SERVICE_TOKEN_PUBLIC_KEYS`, `SERVICE_TOKEN_KID`,
+`SERVICE_TOKEN_PRIVATE_KEY`; skip any already there). Run the generator on the Mac or server (Node 24).
+
 ```bash
 node scripts/generate-service-token-key.mjs k1 ~/k1.private     # prints the PUBLIC entry only
 ./deploy/set-env.sh SERVICE_TOKEN_PUBLIC_KEYS                   # paste: k1=<public base64>
