@@ -7,7 +7,13 @@ from typing import Literal
 
 from pydantic_settings import BaseSettings
 
-_REQUIRED_IN_PROD = ("database_url", "admin_database_url", "gemini_api_key", "encryption_key")
+_REQUIRED_IN_PROD = (
+    "database_url",
+    "admin_database_url",
+    "gemini_api_key",
+    "encryption_key",
+    "service_token_public_keys",
+)
 
 
 class Settings(BaseSettings):

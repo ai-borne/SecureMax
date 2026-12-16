@@ -14,13 +14,15 @@ import { logger } from '@/lib/logger';
 const HEALTH_TIMEOUT_MS = 3_000;
 
 export async function GET() {
-  if (!(await verifyAdmin())) return forbiddenResponse();
+  const admin = await verifyAdmin();
+  if (!admin) return forbiddenResponse();
+  const asAdmin = { userId: admin.user.id, role: 'admin' } as const;
 
   let aiServiceReachable = false;
   let aiServiceAuthOk = false;
 
   try {
-    await aiServiceFetch('/health', { method: 'GET', timeoutMs: HEALTH_TIMEOUT_MS });
+    await aiServiceFetch('/health', { method: 'GET', timeoutMs: HEALTH_TIMEOUT_MS, ...asAdmin });
     aiServiceReachable = true;
   } catch (err) {
     logger.warn('AI service health ping failed', 'admin-health', { detail: String(err) });
@@ -28,7 +30,11 @@ export async function GET() {
 
   if (aiServiceReachable) {
     try {
-      await aiServiceFetch('/scraper/health', { method: 'GET', timeoutMs: HEALTH_TIMEOUT_MS });
+      await aiServiceFetch('/scraper/health', {
+        method: 'GET',
+        timeoutMs: HEALTH_TIMEOUT_MS,
+        ...asAdmin,
+      });
       aiServiceAuthOk = true;
     } catch (err) {
       const rejected =

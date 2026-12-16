@@ -20,6 +20,8 @@ const REAL_ENV = {
   NEXTAUTH_SECRET: 'Zm9vYmFyYmF6cXV4MTIzNDU2Nzg5MGFiY2RlZg==',
   AI_SERVICE_URL: 'https://ai.internal:8000',
   AI_SERVICE_KEY: 'a-real-strong-service-key-value',
+  SERVICE_TOKEN_PRIVATE_KEY: 'MC4CAQAwBQYDK2VwBCIEIGJ1c2gtdGVzdC1rZXktbm90LXJlYWwtMTIzNDU2Nzg5MA==',
+  SERVICE_TOKEN_KID: 'k1',
   ENCRYPTION_KEY: 'a'.repeat(64),
   TURNSTILE_SECRET_KEY: 'a-real-turnstile-secret',
   NEXT_PUBLIC_TURNSTILE_SITE_KEY: '0x4AAAAAAA',
@@ -112,4 +114,15 @@ describe('env typed accessor', () => {
     delete process.env.RESEND_API_KEY;
     expect(env.RESEND_API_KEY).toBe('');
   });
+});
+
+describe('S8 service-token signing key', () => {
+  it.each(['SERVICE_TOKEN_PRIVATE_KEY', 'SERVICE_TOKEN_KID'])(
+    'refuses to boot in production without %s',
+    (name) => {
+      const src: Record<string, string> = { ...REAL_ENV };
+      delete src[name];
+      expect(() => validateServerEnv(src)).toThrow(name);
+    },
+  );
 });

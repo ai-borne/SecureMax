@@ -17,6 +17,28 @@ from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PublicKey
 from config import Settings
 
 ROLES = frozenset({"user", "admin", "system"})
+# S8 part 3: which routes each role may call. A leaked or misused token can only reach its own
+# role's routes: user tokens (the signed-in client's own audit) never reach admin routes, admin
+# tokens (minted by Next.js only after verifyAdmin) never act as a client, system tokens only
+# the health probe. Prefixes match whole path segments. Anything not listed is denied.
+_ROLE_PREFIXES: dict[str, tuple[str, ...]] = {
+    "user": ("/questionnaire", "/report", "/assistant"),
+    "admin": ("/admin", "/scraper", "/linkedin", "/newsletter", "/report/admin-regenerate"),
+    "system": ("/scraper/health",),
+}
+_USER_DENIED = ("/report/admin-regenerate",)
+
+
+def _under(path: str, prefix: str) -> bool:
+    return path == prefix or path.startswith(prefix + "/")
+
+
+def role_may_call(role: str, path: str) -> bool:
+    if role == "user" and any(_under(path, p) for p in _USER_DENIED):
+        return False
+    return any(_under(path, p) for p in _ROLE_PREFIXES.get(role, ()))
+
+
 _REQUIRED = ["sub", "role", "iss", "aud", "iat", "exp", "jti", "htm", "htp"]
 _MAX_SEEN = 100_000
 

@@ -22,12 +22,17 @@ function handleServiceError(error: unknown, fallbackMessage: string): NextRespon
 }
 
 export async function POST() {
-  if (!(await verifyAdmin())) {
+  const admin = await verifyAdmin();
+  if (!admin) {
     return forbiddenResponse();
   }
   try {
     // Pipeline runs as a background task in FastAPI; this POST returns in <1 s.
-    const result = await aiServiceFetch('/scraper/run', { body: {} });
+    const result = await aiServiceFetch('/scraper/run', {
+      body: {},
+      userId: admin.user.id,
+      role: 'admin',
+    });
     return apiSuccess(result);
   } catch (error) {
     return handleServiceError(error, 'Scraper unavailable — check service logs');
@@ -35,16 +40,18 @@ export async function POST() {
 }
 
 export async function GET(request: NextRequest) {
-  if (!(await verifyAdmin())) {
+  const admin = await verifyAdmin();
+  if (!admin) {
     return forbiddenResponse();
   }
+  const asAdmin = { userId: admin.user.id, role: 'admin' } as const;
   const action = request.nextUrl.searchParams.get('action');
   try {
     if (action === 'health') {
-      const result = await aiServiceFetch('/scraper/health', { method: 'GET' });
+      const result = await aiServiceFetch('/scraper/health', { method: 'GET', ...asAdmin });
       return apiSuccess(result);
     }
-    const result = await aiServiceFetch('/scraper/articles', { method: 'GET' });
+    const result = await aiServiceFetch('/scraper/articles', { method: 'GET', ...asAdmin });
     return apiSuccess(result);
   } catch (error) {
     return handleServiceError(error, 'Service unavailable — check service logs');

@@ -4,7 +4,7 @@
  */
 
 import { env } from '@/lib/env';
-import { serviceAuthHeaders } from '@/lib/service-token';
+import { serviceAuthHeaders, type ServiceRole } from '@/lib/service-token';
 
 const AI_SERVICE_URL = env.AI_SERVICE_URL;
 const AI_SERVICE_KEY = env.AI_SERVICE_KEY;
@@ -28,6 +28,8 @@ interface FetchOptions {
   body?: unknown;
   headers?: Record<string, string>;
   userId?: string;
+  /** Defaults to 'user' when userId is set, else 'system'. Admin routes pass 'admin'. */
+  role?: ServiceRole;
   timeoutMs?: number;
 }
 
@@ -37,12 +39,13 @@ export async function aiServiceFetch<T>(path: string, options: FetchOptions = {}
     body,
     headers: extraHeaders,
     userId,
+    role,
     timeoutMs = AI_SERVICE_TIMEOUT_MS,
   } = options;
 
   const reqHeaders: Record<string, string> = {
     'Content-Type': 'application/json',
-    ...serviceAuthHeaders({ method, path, userId }),
+    ...serviceAuthHeaders({ method, path, userId, role }),
     ...extraHeaders,
   };
 

@@ -234,6 +234,10 @@ with `./deploy/set-env.sh <KEY>` and run `dc up -d` (FastAPI reads the job URLs 
 
 The web app signs a short-lived token for every FastAPI call; FastAPI holds only the public key.
 
+`set-env.sh` only edits existing keys, so first append the three placeholder lines from
+`.env.docker.example` to `.env.docker` on the server (`SERVICE_TOKEN_PUBLIC_KEYS`, `SERVICE_TOKEN_KID`,
+`SERVICE_TOKEN_PRIVATE_KEY`; skip any already there). Run the generator on the Mac or server (Node 24).
+
 ```bash
 node scripts/generate-service-token-key.mjs k1 ~/k1.private     # prints the PUBLIC entry only
 ./deploy/set-env.sh SERVICE_TOKEN_PUBLIC_KEYS                   # paste: k1=<public base64>
@@ -243,7 +247,7 @@ shred -u ~/k1.private 2>/dev/null || rm -P ~/k1.private         # then delete th
 dc up -d
 ```
 
-Check: FastAPI logs no `service token rejected` lines and a questionnaire start still works.
+**Set all three before deploying the code that enforces tokens (S8 part 3)**: FastAPI refuses to start without `SERVICE_TOKEN_PUBLIC_KEYS` and the web app refuses to boot without the private key and `SERVICE_TOKEN_KID`. Check: FastAPI logs no `service token rejected` lines, a questionnaire start works, and Admin → health shows the AI service OK.
 To rotate: make `k2`, set `SERVICE_TOKEN_PUBLIC_KEYS` to `k1=…,k2=…`, restart FastAPI, then switch the web
 app's `SERVICE_TOKEN_KID` + private key to `k2`, restart, and drop `k1` from the public list.
 
