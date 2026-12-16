@@ -62,6 +62,8 @@ services:
       # Admin-regenerate + startup recovery only (cross-tenant RLS policy).
       ADMIN_DATABASE_URL: 'postgresql://app_admin:${APP_ADMIN_DB_PASSWORD:?APP_ADMIN_DB_PASSWORD must be set in .env.docker}@postgres:5432/${POSTGRES_DB:-raivan_global}'
       AI_SERVICE_KEY: ${AI_SERVICE_KEY}
+      # S8: public half of the web app's signing key (kid=base64). Empty = tokens off.
+      SERVICE_TOKEN_PUBLIC_KEYS: ${SERVICE_TOKEN_PUBLIC_KEYS:-}
       CORS_ORIGINS: 'http://nextjs:3000'
       # Finished reports are announced here so the owner can be emailed.
       WEB_INTERNAL_URL: 'http://nextjs:3000'

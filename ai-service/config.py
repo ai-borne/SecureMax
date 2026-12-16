@@ -26,6 +26,14 @@ class Settings(BaseSettings):
     # S5b: db_admin DSN, set only on the one-off `reencrypt` compose service; the app never uses it.
     migrate_database_url: str = ""
     allow_insecure_local: bool = False
+    # S8: Ed25519 public keys that may sign per-request service tokens, "kid=base64(raw 32 bytes)"
+    # comma-separated (two entries during a rotation overlap). Public keys only: this service
+    # can verify tokens but never mint them. Empty = token auth off (legacy key only).
+    service_token_public_keys: str = ""
+    service_token_issuer: str = "raivan-web"  # noqa: S105 - not a secret
+    service_token_audience: str = "ai-service"  # noqa: S105 - not a secret
+    service_token_max_ttl_seconds: int = 60
+    service_token_leeway_seconds: int = 5
     dev_bypass_session_check: bool = False
     # Local development only: "fake" makes no Gemini calls, "flash" uses the cheap
     # model for all generation. Production must stay "live" (enforced below).
