@@ -30,3 +30,6 @@ c7ed314474930fa5a75d1fbfa55b87f4439fd196:API-KEYS-SETUP-GUIDE.md:curl-auth-heade
 
 # placeholder token in a curl example in docs
 9faac8849bf999e70293124ce2e07fab2b18d662:SECURITY-SETUP.md:curl-auth-header:148
+
+# false positive (reviewed 2026-12-16): a hand-made test fixture in env-config.test.ts; its key bytes decode to readable ASCII and the value appears nowhere else in the history
+7ec08de66c0adf0a608b7adb8958480c4ae47113:src/__tests__/env-config.test.ts:generic-api-key:23
