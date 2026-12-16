@@ -98,6 +98,18 @@ Open https://raivanglobal.com.
 
 Both provider ids match `src/lib/auth` (`google`, `microsoft-entra-id`).
 
+### Microsoft Entra ID: required optional claim (S17)
+
+Entra's `email` claim is not verified by Microsoft, so the app accepts an Entra sign-in only when the
+ID token carries `xms_edov` (the email's domain owner is verified). In the app registration:
+**Token configuration → Add optional claim → ID → `xms_edov` → Save** (accept the prompt to add the
+Graph permission). Without it **every Entra sign-in is refused**, by design. Entra can never sign in as
+`ADMIN_EMAIL`; the admin signs in with Google. Check, once Entra is on: a test user from another
+tenant can sign in, and an account whose email is not domain-verified is refused. The `xms_edov`
+value form (`true` or `1`) was taken from Microsoft's documentation, not yet seen in a real token
+(L3 live check). Google sign-in likewise needs `email_verified: true`; right after deploying S17,
+sign in as admin with Google to confirm nobody is locked out.
+
 ## 7. Backups (hourly, encrypted)
 
 ```bash

@@ -9,6 +9,7 @@ import type { Provider } from '@auth/core/providers';
 import Google from 'next-auth/providers/google';
 import MicrosoftEntraID from 'next-auth/providers/microsoft-entra-id';
 import { handleJwt, handleSession, isAuthorized } from './callbacks';
+import { isTrustedSignIn } from './identity-trust';
 import { SESSION_SECURITY } from '@/config/security';
 import { env } from '@/lib/env';
 
@@ -43,6 +44,15 @@ export const authConfig: NextAuthConfig = {
     error: '/auth/error',
   },
   callbacks: {
+    // S17: refuse a sign-in whose email the provider does not vouch for.
+    signIn({ user, account, profile }) {
+      return isTrustedSignIn({
+        provider: account?.provider,
+        email: user.email,
+        profile: profile as Record<string, unknown> | undefined,
+        adminEmail: env.ADMIN_EMAIL,
+      });
+    },
     authorized({ auth, request }) {
       const isLoggedIn = !!auth?.user;
       const role = auth?.user?.role;
