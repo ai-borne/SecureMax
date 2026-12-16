@@ -32,6 +32,7 @@ apscheduler>=3.10.0
 
 # Security
 cryptography>=44.0.0
+PyJWT>=2.9.0  # S8 service tokens (EdDSA verify; the `crypto` extra is covered by cryptography above)
 python-multipart>=0.0.18
 
 # Testing
