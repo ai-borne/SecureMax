@@ -29,6 +29,7 @@ class TestProductionGuard:
             "GEMINI_API_KEY",
             "ENCRYPTION_KEY",
             "SERVICE_TOKEN_PUBLIC_KEYS",
+            "INTERNAL_CALLBACK_SECRET",
         ):
             monkeypatch.setenv(name, "set")
         with pytest.raises(RuntimeError, match="AI_MODE"):

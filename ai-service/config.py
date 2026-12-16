@@ -13,6 +13,7 @@ _REQUIRED_IN_PROD = (
     "gemini_api_key",
     "encryption_key",
     "service_token_public_keys",
+    "internal_callback_secret",
 )
 
 
@@ -36,6 +37,9 @@ class Settings(BaseSettings):
     # comma-separated (two entries during a rotation overlap). Public keys only: this service
     # can verify tokens but never mint them. Empty = token auth off (legacy key only).
     service_token_public_keys: str = ""
+    # S8: HMAC secret for the one call that goes the other way (FastAPI -> web, report-ready email).
+    # Same value as the web app's INTERNAL_CALLBACK_SECRET. It can only trigger that email.
+    internal_callback_secret: str = ""
     service_token_issuer: str = "raivan-web"  # noqa: S105 - not a secret
     service_token_audience: str = "ai-service"  # noqa: S105 - not a secret
     service_token_max_ttl_seconds: int = 60

@@ -37,7 +37,8 @@ export const REQUIRED_IN_PROD = [
   'NEXTAUTH_URL',
   'NEXTAUTH_SECRET',
   'AI_SERVICE_URL',
-  'AI_SERVICE_KEY',
+  // AI_SERVICE_KEY is no longer required in production: tokens replaced it (S8).
+  'INTERNAL_CALLBACK_SECRET',
   // S8: signs every FastAPI call. Without them production would fall back to the shared key.
   'SERVICE_TOKEN_PRIVATE_KEY',
   'SERVICE_TOKEN_KID',
@@ -109,6 +110,10 @@ export const env = {
   },
   get SERVICE_TOKEN_KID(): string {
     return read('SERVICE_TOKEN_KID');
+  },
+  // S8: HMAC secret for the FastAPI -> web report-ready callback (same value on both sides).
+  get INTERNAL_CALLBACK_SECRET(): string {
+    return read('INTERNAL_CALLBACK_SECRET');
   },
   get ENCRYPTION_KEY(): string {
     return read('ENCRYPTION_KEY');

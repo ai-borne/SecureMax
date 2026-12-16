@@ -343,3 +343,31 @@ def test_production_refuses_to_start_without_token_public_keys(monkeypatch):
     monkeypatch.delenv("SERVICE_TOKEN_PUBLIC_KEYS", raising=False)
     with pytest.raises(RuntimeError, match="SERVICE_TOKEN_PUBLIC_KEYS"):
         get_settings()
+
+
+# ── The replay cache lives in one process, so more than one worker would weaken it ──
+
+
+def test_multiple_workers_refused_while_replay_cache_is_per_process():
+    with pytest.raises(RuntimeError, match="replay"):
+        service_token.assert_single_worker({"WEB_CONCURRENCY": "4"})
+
+
+@pytest.mark.parametrize("env", [{}, {"WEB_CONCURRENCY": "1"}, {"WEB_CONCURRENCY": ""}])
+def test_single_worker_is_fine(env):
+    service_token.assert_single_worker(env)
+
+
+def test_garbage_worker_count_is_refused_not_ignored():
+    with pytest.raises(RuntimeError):
+        service_token.assert_single_worker({"WEB_CONCURRENCY": "lots"})
+
+
+def test_no_deploy_file_asks_uvicorn_for_more_workers():
+    from pathlib import Path
+
+    root = Path(__file__).resolve().parents[2]
+    for name in ("Dockerfile.backend", "docker-compose.yml", "docker-compose.prod.yml"):
+        text = (root / name).read_text()
+        assert "--workers" not in text, name
+        assert "WEB_CONCURRENCY" not in text, name

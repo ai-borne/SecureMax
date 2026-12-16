@@ -1,29 +1,34 @@
 /**
  * POST /api/internal/report-notify — called by the FastAPI service when a report
- * job finishes. Authenticated by the shared service key, not a user session.
+ * job finishes. Authenticated by an HMAC signature made with INTERNAL_CALLBACK_SECRET
+ * (src/lib/internal-callback.ts), not by a user session or the shared service key.
  */
 
-import { timingSafeEqual } from 'crypto';
 import { NextRequest } from 'next/server';
 import { apiError, apiSuccess, validateCuid } from '@/lib/api';
 import { env } from '@/lib/env';
+import { verifyInternalCallback } from '@/lib/internal-callback';
 import { logger } from '@/lib/logger';
 import { notifyReportFinished } from '@/lib/report/notify-service';
 
-function hasServiceKey(provided: string | null): boolean {
-  const expected = Buffer.from(env.AI_SERVICE_KEY);
-  const actual = Buffer.from(provided ?? '');
-  // An unconfigured key must never match an empty header.
-  if (expected.length === 0 || actual.length !== expected.length) return false;
-  return timingSafeEqual(actual, expected);
-}
-
 export async function POST(request: NextRequest) {
-  if (!hasServiceKey(request.headers.get('x-service-key'))) {
+  const rawBody = await request.text();
+  const signed = verifyInternalCallback({
+    secret: env.INTERNAL_CALLBACK_SECRET,
+    timestamp: request.headers.get('x-callback-timestamp'),
+    signature: request.headers.get('x-callback-signature'),
+    rawBody,
+  });
+  if (!signed) {
     return apiError('Unauthorized', 401);
   }
 
-  const body = (await request.json().catch(() => null)) as { job_id?: unknown } | null;
+  let body: { job_id?: unknown } | null = null;
+  try {
+    body = JSON.parse(rawBody) as { job_id?: unknown };
+  } catch {
+    body = null;
+  }
   const jobId = body?.job_id;
   if (typeof jobId !== 'string' || !validateCuid(jobId)) {
     return apiError('Invalid job_id', 400);

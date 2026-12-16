@@ -3,6 +3,9 @@ Report finished notifications: the web app is told once per generation, a
 failed report can be retried, and jobs killed by a restart do not hang forever.
 """
 
+import hashlib
+import hmac
+import time
 import uuid
 from unittest.mock import AsyncMock, patch
 
@@ -27,23 +30,60 @@ def _client(handler):
     )
 
 
+def _secret(value: str):
+    return patch.object(notify._settings, "internal_callback_secret", value)
+
+
 def _configured():
     return patch.object(notify._settings, "web_internal_url", "http://web:3000")
 
 
-async def test_posts_job_id_with_the_service_key() -> None:
+async def test_posts_job_id_signed_with_the_callback_secret() -> None:
     seen = []
 
     def handler(request):
         seen.append(request)
         return httpx.Response(200, json={"result": "sent"})
 
-    with _configured(), _client(handler):
+    with _configured(), _secret("cb-secret"), _client(handler):
         await notify.notify_report_finished(JOB_ID)
 
-    assert str(seen[0].url) == "http://web:3000/api/internal/report-notify"
-    assert seen[0].headers["X-Service-Key"] == "test"
-    assert JOB_ID in seen[0].content.decode()
+    req = seen[0]
+    assert str(req.url) == "http://web:3000/api/internal/report-notify"
+    assert JOB_ID in req.content.decode()
+    assert "X-Service-Key" not in req.headers  # the shared key is no longer used here
+    ts = req.headers["X-Callback-Timestamp"]
+    assert abs(int(ts) - time.time()) < 5
+    expected = hmac.new(b"cb-secret", f"{ts}.".encode() + req.content, hashlib.sha256).hexdigest()
+    assert req.headers["X-Callback-Signature"] == expected
+
+
+async def test_each_attempt_is_signed_afresh() -> None:
+    seen = []
+
+    def handler(request):
+        seen.append(request)
+        return httpx.Response(502)
+
+    with (
+        _configured(),
+        _secret("cb-secret"),
+        _client(handler),
+        patch.object(notify.asyncio, "sleep", AsyncMock()),
+    ):
+        await notify.notify_report_finished(JOB_ID)
+    # signature must match its own timestamp on every retry
+    for req in seen:
+        ts = req.headers["X-Callback-Timestamp"]
+        good = hmac.new(b"cb-secret", f"{ts}.".encode() + req.content, hashlib.sha256).hexdigest()
+        assert req.headers["X-Callback-Signature"] == good
+
+
+async def test_does_nothing_when_the_callback_secret_is_unset() -> None:
+    calls = []
+    with _configured(), _secret(""), _client(lambda r: calls.append(1)):
+        await notify.notify_report_finished(JOB_ID)
+    assert calls == []
 
 
 async def test_retries_then_gives_up_without_raising() -> None:
@@ -53,7 +93,12 @@ async def test_retries_then_gives_up_without_raising() -> None:
         calls.append(1)
         return httpx.Response(502)
 
-    with _configured(), _client(handler), patch.object(notify.asyncio, "sleep", AsyncMock()):
+    with (
+        _configured(),
+        _secret("cb-secret"),
+        _client(handler),
+        patch.object(notify.asyncio, "sleep", AsyncMock()),
+    ):
         await notify.notify_report_finished(JOB_ID)
 
     assert len(calls) == len(notify.RETRY_DELAYS_SECONDS) + 1

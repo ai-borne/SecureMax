@@ -28,6 +28,7 @@ from routers.questionnaire import router as questionnaire_router
 from routers.report import router as report_router
 from routers.scraper import router as scraper_router
 from schema_guard import assert_schema_ready
+from service_token import assert_single_worker
 
 logger = logging.getLogger(__name__)
 
@@ -55,6 +56,7 @@ def _get_allowed_origins() -> list[str]:
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
+    assert_single_worker(os.environ)
     settings = get_settings()
     pool = await init_pool(settings)
     scraper_pool = await init_scraper_pool(settings)

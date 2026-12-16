@@ -39,7 +39,9 @@ services:
       # Admin pages only (cross-tenant RLS policy). Separate password from web_app.
       ADMIN_DATABASE_URL: 'postgresql://web_admin:${WEB_ADMIN_DB_PASSWORD:?WEB_ADMIN_DB_PASSWORD must be set in .env.docker}@postgres:5432/${POSTGRES_DB:-raivan_global}?schema=public'
       AI_SERVICE_URL: 'http://fastapi:8000'
-      AI_SERVICE_KEY: ${AI_SERVICE_KEY}
+      AI_SERVICE_KEY: ${AI_SERVICE_KEY:-}
+      # S8: HMAC secret verifying FastAPI's report-ready callback (same value as FastAPI's).
+      INTERNAL_CALLBACK_SECRET: ${INTERNAL_CALLBACK_SECRET:-}
       # S8: signs per-request tokens for FastAPI. Private key: web app only. Empty = legacy key only.
       SERVICE_TOKEN_PRIVATE_KEY: ${SERVICE_TOKEN_PRIVATE_KEY:-}
       SERVICE_TOKEN_KID: ${SERVICE_TOKEN_KID:-}
@@ -64,7 +66,9 @@ services:
       SCRAPER_DATABASE_URL: 'postgresql://scraper_user:${SCRAPER_USER_DB_PASSWORD}@postgres:5432/${POSTGRES_DB:-raivan_global}'
       # Admin-regenerate + startup recovery only (cross-tenant RLS policy).
       ADMIN_DATABASE_URL: 'postgresql://app_admin:${APP_ADMIN_DB_PASSWORD:?APP_ADMIN_DB_PASSWORD must be set in .env.docker}@postgres:5432/${POSTGRES_DB:-raivan_global}'
-      AI_SERVICE_KEY: ${AI_SERVICE_KEY}
+      AI_SERVICE_KEY: ${AI_SERVICE_KEY:-}
+      # S8: signs the report-ready callback to the web app (same value as the web app's).
+      INTERNAL_CALLBACK_SECRET: ${INTERNAL_CALLBACK_SECRET:-}
       # S8: public half of the web app's signing key (kid=base64). Empty = tokens off.
       SERVICE_TOKEN_PUBLIC_KEYS: ${SERVICE_TOKEN_PUBLIC_KEYS:-}
       CORS_ORIGINS: 'http://nextjs:3000'
