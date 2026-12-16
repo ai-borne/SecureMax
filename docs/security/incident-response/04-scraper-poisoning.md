@@ -33,7 +33,7 @@ if it reached a client or the public.
      logged as `report_regenerated`) and tell affected clients (Phase 3).
    - **LinkedIn:** Admin → LinkedIn lists each post. Delete any published post on LinkedIn
      itself, then mark it in Admin.
-   - **Newsletter:** check Admin → Newsletter for what was sent (unverified: see the drill note below).
+   - **Newsletter:** Admin → Newsletter lists each newsletter and the platform posts made from it (status, time, which admin). It does **not** record email recipients: for who got an email, use the Resend dashboard. Pull any bad newsletter's post from each platform by hand.
 6. **If a prompt-injection attempt got through**, keep the exact text (copy it to the incident
    log) and add a test-first fix to the untrusted-text handling (S2 area) before re-enabling.
 7. **Re-enable** one pipe at a time: scraper, then briefing, then newsletter, watching the first
@@ -53,4 +53,4 @@ one pipe without taking the audit engine down.
 
 ## Untested
 
-Checking what Admin → Newsletter shows about past sends is left to the Phase 4 drill.
+What Admin → Newsletter records was read from the schema (`Newsletter`, `NewsletterPost`), not run.

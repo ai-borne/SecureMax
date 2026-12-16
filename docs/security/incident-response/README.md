@@ -4,10 +4,11 @@ Written for whoever is on call at 2am: follow it top to bottom, don't improvise.
 Crisis Management (assess, contain, communicate, recover, review). Server steps assume the `dc`
 alias from `DEPLOY.md` and the `~/app` directory on the VPS.
 
-**Status:** Phases 2 and 3 of S10b written (playbooks, notification duties and templates). Still to
-come: a tabletop drill that proves the steps (Phase 4). **Until the drill is done, treat every step
-marked _untested_ as a draft and say so in the incident log.** The notification pages carry a
-**legal flag**: they are an engineer's reading of the rules and need a lawyer's check before pilot clients.
+**Status:** Phases 2 to 4 of S10b done. Phase 4 was a local drill, not on a server
+(`07-drill-2026-12-16.md`): the key-rotation steps, the rollback, the backup restore and the database role
+password rotation are **proven**. Everything on that page's "Not proven" list is still a draft: say so
+in the incident log when you use it. The notification pages carry a **legal flag**: they are an
+engineer's reading of the rules and need a lawyer's check before pilot clients.
 
 | Playbook                                                      | Use when                                                        |
 | ------------------------------------------------------------- | --------------------------------------------------------------- |
@@ -47,7 +48,7 @@ Contact details live in the password manager, never in this repo (Rule 14).
 3. **Preserve evidence before changing anything.** Restarting containers loses their in-memory
    state and can rotate logs:
    ```bash
-   cd ~/app && mkdir -p ~/incident-$(date +%F-%H%M) && cd ~/incident-$(date +%F-%H%M)
+   cd ~/app && D=~/incident-$(date +%F-%H%M) && mkdir -p "$D" && cd "$D"
    dc ps > ps.txt
    dc logs --no-color --since 48h caddy nextjs fastapi postgres > service-logs.txt
    sudo journalctl --since "48 hours ago" -u ssh > ssh.txt
