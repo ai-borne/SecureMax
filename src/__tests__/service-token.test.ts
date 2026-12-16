@@ -103,16 +103,29 @@ describe('serviceAuthHeaders', () => {
     expect(decode(h.Authorization.replace('Bearer ', '')).claims.role).toBe('system');
   });
 
-  it('keeps the legacy headers during dual-accept', () => {
+  it('sends only the token, not the shared key or a user-id header, once signing is on', () => {
     const h = serviceAuthHeaders({ method: 'GET', path: '/x', userId: 'u1' });
-    expect(h['X-Service-Key']).toBe('legacy-key');
-    expect(h['X-User-Id']).toBe('u1');
+    expect(h.Authorization).toMatch(/^Bearer /);
+    expect(h['X-Service-Key']).toBeUndefined();
+    expect(h['X-User-Id']).toBeUndefined();
   });
 
-  it('sends only the legacy key when signing is not configured', () => {
+  it('signs the admin role only when the caller asks for it', () => {
+    const h = serviceAuthHeaders({
+      method: 'POST',
+      path: '/scraper/run',
+      userId: 'a1',
+      role: 'admin',
+    });
+    const { claims } = decode(h.Authorization.replace('Bearer ', ''));
+    expect(claims).toMatchObject({ sub: 'a1', role: 'admin' });
+  });
+
+  it('local dev without a signing key falls back to the shared key and user header', () => {
     delete process.env.SERVICE_TOKEN_PRIVATE_KEY;
     const h = serviceAuthHeaders({ method: 'GET', path: '/x', userId: 'u1' });
     expect(h.Authorization).toBeUndefined();
     expect(h['X-Service-Key']).toBe('legacy-key');
+    expect(h['X-User-Id']).toBe('u1');
   });
 });

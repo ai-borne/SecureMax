@@ -1,10 +1,12 @@
 """
-API key authentication middleware for FastAPI.
+Service authentication middleware for FastAPI.
 Protects all endpoints except /health from unauthorized external access.
-The Next.js proxy sends X-Service-Key; direct external access is blocked.
+The Next.js app sends a short-lived Ed25519-signed token (service_token.py); its signed
+subject becomes the only user id downstream code sees, and its role limits which routes
+it can reach. The shared X-Service-Key is accepted only with ALLOW_INSECURE_LOCAL=true
+(local development and tests).
 
-Fail-closed by default: if AI_SERVICE_KEY is not set, all non-public requests
-are rejected unless ALLOW_INSECURE_LOCAL=true (development only).
+Fail-closed by default: without a valid token every non-public request is rejected.
 
 Environment variables are read at request time (not import time) so that
 test fixtures can override them.
@@ -19,7 +21,7 @@ from fastapi import Request
 from fastapi.responses import JSONResponse, Response
 from starlette.middleware.base import BaseHTTPMiddleware
 
-from service_token import ServiceTokenError, verify_service_token
+from service_token import ServiceTokenError, role_may_call, verify_service_token
 
 logger = logging.getLogger(__name__)
 
@@ -68,10 +70,20 @@ class ServiceAuthMiddleware(BaseHTTPMiddleware):
             except ServiceTokenError as exc:
                 logger.warning("service token rejected: %s path=%s", exc, request.url.path)
                 return JSONResponse(status_code=401, content={"detail": "Invalid service token"})
+            if not role_may_call(claims.role, request.url.path):
+                logger.warning(
+                    "service token role %s not allowed on %s", claims.role, request.url.path
+                )
+                return JSONResponse(status_code=403, content={"detail": "Role not allowed here"})
             _bind_identity(request, claims.sub if claims.role != "system" else "")
             request.state.role = claims.role
             return await call_next(request)
 
+        if not _allow_insecure():
+            # S8 part 3: outside local development a signed token is the only way in.
+            return JSONResponse(status_code=401, content={"detail": "Service token required"})
+
+        # Local development and tests only (ALLOW_INSECURE_LOCAL=true): the shared key.
         service_key = os.environ.get("AI_SERVICE_KEY", "")
 
         if not service_key:

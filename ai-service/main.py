@@ -240,7 +240,7 @@ app.add_middleware(
     allow_origins=_get_allowed_origins(),
     allow_credentials=True,
     allow_methods=["GET", "POST"],
-    allow_headers=["Content-Type", "X-Service-Key", "X-User-Id"],
+    allow_headers=["Content-Type", "Authorization"],
 )
 
 app.include_router(assistant_router)

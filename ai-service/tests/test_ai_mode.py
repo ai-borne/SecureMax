@@ -23,7 +23,13 @@ class TestProductionGuard:
     def test_non_live_mode_refused_outside_local_development(self, monkeypatch, mode):
         monkeypatch.setenv("AI_MODE", mode)
         monkeypatch.setenv("ALLOW_INSECURE_LOCAL", "false")
-        for name in ("DATABASE_URL", "ADMIN_DATABASE_URL", "GEMINI_API_KEY", "ENCRYPTION_KEY"):
+        for name in (
+            "DATABASE_URL",
+            "ADMIN_DATABASE_URL",
+            "GEMINI_API_KEY",
+            "ENCRYPTION_KEY",
+            "SERVICE_TOKEN_PUBLIC_KEYS",
+        ):
             monkeypatch.setenv(name, "set")
         with pytest.raises(RuntimeError, match="AI_MODE"):
             get_settings()

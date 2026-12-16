@@ -130,7 +130,7 @@ export const HEALTH_STRINGS = {
   AI_UNREACHABLE:
     'AI service unreachable — drafts and reports will fail. Is the FastAPI service running (port 8000)?',
   AI_AUTH_FAILED:
-    'AI service rejected the service key — check that AI_SERVICE_KEY matches in both .env files.',
+    'AI service rejected the service token — check SERVICE_TOKEN_PRIVATE_KEY / SERVICE_TOKEN_KID (web) match SERVICE_TOKEN_PUBLIC_KEYS (FastAPI).',
   LINKEDIN_UNCONFIGURED:
     'LinkedIn posting is not configured — set LINKEDIN_ACCESS_TOKEN and LINKEDIN_ORG_ID to enable one-click posting.',
 } as const;

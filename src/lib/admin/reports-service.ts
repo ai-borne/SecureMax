@@ -78,6 +78,8 @@ export async function regenerateReport(sessionId: string, adminId: string): Prom
   try {
     const result = await aiServiceFetch('/report/admin-regenerate', {
       body: { session_id: sessionId },
+      userId: adminId,
+      role: 'admin',
     });
     await logAdminAction({
       adminId,

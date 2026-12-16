@@ -83,18 +83,20 @@ function pathOnly(path: string): string {
   }
 }
 
-/** Auth headers for one FastAPI call. Dual-accept phase: the token goes first and the legacy
- *  X-Service-Key / X-User-Id stay until part 3 removes them. */
+/** Auth headers for one FastAPI call. With a signing key: the token only, so a captured request
+ *  carries no reusable secret and no caller-chosen user id. Without one (local development;
+ *  production refuses to boot, see REQUIRED_IN_PROD): the shared key and X-User-Id, which
+ *  FastAPI accepts only when ALLOW_INSECURE_LOCAL=true. */
 export function serviceAuthHeaders(opts: AuthHeaderOptions): Record<string, string> {
-  const headers: Record<string, string> = { 'X-Service-Key': env.AI_SERVICE_KEY };
-  if (opts.userId) headers['X-User-Id'] = opts.userId;
-
   const token = signServiceToken({
     sub: opts.userId ?? 'system',
     role: opts.role ?? (opts.userId ? 'user' : 'system'),
     method: opts.method,
     path: pathOnly(opts.path),
   });
-  if (token) headers.Authorization = `Bearer ${token}`;
+  if (token) return { Authorization: `Bearer ${token}` };
+
+  const headers: Record<string, string> = { 'X-Service-Key': env.AI_SERVICE_KEY };
+  if (opts.userId) headers['X-User-Id'] = opts.userId;
   return headers;
 }

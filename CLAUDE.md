@@ -75,13 +75,13 @@ The app is intentionally split. Next.js handles all user-facing concerns (auth, 
 
 ```
 User → Next.js (port 3000)
-         ↓ internal HTTP (X-Service-Key header)
+         ↓ internal HTTP (signed Ed25519 token, Authorization header)
        FastAPI AI service (port 8000)
          ↓ pgvector queries
        PostgreSQL
 ```
 
-All Next.js → FastAPI calls go through `src/lib/ai-service.ts` (`aiServiceFetch`), which attaches `X-Service-Key`. The FastAPI `ServiceAuthMiddleware` (`auth_middleware.py`) validates this key on every non-`/health` endpoint.
+All Next.js → FastAPI calls go through `src/lib/ai-service.ts` (`aiServiceFetch`) or `serviceAuthHeaders` (`src/lib/service-token.ts`), which sign a 30-second Ed25519 token (user id, role, method, path, one-time id) with `SERVICE_TOKEN_PRIVATE_KEY`. FastAPI (`ServiceAuthMiddleware` + `service_token.py`) holds only the public keys (`SERVICE_TOKEN_PUBLIC_KEYS`), so it can verify but never mint a token. The token's signed `sub` becomes the only user id the routes see, and its role limits the routes it can reach (`user`: questionnaire/report/assistant; `admin`: admin, scraper, linkedin, newsletter, admin-regenerate, minted only after `verifyAdmin()`; `system`: scraper health). The shared `X-Service-Key` is accepted only with `ALLOW_INSECURE_LOCAL=true` (local development) and for the one reverse call, FastAPI → Next.js `report-notify`, which can only trigger a report-ready email. Key setup and rotation: `DEPLOY.md`, "service tokens (S8)".
 
 ### Questionnaire Engine (Core)
 

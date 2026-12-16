@@ -38,6 +38,9 @@ export const REQUIRED_IN_PROD = [
   'NEXTAUTH_SECRET',
   'AI_SERVICE_URL',
   'AI_SERVICE_KEY',
+  // S8: signs every FastAPI call. Without them production would fall back to the shared key.
+  'SERVICE_TOKEN_PRIVATE_KEY',
+  'SERVICE_TOKEN_KID',
   'ENCRYPTION_KEY',
   // Without both, every questionnaire start is rejected with a 403: the server
   // fail-closes without the secret, and no captcha renders without the site key.
@@ -100,7 +103,7 @@ export const env = {
     return read('AI_SERVICE_KEY');
   },
   // S8: Ed25519 signing key for FastAPI service tokens (base64 PKCS8 DER) and its key id.
-  // Optional until part 3; empty means "send only the legacy service key".
+  // Required in production; empty (local dev only) means "send the shared key".
   get SERVICE_TOKEN_PRIVATE_KEY(): string {
     return read('SERVICE_TOKEN_PRIVATE_KEY');
   },

@@ -18,12 +18,13 @@ function serviceUrl(path: string): string {
   return `${base}${path}`;
 }
 
-function serviceHeaders(method: string, path: string): Record<string, string> {
-  return serviceAuthHeaders({ method, path });
+function serviceHeaders(method: string, path: string, adminId: string): Record<string, string> {
+  return serviceAuthHeaders({ method, path, userId: adminId, role: 'admin' });
 }
 
 export async function GET() {
-  if (!(await verifyAdmin())) {
+  const admin = await verifyAdmin();
+  if (!admin) {
     return forbiddenResponse();
   }
   try {
@@ -31,7 +32,7 @@ export async function GET() {
     const timer = setTimeout(() => controller.abort(), SERVICE_TIMEOUT_MS);
     const res = await fetch(serviceUrl('/admin/cpp/stats'), {
       method: 'GET',
-      headers: serviceHeaders('GET', '/admin/cpp/stats'),
+      headers: serviceHeaders('GET', '/admin/cpp/stats', admin.user.id),
       signal: controller.signal,
     });
     clearTimeout(timer);
@@ -50,7 +51,8 @@ export async function GET() {
 }
 
 export async function POST(request: NextRequest) {
-  if (!(await verifyAdmin())) {
+  const admin = await verifyAdmin();
+  if (!admin) {
     return forbiddenResponse();
   }
   try {
@@ -70,7 +72,7 @@ export async function POST(request: NextRequest) {
     const timer = setTimeout(() => controller.abort(), SERVICE_TIMEOUT_MS);
     const res = await fetch(serviceUrl('/admin/cpp/ingest'), {
       method: 'POST',
-      headers: serviceHeaders('POST', '/admin/cpp/ingest'),
+      headers: serviceHeaders('POST', '/admin/cpp/ingest', admin.user.id),
       body: upstreamForm,
       signal: controller.signal,
     });
