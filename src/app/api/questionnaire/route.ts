@@ -35,7 +35,6 @@ async function handleStart(
   isAdmin: boolean,
   track: string,
   captchaToken: string | undefined,
-  userHeaders: Record<string, string>,
 ) {
   // Bot check before any session is created. verifyTurnstile is fail-closed
   // in production and skips when no secret is configured (dev/test).
@@ -59,7 +58,7 @@ async function handleStart(
 
   const result = await aiServiceFetch('/questionnaire/start', {
     body: { user_id: userId, track },
-    headers: userHeaders,
+    userId,
   });
   return apiSuccess(result);
 }
@@ -82,8 +81,6 @@ export async function POST(request: NextRequest) {
     return apiError(VALIDATION_ERR.INVALID_BODY);
   }
 
-  const userHeaders = { 'X-User-Id': userId };
-
   try {
     switch (action) {
       case 'start': {
@@ -91,7 +88,7 @@ export async function POST(request: NextRequest) {
         if (!parsed.success) return apiValidationError(parsed.errors);
         const isAdmin = session.user.role === USER_ROLE.ADMIN;
         const { track, captcha_token } = parsed.data;
-        return await handleStart(userId, isAdmin, track, captcha_token, userHeaders);
+        return await handleStart(userId, isAdmin, track, captcha_token);
       }
       case 'answer': {
         const parsed = validateData(raw, AnswerSchema);
@@ -102,7 +99,7 @@ export async function POST(request: NextRequest) {
             question_id: parsed.data.question_id,
             answer: parsed.data.answer,
           },
-          headers: userHeaders,
+          userId,
         });
         return apiSuccess(result);
       }
@@ -111,7 +108,7 @@ export async function POST(request: NextRequest) {
         if (!parsed.success) return apiValidationError(parsed.errors);
         const result = await aiServiceFetch('/questionnaire/resume', {
           body: { session_id: parsed.data.session_id },
-          headers: userHeaders,
+          userId,
         });
         return apiSuccess(result);
       }
@@ -120,7 +117,7 @@ export async function POST(request: NextRequest) {
         if (!parsed.success) return apiValidationError(parsed.errors);
         const result = await aiServiceFetch(`/questionnaire/${parsed.data.session_id}/abandon`, {
           body: {},
-          headers: userHeaders,
+          userId,
         });
         return apiSuccess(result);
       }
